@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FAF8F3" />
+  <title>The Wilson &amp; Garfield Family Tree — 14 Generations (1661–Present)</title>
+  <meta name="description" content="Interactive archival family tree exploring 14 verified generations (1661–Present) of the Wilson, Thomas, Garfield &amp; Canale families across East Yorkshire, Norfolk, Wales, Hampshire, Sussex, and Europe." />
+  <link rel="canonical" href="https://nathan-yrks.github.io/family-tree/" />
+  <meta property="og:title" content="The Wilson &amp; Garfield Family Tree — 14 Generations (1661–Present)" />
+  <meta property="og:description" content="Explore 258 verified relatives, 174 primary archival records &amp; historical photographs, 82 geocoded parishes, 64 timeline stories, and 29 curated highlights across 14 generations." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nathan-yrks.github.io/family-tree/" />
+  <meta property="og:image" content="https://nathan-yrks.github.io/family-tree/images/bridlington_priory.jpg" />
+  <meta property="og:image:alt" content="Bridlington Priory — historic ancestral parish in the Wilson &amp; Garfield Family Tree Archive" />
+  <meta property="og:site_name" content="The Wilson &amp; Garfield Family Tree Archive" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="The Wilson &amp; Garfield Family Tree — 14 Generations (1661–Present)" />
+  <meta name="twitter:description" content="Interactive archival family tree spanning 14 verified generations (1661–Present) with radial fan charts, primary-source lightbox, geographic map, and family chronicle." />
+  <meta name="twitter:image" content="https://nathan-yrks.github.io/family-tree/images/bridlington_priory.jpg" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23FAF8F3' stroke='%231C1A17' stroke-width='3'/%3E%3Cpath d='M12 40 A20 20 0 0 1 52 40' fill='none' stroke='%23B59268' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M19 40 A13 13 0 0 1 45 40' fill='none' stroke='%235E7D9A' stroke-width='4.5' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='42' r='5' fill='%231C1A17'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="css/styles.css?v=9" />
+</head>
+<body>
+  <!-- Persistent Top-Left Brand Dropdown Pill -->
+  <div class="chrome-top-left">
+    <button id="brand-pill" class="brand-pill" aria-haspopup="true" aria-expanded="false">
+      <span>Family Tree</span>
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+    </button>
+    <div id="brand-menu" class="brand-menu" role="menu">
+      <div class="brand-menu-header">
+        <div class="brand-menu-title" id="brand-menu-title">Wilson &amp; Thomas Archive</div>
+        <div class="brand-menu-sub" id="brand-menu-stats">Loading archive…</div>
+      </div>
+      <div id="brand-menu-trees">
+        <button class="brand-menu-item" data-action="focus-root">
+          <span>Centre on Nathan Mark Wilson</span>
+          <span class="brand-menu-badge">Gen 1</span>
+        </button>
+      </div>
+      <button class="brand-menu-item" data-action="fit-tree">
+        <span>Fit full fan chart</span>
+        <span class="brand-menu-badge">0</span>
+      </button>
+      <button class="brand-menu-item" data-action="export-gedcom">
+        <span>Download GEDCOM (.ged)</span>
+        <span class="brand-menu-badge">5.5.1</span>
+      </button>
+      <button class="brand-menu-item" data-action="export-json">
+        <span>Export JSON backup</span>
+        <span class="brand-menu-badge">.json</span>
+      </button>
+      <button class="brand-menu-item" data-action="reset-edits">
+        <span>Reset local edits</span>
+        <span class="brand-menu-badge">↺</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Persistent Top-Right Search & Add Controls -->
+  <div class="chrome-top-right">
+    <button id="open-search-btn" class="search-pill" title="Search people, records, places, stories">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+      <span>Search</span>
+      <span class="kbd-hint">⌘K</span>
+    </button>
+    <button id="open-add-btn" class="add-circle-btn" title="Add ancestor, family photo, or note" aria-label="Add record">+</button>
+  </div>
+
+  <!-- Main Viewport -->
+  <main id="app-main">
+    <!-- TAB 1: TREE -->
+    <section id="view-tree" class="view-panel active" aria-label="Family Tree">
+      <!-- Dual-Tree Perspective Switcher (Top Center; auto-shown when data.trees has 2+ trees) -->
+      <div id="tree-switcher" class="tree-switcher-top" style="display:none" role="tablist" aria-label="Switch family tree"></div>
+
+      <div id="tree-canvas-wrap" class="tree-canvas-wrap">
+        <svg id="fan-svg" xmlns="http://www.w3.org/2000/svg"></svg>
+      </div>
+      <div id="pedigree-view" class="pedigree-container"></div>
+
+      <!-- Branch Legend (Bottom Left) -->
+      <div class="tree-legend-bl" id="tree-legend">
+        <div class="legend-row" data-branch="wilson">
+          <span class="legend-dot" style="background: var(--branch-wilson)"></span>
+          <span><strong>Wilson, Brigham &amp; Brooks</strong> · Bridlington, Nunburnholme &amp; Filey</span>
+        </div>
+        <div class="legend-row" data-branch="allison">
+          <span class="legend-dot" style="background: var(--branch-allison)"></span>
+          <span><strong>Allison &amp; Woodhead</strong> · Flixton, Reighton, Driffield &amp; Hunmanby</span>
+        </div>
+        <div class="legend-row" data-branch="thomas">
+          <span class="legend-dot" style="background: var(--branch-thomas)"></span>
+          <span><strong>Thomas, Mears &amp; Dawson</strong> · Hull, North Sea &amp; Norfolk</span>
+        </div>
+        <div class="legend-row" data-branch="webb">
+          <span class="legend-dot" style="background: var(--branch-webb)"></span>
+          <span><strong>Webb &amp; Turner</strong> · Bridlington &amp; Driffield</span>
+        </div>
+      </div>
+
+      <!-- Bottom-Right Tree Controls -->
+      <div class="tree-controls-br" id="tree-controls">
+        <div class="ctrl-pill" id="gen-count-pill"><strong>—</strong> generations</div>
+        <button class="ctrl-pill" id="tree-mode-toggle" title="Toggle Fan chart / Pedigree list">
+          <span id="tree-mode-label">Fan chart</span>
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="zoom-group" id="zoom-group">
+          <button class="zoom-btn" id="zoom-out" title="Zoom out">−</button>
+          <span class="zoom-pct" id="zoom-pct">100%</span>
+          <button class="zoom-btn" id="zoom-in" title="Zoom in">+</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: ARTIFACTS -->
+    <section id="view-artifacts" class="view-panel" aria-label="Historical Artifacts">
+      <div class="view-header-bar">
+        <div class="segmented-pill">
+          <button class="seg-btn active" data-art-mode="gallery">Gallery</button>
+          <button class="seg-btn" data-art-mode="index">Index</button>
+        </div>
+      </div>
+      <div class="artifacts-shell">
+        <div class="side-filter-strip" id="artifact-side-filters" style="display:none"></div>
+        <div class="filter-strip" id="artifact-filters"></div>
+        <div id="artifacts-gallery" class="artifacts-masonry"></div>
+        <div id="artifacts-index" style="display:none"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: TIMELINE -->
+    <section id="view-timeline" class="view-panel" aria-label="Family Timeline">
+      <div class="view-header-bar">
+        <div class="segmented-pill">
+          <button class="seg-btn active" data-tl-mode="stories">Stories</button>
+          <button class="seg-btn" data-tl-mode="events">All events</button>
+        </div>
+      </div>
+      <div class="timeline-shell">
+        <div class="timeline-intro">
+          <h1>Across Four Centuries</h1>
+          <p id="timeline-subtitle">Primary-source parish registers, Victorian census returns, and civil indexes from East Yorkshire and Norfolk.</p>
+        </div>
+        <div class="side-filter-strip" id="timeline-side-filters" style="display:none"></div>
+        <div id="timeline-stories" class="timeline-list"></div>
+        <div id="timeline-events" class="all-events-list" style="display:none"></div>
+      </div>
+    </section>
+
+    <!-- TAB 4: PLACES -->
+    <section id="view-places" class="view-panel" aria-label="Ancestral Places">
+      <div class="places-top-pills">
+        <div class="segmented-pill" id="places-preset-pills">
+          <button class="seg-btn active" data-map-focus="all">All Britain</button>
+          <button class="seg-btn" data-map-focus="yorkshire">East Yorkshire</button>
+          <button class="seg-btn" data-map-focus="norfolk">Norfolk</button>
+          <button class="seg-btn" data-map-focus="migrations">Migrations</button>
+        </div>
+        <div class="places-side-pills" id="places-side-filters" style="display:none"></div>
+      </div>
+      <div id="places-map"></div>
+      <aside id="place-drawer" class="place-drawer" aria-label="Place details"></aside>
+    </section>
+
+    <!-- TAB 5: HIGHLIGHTS -->
+    <section id="view-highlights" class="view-panel" aria-label="Curated Archival Highlights">
+      <div id="highlights-root" class="highlights-shell"></div>
+    </section>
+
+    <!-- TAB 6: SUMMARY -->
+    <section id="view-summary" class="view-panel" aria-label="Family History Book">
+      <div class="view-header-bar" id="summary-header-bar" style="display:none">
+        <div class="segmented-pill" id="summary-side-pills"></div>
+      </div>
+      <nav id="summary-ruler" class="summary-progress-ruler" aria-label="Chapter progress"></nav>
+      <article id="book-content" class="book-shell"></article>
+    </section>
+  </main>
+
+  <!-- Floating Right-Hand Person Detail Drawer -->
+  <aside id="person-drawer" class="person-drawer" aria-label="Ancestor profile"></aside>
+
+  <!-- Hover Dark Tooltip Pill -->
+  <div id="tree-tooltip" class="tree-tooltip"></div>
+
+  <!-- Dark-Mode Artifact Inspector Lightbox -->
+  <div id="artifact-lightbox" class="lightbox-overlay" role="dialog" aria-modal="true" aria-label="Artifact Inspector">
+    <div class="lightbox-stage">
+      <div class="lightbox-counter" id="lb-counter">001 / 001</div>
+      <div class="lightbox-top-actions">
+        <button class="dark-icon-btn" id="lb-toggle-panel" title="Toggle sidebar">ⓘ</button>
+        <button class="dark-icon-btn" id="lb-close" title="Close (Esc)">✕</button>
+      </div>
+      <button class="lightbox-arrow prev" id="lb-prev" title="Previous (←)">‹</button>
+      <div id="lb-media-wrap" class="lightbox-media-frame"></div>
+      <button class="lightbox-arrow next" id="lb-next" title="Next (→)">›</button>
+      <div class="lightbox-caption">
+        <div class="lightbox-caption-title" id="lb-cap-title"></div>
+        <div class="lightbox-caption-cite" id="lb-cap-cite"></div>
+      </div>
+    </div>
+    <div class="lightbox-sidebar" id="lb-sidebar"></div>
+  </div>
+
+  <!-- Command-K Global Search Modal -->
+  <div id="cmdk-modal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="cmdk-box">
+      <div class="cmdk-input-wrap">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7B746A" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input id="cmdk-input" class="cmdk-input" type="text" placeholder="Search ancestors, highlights, parishes, occupations, census streets…" autocomplete="off" />
+        <span class="kbd-hint">ESC</span>
+      </div>
+      <div id="cmdk-results" class="cmdk-results"></div>
+    </div>
+  </div>
+
+  <!-- Add / Edit Ancestor Modal -->
+  <div id="editor-modal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="editor-box" id="editor-box"></div>
+  </div>
+
+  <!-- Persistent Bottom Floating Navigation Pill -->
+  <nav class="chrome-bottom-nav" role="tablist" aria-label="Main views">
+    <button class="nav-tab active" data-view="tree" role="tab" aria-selected="true">Tree</button>
+    <button class="nav-tab" data-view="artifacts" role="tab" aria-selected="false">Artifacts</button>
+    <button class="nav-tab" data-view="timeline" role="tab" aria-selected="false">Timeline</button>
+    <button class="nav-tab" data-view="places" role="tab" aria-selected="false">Places</button>
+    <button class="nav-tab" data-view="highlights" role="tab" aria-selected="false">Highlights</button>
+    <button class="nav-tab" data-view="summary" role="tab" aria-selected="false">Summary</button>
+  </nav>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="data/family-tree.js?v=9"></script>
+  <script src="js/fanChart.js?v=9"></script>
+  <script src="js/artifacts.js?v=9"></script>
+  <script src="js/timeline.js?v=9"></script>
+  <script src="js/places.js?v=9"></script>
+  <script src="js/highlights.js?v=9"></script>
+  <script src="js/summary.js?v=9"></script>
+  <script src="js/app.js?v=9"></script>
+</body>
+</html>
