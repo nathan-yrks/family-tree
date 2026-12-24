@@ -250,7 +250,7 @@ window.PlacesView = (function () {
     const isPhone = window.innerWidth <= 640;
     const topPad = isPhone ? (multiRowTop ? 150 : 114) : (window.innerWidth <= 960 ? (multiRowTop ? 158 : 122) : (multiRowTop ? 128 : 92));
     const bottomPad = isPhone ? 96 : 118; // Clears bottom floating nav pill + marker badge height
-    const sidePad = isPhone ? 68 : 112;   // Clears half-width of center-anchored map badges on left/right edges
+    const sidePad = isPhone ? (state.focusMode === "all" ? 38 : 68) : 112;   // Clears half-width of center-anchored map badges on left/right edges
     const rightPad = drawerOpen && window.innerWidth > 960 ? 430 : sidePad;
     return {
       paddingTopLeft: [sidePad, topPad],
@@ -644,7 +644,7 @@ window.PlacesView = (function () {
         if (excludeOnAll.has(p.id)) return;
         const isUK = !isInternationalPlace(p) && p.id !== "pl_iceland";
         const key = isUK
-          ? (zoom <= 5 ? "United Kingdom" : britainMacroCluster(p))
+          ? ((zoom <= 4 || (zoom <= 5 && state.focusMode !== "all")) ? "United Kingdom" : britainMacroCluster(p))
           : intlMacroCluster(p);
         if (!groups[key]) {
           groups[key] = { label: key, places: [], latSum: 0, lonSum: 0, recordCount: 0 };

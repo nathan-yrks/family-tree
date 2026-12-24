@@ -1870,6 +1870,13 @@ a { color: inherit; }
   filter: sepia(26%) saturate(75%) hue-rotate(-10deg) brightness(102%) contrast(98%);
 }
 
+#places-map .leaflet-tooltip {
+  max-width: min(260px, calc(100vw - 32px));
+  white-space: normal !important;
+  line-height: 1.35;
+  overflow-wrap: break-word;
+}
+
 .leaflet-marker-icon.place-marker-wrap {
   width: auto !important;
   height: auto !important;
