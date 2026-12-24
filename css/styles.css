@@ -1896,11 +1896,12 @@ a { color: inherit; }
   gap: 6px;
   cursor: pointer;
   position: relative;
+  transform: translate(-50%, -50%);
   transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
 }
 
 .place-cluster-badge:hover {
-  transform: scale(1.08);
+  transform: translate(-50%, -50%) scale(1.08);
   background: #000000;
   box-shadow: 0 10px 26px rgba(28, 26, 23, 0.42);
   z-index: 9000;
@@ -1908,7 +1909,7 @@ a { color: inherit; }
 
 .place-cluster-badge.is-selected {
   background: #000000;
-  transform: scale(1.08);
+  transform: translate(-50%, -50%) scale(1.08);
   border-color: #DFCBB2;
 }
 
@@ -2974,13 +2975,20 @@ a { color: inherit; }
     overflow-x: auto;
     scrollbar-width: none;
     flex-wrap: nowrap;
+    padding: 3px;
+    gap: 2px;
   }
   .pedigree-side-bar .segmented-pill::-webkit-scrollbar { display: none; }
   .pedigree-side-bar .seg-btn {
     white-space: nowrap;
     flex-shrink: 0;
-    padding: 6px 11px;
-    font-size: 12px;
+    padding: 5px 8px;
+    font-size: 11px;
+  }
+  .pedigree-side-bar .side-chip-count {
+    font-size: 10px;
+    margin-left: 3px;
+    padding: 1px 5px;
   }
   .pedigree-grid { grid-template-columns: minmax(0, 1fr); }
   .pedigree-gen-title { font-size: 17px; flex-wrap: wrap; gap: 4px; }
@@ -3201,6 +3209,16 @@ a { color: inherit; }
   #places-map .leaflet-bottom.leaflet-right {
     bottom: calc(64px + env(safe-area-inset-bottom));
     right: 6px;
+  }
+  .place-cluster-badge {
+    padding: 3px 8px;
+    font-size: 10.5px;
+    gap: 4px;
+    border-width: 2px;
+  }
+  .place-cluster-count {
+    padding: 1px 5px;
+    font-size: 10px;
   }
   #places-map .leaflet-control-attribution {
     font-size: 9px;

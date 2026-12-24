@@ -173,13 +173,85 @@ window.PlacesView = (function () {
     return list;
   }
 
+  function shortMapLabel(name) {
+    if (!name) return "";
+    const exact = {
+      "Isola del Liri (Contrada Selva & San Lorenzo Martire)": "Isola del Liri",
+      "Castelliri (formerly Castelluccio)": "Castelliri",
+      "Cervaro (Cassinate Valley)": "Cervaro",
+      "Quedlinburg (WWI POW Camp)": "Quedlinburg",
+      "Niederzwehren Cemetery, Kassel": "Kassel",
+      "Flanders (Ypres Salient), Belgium": "Flanders",
+      "Cape Portland (Dyrhólaey), Iceland": "Iceland",
+      "New York Harbor & Detroit, MI (SS Carmania 1923)": "New York & Detroit",
+      "Liverpool (Pier Head & Port of Embarkation)": "Liverpool",
+      "Felling-on-Tyne (Heworth, Gateshead)": "Felling-on-Tyne",
+      "Kingston upon Hull, Sculcoates & Drypool": "Hull",
+      "Bridlington & Buckrose": "Bridlington",
+      "Bromsgrove & Bournheath (Catshill)": "Bromsgrove",
+      "Bedhampton & Fort Southwick (Portsdown)": "Southwick Fort",
+      "Market Rasen & Barton-upon-Humber": "Market Rasen",
+      "Elvington & Acomb (York)": "Elvington",
+      "Epping & Loughton": "Epping",
+      "Barmby on the Moor": "Barmby Moor",
+      "Marlborough & Swindon": "Wiltshire",
+      "Horton Heath & Eastleigh (The Concorde Club)": "Eastleigh",
+      "Llantrisant & Ystradyfodwg (Rhondda Valley)": "Rhondda",
+      "Crickhowell, Llanbedr & Llangattock": "Crickhowell",
+      "South Ferriby & Ferriby Sluice": "South Ferriby",
+      "Long Sutton (Sutton St Mary)": "Long Sutton",
+      "Runhall, Welborne & East Tuddenham": "Runhall",
+      "Foulsham, Bintree & Bawdeswell": "Foulsham",
+      "Wymondham Abbey & Attleborough": "Wymondham",
+      "Hughenden & Little Missenden": "Hughenden",
+      "Great Marlow & Lane End": "Great Marlow",
+      "Brompton-by-Sawdon & Kingthorpe": "Brompton",
+      "East & West Ness (Hovingham)": "Hovingham",
+      "Tower Hill Memorial, London": "Tower Hill",
+      "Sturton-le-Steeple & Fenton": "Sturton",
+      "Nunburnholme (Yorkshire Wolds)": "Nunburnholme",
+      "Grassington, Yorkshire Dales": "Grassington",
+      "Scarborough & Lebberston": "Scarborough",
+      "Flixton & Folkton": "Flixton",
+      "Reighton & Speeton": "Reighton",
+      "Bosham & Westbourne": "Bosham",
+      "Havant & Farlington": "Havant",
+      "Tibthorpe (Kirkburn)": "Tibthorpe",
+      "West Dean (Lower Colworth)": "West Dean",
+    };
+    if (exact[name]) return exact[name];
+    return String(name).replace(/\s*\([^)]*\)/g, "").trim();
+  }
+
+  function britainMacroCluster(p) {
+    const reg = p.region || p.county || "England";
+    if (reg === "East Riding of Yorkshire" || reg === "North Yorkshire" || reg === "West Yorkshire") return "Yorkshire";
+    if (reg === "Lincolnshire" || reg === "Bassetlaw, Nottinghamshire") return "Lincs & Notts";
+    if (reg === "Greater London" || reg === "Chilterns & Thames Valley" || reg === "Essex" || reg === "Wiltshire") return "London & Chilterns";
+    if (reg === "South Coast & Sussex" || reg === "Hampshire & Solent") return "Hants & Sussex";
+    if (reg === "South Wales Valleys" || reg === "West Wales" || reg === "Black Mountains & Welsh Borders") return "Wales";
+    if (reg === "West Midlands") return "Worcestershire";
+    if (reg === "North East England") return "Tyneside";
+    if (reg === "North West England") return "Liverpool";
+    return reg;
+  }
+
+  function intlMacroCluster(p) {
+    if (p.region === "Lazio, Italy" || p.country === "Italy") return "Lazio, Italy";
+    if (p.region === "Germany" || p.country === "Germany") return "Germany";
+    if (p.id === "pl_m_flanders") return "Flanders";
+    if (p.id === "pl_iceland") return "Iceland";
+    if (p.id === "pl_m_new_york_detroit") return "New York & Detroit";
+    return shortMapLabel(p.name);
+  }
+
   function getSafeFitPadding(drawerOpen = false) {
     const multiRowTop = hasMultipleSides();
     const isPhone = window.innerWidth <= 640;
-    const topPad = isPhone ? (multiRowTop ? 148 : 112) : (window.innerWidth <= 960 ? (multiRowTop ? 156 : 120) : (multiRowTop ? 124 : 88));
-    const bottomPad = isPhone ? 92 : 116; // Clears bottom floating nav pill + marker badge height
-    const sidePad = isPhone ? 24 : 56;
-    const rightPad = drawerOpen && window.innerWidth > 960 ? 410 : sidePad;
+    const topPad = isPhone ? (multiRowTop ? 150 : 114) : (window.innerWidth <= 960 ? (multiRowTop ? 158 : 122) : (multiRowTop ? 128 : 92));
+    const bottomPad = isPhone ? 96 : 118; // Clears bottom floating nav pill + marker badge height
+    const sidePad = isPhone ? 68 : 112;   // Clears half-width of center-anchored map badges on left/right edges
+    const rightPad = drawerOpen && window.innerWidth > 960 ? 430 : sidePad;
     return {
       paddingTopLeft: [sidePad, topPad],
       paddingBottomRight: [rightPad, bottomPad],
@@ -309,6 +381,7 @@ window.PlacesView = (function () {
     state.markersLayer = L.layerGroup().addTo(state.map);
 
     state.map.on("zoomend", renderMarkers);
+    state.map.on("moveend", renderMarkers);
     state.map.on("click", closeDrawer);
 
     renderControls();
@@ -368,12 +441,12 @@ window.PlacesView = (function () {
     });
   }
 
-  function makeInteractiveMarker(lat, lon, html, isSelected = false, extraZ = 0) {
+  function makeInteractiveMarker(lat, lon, html, isSelected = false, extraZ = 0, offsetX = 0, offsetY = 0) {
     const icon = L.divIcon({
       className: isSelected ? "place-marker-wrap is-selected" : "place-marker-wrap",
       html,
-      iconSize: null,
-      iconAnchor: [44, 15],
+      iconSize: [0, 0],
+      iconAnchor: [-offsetX, -offsetY],
     });
 
     const baseZ = (isSelected ? 1500 : 0) + extraZ;
@@ -387,6 +460,88 @@ window.PlacesView = (function () {
     marker.on("mouseover", () => marker.setZIndexOffset(3000));
     marker.on("mouseout", () => marker.setZIndexOffset(baseZ));
     return marker;
+  }
+
+  // Deterministic screen-space declutterer so adjacent badges (e.g. Isola del Liri & Castelliri
+  // or neighbouring UK clusters on 390px mobile) never bury each other at any zoom level.
+  function placeDeclutteredBadges(items) {
+    if (!state.map || !items.length) return;
+    const isPhone = window.innerWidth <= 640;
+    const badgeH = isPhone ? 25 : 30;
+    const charW = isPhone ? 6.2 : 7.0;
+    const padW = isPhone ? 38 : 48;
+
+    // Project every item to current map container pixel coords and sort top-to-bottom
+    const projected = items.map((it) => {
+      const pt = state.map.latLngToContainerPoint([it.lat, it.lon]);
+      const w = Math.max(isPhone ? 62 : 76, it.label.length * charW + padW);
+      return { it, x: pt.x, y: pt.y, w, h: badgeH, ox: 0, oy: 0 };
+    });
+    projected.sort((a, b) => (a.it.isSelected ? -1 : b.it.isSelected ? 1 : a.y - b.y || a.x - b.x));
+
+    const mapW = state.map.getSize ? state.map.getSize().x : window.innerWidth;
+    const placed = [];
+    const overlaps = (ax, ay, aw, ah, bx, by, bw, bh) =>
+      Math.abs(ax - bx) < (aw + bw) / 2 + 4 && Math.abs(ay - by) < (ah + bh) / 2 + 3;
+
+    const candidates = [
+      [0, 0], [0, -1], [0, 1], [-0.45, -1], [0.45, -1], [-0.45, 1], [0.45, 1],
+      [0, -2], [0, 2], [-0.7, 0], [0.7, 0], [-0.8, -1.6], [0.8, -1.6], [-0.8, 1.6], [0.8, 1.6],
+      [0, -3], [0, 3],
+    ];
+
+    projected.forEach((p) => {
+      let best = [0, 0];
+      let found = false;
+      const onScreenX = p.x >= 0 && p.x <= mapW;
+      const minCx = p.w / 2 + 8;
+      const maxCx = mapW - p.w / 2 - 8;
+
+      for (const [mx, my] of candidates) {
+        let dx = mx * p.w;
+        const dy = my * (p.h + 4);
+        if (onScreenX && maxCx > minCx) {
+          const clampedX = Math.max(minCx, Math.min(maxCx, p.x + dx));
+          dx = clampedX - p.x;
+        }
+        const cx = p.x + dx;
+        const cy = p.y + dy;
+        let hit = false;
+        for (const q of placed) {
+          if (overlaps(cx, cy, p.w, p.h, q.x + q.ox, q.y + q.oy, q.w, q.h)) {
+            hit = true;
+            break;
+          }
+        }
+        if (!hit) {
+          best = [dx, dy];
+          found = true;
+          break;
+        }
+      }
+      if (!found) {
+        let dx = 0;
+        if (onScreenX && maxCx > minCx) {
+          dx = Math.max(minCx, Math.min(maxCx, p.x)) - p.x;
+        }
+        best = [dx, (placed.length % 2 === 0 ? -1 : 1) * (p.h + 4)];
+      }
+      p.ox = Math.round(best[0]);
+      p.oy = Math.round(best[1]);
+      placed.push(p);
+
+      const marker = makeInteractiveMarker(
+        p.it.lat,
+        p.it.lon,
+        `<div class="place-cluster-badge ${p.it.isSelected ? "is-selected" : ""}"><span>${esc(p.it.label)}</span><span class="place-cluster-count">${p.it.count}</span></div>`,
+        p.it.isSelected,
+        p.it.extraZ || 0,
+        p.ox,
+        p.oy
+      );
+      marker.on("click", p.it.onClick);
+      marker.addTo(state.markersLayer);
+    });
   }
 
   function renderMarkers() {
@@ -405,28 +560,77 @@ window.PlacesView = (function () {
     );
     const shouldUnclusterAll = !!activePreset?.uncluster && !isIntlPreset;
 
-    const addIndividualPin = (p, extraZ = 0) => {
+    const badgeItems = [];
+    const queuePlace = (p, extraZ = 0) => {
       const count = p.recordCount || (p.personIds?.length || 1);
       const isSelected = state.activePlaceId === p.id;
-      const marker = makeInteractiveMarker(
-        p.lat,
-        p.lon,
-        `<div class="place-cluster-badge ${isSelected ? "is-selected" : ""}"><span>${esc(p.name)}</span><span class="place-cluster-count">${count}</span></div>`,
+      badgeItems.push({
+        lat: p.lat,
+        lon: p.lon,
+        label: shortMapLabel(p.name),
+        count,
         isSelected,
-        extraZ
-      );
-
-      marker.on("click", (e) => {
-        L.DomEvent.stopPropagation(e);
-        openPlaceDrawer(p.id);
+        extraZ,
+        onClick: (e) => {
+          L.DomEvent.stopPropagation(e);
+          openPlaceDrawer(p.id);
+        },
       });
-      marker.addTo(state.markersLayer);
     };
 
-    // Cluster by region (or country at wide European zoom <= 5) when zoomed out,
-    // while keeping Europe & Abroad international pins individually unclustered so Flanders/Kassel/Italy/Iceland never get buried!
-    if (zoom <= clusterZoomThreshold && !shouldUnclusterAll) {
+    const queueCluster = (g, extraZ = 0) => {
+      const lat = g.latSum / g.places.length;
+      const lon = g.lonSum / g.places.length;
+      const single = g.places.length === 1;
+      const label = single ? shortMapLabel(g.places[0].name) : g.label;
+      const isSelected = single && state.activePlaceId === g.places[0].id;
+      badgeItems.push({
+        lat,
+        lon,
+        label,
+        count: g.recordCount,
+        isSelected,
+        extraZ,
+        onClick: (e) => {
+          L.DomEvent.stopPropagation(e);
+          if (single) {
+            openPlaceDrawer(g.places[0].id);
+            state.map.flyTo([lat, lon], 10, { duration: 0.7 });
+          } else {
+            const bounds = L.latLngBounds(g.places.map((p) => [p.lat, p.lon]));
+            const padOpts = getSafeFitPadding(false);
+            const targetMaxZ = g.label === "Lazio, Italy" ? 12 : 10;
+            state.map.flyToBounds(bounds.pad(0.24), { ...padOpts, maxZoom: targetMaxZ, duration: 0.8 });
+          }
+        },
+      });
+    };
+
+    // 1. Europe & Abroad preset at wide continental zoom (<= 6):
+    //    Show clean non-overlapping international macro-clusters (Lazio, Germany, Flanders, Iceland, New York & Detroit)
+    //    without burying them under UK pins; clicking any cluster zooms cleanly in and unclusters every commune/town!
+    if (isIntlPreset && zoom <= 6) {
       const spotlightIds = new Set(Array.isArray(activePreset?.placeIds) ? activePreset.placeIds : []);
+      const intlGroups = {};
+      places.forEach((p) => {
+        if (!spotlightIds.has(p.id) && !isInternationalPlace(p) && p.id !== "pl_iceland") return;
+        const key = intlMacroCluster(p);
+        if (!intlGroups[key]) {
+          intlGroups[key] = { label: key, places: [], latSum: 0, lonSum: 0, recordCount: 0 };
+        }
+        intlGroups[key].places.push(p);
+        intlGroups[key].latSum += p.lat;
+        intlGroups[key].lonSum += p.lon;
+        intlGroups[key].recordCount += p.recordCount || (p.personIds?.length || 1);
+      });
+      Object.values(intlGroups).forEach((g) => queueCluster(g, 500));
+      placeDeclutteredBadges(badgeItems);
+      return;
+    }
+
+    // 2. Standard zoomed-out view (All Britain / Migrations / zoomed-out map, zoom <= 7):
+    //    Use clean UK & international macro-clusters so every badge is crisp & legible on 1440px AND 390px!
+    if (zoom <= clusterZoomThreshold && !shouldUnclusterAll) {
       const excludeOnAll = new Set(
         state.focusMode === "all" && Array.isArray(activePreset?.excludePlaceIds)
           ? activePreset.excludePlaceIds
@@ -438,18 +642,12 @@ window.PlacesView = (function () {
 
       places.forEach((p) => {
         if (excludeOnAll.has(p.id)) return;
-
-        // On Europe & Abroad (or low-zoom international view), keep spotlight/international pins individual
-        if (isIntlPreset && (spotlightIds.has(p.id) || isInternationalPlace(p) || p.id === "pl_iceland")) {
-          addIndividualPin(p, 500);
-          return;
-        }
-
-        // At wide continental zoom (<= 5), group British places into one clean UK cluster so Belgium/Germany aren't buried
         const isUK = !isInternationalPlace(p) && p.id !== "pl_iceland";
-        const key = zoom <= 5 && isUK ? "United Kingdom" : (p.region || p.county || p.country || "England");
+        const key = isUK
+          ? (zoom <= 5 ? "United Kingdom" : britainMacroCluster(p))
+          : intlMacroCluster(p);
         if (!groups[key]) {
-          groups[key] = { region: key, places: [], latSum: 0, lonSum: 0, recordCount: 0 };
+          groups[key] = { label: key, places: [], latSum: 0, lonSum: 0, recordCount: 0 };
         }
         groups[key].places.push(p);
         groups[key].latSum += p.lat;
@@ -457,37 +655,15 @@ window.PlacesView = (function () {
         groups[key].recordCount += p.recordCount || (p.personIds?.length || 1);
       });
 
-      Object.values(groups).forEach((g) => {
-        const lat = g.latSum / g.places.length;
-        const lon = g.lonSum / g.places.length;
-        const single = g.places.length === 1;
-        const label = single ? g.places[0].name : g.region;
-        const isSelected = single && state.activePlaceId === g.places[0].id;
-
-        const marker = makeInteractiveMarker(
-          lat,
-          lon,
-          `<div class="place-cluster-badge ${isSelected ? "is-selected" : ""}"><span>${esc(label)}</span><span class="place-cluster-count">${g.recordCount}</span></div>`,
-          isSelected
-        );
-
-        marker.on("click", (e) => {
-          L.DomEvent.stopPropagation(e);
-          if (single) {
-            openPlaceDrawer(g.places[0].id);
-            state.map.flyTo([lat, lon], 10, { duration: 0.7 });
-          } else {
-            const bounds = L.latLngBounds(g.places.map((p) => [p.lat, p.lon]));
-            const padOpts = getSafeFitPadding(false);
-            state.map.flyToBounds(bounds.pad(0.18), { ...padOpts, maxZoom: 10, duration: 0.8 });
-          }
-        });
-        marker.addTo(state.markersLayer);
-      });
-    } else {
-      // Individual parish pins
-      places.forEach((p) => addIndividualPin(p));
+      Object.values(groups).forEach((g) => queueCluster(g));
+      placeDeclutteredBadges(badgeItems);
+      return;
     }
+
+    // 3. Zoomed-in view or regional unclustered preset: show individual pins with screen-space decluttering
+    const visibleAtZoom = shouldUnclusterAll ? getPlacesForPreset(activePreset) : places;
+    visibleAtZoom.forEach((p) => queuePlace(p));
+    placeDeclutteredBadges(badgeItems);
   }
 
   function openPlaceDrawer(placeId) {
@@ -689,7 +865,8 @@ window.PlacesView = (function () {
         renderControls();
         renderArcs();
       }
-      state.map.flyTo([place.lat, place.lon], 11, { duration: 0.8 });
+      const targetZoom = place.region === "Lazio, Italy" ? 12 : 11;
+      state.map.flyTo([place.lat, place.lon], targetZoom, { duration: 0.8 });
       openPlaceDrawer(placeId);
     },
   };

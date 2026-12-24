@@ -450,6 +450,7 @@ window.FanChart = (function () {
       g.addEventListener("click", (e) => {
         e.stopPropagation();
         if (Date.now() < state.suppressClickUntil) return;
+        clearHover();
         state.selectedAhn = s.ahn;
         if (state.onSelect) state.onSelect(s.person.id);
       });
@@ -509,6 +510,7 @@ window.FanChart = (function () {
       rg.addEventListener("click", (e) => {
         e.stopPropagation();
         if (Date.now() < state.suppressClickUntil) return;
+        clearHover();
         if (state.onSelect) state.onSelect(rootSlot.person.id);
       });
     }
