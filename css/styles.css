@@ -617,6 +617,7 @@ a { color: inherit; }
   position: absolute;
   inset: 0;
   overflow-y: auto;
+  overflow-x: hidden;
   padding: 84px 28px 110px;
   max-width: 960px;
   margin: 0 auto;
@@ -669,7 +670,7 @@ a { color: inherit; }
 
 .pedigree-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr));
   gap: 10px;
 }
 
@@ -684,6 +685,9 @@ a { color: inherit; }
   cursor: pointer;
   transition: all 0.15s ease;
   text-align: left;
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
 }
 
 .pedigree-card:hover {
@@ -2978,7 +2982,7 @@ a { color: inherit; }
     padding: 6px 11px;
     font-size: 12px;
   }
-  .pedigree-grid { grid-template-columns: 1fr; }
+  .pedigree-grid { grid-template-columns: minmax(0, 1fr); }
   .pedigree-gen-title { font-size: 17px; flex-wrap: wrap; gap: 4px; }
 
   /* Person Drawer & Place Drawer -> Full-Width Slide-Up Bottom Sheets */
@@ -2995,10 +2999,11 @@ a { color: inherit; }
     border-left: none;
     border-right: none;
     border-bottom: none;
-    z-index: 90;
+    z-index: 88;
     transform: translateY(105%);
     box-shadow: 0 -14px 42px rgba(28, 26, 23, 0.22);
   }
+  .person-drawer { z-index: 90; }
   .person-drawer.open,
   .place-drawer.open {
     transform: translateY(0);

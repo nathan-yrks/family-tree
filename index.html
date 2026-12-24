@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
-  <link rel="stylesheet" href="css/styles.css?v=9" />
+  <link rel="stylesheet" href="css/styles.css?v=10" />
 </head>
 <body>
   <!-- Persistent Top-Left Brand Dropdown Pill -->
@@ -166,7 +166,6 @@
         <div class="places-side-pills" id="places-side-filters" style="display:none"></div>
       </div>
       <div id="places-map"></div>
-      <aside id="place-drawer" class="place-drawer" aria-label="Place details"></aside>
     </section>
 
     <!-- TAB 5: HIGHLIGHTS -->
@@ -184,7 +183,8 @@
     </section>
   </main>
 
-  <!-- Floating Right-Hand Person Detail Drawer -->
+  <!-- Floating Right-Hand Person & Place Detail Drawers (top-level stacking context) -->
+  <aside id="place-drawer" class="place-drawer" aria-label="Place details"></aside>
   <aside id="person-drawer" class="person-drawer" aria-label="Ancestor profile"></aside>
 
   <!-- Hover Dark Tooltip Pill -->
@@ -237,13 +237,13 @@
   </nav>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-  <script src="data/family-tree.js?v=9"></script>
-  <script src="js/fanChart.js?v=9"></script>
-  <script src="js/artifacts.js?v=9"></script>
-  <script src="js/timeline.js?v=9"></script>
-  <script src="js/places.js?v=9"></script>
-  <script src="js/highlights.js?v=9"></script>
-  <script src="js/summary.js?v=9"></script>
-  <script src="js/app.js?v=9"></script>
+  <script src="data/family-tree.js?v=10"></script>
+  <script src="js/fanChart.js?v=10"></script>
+  <script src="js/artifacts.js?v=10"></script>
+  <script src="js/timeline.js?v=10"></script>
+  <script src="js/places.js?v=10"></script>
+  <script src="js/highlights.js?v=10"></script>
+  <script src="js/summary.js?v=10"></script>
+  <script src="js/app.js?v=10"></script>
 </body>
 </html>

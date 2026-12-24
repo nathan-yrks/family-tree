@@ -450,6 +450,9 @@ window.FamilyApp = (function () {
       b.setAttribute("aria-selected", active ? "true" : "false");
     });
 
+    if (viewName !== "places") {
+      document.getElementById("place-drawer")?.classList.remove("open");
+    }
     if (viewName === "places") {
       window.PlacesView?.invalidate();
     }
@@ -1645,6 +1648,8 @@ window.FamilyApp = (function () {
         else if (edModal.classList.contains("open")) closeEditorModal();
         else if (document.getElementById("person-drawer")?.classList.contains("open") && !document.getElementById("artifact-lightbox")?.classList.contains("open")) {
           closePersonDrawer();
+        } else if (document.getElementById("place-drawer")?.classList.contains("open") && !document.getElementById("artifact-lightbox")?.classList.contains("open")) {
+          document.getElementById("place-drawer")?.classList.remove("open");
         }
       } else if (e.key === "0" && !["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement?.tagName)) {
         if (state.activeView === "tree" && state.treeMode === "fan") {
