@@ -1,40 +1,40 @@
-// Auto-generated dual-tree Wilson & Garfield family archive (Wave 1 Deep Research)
+// Auto-generated dual-tree Wilson & Garfield family archive (Phase 2)
 window.FAMILY_DATA = {
   "meta": {
     "title": "The Wilson & Garfield Family Archive",
     "bookTitle": "The Wilson & Garfield Family Archive",
-    "subtitle": "Fourteen verified generations uniting Nathan Mark Wilson's East Yorkshire, North Sea & 1680 Norfolk heritage with Megan Rose Wilson (née Garfield)'s 1661 Hampshire, 1670 Welsh, Chilterns, Italian, 1748 Lincolnshire & Yorkshire roots (1661 – Present)",
-    "bookSubtitle": "Fourteen verified generations uniting Nathan Mark Wilson’s East Yorkshire, North Sea & 1680 Norfolk heritage with Megan Rose Wilson (née Garfield)’s Garfield, Clarke, Gwenlan, Canale & Jarvis roots across Britain and Europe (1661 – Present).",
+    "subtitle": "Fourteen verified generations uniting Nathan Mark Wilson's East Yorkshire, Epping Essex, North Sea & 1680 Norfolk heritage with Megan Rose Wilson (née Garfield)'s 1661 Hampshire, 1670 Welsh, 1734 Worcestershire, 1725 Italian Lazio & Yorkshire roots (1661 – Present)",
+    "bookSubtitle": "Fourteen verified generations uniting Nathan Mark Wilson’s East Yorkshire, Elvington, Epping Essex, North Sea & 1680 Norfolk heritage with Megan Rose Wilson (née Garfield)’s 1661 Hampshire, 1734 Worcestershire, 1670 Welsh, 1725 Italian Lazio & Bridlington roots across Britain, Europe, and America (1661 – Present).",
     "eyebrow": "Verified Dual-Family Archival Chronicle · 1661 – Present",
     "nathanEyebrow": "Verified Archival Chronicle · 1680 – Present",
     "nathanBookTitle": "The Wilson & Thomas Family",
-    "nathanBookSubtitle": "Fourteen verified generations spanning the Wolds villages of Hutton Cranswick & Reighton, Bridlington’s Victorian tradesmen, the docks of Hull, and two seventeenth-century lineages inside St Nicholas, East Dereham (1680 – Present).",
+    "nathanBookSubtitle": "Fourteen verified generations spanning 560- & 347-acre Nunburnholme Wolds farms, Epping Essex & Elvington roots, Bridlington’s master tradesmen, the docks & Newland Orphan Homes of Hull, and two seventeenth-century lineages inside St Nicholas, East Dereham (1680 – Present).",
     "meganEyebrow": "Verified Archival Chronicle · 1661 – Present",
     "meganBookTitle": "The Garfield, Canale & Jarvis Family",
-    "meganBookSubtitle": "Twelve verified generations uniting Chichester jazz, Chiltern chairmakers, and 1661 East Meon; 1670 Monmouthshire parishes and the 1923 Welsh Women’s Peace Petition; Italian Canale–Cialone roots; 1748 Burton-upon-Stather weavers; and Bridlington coble-builders back to Boxing Day 1751.",
+    "meganBookSubtitle": "Twelve verified generations uniting Chichester jazz, 21-year Royal Garrison Artillery service & 1734 Bromsgrove nailers, 1661 East Meon, 1670 Monmouthshire & Haverfordwest, 26 verified Italian ancestors back to c.1725 in Isola del Liri, Castelliri, Arpino & Cervaro, Royal Navy J.5724, and Bridlington coble-builders back to Boxing Day 1751.",
     "timelineSubtitle": "Primary-source parish registers, census returns, probate grants, and Welsh newspapers uniting the Wilson–Thomas and Garfield–Canale archives (1661 – Present).",
     "nathanTimelineSubtitle": "Primary-source parish registers, probate calendars, Victorian censuses, and civil indexes across Nathan’s East Yorkshire, North Sea, and 1680 Norfolk lines.",
     "meganTimelineSubtitle": "Primary-source Hampshire, Welsh, Lincolnshire, and Yorkshire parish registers, probate wills, and newspapers tracing Megan’s Garfield, Clarke, Canale & Jarvis lines (1661 – Present).",
-    "migrationsIntro": "Tracing ancestral journeys across Britain, Europe, and the North Atlantic — from Apennine Italy, Monmouthshire's Black Mountains, Hampshire's Meon Valley, Norfolk parishes, and the Lincolnshire Wolds to Hull, Chichester, and Bridlington Bay.",
-    "colophon": "Compiled from England & Wales GRO Civil Registration Indexes (FreeBMD & YorkshireBMD), 1841–1911 UK Census Schedules (FreeCEN), Parish Registers & Archdeacon’s Transcripts (FreeREG), All Saints East Meon Registers (PR1–PR9), St Peter Reighton Registers & Parish Magazines (East Riding Archives), Sir Joseph Bradney’s Registrum Antiquum de Llanddewi Rhydderch, Hampshire Marriage Allegations, National Library of Wales Peace Petition & Welsh Newspapers Online, HMCTS National Probate Calendars, Bulmer’s & Kelly’s Trade Directories, and Commonwealth War Graves Commission Records.",
+    "migrationsIntro": "Tracing ancestral journeys across Britain, Europe, and the North Atlantic — from Isola del Liri & Cervaro (Italy) via Hull and Felling-on-Tyne to New York & Detroit (1923), Bromsgrove nailers via India & Fort Southwick to Bosham, Epping Forest north to Fridaythorpe, Monmouthshire's Black Mountains, Hampshire's Meon Valley, and rural Norfolk to Bridlington Bay.",
+    "colophon": "Compiled from Italy’s Portale Antenati (Archivi di Stato di Frosinone & Caserta, 1809–1877), UK Censuses (1841–1921) & 1939 Register, TNA WO 363 British Army & ADM 188 Royal Navy Service Records, TNA BT 27 & NARA T715 SS Carmania Passenger Manifests, St Patrick’s RC Hull Latin Baptisms, British Newspaper Archive (1882–1986), Yorkshire, Pembrokeshire, Worcestershire, Hampshire & Norfolk Parish Registers, PCY & HMCTS National Probate Calendars, National Library of Wales Peace Petition, and Commonwealth War Graves Commission Records.",
     "generations": 14,
     "generatedDate": "2026-12-24",
     "stats": {
-      "totalPeople": 258,
-      "nathanPeople": 110,
-      "meganPeople": 148,
+      "totalPeople": 350,
+      "nathanPeople": 154,
+      "meganPeople": 196,
       "maxGenerations": 14,
       "nathanGenerations": 14,
       "meganGenerations": 12,
-      "totalArtifacts": 174,
-      "nathanArtifacts": 69,
-      "meganArtifacts": 105,
-      "totalStories": 64,
-      "totalPlaces": 82,
-      "totalMigrations": 29,
-      "totalHighlights": 29,
-      "totalChapters": 13,
-      "researchFrontierCount": 33
+      "totalArtifacts": 218,
+      "nathanArtifacts": 80,
+      "meganArtifacts": 138,
+      "totalStories": 76,
+      "totalPlaces": 98,
+      "totalMigrations": 39,
+      "totalHighlights": 37,
+      "totalChapters": 14,
+      "researchFrontierCount": 18
     }
   },
   "rootPersonId": "p_nathan",
@@ -48,7 +48,7 @@ window.FAMILY_DATA = {
         "patPat": {
           "key": "wilson",
           "label": "Wilson, Brigham & Brooks",
-          "sub": "Bridlington · Filey"
+          "sub": "1761 Sewerby · Nunburnholme"
         },
         "patMat": {
           "key": "allison",
@@ -58,12 +58,12 @@ window.FAMILY_DATA = {
         "matPat": {
           "key": "thomas",
           "label": "Thomas, Mears & Dawson",
-          "sub": "1680 Dereham · Hull"
+          "sub": "1680 Dereham · Elvington"
         },
         "matMat": {
           "key": "webb",
           "label": "Webb, Turner & Bewell",
-          "sub": "1835 Cranswick · Driffield"
+          "sub": "Epping · 1831 Kilham"
         }
       }
     },
@@ -76,17 +76,17 @@ window.FAMILY_DATA = {
         "patPat": {
           "key": "garfield",
           "label": "Garfield, Hatt & Norgate",
-          "sub": "1661 East Meon · Bucks"
+          "sub": "1661 East Meon · 1734 Worcs"
         },
         "patMat": {
           "key": "clarke",
           "label": "Clarke, Gwenlan & Beynon",
-          "sub": "1670 Wales · Glyncorrwg"
+          "sub": "1670 Wales · Haverfordwest"
         },
         "matPat": {
           "key": "canale",
           "label": "Canale, Foster & Hildreth",
-          "sub": "Italy · Hull · 1748 Trent"
+          "sub": "1725 Italy · Hull · Trent"
         },
         "matMat": {
           "key": "jarvis",
@@ -101,10 +101,15 @@ window.FAMILY_DATA = {
       "id": "all",
       "label": "All Britain",
       "excludePlaceIds": [
-        "pl_iceland",
-        "pl_m_italy_origin",
+        "pl_m_isola_del_liri",
+        "pl_m_castelliri",
+        "pl_m_cervaro",
+        "pl_m_arpino",
         "pl_m_flanders",
-        "pl_m_kassel"
+        "pl_m_quedlinburg",
+        "pl_m_kassel",
+        "pl_iceland",
+        "pl_m_new_york_detroit"
       ],
       "maxZoom": 8
     },
@@ -134,7 +139,8 @@ window.FAMILY_DATA = {
         "South Coast & Sussex",
         "Hampshire & Solent",
         "Chilterns & Thames Valley",
-        "Greater London"
+        "Greater London",
+        "Essex"
       ],
       "uncluster": true,
       "maxZoom": 10
@@ -153,22 +159,28 @@ window.FAMILY_DATA = {
       "id": "international",
       "label": "Europe & Abroad",
       "placeIds": [
-        "pl_m_italy_origin",
+        "pl_m_isola_del_liri",
+        "pl_m_castelliri",
+        "pl_m_cervaro",
+        "pl_m_arpino",
         "pl_m_flanders",
+        "pl_m_quedlinburg",
         "pl_m_kassel",
-        "pl_iceland"
+        "pl_iceland",
+        "pl_m_new_york_detroit"
       ],
       "uncluster": true,
-      "maxZoom": 7
+      "maxZoom": 6
     },
     {
       "id": "migrations",
       "label": "Migrations",
       "isMigrations": true,
       "excludePlaceIds": [
-        "pl_iceland"
+        "pl_iceland",
+        "pl_m_new_york_detroit"
       ],
-      "maxZoom": 8
+      "maxZoom": 7
     }
   ],
   "people": [
@@ -661,14 +673,14 @@ window.FAMILY_DATA = {
           "citation": "GRO Marriages Mar 1943 · WILSON Stanley L & BRIGHAM Jean B · Buckrose · Vol 9d, p.48"
         }
       ],
-      "researchNotes": "Two exact Yorkshire birth registrations match Stanley L Wilson: (1) Q4 1919 Hull (MMN Buck — Ernest Wilson & Elsie M Buck) and (2) Q1 1920 Selby (MMN Lund — Harry Wilson & Florence A Lund). A second Stanley L Wilson married in Hull in Sep 1945 (spouse Stevenson). Ordering the £12 GRO PDF of the 1943 Buckrose marriage (Vol 9d, p.48) will instantly prove Stanley's exact middle name, age, and father.",
+      "researchNotes": "Two exact Yorkshire birth registrations match Stanley L Wilson: (1) Q4 1919 Hull (MMN Buck — Ernest Wilson & Elsie M Buck) and (2) Q1 1920 Selby (MMN Lund — Harry Wilson & Florence A Lund). A second Stanley L Wilson married in Hull in Sep 1945 (spouse Stevenson). Ordering the £12 GRO PDF of the 1943 Buckrose marriage (Vol 9d, p.48) will instantly prove Stanley's exact middle name, age, and father. 1921 Census narrowed the two prime Yorkshire birth candidates: (A) Stanley Lawrence Wilson (1y 8m, b. Hull Q4 1919 MMN Buck, 4 Avon Vale, Estcourt St, Sculcoates, RG15/23675 Sch 304, parents Ernest & Elsie May Wilson); (B) Stanley Wilson (1y 3m, b. Selby Q1 1920 MMN Lund, 7 Millgate, Selby, RG15/23432 Sch 210, grandmother Mary Ann Wilson). GRO Q1 1943 Buckrose 9d/48 marriage cert remains the decisive unlock.",
       "likelyTrade": "Married in Buckrose in early 1943 at the height of WWII (potentially serving in the Armed Forces or reserved East Riding agricultural/coastal industry). Ordering the 1943 marriage PDF (Vol 9d p.48) will reveal his exact wartime occupation!",
       "side": "nathan",
       "researchNextStep": {
         "badge": "£12.50 GRO Marriage",
-        "headline": "Unlock Stanley L Wilson’s Parents (Direct Wilson Surname Line)",
+        "headline": "Unlock Stanley L Wilson’s Parents (Hull vs Selby 1921 Candidates Ready!)",
         "citation": "GRO Marriages Q1 1943 · WILSON Stanley L & BRIGHAM Jean B · Buckrose · Vol 9d, p.48",
-        "unlocks": "Reveals Stanley’s exact middle name, age, WWII occupation, and father’s name — decisively separating the Q4 1919 Hull (MMN Buck) vs Q1 1920 Selby (MMN Lund) Yorkshire birth leads."
+        "unlocks": "Instantly chooses between the two verified 1921 Census candidates — Stanley Lawrence Wilson of 4 Avon Vale, Hull (parents Ernest & Elsie May, MMN Buck) vs Stanley Wilson of 7 Millgate, Selby (MMN Lund)!"
       }
     },
     {
@@ -711,6 +723,13 @@ window.FAMILY_DATA = {
           "type": "Death",
           "place": "Bridlington, Yorkshire",
           "detail": "Died aged 76 (exact DOB 5 Apr 1920 recorded in GRO death register)."
+        },
+        {
+          "year": "1939",
+          "date": "29 Sep 1939",
+          "type": "Register",
+          "place": "5 Marshall Avenue, Bridlington",
+          "detail": "Jean Brooks Brigham, DOB 05 Apr 1920, Shop Assistant Shoe Trade, Single (RG101/3176G/015/17)."
         }
       ],
       "sources": [
@@ -733,9 +752,15 @@ window.FAMILY_DATA = {
           "title": "YorkshireBMD Birth Index",
           "status": "Verified",
           "citation": "YorkshireBMD East Riding · 1920 · BRIGHAM Jean Brooks · Bridlington sub-district · Ref BRI/51/8"
+        },
+        {
+          "title": "1939 Register — 5 Marshall Avenue, Bridlington",
+          "status": "Verified",
+          "citation": "TNA RG101/3176G/015/17 Sch 124"
         }
       ],
-      "side": "nathan"
+      "side": "nathan",
+      "occupation": "Shop Assistant (Shoe Trade, 1939)"
     },
     {
       "id": "p_george_allison_jr",
@@ -912,8 +937,8 @@ window.FAMILY_DATA = {
       "generation": 4,
       "branch": "thomas",
       "relationToRoot": "Maternal Great-Grandfather",
-      "lifespan": "1910–1983",
-      "primaryPlace": "Sculcoates (Hull) & Bridlington, Yorkshire",
+      "lifespan": "8 Mar 1910 – 1983",
+      "primaryPlace": "Garforth (Tadcaster), 82 Victor St & Barnsley St, Hull",
       "marriages": [
         {
           "spouseId": "p_eveline_turner",
@@ -921,7 +946,7 @@ window.FAMILY_DATA = {
           "place": "Sculcoates, Kingston upon Hull"
         }
       ],
-      "bio": "Born on 8 March 1910 (exact date preserved in his Bridlington death entry). He married Hull-born Eveline Turner in Sculcoates in early 1936, where their sons Allan (1936) and Colin (1939) were born before the couple settled in Bridlington, where both passed away in the 1980s.",
+      "bio": "Born on 8 March 1910 (exact date preserved in his Bridlington death entry). He married Hull-born Eveline Turner in Sculcoates in early 1936, where their sons Allan (1936) and Colin (1939) were born before the couple settled in Bridlington, where both passed away in the 1980s. Phase 2 research cracked Henry Thomas's entire paternal and maternal ancestry! Born 8 March 1910 in Garforth (GRO Q2 1910 Tadcaster 9c/1019, MMN Clipson) to Elvington-born shipyard worker Herbert Charles Thomas and Barton-upon-Humber-born Alice Clipson, he grew up at 82 Victor Street, Hull (1921 Census) and lived at Alaska Villas, Barnsley Street, Hull on the 1939 Register (RG101/3161G/005/3) as a Heavy Motor Driver alongside wife Eveline and brother-in-law Frederick D Turner.",
       "events": [
         {
           "year": "1910",
@@ -943,6 +968,27 @@ window.FAMILY_DATA = {
           "type": "Death",
           "place": "Bridlington, Yorkshire",
           "detail": "Died aged 73 (DOB 8 Mar 1910)."
+        },
+        {
+          "year": "1910",
+          "date": "8 Mar 1910",
+          "type": "Birth",
+          "place": "Garforth, Tadcaster, West Riding of Yorkshire",
+          "detail": "GRO Q2 1910 Tadcaster 9c/1019 (MMN Clipson); exact DOB from 1939 Register."
+        },
+        {
+          "year": "1921",
+          "date": "19 Jun 1921",
+          "type": "Census",
+          "place": "82 Victor Street, Sculcoates, Hull",
+          "detail": "Age 11y 3m, b. Garforth, with parents Herbert Charles & Alice Thomas (RG15/23667 Sch 131)."
+        },
+        {
+          "year": "1939",
+          "date": "29 Sep 1939",
+          "type": "Register",
+          "place": "Alaska Villas, Barnsley Street, Hull",
+          "detail": "DOB 08 Mar 1910, Motor Driver Heavy Worker, with Eveline & brother-in-law Frederick D Turner (RG101/3161G/005/3)."
         }
       ],
       "sources": [
@@ -965,17 +1011,24 @@ window.FAMILY_DATA = {
           "title": "YorkshireBMD Hull Marriage Index",
           "status": "Verified",
           "citation": "YorkshireBMD Hull · 1936 · THOMAS Henry & TURNER Eveline · Sculcoates Register Office / Registrar Attended · Ref SRO/154/148"
+        },
+        {
+          "title": "GRO Birth (1910), 1921 Hull Census & 1939 Register",
+          "status": "Verified",
+          "citation": "GRO Q2 1910 Tadcaster 9c/1019 (MMN Clipson); TNA RG15/23667 Sch 131 & RG101/3161G/005/3"
         }
       ],
       "researchNotes": "Only one plain 'Henry Thomas' birth was registered in all of Yorkshire in Q1–Q2 1910: Tadcaster Vol 9c, p.1019 (Q2 1910, fitting an 8 March birth registered in April). Obtaining his 1936 Sculcoates marriage certificate (Vol 9d, p.300) will confirm his father's name and occupation.",
       "likelyTrade": "Married in Sculcoates (Hull) in 1936 before settling in Bridlington — Hull's 1930s economy centered on docks, shipping, engineering, railways, and food/oil milling; ordering the 1936 marriage PDF (Vol 9d p.300) will confirm his exact occupation.",
       "side": "nathan",
-      "researchNextStep": {
-        "badge": "£12.50 GRO Marriage",
-        "headline": "Unlock Henry Thomas’s Parents & Trade (Thomas Surname Line)",
-        "citation": "GRO Marriages Q1 1936 · THOMAS Henry & TURNER Eveline · Sculcoates · Vol 9d, p.300 (YBMD SRO/154/148)",
-        "unlocks": "Provides Henry’s father’s name, Sculcoates address, and occupation — testing the sole Yorkshire Q1–Q2 1910 Henry Thomas birth (Tadcaster Vol 9c, p.1019)."
-      }
+      "occupation": "Motor Driver (Heavy Worker, 1939 Register)",
+      "fatherId": "p_herbert_charles_thomas",
+      "motherId": "p_alice_clipson",
+      "residences": [
+        "Garforth, Tadcaster (1910–1911)",
+        "82 Victor Street, Sculcoates, Hull (1921 Census)",
+        "Alaska Villas, Barnsley Street, Hull (1939 Register)"
+      ]
     },
     {
       "id": "p_eveline_turner",
@@ -995,7 +1048,7 @@ window.FAMILY_DATA = {
           "place": "Sculcoates, Kingston upon Hull"
         }
       ],
-      "bio": "Born on 22 July 1912 in Kingston upon Hull, daughter of Fred Turner and Alice M Mears. Eveline is the golden key to the deepest branch in the entire family tree: through her mother Alice Mears, Nathan's lineage stretches unbroken out of Victorian Hull and back across twelve documented generations into 1730s rural Norfolk.",
+      "bio": "Born on 22 July 1912 in Kingston upon Hull, daughter of Fred Turner and Alice M Mears. Eveline is the golden key to the deepest branch in the entire family tree: through her mother Alice Mears, Nathan's lineage stretches unbroken out of Victorian Hull and back across twelve documented generations into 1730s rural Norfolk. The 1921 Census at 10 Emily Street, Sculcoates (RG15/23683 Sch 297) captures eight-year-old Evelyn Turner marked 'Mother Dead' — raised by widowed father Fred Turner alongside grandparents Henry & Eliza Atkinson after Alice Maud Mears's early death aged 26 in 1913.",
       "siblingNotes": [
         {
           "name": "Stanley Turner",
@@ -1023,6 +1076,20 @@ window.FAMILY_DATA = {
           "type": "Death",
           "place": "Bridlington, Yorkshire",
           "detail": "Died aged 73 (exact DOB 22 Jul 1912 recorded in GRO death register)."
+        },
+        {
+          "year": "1921",
+          "date": "19 Jun 1921",
+          "type": "Census",
+          "place": "10 Emily Street, Sculcoates, Hull",
+          "detail": "Aged 8y 11m ('Mother Dead') with widowed father Fred Turner & grandparents Henry & Eliza Atkinson (RG15/23683 Sch 297)."
+        },
+        {
+          "year": "1939",
+          "date": "29 Sep 1939",
+          "type": "Register",
+          "place": "Alaska Villas, Barnsley Street, Hull",
+          "detail": "DOB 22 Jul 1912, with husband Henry Thomas & brother Frederick D Turner (RG101/3161G/005/3)."
         }
       ],
       "sources": [
@@ -1056,8 +1123,8 @@ window.FAMILY_DATA = {
       "generation": 4,
       "branch": "webb",
       "relationToRoot": "Maternal Great-Grandfather",
-      "lifespan": "m. 1933",
-      "primaryPlace": "Bridlington & Buckrose, Yorkshire",
+      "lifespan": "10 Jun 1904 – aft. 1939",
+      "primaryPlace": "54a High Street, Bridlington (possible 1911 Anchor Yard, Bridlington)",
       "marriages": [
         {
           "spouseId": "p_mary_amelia_turner",
@@ -1065,7 +1132,7 @@ window.FAMILY_DATA = {
           "place": "Bridlington, East Riding of Yorkshire"
         }
       ],
-      "bio": "Married Driffield-born Mary Amelia Turner in Bridlington at the end of 1933. Together they raised a lively family of seven children — David, Rose, June, Joyce, Nancy, Jean, and Dorothy — spanning the Bridlington and Buckrose district boundary change of 1937.",
+      "bio": "Married Driffield-born Mary Amelia Turner in Bridlington at the end of 1933. Together they raised a lively family of seven children — David, Rose, June, Joyce, Nancy, Jean, and Dorothy — spanning the Bridlington and Buckrose district boundary change of 1937. The 1939 Register at 54a High Street, Bridlington (RG101/3175E/017/22 Sch 181) locks his exact birth date to 10 June 1904 and occupation to General Labourer alongside wife Mary A Webb and children David (20 Feb 1934) and June A (18 Jun 1937). A compelling 1911 Census candidate appears right in Bridlington at Anchor Yard, Quay Road (RG14/28893 SN 171): six-year-old boarder 'Tom Webb' (b. c.1905 Hull) lodging with bricklayer's labourer Henry & Edith Mary Coulson (kept strictly as candidate pending the Q4 1933 marriage certificate!).",
       "events": [
         {
           "year": "1933",
@@ -1073,6 +1140,20 @@ window.FAMILY_DATA = {
           "type": "Marriage",
           "place": "Bridlington, East Riding of Yorkshire",
           "detail": "Married Mary Amelia Turner."
+        },
+        {
+          "year": "1904",
+          "date": "10 Jun 1904",
+          "type": "Birth",
+          "place": "Yorkshire (1911 candidate: Hull)",
+          "detail": "Exact DOB 10 Jun 1904 recorded on 1939 Register (RG101/3175E/017/22)."
+        },
+        {
+          "year": "1939",
+          "date": "29 Sep 1939",
+          "type": "Register",
+          "place": "54a High Street, Bridlington",
+          "detail": "General Labourer, with Mary A Webb & children (RG101/3175E/017/22 Sch 181)."
         }
       ],
       "sources": [
@@ -1091,6 +1172,16 @@ window.FAMILY_DATA = {
           "status": "Candidate",
           "citation": "FreeBMD comprehensive sweep 1900–1915 proved ZERO Thomas Webb births in Bridlington, Scarborough, or Driffield, strongly suggesting Thomas Webb migrated into Bridlington from elsewhere in Yorkshire or England prior to his Q4 1933 marriage.",
           "detail": "Hypothesis (not attached to tree): Candidate death: Thomas Webb, DOB 3 Mar 1909, died Q2 1975 Scarborough (GRO Vol 2 p.2399) — sole Thomas Webb death in Bridlington/Buckrose/Scarborough/Driffield 1946–1995. Candidate 1909 Yorkshire birth: Thomas Henry Webb (Q1 1909 Rotherham Vol 9c p.779), or out-of-county plain Thomas Webb (Wincanton / Wigan / Bedwellty). Next verification: Order GRO marriage certificate Q4 1933 Bridlington Vol 9d p.811."
+        },
+        {
+          "title": "1939 Register — 54a High Street, Bridlington",
+          "status": "Verified",
+          "citation": "TNA RG101/3175E/017/22 Sch 181 · Thomas Webb, DOB 10 Jun 1904, General Labourer"
+        },
+        {
+          "title": "1911 Census Candidate — Anchor Yard, Bridlington",
+          "status": "Candidate",
+          "citation": "TNA RG14/28893 SN 171 · Tom Webb, age 6, Boarder, b. 1905 Hull (with Henry & Edith Mary Coulson)"
         }
       ],
       "researchNotes": "Comprehensive FreeBMD & Probate Calendar check confirms: (1) Zero plain 'Thomas Webb' births occurred in Bridlington, Scarborough, or Driffield between 1900 and 1915, and the sole Yorkshire 'Thomas * Webb' in Q1–Q2 1909 was Thomas Henry Webb (Mar 1909 Rotherham, Vol 9c p.779); (2) Only one Thomas Webb death appears in Bridlington/Buckrose/Scarborough/Driffield from 1946–1995 — Q2 1975 Scarborough (DOB 3 Mar 1909, Vol 2 p.2399), with no 1975 Scarborough probate entry. Ordering the Q4 1933 Bridlington marriage certificate (GRO Vol 9d p.811) is the definitive next step to prove his exact age, occupation, and father's name.",
@@ -1098,10 +1189,14 @@ window.FAMILY_DATA = {
       "side": "nathan",
       "researchNextStep": {
         "badge": "£12.50 GRO Marriage",
-        "headline": "Unlock Thomas Webb’s Parents & Origin (Webb Surname Line)",
+        "headline": "Unlock Thomas Webb’s Father (DOB 10 Jun 1904 · Test 1911 Hull Boarder Lead!)",
         "citation": "GRO Marriages Q4 1933 · WEBB Thomas & TURNER Mary A · Bridlington · Vol 9d, p.811",
-        "unlocks": "Confirms Thomas’s exact age (testing the 3 Mar 1909 DOB / 1975 Scarborough death match), occupation, Bridlington address, and father’s name — opening Joyce Webb’s paternal line."
-      }
+        "unlocks": "Exact DOB 10 Jun 1904 is now locked from 1939 Register (54a High St), yet no Q2/Q3 1904 Hull 'Thomas Webb' birth matches — this marriage cert names his father (or proves pre-marriage/adopted surname) and tests the 1911 Anchor Yard boarder Tom Webb!"
+      },
+      "occupation": "General Labourer (1939 Register)",
+      "residences": [
+        "54a High Street, Bridlington (1939 Register)"
+      ]
     },
     {
       "id": "p_mary_amelia_turner",
@@ -1119,7 +1214,7 @@ window.FAMILY_DATA = {
           "place": "Bridlington, East Riding of Yorkshire"
         }
       ],
-      "bio": "Born in the market town of Great Driffield on the Yorkshire Wolds in the summer of 1906, Mary Amelia Turner married Thomas Webb in Bridlington in late 1933. She raised seven children in the Bridlington and Buckrose area before passing away in Buckrose in the summer of 1964, aged 58.\n\nMAJOR BREAKTHROUGH: St Peter's, Hutton Cranswick baptism register reveals Mary Amelia was born on 29 June 1906 in Hutton and baptised on 12 August 1906, daughter of labourer Charles Turner and Cranswick native Elizabeth Ann Bewell (who wed at St Peter's on 16 October 1898). Her childhood was marked by stark tragedy: her father Charles was buried on 8 October 1911 aged 44 when Mary Amelia was five, her mother Elizabeth Ann was buried on 29 August 1913 aged 41 when she was seven, and her maternal grandmother Elizabeth Davison Bewell died eight months later in April 1914. Orphaned by age seven, Mary Amelia grew up to marry Thomas Webb in Bridlington (1933) and build a large seven-child family of her own.",
+      "bio": "Born in the market town of Great Driffield on the Yorkshire Wolds in the summer of 1906, Mary Amelia Turner married Thomas Webb in Bridlington in late 1933. She raised seven children in the Bridlington and Buckrose area before passing away in Buckrose in the summer of 1964, aged 58.\n\nMAJOR BREAKTHROUGH: St Peter's, Hutton Cranswick baptism register reveals Mary Amelia was born on 29 June 1906 in Hutton and baptised on 12 August 1906, daughter of labourer Charles Turner and Cranswick native Elizabeth Ann Bewell (who wed at St Peter's on 16 October 1898). Her childhood was marked by stark tragedy: her father Charles was buried on 8 October 1911 aged 44 when Mary Amelia was five, her mother Elizabeth Ann was buried on 29 August 1913 aged 41 when she was seven, and her maternal grandmother Elizabeth Davison Bewell died eight months later in April 1914. Orphaned by age seven, Mary Amelia grew up to marry Thomas Webb in Bridlington (1933) and build a large seven-child family of her own. The 1911 Hutton Cranswick Census (RG14/28856 SN 59) shows four-year-old Mary Amelia with both parents and five siblings, while the newly uncovered 1921 Census in Kilham (RG15/23860 Sch 8) captures fourteen-year-old orphaned Mary Turner working as a 'Domestic Day Girl' for farmer T. Hornby while living with farm labourer George & Mary Scott — in the very Wolds village where her grandmother Elizabeth Davison had been baptised in 1837!",
       "events": [
         {
           "year": "1906",
@@ -1162,6 +1257,27 @@ window.FAMILY_DATA = {
           "type": "Family Event",
           "place": "Hutton Cranswick, East Riding of Yorkshire",
           "detail": "Orphaned by age 7: father Charles Turner buried 8 Oct 1911 (age 44) and mother Elizabeth Ann buried 29 Aug 1913 (age 41) at St Peter's."
+        },
+        {
+          "year": "1911",
+          "date": "2 Apr 1911",
+          "type": "Census",
+          "place": "Hutton Cranswick, Driffield",
+          "detail": "Age 4, with parents Charles (44, b. Fridaythorpe) & Elizabeth Ann (38) and 5 elder siblings (RG14/28856 SN 59)."
+        },
+        {
+          "year": "1921",
+          "date": "19 Jun 1921",
+          "type": "Census",
+          "place": "Kilham, Lowthorpe, Driffield",
+          "detail": "Orphaned age 14y 3m, Domestic Day Girl for T. Hornby Farmer, in George & Mary Scott's home (RG15/23860 Sch 8)."
+        },
+        {
+          "year": "1939",
+          "date": "29 Sep 1939",
+          "type": "Register",
+          "place": "54a High Street, Bridlington",
+          "detail": "With husband Thomas Webb & children (DOB listed 29 Jun 1908 vs 1906 baptism) (RG101/3175E/017/22)."
         }
       ],
       "sources": [
@@ -1189,6 +1305,11 @@ window.FAMILY_DATA = {
           "title": "YorkshireBMD Birth Index",
           "status": "Verified",
           "citation": "YorkshireBMD East Riding · 1906 · TURNER Mary A · Driffield sub-district · Ref DRI/37/398"
+        },
+        {
+          "title": "1911 Hutton Cranswick, 1921 Kilham & 1939 Bridlington Records",
+          "status": "Verified",
+          "citation": "TNA RG14/28856 SN 59; RG15/23860 Sch 8; RG101/3175E/017/22"
         }
       ],
       "side": "nathan",
@@ -1199,6 +1320,12 @@ window.FAMILY_DATA = {
           "name": "Charles Turner",
           "detail": "b. 6 Feb 1903, Cranswick; bap. 11 Mar 1903, St Peter, Hutton Cranswick (FreeREG File line 2849; GRO Births Mar 1903 Driffield Vol 9d p.338)"
         }
+      ],
+      "occupation": "Domestic Day Girl (1921 Kilham, age 14)",
+      "residences": [
+        "Hutton Cranswick (1911 Census)",
+        "Kilham, Lowthorpe, Driffield (1921 Census — Domestic Day Girl)",
+        "54a High Street, Bridlington (1939 Register)"
       ]
     },
     {
@@ -1217,7 +1344,7 @@ window.FAMILY_DATA = {
           "place": "Bridlington, East Riding of Yorkshire"
         }
       ],
-      "bio": "Born in Beverley in early 1892 — the very same quarter his farmer grandfather Matthew Brigham died at Potterdown Hill Farm, Nunburnholme — Thomas Matthew Brigham carried the names of both his grandfathers (retired schoolmaster Thomas Brooks and yeoman farmer Matthew Brigham). Enumerated at age 9 in Nunburnholme (1901) alongside his 86-year-old grandfather Thomas Brooks, he married Bridlington-born Nora Moore Fletcher in summer 1919 and passed his mother's maiden name on to daughter Jean Brookes Brigham (1920).\n\n1933 & 1958 National Probate Calendars unlock his trade, home address, exact death date, and estate: a skilled Joiner who lived at the Brigham family home of 5 Marshall Avenue, Bridlington (administering both his parents' estates in 1933). Thomas Matthew died on 31 March 1958, leaving an estate of £4,017 4s. 3d. to his widow Nora Moor Brigham.",
+      "bio": "Born in Beverley in early 1892 — the very same quarter his farmer grandfather Matthew Brigham died at Potterdown Hill Farm, Nunburnholme — Thomas Matthew Brigham carried the names of both his grandfathers (retired schoolmaster Thomas Brooks and yeoman farmer Matthew Brigham). Enumerated at age 9 in Nunburnholme (1901) alongside his 86-year-old grandfather Thomas Brooks, he married Bridlington-born Nora Moore Fletcher in summer 1919 and passed his mother's maiden name on to daughter Jean Brookes Brigham (1920).\n\n1933 & 1958 National Probate Calendars unlock his trade, home address, exact death date, and estate: a skilled Joiner who lived at the Brigham family home of 5 Marshall Avenue, Bridlington (administering both his parents' estates in 1933). Thomas Matthew died on 31 March 1958, leaving an estate of £4,017 4s. 3d. to his widow Nora Moor Brigham. The 1921 Census and 1939 Register at 5 Marshall Avenue, Bridlington (RG101/3176G/015/17) reveal his Manor Street joinery contracting business, his exact birth date (21 January 1892), and a striking military marginal note: 'Lieutenant Reg. Army Reserve of Officers No. 46532'.",
       "events": [
         {
           "year": "1892",
@@ -1260,6 +1387,20 @@ window.FAMILY_DATA = {
           "type": "Death",
           "place": "5 Marshall Avenue, Bridlington, Yorkshire",
           "detail": "Died aged 66; Probate granted London 19 May 1958 to widow Nora Moor Brigham (Effects £4,017 4s. 3d.)."
+        },
+        {
+          "year": "1921",
+          "date": "19 Jun 1921",
+          "type": "Census",
+          "place": "5 Marshall Avenue, Bridlington",
+          "detail": "Joinery Contractor (Own Account, Manor Street), with Norah, parents William & Mary Brigham & 5 visitors."
+        },
+        {
+          "year": "1939",
+          "date": "29 Sep 1939",
+          "type": "Register",
+          "place": "5 Marshall Avenue, Bridlington",
+          "detail": "DOB 21 Jan 1892, General Joinery Contractor; marginal note 'Lieutenant Reg. Army Reserve of Officers No. 46532' (RG101/3176G/015/17)."
         }
       ],
       "sources": [
@@ -1287,6 +1428,11 @@ window.FAMILY_DATA = {
           "title": "YorkshireBMD Birth Index",
           "status": "Verified",
           "citation": "YorkshireBMD East Riding · 1892 · BRIGHAM Thomas M · Beverley sub-district · Ref BEV/48/443"
+        },
+        {
+          "title": "1939 Register & 1921 Census — 5 Marshall Avenue, Bridlington",
+          "status": "Verified",
+          "citation": "TNA RG101/3176G/015/17 Sch 124 (Lt. Reg. Army Reserve #46532) & 1921 Census"
         }
       ],
       "fatherId": "p_william_brigham",
@@ -1294,7 +1440,8 @@ window.FAMILY_DATA = {
       "residences": [
         "Beverley, East Riding of Yorkshire (1892 birth)",
         "Nunburnholme, Pocklington (1901 Census, age 9)",
-        "Bridlington / Buckrose (1919–1958)"
+        "Bridlington / Buckrose (1919–1958)",
+        "5 Marshall Avenue & Manor Street Workshop, Bridlington (1921 Census & 1939 Register)"
       ],
       "siblingNotes": [
         {
@@ -1311,7 +1458,7 @@ window.FAMILY_DATA = {
         }
       ],
       "side": "nathan",
-      "occupation": "Joiner"
+      "occupation": "General Joinery Contractor (Manor St, Bridlington) · Lt., Regular Army Reserve of Officers (#46532)"
     },
     {
       "id": "p_nora_fletcher",
@@ -1711,16 +1858,16 @@ window.FAMILY_DATA = {
       "generation": 5,
       "branch": "thomas",
       "relationToRoot": "Maternal 2× Great-Grandfather",
-      "lifespan": "m. 1910",
-      "primaryPlace": "Kingston upon Hull, Yorkshire",
+      "lifespan": "c.1887 – aft. 1921",
+      "primaryPlace": "Waltham Terrace, Porter St, St Pauls Ave & 10 Emily St, Hull",
       "marriages": [
         {
           "spouseId": "p_alice_mears",
-          "date": "Q3 1910",
-          "place": "Kingston upon Hull, Yorkshire"
+          "date": "28 Aug 1910",
+          "place": "Holy Trinity (Hull Minster), Kingston upon Hull"
         }
       ],
-      "bio": "Married Sculcoates-born Alice M Mears in Kingston upon Hull in the summer of 1910 — a union verified mathematically from GRO page 511 (where the only other couple on the register page, Charles N Plumpton and Olive M Gratrix, went on to register a child with MMN Gratrix in 1911). Fred and Alice had Eveline (1912) and Stanley (1913) in Hull.",
+      "bio": "Married Sculcoates-born Alice M Mears in Kingston upon Hull in the summer of 1910 — a union verified mathematically from GRO page 511 (where the only other couple on the register page, Charles N Plumpton and Olive M Gratrix, went on to register a child with MMN Gratrix in 1911). Fred and Alice had Eveline (1912) and Stanley (1913) in Hull. Cracked through two Holy Trinity, Hull church marriage registers! Born in Hull c.1887–88 to fisherman George William ('Harry') Turner (son of chimney sweep William Turner) and Eliza Jane Wilson (daughter of dock labourer William Edward Wilson), Fred grew up fatherless at 10 Waltham Terrace (1891) and with stepfather Henry Atkinson at 1 Porter Street (1901). Working as a coal clerk at 2 Christies Entry, Mytongate, he married Alice Maud Mears at Holy Trinity on 28 August 1910 (PE158/71 p.143). After Alice died aged just 26 in late 1913, widowed Fred worked for Hull Corporation while living with his mother and stepfather at 10 Emily Street (1921) to raise Frederick, Stanley, and Evelyn.",
       "events": [
         {
           "year": "1910",
@@ -1735,6 +1882,34 @@ window.FAMILY_DATA = {
           "type": "Marriage",
           "place": "Holy Trinity Church, Kingston upon Hull",
           "detail": "Married Alice M Mears at Holy Trinity Church (Hull Minster), YorkshireBMD HD/39/286."
+        },
+        {
+          "year": "1891",
+          "date": "5 Apr 1891",
+          "type": "Census",
+          "place": "10 Waltham Terrace, Hull",
+          "detail": "Age 3, with widowed mother Eliza Jane Turner & grandparents William E & Jane E Wilson (RG12/3941 f.123 p.5)."
+        },
+        {
+          "year": "1910",
+          "date": "28 Aug 1910",
+          "type": "Marriage",
+          "place": "Holy Trinity (Hull Minster), Hull",
+          "detail": "23, Clerk, 2 Christies Entry (father 'Harry Turner deceased, Mariner') m. Alice Maud Mears (PE158/71 p.143)."
+        },
+        {
+          "year": "1911",
+          "date": "2 Apr 1911",
+          "type": "Census",
+          "place": "2 St Pauls Avenue, Church St, Sculcoates",
+          "detail": "23, Coal Clerk, with Alice (24) & infant Frederick Dennis (RG14/28679 SN 110)."
+        },
+        {
+          "year": "1921",
+          "date": "19 Jun 1921",
+          "type": "Census",
+          "place": "10 Emily Street, Sculcoates, Hull",
+          "detail": "Widower, 33, General Labourer (Hull Corp.), with Frederick (10), Stanley (7) & Evelyn (8y 11m) in Henry & Eliza Atkinson's home (RG15/23683 Sch 297)."
         }
       ],
       "sources": [
@@ -1747,36 +1922,44 @@ window.FAMILY_DATA = {
           "title": "YorkshireBMD Hull Marriage Index",
           "status": "Verified",
           "citation": "YorkshireBMD Hull · 1910 · TURNER Fred & MEARS Alice M · Holy Trinity, Hull · Ref HD/39/286"
+        },
+        {
+          "title": "Holy Trinity Marriage (28 Aug 1910) & 1891–1921 Hull Censuses",
+          "status": "Verified",
+          "citation": "PE158/71 p.143; TNA RG12/3941; RG13/4499; RG14/28679 SN 110; RG15/23683 Sch 297"
         }
       ],
       "likelyTrade": "Married Alice M Mears in Kingston upon Hull in 1910 — right in the heart of Sculcoates/Hull's maritime, dockland, railway, and industrial workshops. Ordering the 1910 Hull marriage PDF (Vol 9d p.511) will confirm his exact occupation and father.",
       "side": "nathan",
-      "researchNextStep": {
-        "badge": "£12.50 GRO Marriage",
-        "headline": "Unlock Fred Turner’s Hull Parents at Hull Minster",
-        "citation": "GRO Marriages Q3 1910 · TURNER Fred & MEARS Alice M · Hull · Vol 9d, p.511 (Holy Trinity · YBMD HD/39/286)",
-        "unlocks": "Gives Fred Turner’s exact age, Hull occupation, and father’s name directly from the Holy Trinity Church register — opening a brand-new maternal line behind Eveline Turner."
-      }
+      "occupation": "Coal Clerk (1910–1911); General Labourer, Hull Corporation (1921)",
+      "fatherId": "p_george_william_turner",
+      "motherId": "p_eliza_jane_wilson",
+      "residences": [
+        "10 Waltham Terrace, Hull (1891)",
+        "1 Porter Street, Hull (1901)",
+        "2 St Pauls Avenue, Sculcoates (1911)",
+        "10 Emily Street, Sculcoates (1921)"
+      ]
     },
     {
       "id": "p_alice_mears",
-      "name": "Alice M Mears",
+      "name": "Alice Maud Turner (née Mears)",
       "sex": "F",
       "generation": 5,
       "branch": "thomas",
       "relationToRoot": "Maternal 2× Great-Grandmother",
-      "lifespan": "b. 1887",
+      "lifespan": "1887 – Q4 1913",
       "primaryPlace": "Sculcoates, Kingston upon Hull",
       "fatherId": "p_fergus_mears",
       "motherId": "p_maria_welburn",
       "marriages": [
         {
           "spouseId": "p_fred_turner",
-          "date": "Q3 1910",
-          "place": "Kingston upon Hull, Yorkshire"
+          "date": "28 Aug 1910",
+          "place": "Holy Trinity (Hull Minster), Kingston upon Hull"
         }
       ],
-      "bio": "Born in Sculcoates, Hull in 1887, one of nine children of Norfolk migrant Fergus Mears and Hull-born Maria Welburn (daughter of a Victorian horn shavings manufacturer). Alice married Fred Turner in Hull in 1910 and passed her remarkable Norfolk heritage down to her daughter Eveline.",
+      "bio": "Born in Sculcoates, Hull in 1887, one of nine children of Norfolk migrant Fergus Mears and Hull-born Maria Welburn (daughter of a Victorian horn shavings manufacturer). Alice married Fred Turner in Hull in 1910 and passed her remarkable Norfolk heritage down to her daughter Eveline. Her 28 August 1910 Holy Trinity marriage (residing at 1 Belt's Place, Humber Street; witnesses James Eigan & Lily Atkinson) and GRO Death entry (Q4 1913 Hull Vol 9d p.306, aged just 26) reveal that Alice Maud died barely a year after bearing daughter Eveline Turner (July 1912)!",
       "events": [
         {
           "year": "1887",
@@ -1798,6 +1981,20 @@ window.FAMILY_DATA = {
           "type": "Marriage",
           "place": "Kingston upon Hull, Yorkshire",
           "detail": "Married Fred Turner."
+        },
+        {
+          "year": "1910",
+          "date": "28 Aug 1910",
+          "type": "Marriage",
+          "place": "Holy Trinity (Hull Minster), Hull",
+          "detail": "Married coal clerk Fred Turner (PE158/71 p.143; abode 1 Belt's Place, Humber St)."
+        },
+        {
+          "year": "1913",
+          "date": "Q4 (Oct–Dec) 1913",
+          "type": "Death",
+          "place": "Kingston upon Hull",
+          "detail": "Died aged just 26 (GRO Deaths Dec 1913 Hull Vol 9d p.306)."
         }
       ],
       "sources": [
@@ -1815,6 +2012,11 @@ window.FAMILY_DATA = {
           "title": "YorkshireBMD Hull Birth & Marriage Indexes",
           "status": "Verified",
           "citation": "YorkshireBMD Hull · Birth 1887 MEARS Alice M (Hessle sub-district, HES/19/404); Marriage 1910 Holy Trinity, Hull (HD/39/286)"
+        },
+        {
+          "title": "Holy Trinity Marriage (1910) & GRO Death Index (Q4 1913)",
+          "status": "Verified",
+          "citation": "PE158/71 p.143 & GRO Deaths Dec 1913 Hull Vol 9d p.306 (age 26)"
         }
       ],
       "side": "nathan"
@@ -2110,7 +2312,7 @@ window.FAMILY_DATA = {
         "Lebberston, Yorkshire (1863 Marriage Residence)",
         "Town Street, Flixton, Yorkshire (1871 Census)"
       ],
-      "researchNotes": "Careful archival check of the full 1851 Flixton schedule (HO107/2368/85/6) showed Mary Allison was aged 21 while Robert was 11 ('Nephew'), meaning Mary was Robert's older sister/aunt rather than his mother. Checking Folkton/Flixton parish baptisms for 1839 will identify Robert's biological mother cleanly.",
+      "researchNotes": "Careful archival check of the full 1851 Flixton schedule (HO107/2368/85/6) showed Mary Allison was aged 21 while Robert was 11 ('Nephew'), meaning Mary was Robert's older sister/aunt rather than his mother. Checking Folkton/Flixton parish baptisms for 1839 will identify Robert's biological mother cleanly. 1841 Thwing (HO107/1215/10 f.16 p.3: Mary Champling 72 & Thomas 26) & 1851 Flixton Malton Rd (HO107/2368 f.85 p.6: Mary Champling 80, Shepherd's widow, b. Thwing) anchor the Champling kin network pending Robert's Q1 1839 GRO birth image (Scarborough 24/425).",
       "side": "nathan",
       "researchNextStep": {
         "badge": "£3 GRO Digital Image",
@@ -2534,7 +2736,7 @@ window.FAMILY_DATA = {
           "place": "Newington, Kingston upon Hull"
         }
       ],
-      "bio": "Born in the tiny Norfolk village of Runhall in 1866 to agricultural labourer Charles Mears and Sarah Ann Long, Fergus migrated 120 miles north to Victorian Hull as a boy and rose to become Second Hand (second-in-command!) aboard the Beverley-built Hull iron steam trawler 'Brough' (Official No. 110774). On 2 February 1905, 'Brough' sailed from Hull for the treacherous winter Icelandic fishing grounds under Skipper William Henry Harrison. Navigating toward Faxa Bay on 11–12 February 1905, she stranded near Cape Portland / Sandvik Bay on Iceland's south coast — Fergus Mears (aged ~38) and spare hand Arthur Mingay perished on the weather watch, leaving widow Maria with a large family in Hull (and a formal Board of Trade wreck inquiry suspended the skipper's certificate!).",
+      "bio": "Born in the tiny Norfolk village of Runhall in 1866 to agricultural labourer Charles Mears and Sarah Ann Long, Fergus migrated 120 miles north to Victorian Hull as a boy and rose to become Second Hand (second-in-command!) aboard the Beverley-built Hull iron steam trawler 'Brough' (Official No. 110774). On 2 February 1905, 'Brough' sailed from Hull for the treacherous winter Icelandic fishing grounds under Skipper William Henry Harrison. Navigating toward Faxa Bay on 11–12 February 1905, she stranded near Cape Portland / Sandvik Bay on Iceland's south coast — Fergus Mears (aged ~38) and spare hand Arthur Mingay perished on the weather watch, leaving widow Maria with a large family in Hull (and a formal Board of Trade wreck inquiry suspended the skipper's certificate!). The 20 February 1905 Hull Daily Mail (p.3, 'HULL TRAWLER LOST WITH SIX HANDS') captured the raw grief along Hessle Road: 'Mears, the mate, has left nine children... There were some pathetic scenes when the sad news was broken to the wives and children,' while survivor cook Charles Carmichael described Brough striking at 7 a.m. in a blinding snow squall.",
       "events": [
         {
           "year": "1866",
@@ -2594,6 +2796,11 @@ window.FAMILY_DATA = {
           "title": "Board of Trade Marine Casualty Inquiry",
           "status": "Verified",
           "citation": "Southampton Maritime Archives / Board of Trade Wreck Inquiry (Hull, Mar 1905) · S.T. 'Brough' (Official No. 110774), stranded off Iceland 11–12 Feb 1905; Second Hand Fargus Mears lost"
+        },
+        {
+          "title": "Hull Daily Mail (20 Feb 1905, p.3)",
+          "status": "Verified",
+          "citation": "BNA · Hull Daily Mail, 20 February 1905, p.3 ('Hull Trawler Lost With Six Hands')"
         }
       ],
       "occupation": "Second Hand, Deep-Sea Iron Steam Trawler 'Brough' (No. 110774)",
@@ -2704,11 +2911,11 @@ window.FAMILY_DATA = {
       "marriages": [
         {
           "spouseId": "p_rachel_sawden",
-          "date": "Q4 1857",
-          "place": "Bridlington, East Riding of Yorkshire"
+          "date": "18 Nov 1857",
+          "place": "Bridlington Priory, East Riding of Yorkshire (by Licence)"
         }
       ],
-      "bio": "Bridlington-born Victorian butcher who married Sewerby-born Rachel Sawden in late 1857. Across the 1861 (3 Garden Place) and 1871 (Ings Lane) censuses he raised at least eight children (Annie E, Charlotte, Harry, Joe, Fred, Kate, Frank, and George) in Bridlington's Priory parish. East Riding Archives property conveyances from August 1896 also link Joseph Fletcher to a house, shop, and cottages at 72 High Street, Bridlington (formerly occupied by bachelor cordwainer William Fletcher, employer of 4 men, and schoolmaster James John Fletcher!). Joseph died in Bridlington in spring 1902 aged 67.\n\nBulmer's 1892 Directory of Bridlington lists his thriving family business as 'Fletcher Joseph & Sons, 11 High street', confirming his sons worked alongside him in the butcher trade. The 1902 National Probate Calendar (p. 114, Margin No. 791) reveals he lived at 80 High Street, Bridlington, died on 1 April 1902, and left a substantial estate of £4,008 19s. 4d. (equivalent to over £500,000 today!) administered with Will in London on 25 June 1902 by his widow Rachel. Remarkably, bachelor cordwainer William Fletcher of 72 High Street (just four doors away) had died exactly six years earlier on 1 April 1896 leaving £1,225 14s. 6d. to trustees Thomas Heselton and George Vickerman Mainprize — explaining Joseph's August 1896 conveyance of 72 High Street from William Fletcher's trustees!",
+      "bio": "Bridlington-born Victorian butcher who married Sewerby-born Rachel Sawden in late 1857. Across the 1861 (3 Garden Place) and 1871 (Ings Lane) censuses he raised at least eight children (Annie E, Charlotte, Harry, Joe, Fred, Kate, Frank, and George) in Bridlington's Priory parish. East Riding Archives property conveyances from August 1896 also link Joseph Fletcher to a house, shop, and cottages at 72 High Street, Bridlington (formerly occupied by bachelor cordwainer William Fletcher, employer of 4 men, and schoolmaster James John Fletcher!). Joseph died in Bridlington in spring 1902 aged 67.\n\nBulmer's 1892 Directory of Bridlington lists his thriving family business as 'Fletcher Joseph & Sons, 11 High street', confirming his sons worked alongside him in the butcher trade. The 1902 National Probate Calendar (p. 114, Margin No. 791) reveals he lived at 80 High Street, Bridlington, died on 1 April 1902, and left a substantial estate of £4,008 19s. 4d. (equivalent to over £500,000 today!) administered with Will in London on 25 June 1902 by his widow Rachel. Remarkably, bachelor cordwainer William Fletcher of 72 High Street (just four doors away) had died exactly six years earlier on 1 April 1896 leaving £1,225 14s. 6d. to trustees Thomas Heselton and George Vickerman Mainprize — explaining Joseph's August 1896 conveyance of 72 High Street from William Fletcher's trustees! Original Bridlington Priory marriage records (18 Nov 1857, E-PE153-28 p.143) and his 4 April 1902 Bridlington Free Press obituary (p.5) bring his remarkable rags-to-riches story into full focus: son of Beverley-born druggist/retired grocer Peter Fletcher and Bridlington hair cutter Dorothy Preston (proving 72 High Street's William Fletcher was his elder brother!), young Joseph was apprenticed to butcher Robert Taylor at just EIGHT years old, worked 45 years for J. Hobson of Hilderthorpe, opened 11 High Street with sons George & Robert, co-founded and served as Vice-President of the Bridlington Butchers' Association, and was survived by widow Rachel and twelve children!",
       "events": [
         {
           "year": "1835",
@@ -2765,6 +2972,20 @@ window.FAMILY_DATA = {
           "type": "Death & Probate",
           "place": "80 High Street, Bridlington, East Riding of Yorkshire",
           "detail": "Died 1 Apr 1902 aged 67; Administration (with Will) London 25 Jun 1902 to widow Rachel Fletcher, Effects £4,008 19s. 4d."
+        },
+        {
+          "year": "1857",
+          "date": "18 Nov 1857",
+          "type": "Marriage",
+          "place": "Bridlington Priory, East Riding of Yorkshire",
+          "detail": "Married Rachel Sawden by Licence (E-PE153-28 p.143; father Peter Fletcher, Druggist)."
+        },
+        {
+          "year": "1902",
+          "date": "4 Apr 1902",
+          "type": "Obituary",
+          "place": "Bridlington Free Press, p.5",
+          "detail": "Apprenticed at age 8 to Robert Taylor; 45 yrs with J. Hobson; co-founder & VP Bridlington Butchers' Assoc; 12 surviving children."
         }
       ],
       "sources": [
@@ -2802,6 +3023,16 @@ window.FAMILY_DATA = {
           "title": "National Probate Calendar (1896) — Context for 72 High Street Deed",
           "status": "Verified",
           "citation": "HMCTS National Probate Calendar 1896, p. 96 (Margin No. 468) · FLETCHER William of Bridlington Yorkshire cordwainer died 1 April 1896 · Probate London 7 May to Thomas Heselton savings-bank secretary and George Vickerman Mainprize draper · Effects £1,225 14s. 6d."
+        },
+        {
+          "title": "Bridlington Priory Marriage Register (18 Nov 1857)",
+          "status": "Verified",
+          "citation": "East Riding Archives E-PE153-28 p.143 · Joseph Fletcher (father Peter Fletcher, Druggist) & Rachel Sawden"
+        },
+        {
+          "title": "Bridlington Free Press Obituary (4 Apr 1902)",
+          "status": "Verified",
+          "citation": "BNA · Bridlington Free Press, 4 April 1902, p.5"
         }
       ],
       "residences": [
@@ -2810,12 +3041,8 @@ window.FAMILY_DATA = {
         "Easton Road / 72 High Street, Bridlington (1896 East Riding Archives deeds)"
       ],
       "side": "nathan",
-      "researchNextStep": {
-        "badge": "£12.50 GRO Marriage",
-        "headline": "Unlock Joseph Fletcher’s & Rachel Sawden’s Bridlington Parents",
-        "citation": "GRO Marriages Q4 1857 · FLETCHER Joseph & SAWDEN Rachel · Bridlington · Vol 9d, p.528",
-        "unlocks": "Proves both G8 fathers and clarifies Joseph’s exact kinship with 72 High Street cordwainer William Fletcher (d. 1896, £1,225) and blacking manufacturer Dorothy Fletcher."
-      }
+      "fatherId": "p_peter_fletcher",
+      "motherId": "p_dorothy_preston"
     },
     {
       "id": "p_rachel_sawden",
@@ -2829,11 +3056,11 @@ window.FAMILY_DATA = {
       "marriages": [
         {
           "spouseId": "p_joseph_fletcher",
-          "date": "Q4 1857",
-          "place": "Bridlington, East Riding of Yorkshire"
+          "date": "18 Nov 1857",
+          "place": "Bridlington Priory, East Riding of Yorkshire (by Licence)"
         }
       ],
-      "bio": "Born around 1836 in the clifftop estate village of Sewerby just east of Bridlington. She married butcher Joseph Fletcher in 1857 and spent over half a century in Bridlington, dying in 1912 aged 75.",
+      "bio": "Born around 1836 in the clifftop estate village of Sewerby just east of Bridlington. She married butcher Joseph Fletcher in 1857 and spent over half a century in Bridlington, dying in 1912 aged 75. Her 18 November 1857 Bridlington Priory marriage (where she signed with her mark X) names her father as Sewerby agricultural labourer George Sawden (1841/1851 High Street, Sewerby), linking her straight back to elders George Sawden (b. c.1763) and her namesake Rachel Sawden (b. c.1761)!",
       "events": [
         {
           "year": "1836",
@@ -2867,9 +3094,15 @@ window.FAMILY_DATA = {
           "title": "England & Wales Death Index",
           "status": "Verified",
           "citation": "GRO Deaths Jun 1912 · FLETCHER Rachel (age 75) · Bridlington · Vol 9d, p.401"
+        },
+        {
+          "title": "Bridlington Priory Marriage Register (18 Nov 1857)",
+          "status": "Verified",
+          "citation": "East Riding Archives E-PE153-28 p.143 · Rachel Sawden, dau of George Sawden, Labourer"
         }
       ],
-      "side": "nathan"
+      "side": "nathan",
+      "fatherId": "p_george_sawden_1807"
     },
     {
       "id": "p_john_moore",
@@ -2884,11 +3117,11 @@ window.FAMILY_DATA = {
       "marriages": [
         {
           "spouseId": "p_sarah_moore",
-          "date": "Q4 1858",
-          "place": "Scarborough (Filey), Yorkshire"
+          "date": "3 Oct 1858",
+          "place": "St Oswald's Church, Filey, North Yorkshire"
         }
       ],
-      "bio": "Born around 1835 in Burniston near Scarborough, John married Filey fisherman's daughter Sarah Willis in late 1858 (Scarborough Vol 9d p.565). They raised their first five children — John, Hannah, Richard, Nancy Hotham, and William Willis — in Filey before moving south to Bridlington around 1870, where John worked as a Brick Maker on South Back Lane during Bridlington's Victorian seaside building boom.",
+      "bio": "Born around 1835 in Burniston near Scarborough, John married Filey fisherman's daughter Sarah Willis in late 1858 (Scarborough Vol 9d p.565). They raised their first five children — John, Hannah, Richard, Nancy Hotham, and William Willis — in Filey before moving south to Bridlington around 1870, where John worked as a Brick Maker on South Back Lane during Bridlington's Victorian seaside building boom. The original 3 October 1858 Filey church marriage register (PE 142/13 p.146, by Banns) confirms both bride and groom signed with a mark X and names John's father as labourer John Moore.",
       "events": [
         {
           "year": "1835",
@@ -2934,6 +3167,11 @@ window.FAMILY_DATA = {
           "title": "England & Wales Death Index",
           "status": "Verified",
           "citation": "GRO Deaths Mar 1901 · MOORE John (age 66) · Bridlington · Vol 9d, p.242"
+        },
+        {
+          "title": "Filey Parish Marriage Register (3 Oct 1858)",
+          "status": "Verified",
+          "citation": "North Yorkshire Archives PE 142/13 p.146 · John Moore (father John Moore, Labourer) & Sarah Willis"
         }
       ],
       "residences": [
@@ -2941,12 +3179,7 @@ window.FAMILY_DATA = {
         "South Back Lane, St Mary's, Bridlington (1871 Census)"
       ],
       "side": "nathan",
-      "researchNextStep": {
-        "badge": "£12.50 GRO Marriage",
-        "headline": "Unlock John Moore’s Burniston Parents & Filey Willis Mother",
-        "citation": "GRO Marriages Q4 1858 · MOORE John & WILLIS Sarah · Scarborough · Vol 9d, p.565 (+ Filey St Oswald’s PRs)",
-        "unlocks": "Names John Moore’s father in Burniston/Scalby and pairs with Filey St Oswald’s baptisms to uncover the wife and parents of fishing-boat co-owner John Willis."
-      }
+      "fatherId": "p_john_moore_sr"
     },
     {
       "id": "p_sarah_moore",
@@ -2955,16 +3188,16 @@ window.FAMILY_DATA = {
       "generation": 7,
       "branch": "wilson",
       "relationToRoot": "Paternal 4× Great-Grandmother",
-      "lifespan": "c.1835–1912",
+      "lifespan": "1834 – 1912",
       "primaryPlace": "Filey & Bridlington, Yorkshire",
       "marriages": [
         {
           "spouseId": "p_john_moore",
-          "date": "Q4 1858",
-          "place": "Scarborough (Filey), Yorkshire"
+          "date": "3 Oct 1858",
+          "place": "St Oswald's Church, Filey, North Yorkshire"
         }
       ],
-      "bio": "Maiden name unlocked via 1861 Filey census cross-proof! Born in Filey around 1835, daughter of Filey North Sea fisherman (and fishing vessel co-owner) John Willis of Maseys Yard. She married brick maker John Moore in late 1858 (Scarborough Vol 9d p.565) — proven beyond doubt when their 2-year-old son John Moore stayed with Grandfather John Willis in 1861 — and raised five Filey-born children before settling on South Back Lane, Bridlington. Died aged 78 in late 1912.",
+      "bio": "Maiden name unlocked via 1861 Filey census cross-proof! Born in Filey around 1835, daughter of Filey North Sea fisherman (and fishing vessel co-owner) John Willis of Maseys Yard. She married brick maker John Moore in late 1858 (Scarborough Vol 9d p.565) — proven beyond doubt when their 2-year-old son John Moore stayed with Grandfather John Willis in 1861 — and raised five Filey-born children before settling on South Back Lane, Bridlington. Died aged 78 in late 1912. Filey parish registers lock her exact baptism to 26 June 1834 (Filey BT p.103) and identify her mother as Nancy Hotham (who married John Willis at Filey on 29 October 1833) — solving why Sarah named her own daughter Nancy Hotham Moore!",
       "events": [
         {
           "year": "1835",
@@ -2993,6 +3226,13 @@ window.FAMILY_DATA = {
           "type": "Death",
           "place": "Bridlington, East Riding of Yorkshire",
           "detail": "Died aged 78."
+        },
+        {
+          "year": "1834",
+          "date": "26 Jun 1834",
+          "type": "Baptism",
+          "place": "Filey, North Yorkshire",
+          "detail": "Baptised daughter of John Willis & Nancy (Ann) Hotham (Filey BT p.103)."
         }
       ],
       "sources": [
@@ -3015,6 +3255,11 @@ window.FAMILY_DATA = {
           "title": "England & Wales Death Index",
           "status": "Verified",
           "citation": "GRO Deaths Dec 1912 · MOORE Sarah (age 78) · Bridlington · Vol 9d, p.449"
+        },
+        {
+          "title": "Filey Baptism (1834) & Marriage (1858)",
+          "status": "Verified",
+          "citation": "Filey BT p.103 & PE 142/13 p.146"
         }
       ],
       "fatherId": "p_john_willis",
@@ -3022,7 +3267,8 @@ window.FAMILY_DATA = {
         "Filey (1835–1869)",
         "South Back Lane, St Mary's, Bridlington (1871 Census)"
       ],
-      "side": "nathan"
+      "side": "nathan",
+      "motherId": "p_nancy_hotham"
     },
     {
       "id": "p_george_stellings",
@@ -3384,7 +3630,13 @@ window.FAMILY_DATA = {
         "Speeton (~1845–1854)",
         "Back Street, North Burton / Burton Fleming (1871 Census)"
       ],
-      "side": "nathan"
+      "side": "nathan",
+      "researchNextStep": {
+        "badge": "£12.50 GRO Marriage",
+        "headline": "Verify James Deighton & Eliza Margaret Jackson’s 1844 Parents",
+        "citation": "GRO Marriages Q3 1844 · DEIGHTON James & JACKSON Eliza · Bridlington · Vol 23, p.37 (not yet digitized online)",
+        "unlocks": "Unlocks Eliza Margaret Jackson’s (c.1814–1886) Bridlington father & trade and corroborates James Deighton’s 1820 parents."
+      }
     },
     {
       "id": "p_eliza_jackson",
@@ -3596,15 +3848,15 @@ window.FAMILY_DATA = {
       "relationToRoot": "Maternal 4× Great-Grandfather",
       "lifespan": "c.1821–1889",
       "primaryPlace": "Scarborough & Myton (Hull), Yorkshire",
-      "occupation": "Horn Shavings Manufacturer",
+      "occupation": "Mariner (1850) → Horn Shavings Manufacturer (1862–1871)",
       "marriages": [
         {
           "spouseId": "p_mary_ann_jackson",
-          "date": "Q4 1862",
-          "place": "Kingston upon Hull, Yorkshire"
+          "date": "13 Oct 1862",
+          "place": "Holy Trinity (Hull Minster), Kingston upon Hull"
         }
       ],
-      "bio": "Holder of the most unforgettable Victorian trade in the archive! Born in Scarborough around 1821, John moved to Hull where both the 1861 (37 Union Street, widower with 4 children + Grimsby-born servant Mary Bulmer!) and 1871 (29 Regent Street, with Grimsby-born 2nd wife Mary Ann Jackson and 3-year-old twins Maria & Alfred) censuses list him as a 'Horn Shavings Manufacturer' — turning cattle horn from Hull's docks into shavings for Sheffield steel case-hardening, buttons, combs, and slow-release nitrogen fertilizer. Died in Hull in late 1889 aged 69.\n\nYorkshireBMD Hull records unlock John's entire first marriage and family before he wed Mary Ann Jackson: he married Elizabeth Garbutt at historic Holy Trinity Church, Hull (Hull Minster) in Q2 1850 (HD/12/7), naming their eldest son William Garbutt Welburn (b. 1853 Myton, MYT/27/383; enumerated aged 8 in 1861 at 37 Union Street alongside siblings Sarah E 10, John 4, and Eliza 2). Elizabeth died in Myton in early 1861 aged 40 (MYT/41/119) just weeks before the census, and in late 1862 John returned to the very same altar at Holy Trinity, Hull (HD/22/12) to marry Grimsby-born Mary Ann Jackson.",
+      "bio": "Holder of the most unforgettable Victorian trade in the archive! Born in Scarborough around 1821, John moved to Hull where both the 1861 (37 Union Street, widower with 4 children + Grimsby-born servant Mary Bulmer!) and 1871 (29 Regent Street, with Grimsby-born 2nd wife Mary Ann Jackson and 3-year-old twins Maria & Alfred) censuses list him as a 'Horn Shavings Manufacturer' — turning cattle horn from Hull's docks into shavings for Sheffield steel case-hardening, buttons, combs, and slow-release nitrogen fertilizer. Died in Hull in late 1889 aged 69.\n\nYorkshireBMD Hull records unlock John's entire first marriage and family before he wed Mary Ann Jackson: he married Elizabeth Garbutt at historic Holy Trinity Church, Hull (Hull Minster) in Q2 1850 (HD/12/7), naming their eldest son William Garbutt Welburn (b. 1853 Myton, MYT/27/383; enumerated aged 8 in 1861 at 37 Union Street alongside siblings Sarah E 10, John 4, and Eliza 2). Elizabeth died in Myton in early 1861 aged 40 (MYT/41/119) just weeks before the census, and in late 1862 John returned to the very same altar at Holy Trinity, Hull (HD/22/12) to marry Grimsby-born Mary Ann Jackson. Original Holy Trinity, Hull church marriage registers unlock both his Yorkshire farmer father William Welburn and his remarkable trade shift: on 18 April 1850 (PE158/44 p.4, Upper Union St) he was a Mariner marrying jockey's daughter Elizabeth Garbutt, and by his 13 October 1862 second marriage to Mary Ann Jackson (PE158/54 p.6) he had established himself as a Horn Shavings Manufacturer!",
       "events": [
         {
           "year": "1822",
@@ -3661,6 +3913,20 @@ window.FAMILY_DATA = {
           "type": "Marriage",
           "place": "Holy Trinity Church, Kingston upon Hull",
           "detail": "Second marriage to Mary Ann Jackson at Holy Trinity, Hull (YorkshireBMD HD/22/12)."
+        },
+        {
+          "year": "1850",
+          "date": "18 Apr 1850",
+          "type": "Marriage",
+          "place": "Holy Trinity (Hull Minster), Hull",
+          "detail": "First marriage (Mariner, Upper Union St; father William Welburn, Farmer) to Elizabeth Garbutt (PE158/44 p.4)."
+        },
+        {
+          "year": "1862",
+          "date": "13 Oct 1862",
+          "type": "Marriage",
+          "place": "Holy Trinity (Hull Minster), Hull",
+          "detail": "Widower, Horn Shavings Manufacturer (father William Welburn, Farmer) m. Mary Ann Jackson (PE158/54 p.6)."
         }
       ],
       "sources": [
@@ -3688,6 +3954,11 @@ window.FAMILY_DATA = {
           "title": "YorkshireBMD Hull Indexes (Marriages, Births & Deaths)",
           "status": "Verified",
           "citation": "YorkshireBMD Hull · 1st Marriage 1850 WELBURN John & GARBUTT Elizabeth (Holy Trinity, HD/12/7); Birth 1853 WELBURN William Garbutt (Myton, MYT/27/383); Death 1861 WELBURN Elizabeth age 40 (Myton, MYT/41/119); 2nd Marriage 1862 WELBURN John & JACKSON Mary A (Holy Trinity, HD/22/12)"
+        },
+        {
+          "title": "Holy Trinity Hull Marriages (1850 & 1862)",
+          "status": "Verified",
+          "citation": "East Riding Archives PE158/44 p.4 & PE158/54 p.6"
         }
       ],
       "residences": [
@@ -3695,12 +3966,7 @@ window.FAMILY_DATA = {
         "29 Regent Street, Myton, Hull (1871 Census)"
       ],
       "side": "nathan",
-      "researchNextStep": {
-        "badge": "Parish / Archive Record",
-        "headline": "Unlock John Welburn’s Scarborough Father & Grimsby Jackson Father",
-        "citation": "Holy Trinity (Hull Minster) Marriages · Q4 1862 WELBURN & JACKSON (GRO Hull 9d/364 · YBMD HD/22/12) & Q2 1850 (HD/12/7)",
-        "unlocks": "East Riding Archives / Findmypast images of Hull Minster’s marriage register will reveal both Scarborough-born John Welburn’s father and Great Grimsby-born Mary Ann Jackson’s father."
-      }
+      "fatherId": "p_william_welburn"
     },
     {
       "id": "p_mary_ann_jackson",
@@ -3714,11 +3980,11 @@ window.FAMILY_DATA = {
       "marriages": [
         {
           "spouseId": "p_john_welburn",
-          "date": "Q4 1862",
-          "place": "Kingston upon Hull, Yorkshire"
+          "date": "13 Oct 1862",
+          "place": "Holy Trinity (Hull Minster), Kingston upon Hull"
         }
       ],
-      "bio": "Born around 1833 across the Humber estuary in the great fishing port of Great Grimsby, Lincolnshire. She crossed the Humber to marry John Welburn in Hull in late 1862, raised their children (including twins Maria and Alfred) on Regent Street in Myton, and died in Sculcoates in late 1885 aged 52.",
+      "bio": "Born around 1833 across the Humber estuary in the great fishing port of Great Grimsby, Lincolnshire. She crossed the Humber to marry John Welburn in Hull in late 1862, raised their children (including twins Maria and Alfred) on Regent Street in Myton, and died in Sculcoates in late 1885 aged 52. Her original 13 October 1862 Holy Trinity, Hull church marriage register (PE158/54 p.6) confirms her age as 30 and names her father as '(late) John Jackson, Labourer'.",
       "events": [
         {
           "year": "1833",
@@ -3752,9 +4018,15 @@ window.FAMILY_DATA = {
           "title": "England & Wales Death Index",
           "status": "Verified",
           "citation": "GRO Deaths Dec 1885 · WELBURN Mary Ann (age 52) · Sculcoates · Vol 9d, p.89"
+        },
+        {
+          "title": "Holy Trinity Hull Marriage Register (13 Oct 1862)",
+          "status": "Verified",
+          "citation": "East Riding Archives PE158/54 p.6 · father (late) John Jackson, Labourer"
         }
       ],
-      "side": "nathan"
+      "side": "nathan",
+      "fatherId": "p_john_jackson_hull"
     },
     {
       "id": "p_samuel_secker_mears",
@@ -5537,7 +5809,7 @@ window.FAMILY_DATA = {
       "generation": 7,
       "branch": "wilson",
       "relationToRoot": "Paternal 4× Great-Grandfather",
-      "lifespan": "c.1819–1892",
+      "lifespan": "1818 – 1892",
       "primaryPlace": "Nunburnholme, East Riding of Yorkshire",
       "occupation": "Farmer of 72–76 Acres (Employer)",
       "residences": [
@@ -5547,11 +5819,11 @@ window.FAMILY_DATA = {
       "marriages": [
         {
           "spouseId": "p_dorothy_pape",
-          "date": "Q2 1846",
-          "place": "York, Yorkshire"
+          "date": "25 Apr 1846",
+          "place": "St Margaret, Walmgate, York (by Licence)"
         }
       ],
-      "bio": "Yeoman farmer born in Nunburnholme around 1819 who worked 72 to 76 acres on the chalk slopes of Potterdown / Totterdown Hill Farm above Nunburnholme, employing a farm labourer alongside his own sons. He married fellow Nunburnholme native Dorothy Pape in York in spring 1846. Poignantly, Matthew passed away in early 1892 aged 73 — in the very same quarter his grandson Thomas Matthew Brigham was born and named in his honour!\n\nYorkshireBMD reveals Matthew and Dorothy Pape married at medieval St Margaret's Church, Walmgate, York (SMARG/1/191) in Q2 1846. Bulmer's 1892 Directory of Nunburnholme shows his sons carrying on the family presence right at Totterdown ('Brigham John, Totterdown') and in the village ('Brigham Robert, butcher'), while the 1834 Electoral Roll places older kin Richard Brigham at Methil's Farm (£50 rental) and Thomas Pape at Bitchell's Farm (£50 rental).",
+      "bio": "Yeoman farmer born in Nunburnholme around 1819 who worked 72 to 76 acres on the chalk slopes of Potterdown / Totterdown Hill Farm above Nunburnholme, employing a farm labourer alongside his own sons. He married fellow Nunburnholme native Dorothy Pape in York in spring 1846. Poignantly, Matthew passed away in early 1892 aged 73 — in the very same quarter his grandson Thomas Matthew Brigham was born and named in his honour!\n\nYorkshireBMD reveals Matthew and Dorothy Pape married at medieval St Margaret's Church, Walmgate, York (SMARG/1/191) in Q2 1846. Bulmer's 1892 Directory of Nunburnholme shows his sons carrying on the family presence right at Totterdown ('Brigham John, Totterdown') and in the village ('Brigham Robert, butcher'), while the 1834 Electoral Roll places older kin Richard Brigham at Methil's Farm (£50 rental) and Thomas Pape at Bitchell's Farm (£50 rental). Original church registers now lock his exact Nunburnholme baptism to 13 December 1818 (son of yeoman Thomas Brigham [c.1782–1831, PCY Will 1833] and Menethorpe-born Elizabeth Revis — who farmed 347 acres employing five labourers in 1851!) and his 25 April 1846 marriage by licence at St Margaret, Walmgate, York (where he was recorded as a 24-year-old Jobber, witnessed by George Brigham).",
       "events": [
         {
           "year": "1819",
@@ -5594,6 +5866,20 @@ window.FAMILY_DATA = {
           "type": "Marriage",
           "place": "St Margaret's Church, Walmgate, York",
           "detail": "Married Dorothy Pape at St Margaret, York (YorkshireBMD SMARG/1/191)."
+        },
+        {
+          "year": "1818",
+          "date": "13 Dec 1818",
+          "type": "Baptism",
+          "place": "Nunburnholme, East Riding of Yorkshire",
+          "detail": "Baptised son of Thomas & Elizabeth Brigham (PR-NUM 4 p.5)."
+        },
+        {
+          "year": "1846",
+          "date": "25 Apr 1846",
+          "type": "Marriage",
+          "place": "St Margaret, Walmgate, York",
+          "detail": "Married Dorothy Pape by Licence (PR-Y-MARG-13 p.96; fathers Thomas Brigham & Thomas Pape, Farmers)."
         }
       ],
       "sources": [
@@ -5627,16 +5913,22 @@ window.FAMILY_DATA = {
           "status": "Candidate",
           "citation": "1861 Nunburnholme census places 76-year-old widow Elizabeth Brigham (with Nunburnholme-born sons Richard 48 and Leonard 40) right next door to Matthew Brigham. Ordering Matthew's Q2 1846 St Margaret, York marriage certificate (GRO Vol 23 p.673 / YBMD SMARG/1/191) will confirm both Matthew's father and Dorothy Pape's father (likely Thomas Pape of Bitchell's Farm, 1834 Electoral Roll #4979).",
           "detail": "Hypothesis (not attached to tree): Parents of Matthew Brigham (c.1819–1892, Farmer of Potterdown Hill, Nunburnholme): Richard Brigham (yeoman farmer of Methil's Farm, Nunburnholme — 1834 Electoral Roll #4973 & 1823 Baines Directory) & Elizabeth (b. c.1785 Menethorpe, Farmer of 130 acres next door on East Street, Nunburnholme in 1861 RG9/3560/77/6, d. Q1 1866 Pocklington age 85 Vol 9d p.61). Next verification: Order 1846 St Margaret, York marriage certificate (GRO Vol 23 p.673) or inspect Nunburnholme parish baptisms (1817–1830)."
+        },
+        {
+          "title": "St Margaret Walmgate, York Marriage Register (25 Apr 1846)",
+          "status": "Verified",
+          "citation": "Borthwick PR-Y-MARG-13 p.96 · Matthew Brigham & Dorothy Pape"
+        },
+        {
+          "title": "Nunburnholme Baptism Register (13 Dec 1818)",
+          "status": "Verified",
+          "citation": "East Riding Archives PR-NUM 4 p.5"
         }
       ],
       "researchNotes": "Next-door neighbour in 1861 Nunburnholme (East Street, RG9/3560/77/6) was 76-year-old widow Elizabeth Brigham (born c.1785 Menethorpe, Farmer of 130 acres employing 2 men & 1 boy) with Nunburnholme-born sons Richard (48) and Leonard (40) — and East Riding Archives record a yeoman Richard Brigham in Nunburnholme in 1813. Inspecting Nunburnholme parish baptisms (~1818–1821) will confirm whether Matthew was Elizabeth's son!",
       "side": "nathan",
-      "researchNextStep": {
-        "badge": "£12.50 GRO Marriage",
-        "headline": "Unlock Both G8 Brigham & Pape Fathers in One York Register",
-        "citation": "GRO Marriages Q2 1846 · BRIGHAM Matthew & PAPE Dorothy · York · Vol 23, p.673 (St Margaret, Walmgate · YBMD SMARG/1/191)",
-        "unlocks": "Proves both Matthew’s father (testing yeoman Richard Brigham of Methil’s Farm, Nunburnholme) and Dorothy’s father (testing Thomas Pape of Bitchell’s Farm) in a single entry."
-      }
+      "fatherId": "p_thomas_brigham_1782",
+      "motherId": "p_elizabeth_revis"
     },
     {
       "id": "p_dorothy_pape",
@@ -5645,7 +5937,7 @@ window.FAMILY_DATA = {
       "generation": 7,
       "branch": "wilson",
       "relationToRoot": "Paternal 4× Great-Grandmother",
-      "lifespan": "c.1829–1903",
+      "lifespan": "1831 – 1903",
       "primaryPlace": "Nunburnholme, East Riding of Yorkshire",
       "occupation": "Farmer's Wife",
       "residences": [
@@ -5654,11 +5946,11 @@ window.FAMILY_DATA = {
       "marriages": [
         {
           "spouseId": "p_matthew_brigham",
-          "date": "Q2 1846",
-          "place": "York, Yorkshire"
+          "date": "25 Apr 1846",
+          "place": "St Margaret, Walmgate, York (by Licence)"
         }
       ],
-      "bio": "Born in Nunburnholme around 1829, Dorothy Pape married neighbour Matthew Brigham in York in spring 1846 and managed the household at Potterdown Hill Farm for more than forty years, raising seven children. She outlived Matthew by eleven years, dying in Pocklington district in late 1903 aged 73.",
+      "bio": "Born in Nunburnholme around 1829, Dorothy Pape married neighbour Matthew Brigham in York in spring 1846 and managed the household at Potterdown Hill Farm for more than forty years, raising seven children. She outlived Matthew by eleven years, dying in Pocklington district in late 1903 aged 73. Original Nunburnholme registers lock her baptism to 7 August 1831 (PR-NUM 4 p.17) as daughter of farmer Thomas Pape and Anne Pipes (married 30 March 1828), while the 1851 Census at Town & South Methill Farm (HO107/2357 f.407 p.16) connects her directly to uncle John Pipes (Farmer of 560 acres!) and widowed grandmother Elizabeth Pipes (75).",
       "events": [
         {
           "year": "1829",
@@ -5687,6 +5979,20 @@ window.FAMILY_DATA = {
           "type": "Marriage",
           "place": "St Margaret's Church, Walmgate, York",
           "detail": "Married Matthew Brigham at St Margaret, York (YorkshireBMD SMARG/1/191)."
+        },
+        {
+          "year": "1831",
+          "date": "7 Aug 1831",
+          "type": "Baptism",
+          "place": "Nunburnholme, East Riding of Yorkshire",
+          "detail": "Baptised daughter of Thomas Pape & Anne Pipes (PR-NUM 4 p.17)."
+        },
+        {
+          "year": "1851",
+          "date": "30 Mar 1851",
+          "type": "Census",
+          "place": "Town & S Methill Farm, Nunburnholme",
+          "detail": "Enumerated with uncle John Pipes (Farmer of 560 acres) & grandmother Elizabeth Pipes (75) (HO107/2357 f.407 p.16)."
         }
       ],
       "sources": [
@@ -5709,9 +6015,16 @@ window.FAMILY_DATA = {
           "title": "YorkshireBMD Marriage Index",
           "status": "Verified",
           "citation": "YorkshireBMD York · 1846 · PAPE Dorothy & BRIGHAM Matthew · St Margaret, York · Ref SMARG/1/191"
+        },
+        {
+          "title": "Nunburnholme Baptism (1831) & 1851 Census",
+          "status": "Verified",
+          "citation": "PR-NUM 4 p.17 & TNA HO107/2357 f.407 p.16"
         }
       ],
-      "side": "nathan"
+      "side": "nathan",
+      "fatherId": "p_thomas_pape",
+      "motherId": "p_anne_pipes"
     },
     {
       "id": "p_thomas_brooks",
@@ -5720,7 +6033,7 @@ window.FAMILY_DATA = {
       "generation": 7,
       "branch": "wilson",
       "relationToRoot": "Paternal 4× Great-Grandfather",
-      "lifespan": "c.1814–1901",
+      "lifespan": "1812 – 1901",
       "primaryPlace": "East/West Ness (Hovingham), Hull & Nunburnholme, Yorkshire",
       "occupation": "Hosier & Haberdasher's Clerk → Schoolmaster (Retired by 1871)",
       "residences": [
@@ -5730,11 +6043,11 @@ window.FAMILY_DATA = {
       "marriages": [
         {
           "spouseId": "p_ann_frear",
-          "date": "Q2 1853",
-          "place": "Pocklington (Nunburnholme), Yorkshire"
+          "date": "28 Apr 1853",
+          "place": "Barmby on the Moor, East Riding of Yorkshire"
         }
       ],
-      "bio": "One of the most scholarly forebears in the entire tree! Born around 1814 in the Ryedale hamlet of East/West Ness (parish of Hovingham, North Riding of Yorkshire), Thomas Brooks married Nunburnholme-born Ann Frear in spring 1853 (the sole couple on Pocklington marriage page 105). Living at 8 Liddell Street in West Sculcoates, Hull, Thomas was enumerated as a 'Hosier & Haberdasher's Clerk' in 1861 and a 'Retired Schoolmaster' in 1871! After Ann died in Sculcoates in 1897, 86-year-old Thomas moved out to Nunburnholme to live with his daughter Mary and son-in-law William Brigham, passing away in autumn 1901 aged 86.",
+      "bio": "One of the most scholarly forebears in the entire tree! Born around 1814 in the Ryedale hamlet of East/West Ness (parish of Hovingham, North Riding of Yorkshire), Thomas Brooks married Nunburnholme-born Ann Frear in spring 1853 (the sole couple on Pocklington marriage page 105). Living at 8 Liddell Street in West Sculcoates, Hull, Thomas was enumerated as a 'Hosier & Haberdasher's Clerk' in 1861 and a 'Retired Schoolmaster' in 1871! After Ann died in Sculcoates in 1897, 86-year-old Thomas moved out to Nunburnholme to live with his daughter Mary and son-in-law William Brigham, passing away in autumn 1901 aged 86. Original Stonegrave parish records (PR/STV 1/2 — the parish serving East & West Ness) lock his exact birth to 10 November 1812 (baptised 6 December 1812) as son of Thomas & Amelia Brooks, while the 28 April 1853 Barmby on the Moor register locks his marriage to Ann Frear (daughter of Thomas Frear).",
       "events": [
         {
           "year": "1814",
@@ -5777,6 +6090,20 @@ window.FAMILY_DATA = {
           "type": "Death",
           "place": "Pocklington (Nunburnholme), Yorkshire",
           "detail": "Died aged 86."
+        },
+        {
+          "year": "1812",
+          "date": "10 Nov 1812 (bap. 6 Dec 1812)",
+          "type": "Birth",
+          "place": "East/West Ness (Stonegrave Parish), North Yorkshire",
+          "detail": "Exact birth & baptism recorded in Stonegrave register (PR/STV 1/2) to Thomas & Amelia Brooks."
+        },
+        {
+          "year": "1853",
+          "date": "28 Apr 1853",
+          "type": "Marriage",
+          "place": "Barmby on the Moor, East Riding of Yorkshire",
+          "detail": "Married Ann Frear (PR B M/7 p.31)."
         }
       ],
       "sources": [
@@ -5799,9 +6126,21 @@ window.FAMILY_DATA = {
           "title": "England & Wales Death Index",
           "status": "Verified",
           "citation": "GRO Deaths Sep 1901 · BROOKS Thomas (age 86) · Pocklington · Vol 9d, p.56"
+        },
+        {
+          "title": "Stonegrave Parish Baptism Register (6 Dec 1812)",
+          "status": "Verified",
+          "citation": "North Yorkshire Archives PR/STV 1/2 · Thomas Brooks, born 10 Nov 1812, parents Thomas & Amelia Brooks"
+        },
+        {
+          "title": "Barmby on the Moor Marriage Register (28 Apr 1853)",
+          "status": "Verified",
+          "citation": "East Riding Archives PR B M/7 p.31"
         }
       ],
-      "side": "nathan"
+      "side": "nathan",
+      "fatherId": "p_thomas_brooks_sr",
+      "motherId": "p_amelia_brooks"
     },
     {
       "id": "p_ann_frear",
@@ -5812,8 +6151,8 @@ window.FAMILY_DATA = {
       "relationToRoot": "Paternal 4× Great-Grandmother",
       "lifespan": "c.1825–1897",
       "primaryPlace": "Nunburnholme & Sculcoates (Hull), Yorkshire",
-      "fatherId": "p_francis_frear",
-      "motherId": "p_isabella_frear",
+      "fatherId": "p_thomas_frear",
+      "motherId": "p_hannah_frear",
       "residences": [
         "Nunburnholme, East Riding of Yorkshire (1841 Census)",
         "8 Liddell Street, West Sculcoates, Hull (1861 & 1871 Censuses)"
@@ -5821,76 +6160,59 @@ window.FAMILY_DATA = {
       "marriages": [
         {
           "spouseId": "p_thomas_brooks",
-          "date": "Q2 1853",
-          "place": "Pocklington, East Riding of Yorkshire"
+          "date": "28 Apr 1853",
+          "place": "Barmby on the Moor, East Riding of Yorkshire"
         }
       ],
-      "siblingNotes": [
-        {
-          "name": "Isabella Frear",
-          "detail": "bap. 16 Aug 1818, Nunburnholme; m. Q4 1846 Sculcoates"
-        },
-        {
-          "name": "Harriet Frear",
-          "detail": "b. ~1820, Nunburnholme; m. Q3 1849 Hull"
-        },
-        {
-          "name": "Elizabeth Frear",
-          "detail": "bap. 9 Apr 1826, Nunburnholme"
-        },
-        {
-          "name": "Daniel Frear",
-          "detail": "b. ~1832, Nunburnholme (1841 Census age 9)"
-        },
-        {
-          "name": "Jane Frear",
-          "detail": "bap. 19 Apr 1835, Nunburnholme (1841 Census age 6)"
-        },
-        {
-          "name": "Selina Frear",
-          "detail": "b. ~1838, Nunburnholme; domestic servant 1851; d. 1871 Pocklington"
-        },
-        {
-          "name": "James Frear",
-          "detail": "b. ~1839, Nunburnholme (1841 Census age 2)"
-        }
-      ],
-      "bio": "Born in Nunburnholme in the mid-1820s, daughter of village labourer Francis Frear and Isabella. Like several of her sisters who migrated into Victorian Hull, Ann married schoolmaster/clerk Thomas Brooks in 1853 and settled at 8 Liddell Street, West Sculcoates — yet her daughter Mary later wed back into Nunburnholme and honoured Ann's maiden name in granddaughter Annie Frear Brigham (1890). Ann died in Sculcoates in early 1897 aged 72.",
+      "siblingNotes": [],
+      "bio": "Born in Nunburnholme in the Yorkshire Wolds around 1825–1826, verified daughter of Thomas Frear (b. c.1781) and Hannah Frear (b. c.1796). On 28 April 1853 at Barmby on the Moor (PR B M/7 p.31), twenty-seven-year-old Ann married Hull clerk and schoolmaster Thomas Brooks — an original church register that definitively named her father as Thomas Frear, correcting an earlier 1841 census hypothesis and locking her true Nunburnholme household to Thomas (60), Hannah (45), and Anne (15) on HO107/1219/16 f.3 p.1. Settling with Thomas on Liddell Street in West Sculcoates, Hull, Ann bore daughter Mary Brooks (1856–1933) and passed her Frear surname down through granddaughter Annie Frear Brigham (1890). Ann died in Sculcoates in early 1897 aged 72.",
       "events": [
         {
           "year": "1825",
-          "date": "c. 1825–1828",
+          "date": "c.1825–1826",
           "type": "Birth",
           "place": "Nunburnholme, East Riding of Yorkshire",
-          "detail": "Daughter of Francis and Isabella Frear."
+          "detail": "Daughter of Thomas Frear & Hannah Frear (aged 15 on 1841 Census; 27 at 1853 marriage)."
         },
         {
           "year": "1841",
           "date": "6 Jun 1841",
           "type": "Census",
-          "place": "Nunburnholme, Yorkshire",
-          "detail": "Enumerated in father Francis Frear's household."
+          "place": "Nunburnholme, East Riding of Yorkshire",
+          "detail": "Enumerated aged 15 with parents Thomas Frear (60) & Hannah Frear (45) (HO107/1219/16 f.3 p.1)."
         },
         {
           "year": "1853",
-          "date": "Q2 1853",
+          "date": "28 Apr 1853",
           "type": "Marriage",
-          "place": "Pocklington, East Riding of Yorkshire",
-          "detail": "Married Thomas Brooks."
+          "place": "Barmby on the Moor, East Riding of Yorkshire",
+          "detail": "Married Thomas Brooks (PR B M/7 p.31; father explicitly recorded as Thomas Frear)."
+        },
+        {
+          "year": "1861",
+          "date": "7 Apr 1861",
+          "type": "Census",
+          "place": "8 Liddell Street, West Sculcoates, Hull",
+          "detail": "With husband Thomas Brooks & daughter Mary Brooks (RG9/3586/63/2)."
         },
         {
           "year": "1897",
           "date": "Q1 (Jan–Mar) 1897",
           "type": "Death",
           "place": "Sculcoates, Kingston upon Hull",
-          "detail": "Died aged 72."
+          "detail": "Died aged 72 (GRO Deaths Mar 1897 Sculcoates Vol 9d p.101; YBMD HES/18/79)."
         }
       ],
       "sources": [
         {
-          "title": "1841 UK Census",
+          "title": "Barmby on the Moor Parish Marriage Register (28 Apr 1853)",
           "status": "Verified",
-          "citation": "HO107/1219, Book 16, Folio 4, Page 3 · Nunburnholme, Yorkshire"
+          "citation": "East Riding Archives PR B M/7 p.31 · Ann Frear (27, father Thomas Frear) & Thomas Brooks (37, father Thomas Brooks)"
+        },
+        {
+          "title": "1841 England Census — Nunburnholme",
+          "status": "Verified",
+          "citation": "TNA HO107/1219/16 f.3 p.1 · Thomas Frear (60), Hannah Frear (45), Anne (15)"
         },
         {
           "title": "England & Wales Marriage Index",
@@ -5900,108 +6222,11 @@ window.FAMILY_DATA = {
         {
           "title": "England & Wales Death Index",
           "status": "Verified",
-          "citation": "GRO Deaths Mar 1897 · BROOKS Ann (age 72) · Sculcoates · Vol 9d, p.101"
-        },
-        {
-          "title": "YorkshireBMD Death Index",
-          "status": "Verified",
-          "citation": "YorkshireBMD Hull · 1897 · BROOKS Ann (age 72) · Hessle sub-district · Ref HES/18/79"
+          "citation": "GRO Deaths Mar 1897 · BROOKS Ann (age 72) · Sculcoates · Vol 9d, p.101 (YBMD HES/18/79)"
         }
       ],
-      "side": "nathan"
-    },
-    {
-      "id": "p_francis_frear",
-      "name": "Francis Frear",
-      "sex": "M",
-      "generation": 8,
-      "branch": "wilson",
-      "relationToRoot": "Paternal 5× Great-Grandfather",
-      "lifespan": "b. c.1781",
-      "primaryPlace": "Nunburnholme, East Riding of Yorkshire",
-      "occupation": "Agricultural Labourer",
-      "residences": [
-        "Nunburnholme, East Riding of Yorkshire (1818–1841)"
-      ],
-      "marriages": [
-        {
-          "spouseId": "p_isabella_frear",
-          "date": "bef. 1818",
-          "place": "Yorkshire"
-        }
-      ],
-      "bio": "Earliest documented ancestor on Nathan's paternal grandfather's line — born around 1781 during the American Revolutionary War! Recorded in the 1841 census of Nunburnholme (aged 60, spelled 'Francis Frere') working as a village Labourer while raising a bustling household of at least eight children with wife Isabella.",
-      "events": [
-        {
-          "year": "1781",
-          "date": "c. 1781",
-          "type": "Birth",
-          "place": "Yorkshire, England",
-          "detail": "Aged 60 (rounded to 5-year bracket) in 1841 Nunburnholme census."
-        },
-        {
-          "year": "1841",
-          "date": "6 Jun 1841",
-          "type": "Census",
-          "place": "Nunburnholme, East Riding of Yorkshire",
-          "detail": "Age 60, Labourer, head of 8-person household with wife Bella and children Mary, Ann, Daniel, Jane, Selina & James."
-        }
-      ],
-      "sources": [
-        {
-          "title": "1841 UK Census",
-          "status": "Verified",
-          "citation": "HO107/1219, Book 16, Folio 4, Page 3 · Nunburnholme, Yorkshire"
-        },
-        {
-          "title": "Nunburnholme Parish Baptisms",
-          "status": "Verified",
-          "citation": "St James, Nunburnholme (children Isabella 1818, Elizabeth 1826, Jane 1835)"
-        }
-      ],
-      "side": "nathan"
-    },
-    {
-      "id": "p_isabella_frear",
-      "name": "Isabella ('Bella') Frear",
-      "sex": "F",
-      "generation": 8,
-      "branch": "wilson",
-      "relationToRoot": "Paternal 5× Great-Grandmother",
-      "lifespan": "b. c.1791",
-      "primaryPlace": "Nunburnholme, East Riding of Yorkshire",
-      "marriages": [
-        {
-          "spouseId": "p_francis_frear",
-          "date": "bef. 1818",
-          "place": "Yorkshire"
-        }
-      ],
-      "bio": "Born around 1791 in Yorkshire, known as 'Bella' in the 1841 Nunburnholme census (age 50), mother of eight Frear children christened in Nunburnholme between 1818 and 1839.",
-      "events": [
-        {
-          "year": "1791",
-          "date": "c. 1791",
-          "type": "Birth",
-          "place": "Yorkshire, England",
-          "detail": "Aged 50 in 1841 Nunburnholme census."
-        },
-        {
-          "year": "1841",
-          "date": "6 Jun 1841",
-          "type": "Census",
-          "place": "Nunburnholme, East Riding of Yorkshire",
-          "detail": "Enumerated as 'Bella Frere' (50) with husband Francis and six children."
-        }
-      ],
-      "sources": [
-        {
-          "title": "1841 UK Census",
-          "status": "Verified",
-          "citation": "HO107/1219, Book 16, Folio 4, Page 3 · Nunburnholme, Yorkshire"
-        }
-      ],
-      "side": "nathan"
+      "side": "nathan",
+      "researchNotes": "ARCHIVE CORRECTION (Phase 2): Barmby on the Moor original marriage register (28 Apr 1853, PR B M/7 p.31) proves father was Thomas Frear (1841 Nunburnholme HO107/1219/16 f.3 p.1: Thomas 60 & Hannah 45), superseding an earlier 1841 household hypothesis."
     },
     {
       "id": "p_john_willis",
@@ -6010,13 +6235,13 @@ window.FAMILY_DATA = {
       "generation": 8,
       "branch": "wilson",
       "relationToRoot": "Paternal 5× Great-Grandfather",
-      "lifespan": "b. c.1809",
+      "lifespan": "1806 – aft. 1866",
       "primaryPlace": "Filey, Yorkshire",
       "occupation": "North Sea Fisherman & Fishing Vessel Co-Owner (SH.35)",
       "residences": [
         "Maseys Yard, Filey, Yorkshire (1861 Census)"
       ],
-      "bio": "Hardy Filey North Sea fisherman born around 1809 — father of Sarah Willis (who married brick maker John Moore in late 1858)! In the 1861 census at Maseys Yard, Filey, 52-year-old John Willis and his 20-year-old fisherman son John Jr were looking after their two-year-old grandson John Moore. Scarborough Maritime Heritage shipping ledgers reveal John Willis was also a part-owner of the Scarborough/Filey fishing vessel 'Thomas & Thomas' (SH.35), holding shares alongside Frank Ness until selling them to Filey fisherman Thomas Cowling on 22 February 1866!\n\nThe perilous reality of the Filey Willis fishing dynasty is etched in stone and stained glass inside St Oswald's Church, Filey: the Fishermen's Memorial Window commemorates Filey fisherman Thomas Willis lost at sea in 1893, and the Fishermen's Memorial Plaque records fisherman John Willis (almost certainly his son John Willis Jr, born c.1841!) lost at sea in 1903.",
+      "bio": "Hardy Filey North Sea fisherman born around 1809 — father of Sarah Willis (who married brick maker John Moore in late 1858)! In the 1861 census at Maseys Yard, Filey, 52-year-old John Willis and his 20-year-old fisherman son John Jr were looking after their two-year-old grandson John Moore. Scarborough Maritime Heritage shipping ledgers reveal John Willis was also a part-owner of the Scarborough/Filey fishing vessel 'Thomas & Thomas' (SH.35), holding shares alongside Frank Ness until selling them to Filey fisherman Thomas Cowling on 22 February 1866!\n\nThe perilous reality of the Filey Willis fishing dynasty is etched in stone and stained glass inside St Oswald's Church, Filey: the Fishermen's Memorial Window commemorates Filey fisherman Thomas Willis lost at sea in 1893, and the Fishermen's Memorial Plaque records fisherman John Willis (almost certainly his son John Willis Jr, born c.1841!) lost at sea in 1903. Filey parish registers now push his line back to Generation 9: baptised at Filey on 16 November 1806 to William & Jane Willis, he married Filey native Nancy Hotham (bap. 13 April 1806 to William & Mary Hotham) on 29 October 1833 (Filey Marriages p.49).",
       "events": [
         {
           "year": "1809",
@@ -6038,6 +6263,20 @@ window.FAMILY_DATA = {
           "type": "Maritime Record",
           "place": "Filey / Scarborough, Yorkshire",
           "detail": "Sold his co-ownership shares in fishing vessel 'Thomas & Thomas' (SH.35) to Thomas Cowling."
+        },
+        {
+          "year": "1806",
+          "date": "16 Nov 1806",
+          "type": "Baptism",
+          "place": "Filey, North Yorkshire",
+          "detail": "Baptised son of William & Jane Willis."
+        },
+        {
+          "year": "1833",
+          "date": "29 Oct 1833",
+          "type": "Marriage",
+          "place": "Filey, North Yorkshire",
+          "detail": "Married Nancy Hotham (Filey Marriages p.49)."
         }
       ],
       "sources": [
@@ -6055,9 +6294,23 @@ window.FAMILY_DATA = {
           "title": "St Oswald's Church, Filey — Fishermen's Memorial Plaque & Window",
           "status": "Verified",
           "citation": "GENUKI · Filey St Oswald's Fishermen's Memorial Plaque ('1903: JOHN WILLIS') & Fishermen's Memorial Window ('1893: Thomas Willis')"
+        },
+        {
+          "title": "Filey Baptism (16 Nov 1806) & Marriage (29 Oct 1833)",
+          "status": "Verified",
+          "citation": "Filey Parish Registers (1806 & 1833 p.49)"
         }
       ],
-      "side": "nathan"
+      "side": "nathan",
+      "fatherId": "p_william_willis",
+      "motherId": "p_jane_willis",
+      "marriages": [
+        {
+          "spouseId": "p_nancy_hotham",
+          "date": "29 Oct 1833",
+          "place": "St Oswald's Church, Filey, North Yorkshire"
+        }
+      ]
     },
     {
       "id": "p_william_deighton",
@@ -6145,7 +6398,7 @@ window.FAMILY_DATA = {
       ],
       "fatherId": "p_fergus_mears",
       "motherId": "p_maria_welburn",
-      "bio": "Younger brother of Alice M Mears and named after his mother Maria Welburn's twin brother Alfred. Despite losing his own father Fergus Mears in the 1905 Iceland shipwreck of steam trawler 'Brough', young Alfred followed him to sea in Hull's fishing fleet, serving as Third Hand aboard the Hull steam trawler HMT 'Egret' (H.21). On 1 June 1918 — just five months before the Armistice — 'Egret' was torpedoed and sunk without warning two miles off Spurn Lightvessel, killing 11 crewmen including 22-year-old Alfred. He has no known grave but the North Sea and is commemorated on the Tower Hill Memorial in London.",
+      "bio": "Younger brother of Alice M Mears and named after his mother Maria Welburn's twin brother Alfred. Despite losing his own father Fergus Mears in the 1905 Iceland shipwreck of steam trawler 'Brough', young Alfred followed him to sea in Hull's fishing fleet, serving as Third Hand aboard the Hull steam trawler HMT 'Egret' (H.21). On 1 June 1918 — just five months before the Armistice — 'Egret' was torpedoed and sunk without warning two miles off Spurn Lightvessel, killing 11 crewmen including 22-year-old Alfred. He has no known grave but the North Sea and is commemorated on the Tower Hill Memorial in London. A poignant discovery from the 15 June 1918 Hull & East Yorkshire Times (p.5 — published with his portrait!) and 21 January 1919 Leeds Mercury (p.5) reveals that after his father drowned off Iceland in 1905, young Alfred grew up at Hull's Sailors' Orphan Homes at Newland (Newland Orphan Homes) before going to sea for four years and perishing when HMT 'Egret' was torpedoed by a German U-boat on 1 June 1918.",
       "events": [
         {
           "year": "1896",
@@ -6179,6 +6432,11 @@ window.FAMILY_DATA = {
           "title": "1911 UK Census",
           "status": "Verified",
           "citation": "Holy Trinity Hull · FamilySearch X7TZ-ZQ4 (Mrs Maria Mears & Alfred Mears)"
+        },
+        {
+          "title": "Hull & East Yorkshire Times (15 Jun 1918) & Leeds Mercury (21 Jan 1919)",
+          "status": "Verified",
+          "citation": "BNA · Hull & E. Yorks Times, 15 Jun 1918, p.5 (with portrait, Newland Orphan Homes) & Leeds Mercury, 21 Jan 1919, p.5"
         }
       ],
       "side": "nathan"
@@ -6387,7 +6645,7 @@ window.FAMILY_DATA = {
           "place": "Chichester, West Sussex"
         }
       ],
-      "bio": "Born in Chichester, West Sussex in early 1937 (indexed in the GRO with a double-L clerical typo as 'Llaurence J Garfield', mother's maiden name Hatt) to John Garfield and Margery Christabell Hatt — very likely named after his maternal uncle Laurie Vincent Hatt (1908–1975). Married Sonia Burl Gwenlan Clarke in Chichester in autumn 1959; they celebrated 50 years of marriage in October 2009 and remained devoted partners until Sonia's passing in April 2020. Known across southern England and Europe as 'Loz' Garfield, he enjoyed a distinguished decades-long career as a traditional New Orleans jazz clarinetist and tenor saxophonist — performing and recording with Cuff Billett's New Europa Jazz Band (including their live archival album 'At Last!', recorded April 1993 and issued on Upbeat Recordings URCD329, and tours to Switzerland's Ascona and Arosa Jazz Festivals), Acoustic Jass, Solent City Jazzmen, and Crescent City Jazzband at legendary venues including The Concorde Club (Eastleigh), Gosport Jazz Club, and Salisbury Jazz Club.",
+      "bio": "Born in Chichester, West Sussex in early 1937 (indexed in the GRO with a double-L clerical typo as 'Llaurence J Garfield', mother's maiden name Hatt) to John Garfield and Margery Christabell Hatt — very likely named after his maternal uncle Laurie Vincent Hatt (1908–1975). Married Sonia Burl Gwenlan Clarke in Chichester in autumn 1959; they celebrated 50 years of marriage in October 2009 and remained devoted partners until Sonia's passing in April 2020. Known across southern England and Europe as 'Loz' Garfield, he enjoyed a distinguished decades-long career as a traditional New Orleans jazz clarinetist and tenor saxophonist — performing and recording with Cuff Billett's New Europa Jazz Band (including their live archival album 'At Last!', recorded April 1993 and issued on Upbeat Recordings URCD329, and tours to Switzerland's Ascona and Arosa Jazz Festivals), Acoustic Jass, Solent City Jazzmen, and Crescent City Jazzband at legendary venues including The Concorde Club (Eastleigh), Gosport Jazz Club, and Salisbury Jazz Club. Contemporary British Newspaper Archive features extend Loz's documented performing career back to 1960: the 13 April 1960 Portsmouth Evening News (p.12, with band photo!) praised his Solent City Jazzmen for 'authentic New Orleans jazz' at the Summa Cum Laude Jazz Club, followed by a 1 February 1974 Reading Evening Post (p.9) Basingstoke trad-jazz feature.",
       "events": [
         {
           "year": "1937",
@@ -6450,6 +6708,11 @@ window.FAMILY_DATA = {
           "title": "Hampshire Chronicle Family Notices",
           "status": "Verified",
           "citation": "Hampshire Chronicle, 28 Oct 2009 (Golden Wedding) & May 2020 (Sonia Garfield death notice: 'much-loved wife of Loz')"
+        },
+        {
+          "title": "Portsmouth Evening News (13 Apr 1960, p.12) & Reading Evening Post (1 Feb 1974, p.9)",
+          "status": "Verified",
+          "citation": "BNA · Solent City Jazzmen at Summa Cum Laude Jazz Club (1960, with band photo) & Basingstoke trad-jazz feature (1974)"
         }
       ],
       "researchNotes": "The family uses 'Laurance' / 'Laurence' and universally knows him as 'Loz'. The Q1 1937 Chichester GRO birth index contains a double-L typographical error ('Llaurence J Garfield') that hides him from naive wildcard searches, resolved by checking all Chichester Garfield births. Unrelated to blues harmonica player Rod Garfield (1944–2023). No death entry in HMCTS Probate 2020–2026; treated as living for privacy."
@@ -6611,6 +6874,20 @@ window.FAMILY_DATA = {
           "type": "Death & Probate",
           "place": "Bosham, Chichester, West Sussex",
           "detail": "Died aged 82 at Bosham, Chichester; Probate granted Winchester 14 Feb 1995 (Ref 9552404199X, estate not exceeding £125,000)."
+        },
+        {
+          "year": "1921",
+          "date": "19 Jun 1921",
+          "type": "Census",
+          "place": "8 Portland Terrace, Bosham",
+          "detail": "Age 9, b. Kidderminster, with parents George & Mary Mabel Garfield (RG15/05144 Sch 156)."
+        },
+        {
+          "year": "1939",
+          "date": "29 Sep 1939",
+          "type": "Register",
+          "place": "4 Green Lane, Chichester, West Sussex",
+          "detail": "DOB 17 Apr 1912, with wife Margery C Garfield (DOB 17 Jul 1912) (RG101/2582C/002/15 Sch 6)."
         }
       ],
       "sources": [
@@ -6638,9 +6915,18 @@ window.FAMILY_DATA = {
           "title": "GRO Marriages Jun 1952 Hove Vol 5h p.520",
           "status": "Verified",
           "citation": "GRO Marriages Jun 1952 Hove Vol 5h p.520 (brother Leslie F I Garfield)"
+        },
+        {
+          "title": "1921 Bosham Census & 1939 Chichester Register",
+          "status": "Verified",
+          "citation": "TNA RG15/05144 Sch 156 & RG101/2582C/002/15 Sch 6"
         }
       ],
-      "researchNotes": "Exact DOB 17 Apr 1912 in the 1995 Chichester GRO death entry locks 100% onto the Q2 Jun 1912 Kidderminster birth (MMN Norgate). Other Chichester Garfields — Arthur Harold Garfield (1907–1988, b. Aston) and David Garfield (c.1908–1983) — have no proven parent/sibling link to John and are intentionally excluded."
+      "researchNotes": "Exact DOB 17 Apr 1912 in the 1995 Chichester GRO death entry locks 100% onto the Q2 Jun 1912 Kidderminster birth (MMN Norgate). Other Chichester Garfields — Arthur Harold Garfield (1907–1988, b. Aston) and David Garfield (c.1908–1983) — have no proven parent/sibling link to John and are intentionally excluded.",
+      "residences": [
+        "8 Portland Terrace, Bosham (1921 Census)",
+        "4 Green Lane, Chichester, West Sussex (1939 Register)"
+      ]
     },
     {
       "id": "p_m_margery_hatt",
@@ -6745,15 +7031,15 @@ window.FAMILY_DATA = {
     },
     {
       "id": "p_m_james_clarke",
-      "name": "James G Clarke",
+      "name": "James George Clarke",
       "sex": "M",
       "generation": 4,
       "branch": "clarke",
       "side": "megan",
       "relationToRoot": "Great-Grandfather-in-Law",
       "relationToMegan": "Paternal Great-Grandfather",
-      "lifespan": "fl. 1937 – 1957",
-      "primaryPlace": "Uxbridge, Middlesex & Chichester, West Sussex",
+      "lifespan": "5 Jul 1911 – aft. 1957",
+      "primaryPlace": "288 Windsor Avenue, Hillingdon (Uxbridge) & West Sussex",
       "likelyTrade": "Uxbridge's 1930s industrial boom (aircraft components, RAF Uxbridge, Grand Union Canal industries) followed by wartime relocation to Chichester, West Sussex (1939–1941), where RAF Tangmere, horticulture, and local trades expanded rapidly.",
       "marriages": [
         {
@@ -6762,7 +7048,7 @@ window.FAMILY_DATA = {
           "place": "Uxbridge, Middlesex"
         }
       ],
-      "bio": "Married Welsh-born Dorothy Annie Gwenlan in Uxbridge, Middlesex in early 1937. Their first two children, Sonia Burl Gwenlan Clarke (Apr 1937) and James Thomas Clarke (Sep 1939), were born in Uxbridge before the young family relocated south to Chichester, West Sussex during the Second World War (between late 1939 and March 1941), joining several of Dorothy's Gwenlan relatives who had already put down roots in West Sussex. Dorothy died in Chichester in May 1957 aged 48.",
+      "bio": "Megan's paternal great-grandfather — brought dramatically out of the shadows by the 1939 Register and 1945 British Newspaper Archive! Enumerated at 288 Windsor Avenue, Hillingdon, Uxbridge on 29 September 1939 (RG101/0939A/021/22), James George Clarke (exact DOB 5 July 1911) was serving as Royal Air Force Leading Aircraftman #571383 alongside Dorothy A Clarke, their two young children, and widowed Mary A Clarke (born 23 May 1875, Private Means — his prime candidate mother, pending certificate confirmation!). On 28 December 1945, both the Buckinghamshire Advertiser (p.5) and Uxbridge & West Drayton Gazette (p.5) reported his Uxbridge summons for bigamy after it emerged he had previously married Margaret Ada Bowden in Portsmouth (Q4 1933 Vol 2b p.1396) prior to marrying Dorothy Annie Gwenlan in Uxbridge (Q1 1937 Vol 3a p.200) — drawing Dorothy's heartfelt courtroom pledge: 'He has been an excellent husband and an excellent father: It is my wish to go through a proper ceremony of marriage with him.'",
       "events": [
         {
           "year": "1937",
@@ -6777,6 +7063,34 @@ window.FAMILY_DATA = {
           "type": "Migration",
           "place": "Uxbridge to Chichester, West Sussex",
           "detail": "Relocated with wife Dorothy and children from Uxbridge to Chichester (daughter Eileen born Mar 1941; son Russell born Jun 1943)."
+        },
+        {
+          "year": "1911",
+          "date": "5 Jul 1911",
+          "type": "Birth",
+          "place": "England",
+          "detail": "Exact DOB 05 Jul 1911 recorded on 1939 Register (RG101/0939A/021/22)."
+        },
+        {
+          "year": "1933",
+          "date": "Q4 (Oct–Dec) 1933",
+          "type": "Marriage",
+          "place": "Portsmouth, Hampshire",
+          "detail": "First marriage to Margaret Ada Bowden (GRO Dec 1933 Portsmouth Vol 2b p.1396)."
+        },
+        {
+          "year": "1939",
+          "date": "29 Sep 1939",
+          "type": "Register",
+          "place": "288 Windsor Avenue, Hillingdon, Uxbridge",
+          "detail": "571383 L.A.C. R.A.F., with Dorothy A Clarke, 2 closed children & widowed Mary A Clarke (b. 23 May 1875) (RG101/0939A/021/21–22)."
+        },
+        {
+          "year": "1945",
+          "date": "28 Dec 1945",
+          "type": "Court Record",
+          "place": "Uxbridge, Middlesex",
+          "detail": "Bigamy summons reported in Buckinghamshire Advertiser & Uxbridge Gazette (p.5); Dorothy defended him warmly in court."
         }
       ],
       "sources": [
@@ -6795,15 +7109,29 @@ window.FAMILY_DATA = {
           "status": "Candidate",
           "citation": "GRO Deaths Jun 1973 Worthing Vol 5h p.2301: CLARKE, James George, DOB 5 Jul 1911 — sole West Sussex/Hampshire death match for 'James G Clarke' after Dorothy's 1957 Chichester death (note: grandson Jason L Garfield was born in Worthing in 1965).",
           "detail": "Next verification: Order GRO Marriage Certificate Q1 1937 Uxbridge Vol 3a p.200 (James G Clarke & Dorothy Annie Gwenlan) to confirm exact middle name ('George'?), age (25 in Q1 1937?), occupation, and father's name."
+        },
+        {
+          "title": "1939 Register — 288 Windsor Avenue, Hillingdon",
+          "status": "Verified",
+          "citation": "TNA RG101/0939A/021/21–22 · James G Clarke (05 Jul 1911, 571383 L.A.C. R.A.F.) & Mary A Clarke (23 May 1875, Widowed)"
+        },
+        {
+          "title": "Buckinghamshire Advertiser & Uxbridge Gazette (28 Dec 1945, p.5)",
+          "status": "Verified",
+          "citation": "BNA · 'Alleged Bigamy Summons' citing GRO Q4 1933 Portsmouth 2b/1396 & Q1 1937 Uxbridge 3a/200"
         }
       ],
       "researchNotes": "Because 'James G Clarke' is a very common English name and the Q1 1937 Uxbridge marriage index gives only his middle initial 'G', ordering the Q1 1937 Uxbridge marriage certificate (Vol 3a, p.200) is required to confirm his exact middle name, age, occupation, and father's name before extending the paternal Clarke line further. Exact parentage and full middle name await the Q1 1937 Uxbridge marriage certificate (Vol 3a p.200) to Dorothy Annie Gwenlan. Sole GRO death candidate in West Sussex/Hampshire matching initials 'James G Clarke' (kept strictly in candidate_leads): GRO Deaths Jun 1973 Worthing Vol 5h p.2301 — James George Clarke, DOB 5 Jul 1911.",
       "researchNextStep": {
         "badge": "£12.50 GRO Marriage",
-        "headline": "Break the Paternal Grandmother Clarke Brick Wall",
-        "citation": "GRO Marriages Q1 1937 · CLARKE James G & GWENLAN Dorothy Annie · Uxbridge · Vol 3a, p.200",
-        "unlocks": "Reveals James’s full middle name, exact age (testing the 5 Jul 1911 / 1973 Worthing death lead), occupation, Uxbridge address, and father’s name & trade."
-      }
+        "headline": "Unlock RAF L.A.C. James George Clarke’s Father & Confirm Widow Mary A Clarke",
+        "citation": "GRO Marriages Q4 1933 Portsmouth Vol 2b p.1396 (Margaret Ada Bowden) OR Q1 1937 Uxbridge Vol 3a p.200 (Dorothy Annie Gwenlan)",
+        "unlocks": "Names James George Clarke’s (DOB 5 Jul 1911, RAF #571383) father & tests whether 1939 household widow Mary A Clarke (b. 23 May 1875) is his mother!"
+      },
+      "occupation": "Leading Aircraftman (#571383), Royal Air Force (1939 Register)",
+      "residences": [
+        "288 Windsor Avenue, Hillingdon, Uxbridge, Middlesex (1939 Register)"
+      ]
     },
     {
       "id": "p_m_dorothy_gwenlan",
@@ -6825,7 +7153,7 @@ window.FAMILY_DATA = {
           "place": "Uxbridge, Middlesex"
         }
       ],
-      "bio": "Born on 7 November 1908 in the coal-mining valley of Glyncorrwg (Neath registration district), Glamorgan — one of twelve children born to Welsh coal hewer Thomas Gwenlan and peace-petition signatory Sarah Ann Beynon. Growing up at 10 Gadlys Terrace, Glyncorrwg during the turbulent 1920s coalfield depressions, Dorothy joined the great interwar Welsh migration to southern England, following her older sister Alice (who married in Horsham in 1930) and grandmother Margaret (who had settled in Petworth by 1901). Dorothy married James G Clarke in Uxbridge in early 1937 and moved to Chichester by 1941, giving both her daughters ('Sonia Burl Gwenlan' and 'Eileen Avis Gwenlan') her proud Welsh surname as a middle name. She died prematurely in Chichester on 28 May 1957, aged just 48 — two years before seeing Sonia marry.",
+      "bio": "Born on 7 November 1908 in the coal-mining valley of Glyncorrwg (Neath registration district), Glamorgan — one of twelve children born to Welsh coal hewer Thomas Gwenlan and peace-petition signatory Sarah Ann Beynon. Growing up at 10 Gadlys Terrace, Glyncorrwg during the turbulent 1920s coalfield depressions, Dorothy joined the great interwar Welsh migration to southern England, following her older sister Alice (who married in Horsham in 1930) and grandmother Margaret (who had settled in Petworth by 1901). Dorothy married James G Clarke in Uxbridge in early 1937 and moved to Chichester by 1941, giving both her daughters ('Sonia Burl Gwenlan' and 'Eileen Avis Gwenlan') her proud Welsh surname as a middle name. She died prematurely in Chichester on 28 May 1957, aged just 48 — two years before seeing Sonia marry. Recorded aged 12y 7m at 10 Pleasant View, Glyncorrwg on the 1921 Census (RG15/27051 Sch 15) alongside eight siblings and uncle David O Beynon, and at 288 Windsor Avenue, Hillingdon on the 1939 Register (RG101/0939A/021/21), Dorothy made headlines on 28 December 1945 defending James George Clarke in Uxbridge court: 'He has been an excellent husband and an excellent father: It is my wish to go through a proper ceremony of marriage with him.'",
       "siblingNotes": [
         {
           "name": "Mary Margaret ('May') Gwenlan",
@@ -6876,6 +7204,20 @@ window.FAMILY_DATA = {
           "type": "Death",
           "place": "Chichester, West Sussex",
           "detail": "Died aged 48 in Chichester (GRO Deaths Jun 1957, Vol 5h, p.519)."
+        },
+        {
+          "year": "1921",
+          "date": "19 Jun 1921",
+          "type": "Census",
+          "place": "10 Pleasant View, Glyncorrwg, Glamorgan",
+          "detail": "Age 12y 7m, b. Neath, with parents Thomas & Sarah A Gwenlan, 8 siblings & uncle David O Beynon (RG15/27051 Sch 15)."
+        },
+        {
+          "year": "1939",
+          "date": "29 Sep 1939",
+          "type": "Register",
+          "place": "288 Windsor Avenue, Hillingdon, Uxbridge",
+          "detail": "RG101/0939A/021/21 (DOB listed 07 Nov 1906 vs Nov 1908 birth)."
         }
       ],
       "sources": [
@@ -6903,6 +7245,11 @@ window.FAMILY_DATA = {
           "title": "Gwenlan One-Name Study & WikiTree",
           "status": "Verified",
           "citation": "WikiTree Gwenlan-5 & Gwenlan One-Name Study (gwenlan.co.uk, @P1884@) · b. 7 Nov 1908 Neath, d. 28 May 1957 Chichester"
+        },
+        {
+          "title": "1921 Glyncorrwg Census, 1939 Register & 1945 Uxbridge Gazette",
+          "status": "Verified",
+          "citation": "TNA RG15/27051 Sch 15; RG101/0939A/021/21; Uxbridge & W. Drayton Gazette 28 Dec 1945 p.5"
         }
       ]
     },
@@ -6915,17 +7262,17 @@ window.FAMILY_DATA = {
       "side": "megan",
       "relationToRoot": "2× Great-Grandfather-in-Law",
       "relationToMegan": "Paternal 2× Great-Grandfather",
-      "lifespan": "c. 1866 – 1923",
-      "primaryPlace": "Havant, Kidderminster & Westbourne, West Sussex",
+      "lifespan": "1866 – 1923",
+      "primaryPlace": "Bournheath (Bromsgrove), India, Fort Southwick, Chaddesley Corbett & Bosham",
       "likelyTrade": "The surname Garfield is strongly rooted in Worcestershire and Warwickshire (Alcester, Bromsgrove, Kidderminster), where Victorian Garfields worked in agriculture, needle-making, carpet mills, and railway/building trades; his marriage in Havant (1901), son's birth in Kidderminster (1912), and return to Westbourne (1919–1923) suggest a mobile craftsman, serviceman, or industrial worker.",
       "marriages": [
         {
           "spouseId": "p_m_mary_norgate",
-          "date": "Q1 (Jan–Mar) 1901",
-          "place": "Havant, Hampshire"
+          "date": "26 Jan 1901",
+          "place": "St Thomas, Bedhampton, Hampshire"
         }
       ],
-      "bio": "Born around 1866–1867 (implied by his age of 56 at death in early 1923). In the winter of 1901 — the very quarter Queen Victoria died — George married twenty-year-old Hampshire native Mary Mabel Norgate in Havant, Hampshire. Over the following decade they spent time in Kidderminster, Worcestershire (the historic heartland of the English Garfield surname), where their son John Garfield was born in April 1912, before returning south to Westbourne, West Sussex by 1919 (where younger son Leslie was born). George died in the Westbourne district in early 1923, aged 56.",
+      "bio": "Megan's paternal 2× great-grandfather — whose complete Worcestershire roots and extraordinary twenty-one-year military career were unlocked via TNA WO 363 and Bromsgrove parish & census archives! Born in Bournheath, Bromsgrove in Q4 1866 (Vol 6C p.400, MMN Roberts) to nailers David Garfield (1829) and Eliza Roberts (c.1830), George worked as a 14-year-old nailer on Claypit Lane in 1881 before enlisting at Birmingham on 6 October 1886 into the 16th Company, Royal Garrison Artillery (Regt. No. RA/57312). Standing 5 ft 4¾ in with grey eyes and brown hair, he served 7 years and 44 days in British India (4 Oct 1887 – 16 Nov 1894) before returning to Portsmouth's Palmerston forts — marrying 20-year-old Mary Mabel Norgate at St Thomas, Bedhampton on 26 January 1901 (CHU 26/A/3/2; father's forename slipped at the altar as 'Edmund/Edward' vs verified birth/census father David!) and standing on garrison duty as Bombardier at Fort Southwick on the 1901 Census. Discharged at Portsmouth on 5 October 1907 after exactly 21 years with 4 Good Conduct badges, the Long Service & Good Conduct Medal (£5 gratuity), an Exemplary character, and a 13d/day life pension, he returned to Outwood Cottage, Chaddesley Corbett near Kidderminster (1911), patriotically re-enlisted at age 48 on 16 October 1914 into the 6th Battalion Worcestershire Regiment (#6/9544), and spent his final years at 8 Portland Terrace, Bosham working at H.M. Dockyard Portsmouth (1921) before his death in early 1923.",
       "events": [
         {
           "year": "1866",
@@ -6954,6 +7301,55 @@ window.FAMILY_DATA = {
           "type": "Death",
           "place": "Westbourne, West Sussex",
           "detail": "Died aged 56 in Westbourne registration district (GRO Vol 2b, p.523)."
+        },
+        {
+          "year": "1866",
+          "date": "Q4 (Oct–Dec) 1866",
+          "type": "Birth",
+          "place": "Bournheath, Bromsgrove, Worcestershire",
+          "detail": "GRO Births Q4 1866 Bromsgrove Vol 6C p.400 (MMN Roberts)."
+        },
+        {
+          "year": "1881",
+          "date": "3 Apr 1881",
+          "type": "Census",
+          "place": "Claypit Lane, Bournheath, Bromsgrove",
+          "detail": "Age 14, Nailer, with parents David & Eliza Garfield (RG11/2939 f.89 p.13)."
+        },
+        {
+          "year": "1886",
+          "date": "6 Oct 1886 – 5 Oct 1907",
+          "type": "Military Service",
+          "place": "Birmingham, Liverpool, India & Portsmouth",
+          "detail": "21 years in Royal Garrison Artillery (RA/57312), incl. 7 yrs 44 days in India (1887–94); LSGC Medal & Exemplary discharge (WO 363)."
+        },
+        {
+          "year": "1901",
+          "date": "26 Jan 1901",
+          "type": "Marriage",
+          "place": "St Thomas, Bedhampton, Hampshire",
+          "detail": "Married Mary Mabel Norgate (CHU 26/A/3/2 Entry 235); at Fort Southwick on 1901 Census (RG13/1015 f.91 p.5)."
+        },
+        {
+          "year": "1911",
+          "date": "2 Apr 1911",
+          "type": "Census",
+          "place": "Outwood Cottage, Chaddesley Corbett, Worcs",
+          "detail": "Age 44, County Council Roadman, with Mary Mabel & 5 children (RG14/17532 SN 49)."
+        },
+        {
+          "year": "1914",
+          "date": "16 Oct 1914",
+          "type": "Military Service",
+          "place": "Worcester",
+          "detail": "WWI re-enlistment aged 48 (#6/9544, 6th Bn Worcestershire Regiment, Home Service)."
+        },
+        {
+          "year": "1921",
+          "date": "19 Jun 1921",
+          "type": "Census",
+          "place": "8 Portland Terrace, Bosham, West Sussex",
+          "detail": "Age 54y 9m, Labourer at H.M. Dockyard Portsmouth, with Mary Mabel & 5 children incl. John (9) (RG15/05144 Sch 156)."
         }
       ],
       "sources": [
@@ -6988,21 +7384,35 @@ window.FAMILY_DATA = {
           "status": "Candidate",
           "citation": "GRO Births Jun 1866 Alcester Vol 6d p.564; FreeREG Baptism 6 May 1866, Holy Trinity, Arrow, Warwicks (#687): George, son of Ann GARFIELD, abode: workhouse.",
           "detail": "Next verification: If Q1 1901 Havant marriage certificate leaves father's name blank (or names an unrelated stepfather), investigate Alcester Union Workhouse & 1871/1881 Warwickshire censuses."
+        },
+        {
+          "title": "TNA WO 363 British Army Service Record (RA/57312 & 6/9544)",
+          "status": "Verified",
+          "citation": "TNA WO 363 · GBOR/WO363/4/G023648 (11 images, 1886–1914)"
+        },
+        {
+          "title": "St Thomas Bedhampton Marriage (26 Jan 1901) & 1871–1921 Censuses",
+          "status": "Verified",
+          "citation": "CHU 26/A/3/2 Entry 235; RG10/3072; RG11/2939; RG13/1015; RG14/17532; RG15/05144"
         }
       ],
-      "researchNotes": "Two plausible Worcestershire/Warwickshire GRO birth candidates exist for George Garfield (b. c.1866): (1) GRO Births Jun 1866, Alcester, Warwickshire, Vol 6d p.564; (2) GRO Births Dec 1866, Bromsgrove, Worcestershire, Vol 6c p.400 (just 10 miles from Kidderminster!). Because neither has yet been confirmed via the Q1 1901 Havant marriage certificate (which will name George's father and occupation), his parents are intentionally left unlinked pending certificate verification. HMCTS National Probate Calendar 1923 (Gardner–Garland) & 1924 (Gardner–Garford) visually verified: no probate grant found. GRO Births 1865–1868 sweep eliminated King's Norton Dec 1868 (died Mar 1876 age 8), leaving two strong primary candidates strictly in candidate_leads pending the Q1 1901 Havant marriage certificate (Vol 2b p.609): (1) Bromsgrove/Catshill — George, son of nailer David & Eliza Garfield of Bourne Heath (GRO Dec 1866 Bromsgrove Vol 6c p.400; bap. 27 Mar 1869 Catshill aged 3), bolstered by the birth of a David Moses Garfield in Kidderminster Q1 1910 (Vol 6c p.193, two years before John Garfield's 1912 Kidderminster birth); and (2) Alcester/Arrow — George, son of Ann Garfield at Alcester Union Workhouse (GRO Jun 1866 Alcester Vol 6d p.564; bap. 6 May 1866 Arrow).",
+      "researchNotes": "Two plausible Worcestershire/Warwickshire GRO birth candidates exist for George Garfield (b. c.1866): (1) GRO Births Jun 1866, Alcester, Warwickshire, Vol 6d p.564; (2) GRO Births Dec 1866, Bromsgrove, Worcestershire, Vol 6c p.400 (just 10 miles from Kidderminster!). Because neither has yet been confirmed via the Q1 1901 Havant marriage certificate (which will name George's father and occupation), his parents are intentionally left unlinked pending certificate verification. HMCTS National Probate Calendar 1923 (Gardner–Garland) & 1924 (Gardner–Garford) visually verified: no probate grant found. GRO Births 1865–1868 sweep eliminated King's Norton Dec 1868 (died Mar 1876 age 8), leaving two strong primary candidates strictly in candidate_leads pending the Q1 1901 Havant marriage certificate (Vol 2b p.609): (1) Bromsgrove/Catshill — George, son of nailer David & Eliza Garfield of Bourne Heath (GRO Dec 1866 Bromsgrove Vol 6c p.400; bap. 27 Mar 1869 Catshill aged 3), bolstered by the birth of a David Moses Garfield in Kidderminster Q1 1910 (Vol 6c p.193, two years before John Garfield's 1912 Kidderminster birth); and (2) Alcester/Arrow — George, son of Ann Garfield at Alcester Union Workhouse (GRO Jun 1866 Alcester Vol 6d p.564; bap. 6 May 1866 Arrow). TRANSPARENCY NOTE: His 26 Jan 1901 Bedhampton parish marriage (CHU 26/A/3/2 Entry 235) recorded his father's forename as 'Edmund/Edward Garfield', a clerical/oral slip decisively outweighed by his GRO birth (Q4 1866 Bromsgrove 6C/400 MMN Roberts), 1871/1881 Bournheath censuses (David & Eliza Garfield), WO 363 Bromsgrove birthplace, and George naming his own son David in 1910.",
       "siblingNotes": [
         {
           "name": "Recorded Siblings (Parish & Census)",
           "detail": "Younger son Leslie F I Garfield (b. Q3 1919 Westbourne) married in Q2 1952, Hove RD, Vol 5h p.520."
         }
       ],
-      "researchNextStep": {
-        "badge": "£12.50 GRO Marriage",
-        "headline": "Break the Paternal Garfield Brick Wall (Catshill vs Arrow)",
-        "citation": "GRO Marriages Q1 1901 · GARFIELD George & NORGATE Mary Mabel · Havant · Vol 2b, p.609",
-        "unlocks": "Names George’s father, exact age, and trade — decisively choosing between nailer David & Eliza Garfield of Catshill/Bromsgrove (1866) and Alcester Workhouse Ann Garfield (1866)."
-      }
+      "occupation": "Nailer (1881); Bombardier, Royal Garrison Artillery (1886–1907, 7 yrs India); WWI 6th Bn Worcs Regt (1914); Roadman & H.M. Dockyard Labourer",
+      "fatherId": "p_m_david_garfield",
+      "motherId": "p_m_eliza_roberts",
+      "residences": [
+        "Claypit Lane, Bournheath, Bromsgrove (1871 & 1881 Censuses)",
+        "India — Royal Garrison Artillery (4 Oct 1887 – 16 Nov 1894)",
+        "Fort Southwick, Purbrook, Fareham, Hants (1901 Census)",
+        "Outwood Cottage, Chaddesley Corbett, Kidderminster (1911 Census)",
+        "8 Portland Terrace, Bosham, West Sussex (1921 Census)"
+      ]
     },
     {
       "id": "p_m_mary_norgate",
@@ -7023,8 +7433,8 @@ window.FAMILY_DATA = {
       "marriages": [
         {
           "spouseId": "p_m_george_garfield",
-          "date": "Q1 (Jan–Mar) 1901",
-          "place": "Havant, Hampshire"
+          "date": "26 Jan 1901",
+          "place": "St Thomas, Bedhampton, Hampshire"
         }
       ],
       "otherMarriages": [
@@ -7034,7 +7444,7 @@ window.FAMILY_DATA = {
           "place": "Chichester, West Sussex (GRO Vol 2b, p.1045)"
         }
       ],
-      "bio": "Born in Widley (Fareham registration district), Hampshire in early 1881 to general labourer George Norgate and Jane Nash. The 1891 Census captures ten-year-old Mary M Norgate as a schoolgirl living with her parents, older sister Kate (a domestic servant), and younger brother James at 6 Wellington Terrace, Farlington near Havant. At age 20 she married George Garfield in Havant (early 1901), moving with him to Kidderminster (where son John was born in 1912) and back to Westbourne, West Sussex by 1919. Eight years after George's 1923 death, Mary Mabel Garfield remarried a Mr Reed in Chichester in late 1931.",
+      "bio": "Born in Widley (Fareham registration district), Hampshire in early 1881 to general labourer George Norgate and Jane Nash. The 1891 Census captures ten-year-old Mary M Norgate as a schoolgirl living with her parents, older sister Kate (a domestic servant), and younger brother James at 6 Wellington Terrace, Farlington near Havant. At age 20 she married George Garfield in Havant (early 1901), moving with him to Kidderminster (where son John was born in 1912) and back to Westbourne, West Sussex by 1919. Eight years after George's 1923 death, Mary Mabel Garfield remarried a Mr Reed in Chichester in late 1931. The 1939 Register at 7 Portland Terrace North Road, Broadbridge, Chichester R.D. (RG101/2613A/009/39) locks her exact birth date to 8 February 1881 alongside second husband George W Reed (b. 7 Apr 1887) and her Garfield children George H J (1901), Hilda H (1920), and Geoffrey R (1922).",
       "siblingNotes": [
         {
           "name": "Kate Norgate",
@@ -7087,6 +7497,20 @@ window.FAMILY_DATA = {
           "type": "Death",
           "place": "Chichester RD, West Sussex",
           "detail": "GRO Deaths Sep 1962 Chichester Vol 5h p.499: Mary M Reed, aged 81 (exact match for Q1 1881 birth; sole match in Sussex/Hants)."
+        },
+        {
+          "year": "1901",
+          "date": "26 Jan 1901",
+          "type": "Marriage",
+          "place": "St Thomas, Bedhampton, Hampshire",
+          "detail": "Married Bombardier George Garfield (witnesses George & Kate Norgate); living at Fort Southwick on 1901 Census."
+        },
+        {
+          "year": "1939",
+          "date": "29 Sep 1939",
+          "type": "Register",
+          "place": "7 Portland Terrace North Rd, Broadbridge, Sussex",
+          "detail": "Mary Mabel Reed, DOB 08 Feb 1881, with George W Reed & Garfield children (RG101/2613A/009/39)."
         }
       ],
       "sources": [
@@ -7114,6 +7538,11 @@ window.FAMILY_DATA = {
           "title": "GRO Deaths Sep 1962 Chichester Vol 5h p.499",
           "status": "Verified",
           "citation": "GRO Deaths Sep 1962 Chichester Vol 5h p.499 (Mary M Reed, age 81)"
+        },
+        {
+          "title": "Bedhampton Marriage (1901) & 1939 Register (Broadbridge)",
+          "status": "Verified",
+          "citation": "CHU 26/A/3/2 & TNA RG101/2613A/009/39 Sch 75"
         }
       ]
     },
@@ -7405,6 +7834,13 @@ window.FAMILY_DATA = {
           "type": "3rd-Anniversary WWI Memorial for Nephew Eddie",
           "place": "Abergavenny Chronicle, Monmouthshire",
           "detail": "Newly located 3rd-anniversary tribute (/view/4124633/4124638/51) placed by his elder brother William & Jennet Gwenlan: 'In Ever Loving Memory of our dear son, Pte. Eddie Gwenlan, and all the brave 3rd Mons. who fell in action on or about May 8th, 1915. We miss them most who loved them best.'"
+        },
+        {
+          "year": "1921",
+          "date": "19 Jun 1921",
+          "type": "Census",
+          "place": "10 Pleasant View, Glyncorrwg, Glamorgan",
+          "detail": "Age 48, Coal Miner Hewer (Glyncorrwg Company), with Sarah A (43), 9 children & brother-in-law David O Beynon (34) (RG15/27051 Sch 15)."
         }
       ],
       "sources": [
@@ -7442,6 +7878,11 @@ window.FAMILY_DATA = {
           "title": "HMCTS National Probate Calendar 1961",
           "status": "Verified",
           "citation": "HMCTS National Probate Calendar 1961 (Guyler–Gwynn) & 1962 (Guyatt–Gwynn): confirmed no probate grant"
+        },
+        {
+          "title": "1921 Wales Census — 10 Pleasant View, Glyncorrwg",
+          "status": "Verified",
+          "citation": "TNA RG15/27051 Sch 15"
         }
       ],
       "researchNotes": "Primary newspaper & CWGC correction: Nephew Pte. Edward ('Eddie') Gwenlan (#2023, KIA 8 May 1915, Menin Gate Panel 54) was the eldest son of Thomas's elder brother William Gwenlan (b. 1867) & Jennet Williams (m. 1895), NOT brother James (as stated verbatim in the 12 May 1916 Abergavenny Chronicle: 'eldest son of Pte. W. and Mrs. Gwenlan, aged 20'). HMCTS Probate 1961 & 1962 visually verified: no probate grant for Thomas Gwenlan (only unrelated Brinley Gwenlan of Tredegar appeared in 1961)."
@@ -7909,7 +8350,7 @@ window.FAMILY_DATA = {
           "place": "Hughenden, Buckinghamshire"
         }
       ],
-      "bio": "Born around 1835 in Great/Little Missenden in the Buckinghamshire Chilterns. Married Joseph Hatt at Hughenden on 3 September 1854. Like her mother-in-law Hannah Hatt, Lucy practised the classic Buckinghamshire cottage craft of bobbin pillow lace-making (recorded as 'Lace Maker' in the 1861 Census at Wycombe Heath while raising four children under six) — earning vital cash income for rural Chiltern families before machine-made Nottingham lace overtook the craft.",
+      "bio": "Born around 1835 in Great/Little Missenden in the Buckinghamshire Chilterns. Married Joseph Hatt at Hughenden on 3 September 1854. Like her mother-in-law Hannah Hatt, Lucy practised the classic Buckinghamshire cottage craft of bobbin pillow lace-making (recorded as 'Lace Maker' in the 1861 Census at Wycombe Heath while raising four children under six) — earning vital cash income for rural Chiltern families before machine-made Nottingham lace overtook the craft. Her 3 September 1854 Hughenden marriage confirms her father was William Dixon, while the 1851 Little Missenden Census shows teenage Lucy Anna living with grandparents William & Rose Cook.",
       "events": [
         {
           "year": "1854",
@@ -7948,15 +8389,15 @@ window.FAMILY_DATA = {
           "title": "1891 England Census",
           "status": "Verified",
           "citation": "1891 England Census (FreeCEN RG12/1141 ED 6 p.7 Sched 44, Windsor Lane, Little Missenden)"
+        },
+        {
+          "title": "Hughenden Marriage (3 Sep 1854) & 1851 Little Missenden Census",
+          "status": "Verified",
+          "citation": "Hughenden PR (father William Dixon) & 1851 Census Little Missenden (grandparents William & Rose Cook)"
         }
       ],
       "researchNotes": "Ordering the 3 Sep 1854 Hughenden marriage entry (GRO Sep 1854 Wycombe / FHL 919233) will identify Lucy Ann Dixon's father and unlock G7 Dixon ancestry.",
-      "researchNextStep": {
-        "badge": "£12.50 GRO Marriage",
-        "headline": "Unlock Lucy Ann Dixon’s Great Missenden Parents",
-        "citation": "GRO Marriages Q3 1854 · HATT Joseph & DIXON Lucy Ann · Wycombe (3 Sep 1854, St Michael & All Angels, Hughenden · FHL 919233)",
-        "unlocks": "Provides Lucy Ann Dixon’s father’s name and occupation in Great/Little Missenden, opening Generation 7 on the Chilterns lace-making line."
-      }
+      "fatherId": "p_m_william_dixon"
     },
     {
       "id": "p_m_william_steele",
@@ -7976,11 +8417,11 @@ window.FAMILY_DATA = {
       "marriages": [
         {
           "spouseId": "p_m_rosa_rolfe",
-          "date": "Q3 (Jul–Sep) 1872",
-          "place": "Wycombe, Buckinghamshire"
+          "date": "21 Sep 1872",
+          "place": "Lane End, Wycombe, Buckinghamshire"
         }
       ],
-      "bio": "Born around 1853 in Great Marlow, Buckinghamshire. Married Rosa Anne Rolfe of West Wycombe in the summer of 1872 in Wycombe just before their eldest daughter Emily Jane was born at Lane End in December 1872. By the 1891 Census at Bovingdon's Green, Great Marlow, William worked as a skilled Chair Polisher in the Chiltern beechwood furniture industry that made High Wycombe and Great Marlow the chair-making capital of Victorian Britain — finishing Windsor and rush-seated chairs turned by local woodland bodgers.",
+      "bio": "Born around 1853 in Great Marlow, Buckinghamshire. Married Rosa Anne Rolfe of West Wycombe in the summer of 1872 in Wycombe just before their eldest daughter Emily Jane was born at Lane End in December 1872. By the 1891 Census at Bovingdon's Green, Great Marlow, William worked as a skilled Chair Polisher in the Chiltern beechwood furniture industry that made High Wycombe and Great Marlow the chair-making capital of Victorian Britain — finishing Windsor and rush-seated chairs turned by local woodland bodgers. His 21 September 1872 Lane End, Wycombe marriage names his father as Joseph Steele, while the 1861 Great Marlow Census captures young William living with his widowed mother Mary Steele.",
       "events": [
         {
           "year": "1872",
@@ -8019,15 +8460,16 @@ window.FAMILY_DATA = {
           "title": "GRO Births Mar 1853 Wycombe Vol 3a p.377",
           "status": "Verified",
           "citation": "GRO Births Mar 1853 Wycombe Vol 3a p.377"
+        },
+        {
+          "title": "Lane End Marriage (21 Sep 1872) & 1861 Great Marlow Census",
+          "status": "Verified",
+          "citation": "Wycombe PR (father Joseph Steele) & 1861 Great Marlow Census (widowed mother Mary Steele)"
         }
       ],
       "researchNotes": "Bucks FreeCEN/FreeREG lacks Great Marlow 1861 coverage; ordering his Q3 1872 Wycombe marriage certificate (Vol 3a p.687) to Rosa Anne Rolfe will unlock his father's exact name and occupation.",
-      "researchNextStep": {
-        "badge": "£12.50 GRO Marriage",
-        "headline": "Unlock William George Steele’s Great Marlow Father",
-        "citation": "GRO Marriages Q3 1872 · STEELE William George & ROLFE Rosa Anne · Wycombe · Vol 3a, p.687",
-        "unlocks": "Reveals chair polisher William Steele’s father’s name and occupation in Great Marlow, Buckinghamshire (while confirming Rosa’s chair-maker father Robert Rolfe)."
-      }
+      "fatherId": "p_m_joseph_steele",
+      "motherId": "p_m_mary_steele"
     },
     {
       "id": "p_m_rosa_rolfe",
@@ -8046,8 +8488,8 @@ window.FAMILY_DATA = {
       "marriages": [
         {
           "spouseId": "p_m_william_steele",
-          "date": "Q3 (Jul–Sep) 1872",
-          "place": "Wycombe, Buckinghamshire"
+          "date": "21 Sep 1872",
+          "place": "Lane End, Wycombe, Buckinghamshire"
         }
       ],
       "bio": "Born around 1852 in the picturesque Buckinghamshire village of West Wycombe. Married chair polisher William George Steele in summer 1872 and raised at least six children across Lane End, High Wycombe, and Bovingdon's Green, Great Marlow.",
@@ -8107,11 +8549,16 @@ window.FAMILY_DATA = {
           "status": "Candidate",
           "citation": "GRO Deaths Dec 1917 Wycombe Vol 3a p.970: Rose A Steel, aged 64 (slight 2-year age drift vs Q2 1851 birth; HMCTS Probate 1917 negative).",
           "detail": "Next verification: Verify via 1901/1911 High Wycombe/Great Marlow censuses or GRO death certificate."
+        },
+        {
+          "title": "Lane End, Wycombe Marriage Index (21 Sep 1872)",
+          "status": "Verified",
+          "citation": "Wycombe Marriages (21 Sep 1872) · William George Steele & Rosa Ann Rolfe (note index transcript variant 'John Rolfe' vs 1861 census father Robert Rolfe)"
         }
       ],
       "fatherId": "p_m_robert_rolfe",
       "motherId": "p_m_harriet_dell",
-      "researchNotes": "Candidate death: GRO Deaths Dec 1917 Wycombe Vol 3a p.970 (Rose A Steel, age 64) — kept in candidate_leads pending certificate confirmation."
+      "researchNotes": "Candidate death: GRO Deaths Dec 1917 Wycombe Vol 3a p.970 (Rose A Steel, age 64) — kept in candidate_leads pending certificate confirmation. NOTE ON 1872 TRANSCRIPT VARIANT: The 21 Sep 1872 Lane End parish marriage index transcript lists Rosa Ann's father as 'John Rolfe', whereas her verified 1861 Lane End census household locks her parents as chairmaker Robert Rolfe and Harriet Dell (retained cleanly as primary linkage)."
     },
     {
       "id": "p_m_john_gwenlan",
@@ -8254,7 +8701,7 @@ window.FAMILY_DATA = {
           "place": "Crickhowell, Breconshire"
         }
       ],
-      "bio": "Born around 1842 in Llanbedr in the Black Mountains of Breconshire. Married John Gwenlan in Crickhowell in late 1861 and raised a large family at Legar, Llangattock. After John's death in 1898, Margaret made a pioneer family move over 150 miles southeast to Petworth, West Sussex, where the 1901 Census records her aged 59 ('Widow, living on own means') living at Percy Row with her daughter Margaret Ann and son-in-law Daniel Crawley, a Foreman Farrier & Smith. That Welsh-to-West-Sussex beachhead paved the way for her granddaughters Alice and Dorothy Annie Gwenlan to settle in Horsham and Chichester three decades later. Margaret died in Petworth in early 1902.",
+      "bio": "Born around 1842 in Llanbedr in the Black Mountains of Breconshire. Married John Gwenlan in Crickhowell in late 1861 and raised a large family at Legar, Llangattock. After John's death in 1898, Margaret made a pioneer family move over 150 miles southeast to Petworth, West Sussex, where the 1901 Census records her aged 59 ('Widow, living on own means') living at Percy Row with her daughter Margaret Ann and son-in-law Daniel Crawley, a Foreman Farrier & Smith. That Welsh-to-West-Sussex beachhead paved the way for her granddaughters Alice and Dorothy Annie Gwenlan to settle in Horsham and Chichester three decades later. Margaret died in Petworth in early 1902. The 1861 Wales Census in Llanbedr, Crickhowell (RG09/4222 f.65 p.8 sch.43) locks her parents as 20-acre Black Mountains farmer John Powell and Ann Powell.",
       "events": [
         {
           "year": "1861",
@@ -8283,6 +8730,13 @@ window.FAMILY_DATA = {
           "type": "Death",
           "place": "Petworth, West Sussex",
           "detail": "Died in Petworth district, West Sussex."
+        },
+        {
+          "year": "1861",
+          "date": "7 Apr 1861",
+          "type": "Census",
+          "place": "Llanbedr, Crickhowell, Breconshire",
+          "detail": "Living with parents John Powell (Farmer of 20 acres) & Ann Powell (RG09/4222 f.65 p.8 sch.43)."
         }
       ],
       "sources": [
@@ -8306,15 +8760,16 @@ window.FAMILY_DATA = {
           "status": "Candidate",
           "citation": "1841 Census Llanbedr (FreeCEN HO107/1366 ED 6 p.2 Dwelling 373, Penhad Park, Graigwen): John Powell (30, Farmer), Ann (35), Elizabeth (4), Ann (3), Mary (30, Ind) — aligns with the Gwenlan One-Name Study note and Margaret's birth after June 1841 (GRO Births Sep 1841 Crickhowell Vol 26 p.277 or p.300). NLW also indexes pre-1858 Llanbedr Powell wills (1622–1854).",
           "detail": "Next verification: Order GRO Marriage Certificate Q4 1861 Crickhowell Vol 11b p.267 (John Gwenlan & Margaret Powell) to confirm father John Powell, Farmer."
+        },
+        {
+          "title": "1861 Wales Census — Llanbedr, Crickhowell",
+          "status": "Verified",
+          "citation": "TNA RG09/4222 f.65 p.8 sch.43"
         }
       ],
       "researchNotes": "The Gwenlan One-Name Study (gwenlan.co.uk, @F2601@) identifies Margaret Powell's parents as John Powell (b. c.1811 Llanbedr, Brecon) and Ann Powell (b. c.1811 Llanspyddyd), with five siblings; because 1851 Breconshire FreeCEN coverage for Llanbedr is incomplete, John & Ann Powell are documented here as secondary leads pending original 1851 Census / 1861 marriage certificate verification. HMCTS National Probate Calendar 1902 & 1903 confirmed no probate grant. Prime candidate family in 1841 Census (HO107/1366 ED 6 p.2 Dwelling 373, Penhad Park, Graigwen, Llanbedr): farmer John Powell (30) & Ann (35) — kept in candidate_leads pending Q4 1861 Crickhowell marriage certificate (Vol 11b p.267).",
-      "researchNextStep": {
-        "badge": "£12.50 GRO Marriage",
-        "headline": "Unlock Margaret Powell’s Father & Open 1622–1854 NLW Powell Wills",
-        "citation": "GRO Marriages Q4 1861 · GWENLAN John & POWELL Margaret · Crickhowell · Vol 11b, p.267",
-        "unlocks": "Tests whether Margaret’s father was farmer John Powell of Penhad Park, Graigwen, Llanbedr (1841 HO107/1366) — opening digitized pre-1858 Llanbedr Powell wills at the National Library of Wales."
-      }
+      "fatherId": "p_m_john_powell",
+      "motherId": "p_m_ann_powell"
     },
     {
       "id": "p_m_william_beynon",
@@ -8325,7 +8780,7 @@ window.FAMILY_DATA = {
       "side": "megan",
       "relationToRoot": "3× Great-Grandfather-in-Law",
       "relationToMegan": "Paternal 3× Great-Grandfather",
-      "lifespan": "c. 1838 – aft. 1891",
+      "lifespan": "1837 – aft. 1891",
       "primaryPlace": "Haverfordwest, Pembrokeshire & Llantrisant, Glamorgan",
       "occupation": "Horse Keeper (Colliery)",
       "residences": [
@@ -8338,7 +8793,7 @@ window.FAMILY_DATA = {
           "place": "St Mary's Church, Haverfordwest, Pembrokeshire"
         }
       ],
-      "bio": "Born around 1839 in St Mary's parish, Haverfordwest in southern Pembrokeshire — the historic English-speaking enclave known as 'Little England beyond Wales'. Married Mary Jane Davies in Haverfordwest in late 1874. Between 1875 and 1877, drawn by the industrial boom of the South Wales valleys, William and Mary Jane migrated 75 miles east to the Rhondda Valley, where their daughter Sarah Ann was born in late 1877. In the 1891 Census at Pleasant View, Penrhiwfer, Llantrisant, 51-year-old William worked as a Horse Keeper (tending the colliery horses and pit ponies that hauled coal underground and on the tramways), his 18-year-old son William was already a coal miner, and every single member of the household was recorded as English-speaking ('E') in the language column.",
+      "bio": "Born around 1839 in St Mary's parish, Haverfordwest in southern Pembrokeshire — the historic English-speaking enclave known as 'Little England beyond Wales'. Married Mary Jane Davies in Haverfordwest in late 1874. Between 1875 and 1877, drawn by the industrial boom of the South Wales valleys, William and Mary Jane migrated 75 miles east to the Rhondda Valley, where their daughter Sarah Ann was born in late 1877. In the 1891 Census at Pleasant View, Penrhiwfer, Llantrisant, 51-year-old William worked as a Horse Keeper (tending the colliery horses and pit ponies that hauled coal underground and on the tramways), his 18-year-old son William was already a coal miner, and every single member of the household was recorded as English-speaking ('E') in the language column. Pembrokeshire parish registers lock his exact baptism to 16 July 1837 at St Mary's, Haverfordwest as son of tin man/plumber John Beynon and Martha Phillips (married 28 Oct 1823 at St Martin's), showing William working as a domestic Groom in his widowed innkeeper mother Martha's St Martin's household in 1871 (RG10/5527 f.41 p.20) before marrying builder's daughter Mary Jane Davies on 6 December 1874.",
       "events": [
         {
           "year": "1874",
@@ -8374,6 +8829,20 @@ window.FAMILY_DATA = {
           "type": "Penrhiwfer Colliery Context (Welsh Press)",
           "place": "Penrhiwfer Colliery, Llantrisant, Glamorgan",
           "detail": "Weekly Mail (19 Aug 1882, /view/3372305/3372313/224) reports 'Truant Ostlers at Penrhiwfer Colliery' (James Beynon & David Phillips) tending '38 horses in the stables underground at the said colliery' — documenting the exact underground pit-pony stable environment where William Beynon worked as colliery horse keeper."
+        },
+        {
+          "year": "1837",
+          "date": "16 Jul 1837",
+          "type": "Baptism",
+          "place": "St Mary's, Haverfordwest, Pembrokeshire",
+          "detail": "Baptised son of John & Martha Beynon."
+        },
+        {
+          "year": "1871",
+          "date": "2 Apr 1871",
+          "type": "Census",
+          "place": "St Martin, Haverfordwest",
+          "detail": "Domestic Groom living with widowed Innkeeper mother Martha Beynon (RG10/5527 f.41 p.20)."
         }
       ],
       "sources": [
@@ -8413,15 +8882,16 @@ window.FAMILY_DATA = {
           "status": "Candidate",
           "citation": "GRO Deaths Dec 1898 Pontypridd Vol 11a p.254 records a William Beynon aged 60 (exact match for b. c.1838). However, Evening Express (19 Apr 1904) reports a creditors' meeting for 'William Beynon, general dealer, Penrhiwfer, near Penygraig' (either G6 William if still alive in 1904, or his son William b. c.1873). Note: 1918 Pontypridd death (age 78) is eliminated as HMCTS Probate 1918 identifies him as William Beynon of 32 Victoria St, Ton Ystrad, widow Hannah.",
           "detail": "Next verification: Check 1901 Census for Penrhiwfer (Llantrisant) to see whether William Beynon Sr. (b. c.1838) was alive or Mary Jane was already widowed."
+        },
+        {
+          "title": "St Mary's Haverfordwest Baptism (1837), Marriage (1874) & 1851/1871 Censuses",
+          "status": "Verified",
+          "citation": "Pembrokeshire PRs & TNA HO107/2478 f.152 p.31; RG10/5527 f.41 p.20"
         }
       ],
       "researchNotes": "An 1861 FreeCEN candidate exists for William Beynon (b. 1841 Haverfordwest St Mary, enumerated in Prendergast), but the Q4 1874 Haverfordwest marriage certificate is needed to confirm his father's name. FreeREG St Mary's transcript omitted fathers' names; ordering GRO marriage certificate Dec 1874 Haverfordwest Vol 11a p.1541 will decide between candidate fathers John Beynon (Tinman of Shut St, bap. William 16 Jul 1837 St Mary's #1112 — best match for age 36 in 1874) and widow Mariah Beynon (Prendergast 1861, William age 20). Evening Express (19 Apr 1904) reports a Merthyr creditors' meeting for 'William Beynon, general dealer, Penrhiwfer' (possibly this William or his son William b. c.1873). HMCTS Probate 1898 & 1918 visually inspected: the 1918 Pontypridd grant belongs to an unrelated William Beynon of 32 Victoria St, Ton Ystrad (widow Hannah).",
-      "researchNextStep": {
-        "badge": "£12.50 GRO Marriage",
-        "headline": "Unlock Both Pembrokeshire G7 Lines (Beynon & Davies)",
-        "citation": "GRO Marriages Q4 1874 · BEYNON William & DAVIES Mary Jane · Haverfordwest · Vol 11a, p.1541 (6 Dec 1874, St Mary’s)",
-        "unlocks": "Names both fathers in one certificate — testing Shut Street tinman John Beynon (1837) vs Prendergast widow Mariah Beynon, and Tower Hill builder John Davies (1853/1861)."
-      }
+      "fatherId": "p_m_john_beynon",
+      "motherId": "p_m_martha_phillips"
     },
     {
       "id": "p_m_mary_davies",
@@ -8444,7 +8914,7 @@ window.FAMILY_DATA = {
           "place": "St Mary's Church, Haverfordwest, Pembrokeshire"
         }
       ],
-      "bio": "Born around 1851–1852 in St Mary's parish, Haverfordwest, Pembrokeshire. Married William Beynon in Haverfordwest in late 1874 before moving east with him to the Rhondda Valley around 1876, where she raised seven children at Pleasant View, Penrhiwfer, Llantrisant.",
+      "bio": "Born around 1851–1852 in St Mary's parish, Haverfordwest, Pembrokeshire. Married William Beynon in Haverfordwest in late 1874 before moving east with him to the Rhondda Valley around 1876, where she raised seven children at Pleasant View, Penrhiwfer, Llantrisant. Her 6 December 1874 St Mary's, Haverfordwest marriage register names her father as Haverfordwest Builder John Davies.",
       "events": [
         {
           "year": "1874",
@@ -8489,9 +8959,15 @@ window.FAMILY_DATA = {
           "status": "Candidate",
           "citation": "FreeREG St Mary Haverfordwest Baptism #1680, 18 Aug 1853 — Mary Jane, dau of John Davies (Carpenter) & Sarah, Tower Hill; matched in 1861 Census (RG9/4163 ED 8 p.17 Sched 71, Tower Hill): John Davies (50, House Builder, b. Trewern), Sarah (51, b. Camrose), Mary (7, b. Haverfordwest), mother-in-law Mary Allen (86, b. Steynton). Alternative civil birth: GRO Jun 1850 Haverfordwest Vol 26 p.736.",
           "detail": "Next verification: Order GRO Marriage Certificate Dec 1874 Haverfordwest Vol 11a p.1541 to read Mary Jane Davies's father's name and trade."
+        },
+        {
+          "title": "St Mary's, Haverfordwest Marriage Register (6 Dec 1874)",
+          "status": "Verified",
+          "citation": "Pembrokeshire Marriages · Mary Jane Davies, father John Davies, Builder"
         }
       ],
-      "researchNotes": "Prime candidate family (kept under candidate_leads pending Dec 1874 Haverfordwest cert): Mary Jane, daughter of carpenter/house builder John Davies & Sarah of Tower Hill, St Mary's Haverfordwest (bap. 18 Aug 1853 FreeREG #1680; 1861 Census RG9/4163 ED 8 p.17 Sched 71)."
+      "researchNotes": "Prime candidate family (kept under candidate_leads pending Dec 1874 Haverfordwest cert): Mary Jane, daughter of carpenter/house builder John Davies & Sarah of Tower Hill, St Mary's Haverfordwest (bap. 18 Aug 1853 FreeREG #1680; 1861 Census RG9/4163 ED 8 p.17 Sched 71).",
+      "fatherId": "p_m_john_davies"
     },
     {
       "id": "p_m_henry_norgate",
@@ -8685,7 +9161,7 @@ window.FAMILY_DATA = {
       "side": "megan",
       "relationToRoot": "4× Great-Grandfather-in-Law",
       "relationToMegan": "Paternal 4× Great-Grandfather",
-      "lifespan": "c. 1802 – 1878",
+      "lifespan": "1803 – 1878",
       "primaryPlace": "Compton, Berkshire & Hughenden, Buckinghamshire",
       "occupation": "Farm Labourer",
       "residences": [
@@ -8698,7 +9174,7 @@ window.FAMILY_DATA = {
           "place": "Buckinghamshire"
         }
       ],
-      "bio": "Born around 1803 in Compton on the Berkshire Downs — the deepest anchor yet reached on the Hatt paternal line — Charles crossed the Thames into Buckinghamshire's Chiltern Hills and married Hughenden native Hannah ('Annah'). They baptised their son Joseph in Hughenden in May 1837. In the 1861 Census at Boss Lane, Hughenden, 58-year-old Charles is a farm labourer presiding over an iconic Chiltern cottage economy: his wife Annah (59) and 13-year-old daughter Amma are both Lace Makers, while all three younger sons at home — George (20), Amos (17), and Isaac (15) — are Chair Makers in the famous High Wycombe beechwood chair industry.",
+      "bio": "Born around 1803 in Compton on the Berkshire Downs — the deepest anchor yet reached on the Hatt paternal line — Charles crossed the Thames into Buckinghamshire's Chiltern Hills and married Hughenden native Hannah ('Annah'). They baptised their son Joseph in Hughenden in May 1837. In the 1861 Census at Boss Lane, Hughenden, 58-year-old Charles is a farm labourer presiding over an iconic Chiltern cottage economy: his wife Annah (59) and 13-year-old daughter Amma are both Lace Makers, while all three younger sons at home — George (20), Amos (17), and Isaac (15) — are Chair Makers in the famous High Wycombe beechwood chair industry. Compton, Berkshire parish baptisms now push the Hatt line back another generation: Charles Hatt was baptised in Compton in 1803 as son of Thomas Hatt and Honour.",
       "events": [
         {
           "year": "1803",
@@ -8727,6 +9203,13 @@ window.FAMILY_DATA = {
           "type": "Death",
           "place": "Wycombe RD, Buckinghamshire",
           "detail": "GRO Deaths Jun 1878 Wycombe Vol 3a p.317, aged 76."
+        },
+        {
+          "year": "1803",
+          "date": "1803",
+          "type": "Baptism",
+          "place": "Compton, Berkshire",
+          "detail": "Baptised son of Thomas Hatt & Honour."
         }
       ],
       "sources": [
@@ -8749,14 +9232,15 @@ window.FAMILY_DATA = {
           "title": "HMCTS National Probate Calendar 1878",
           "status": "Verified",
           "citation": "HMCTS National Probate Calendar 1878 (confirmed no probate grant)"
+        },
+        {
+          "title": "Compton, Berkshire Baptism Register (1803)",
+          "status": "Verified",
+          "citation": "Berkshire Baptisms · Charles Hatt, parents Thomas Hatt & Honour"
         }
       ],
-      "researchNextStep": {
-        "badge": "Parish / Archive Record",
-        "headline": "Push the Chiltern Hatt Line Into 18th-Century Berkshire",
-        "citation": "Berkshire Record Office · Compton Parish Baptisms (c. 1800–1805) for Charles Hatt",
-        "unlocks": "Identifies Charles Hatt’s Berkshire parents in Compton before his migration across the Thames Valley into Buckinghamshire’s Hughenden beechwood chairmaking trade."
-      }
+      "fatherId": "p_m_thomas_hatt",
+      "motherId": "p_m_honour_hatt"
     },
     {
       "id": "p_m_hannah_hatt",
@@ -10232,16 +10716,19 @@ window.FAMILY_DATA = {
       "relationToMegan": "Maternal Great-Grandfather",
       "relationToRoot": "Wife's Maternal Great-Grandfather",
       "lifespan": "1904 – 1985",
-      "primaryPlace": "Hull, Thirsk & Bridlington, Yorkshire",
-      "occupation": "",
+      "primaryPlace": "54 North St (Hull), 2 Rothbone Row & 3 Grange Rd (Bridlington) & Thirsk",
+      "occupation": "Fishmonger (1921 Bridlington); Lorry Driver (1939 Register)",
       "likelyTrade": "Italian-Yorkshire diaspora trades — Hull dockland/catering, ice-cream or coastal hospitality, or general trade (exact trade awaits 1911 census & 1927/1945 marriage certificates)",
       "residences": [
         "Humber sub-district, Kingston upon Hull (1904–1912)",
         "Thirsk, North Yorkshire (1927–c. 1932)",
-        "Bridlington / Buckrose, East Riding of Yorkshire (by 1937–1985)"
+        "Bridlington / Buckrose, East Riding of Yorkshire (by 1937–1985)",
+        "54 North Street, Hull (1911 Census)",
+        "2 Rothbone Row, Bridlington (1921 Census)",
+        "3 Grange Road, Bridlington (1939 Register)"
       ],
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "p_m_antonio_canale",
+      "motherId": "p_m_benedetta_cialone",
       "marriages": [
         {
           "spouseId": "p_m_dorothy_foster",
@@ -10275,7 +10762,7 @@ window.FAMILY_DATA = {
           "detail": "Born Q4 1912 Humber, Hull (Vol 9d p.561; HUM/23a/303) — critically recording mother's maiden name CHALONE (Italian Cialone)! Married Cyril Spivey in Beverley, Q2 1935 (Vol 9d p.277, cross-indexed Canale/Canals)."
         }
       ],
-      "bio": "Born Raffaele Canale on 5 April 1904 in the Humber dockland sub-district of Kingston upon Hull to Italian immigrant parents (father a Canale, mother a Chalone — English phonetic spelling of the Italian surname Cialone). Growing up in Hull's cosmopolitan maritime quarter alongside surviving sisters Rose and Filomena after losing two baby brothers named Alfred in infancy, Raffaele anglicised his forename to 'Ralph'. By the mid-1920s he and sister Rose had moved inland to Thirsk, where Rose wed Antonico Valento (1926) and Ralph wed May V Wilkinson (1927) — both recorded by North Riding registrars without the final 'e' as 'Canal'. After relocating to Bridlington by early 1937, Ralph began a lifelong partnership with Hull-born Dorothy Lillian Rose Foster, welcoming sons Ralph Malcolm (1942) and David (1947) and marrying formally in Buckrose in spring 1945 as 'Ralph Canale'. He died in Bridlington in early 1985 aged 80 and rests beside Dorothy beneath a black granite stone in Bridlington Cemetery inscribed: 'God is good, the Lord will provide.'\n\nMajor civil-registration discoveries illuminate both Ralph's first marriage and his mother's rare Chalone (Cialone) family in East Yorkshire! First, YorkshireBMD reveals his daughter Anne M Canal was born in Bridlington in 1937 (BRI/61/146) and his first wife May V Canale (née Wilkinson) remarried John Ditchfield at St John's Methodist Church, Bridlington in 1946 (BRDF4/3/19) — explaining why Ralph and Dorothy Foster married in Q2 1945 once the first marriage ended. Second, Ralph's sister Filomena Canale (b. Q4 1912 Hull, MMN Chalone) married Cyril Spivey in Beverley in Q2 1935 (Vol 9d p.277, cross-indexed 'Canals') and raised twelve Spivey children in Beverley and Holderness (1936–1952, including twins Ann & David in Dec 1950). Third, FreeBMD/YBMD uncovered the ONLY two 'Chalone' marriages in all England & Wales (1885–1940) — both right in East Yorkshire: Angelina Chalone (b. c.1896, m. Frank Railton Q4 1916 Hull Vol 9d p.539 / YBMD HRO/64/138; five children in Beverley MMN Chalone 1918–1926; died Q4 1945 Holderness age 49) and Benedetta Chalone (m. Alfred Sunley Q4 1917 Bridlington Vol 9d p.703 — establishing a Chalone family link to Bridlington twenty years before Ralph relocated there!). HMCTS 1985–86 probate check confirmed no probate grant was issued for Ralph.",
+      "bio": "Born Raffaele Canale on 5 April 1904 in the Humber dockland sub-district of Kingston upon Hull to Italian immigrant parents (father a Canale, mother a Chalone — English phonetic spelling of the Italian surname Cialone). Growing up in Hull's cosmopolitan maritime quarter alongside surviving sisters Rose and Filomena after losing two baby brothers named Alfred in infancy, Raffaele anglicised his forename to 'Ralph'. By the mid-1920s he and sister Rose had moved inland to Thirsk, where Rose wed Antonico Valento (1926) and Ralph wed May V Wilkinson (1927) — both recorded by North Riding registrars without the final 'e' as 'Canal'. After relocating to Bridlington by early 1937, Ralph began a lifelong partnership with Hull-born Dorothy Lillian Rose Foster, welcoming sons Ralph Malcolm (1942) and David (1947) and marrying formally in Buckrose in spring 1945 as 'Ralph Canale'. He died in Bridlington in early 1985 aged 80 and rests beside Dorothy beneath a black granite stone in Bridlington Cemetery inscribed: 'God is good, the Lord will provide.'\n\nMajor civil-registration discoveries illuminate both Ralph's first marriage and his mother's rare Chalone (Cialone) family in East Yorkshire! First, YorkshireBMD reveals his daughter Anne M Canal was born in Bridlington in 1937 (BRI/61/146) and his first wife May V Canale (née Wilkinson) remarried John Ditchfield at St John's Methodist Church, Bridlington in 1946 (BRDF4/3/19) — explaining why Ralph and Dorothy Foster married in Q2 1945 once the first marriage ended. Second, Ralph's sister Filomena Canale (b. Q4 1912 Hull, MMN Chalone) married Cyril Spivey in Beverley in Q2 1935 (Vol 9d p.277, cross-indexed 'Canals') and raised twelve Spivey children in Beverley and Holderness (1936–1952, including twins Ann & David in Dec 1950). Third, FreeBMD/YBMD uncovered the ONLY two 'Chalone' marriages in all England & Wales (1885–1940) — both right in East Yorkshire: Angelina Chalone (b. c.1896, m. Frank Railton Q4 1916 Hull Vol 9d p.539 / YBMD HRO/64/138; five children in Beverley MMN Chalone 1918–1926; died Q4 1945 Holderness age 49) and Benedetta Chalone (m. Alfred Sunley Q4 1917 Bridlington Vol 9d p.703 — establishing a Chalone family link to Bridlington twenty years before Ralph relocated there!). HMCTS 1985–86 probate check confirmed no probate grant was issued for Ralph. Phase 2 completely unlocked both of Ralph's Italian parents — Cervaro boot repairer & ice-cream maker Antonio Canale (son of Pasqua Di Ponio) and Isola del Liri-born organ grinder Benedetta Cialone (traced six further generations to Evangelista Galante, c.1725)! Recorded aged 7 at 54 North Street, Hull (1911), as a 17-year-old Bridlington fishmonger ('Fish pade') living with mother Benedetta & stepfather Alfred Sunley at 2 Rothbone Row (1921), and as a Lorry Driver at 3 Grange Road, Bridlington on the 1939 Register (RG101/3174G/019/20, amended CANALE 20.2.68), his 15 July 1944 York Assizes divorce from May Valentine Canale (Driffield Times p.3) paved the way for his Q2 1945 Bridlington marriage to Dorothy Lilian Rose Foster.",
       "researchNotes": "Exact DOB (5 April 1904) comes from his Q1 1985 Bridlington death registration ('5AP1904', matching his Q2 1904 Hull birth registration Vol 9d p.275, YorkshireBMD HUM/12a/490). His parents' exact first names are NOT recorded in pre-1911 GRO birth indexes and did not appear in open FreeBMD/YorkshireBMD/Probate indexes (they likely married in Italy before arriving in Hull by April 1904); therefore fatherId and motherId are intentionally left null rather than guessed. Mother's maiden name CHALONE (Cialone — a surname strongly linked to Val di Comino / Frosinone, Lazio alongside Valente) is proven by youngest sister Filomena's Dec 1912 Hull birth (Vol 9d p.561), reinforced by East Yorkshire Chalone kin Angelina Chalone (m. Frank Railton 1916 Hull, d. 1945 Holderness age 49) and Benedetta Chalone (m. Alfred Sunley 1917 Bridlington). Note: A separate Leeds Canale cluster (including Raffaele Canale d. 1961 Leeds age 95 and Philomena Canale d. 1934 Leeds North age 65) lived in West Yorkshire — possible extended Italian kin, not proven to be Raffaele's parents. Next primary-record unlock: order GRO 1904 birth certificate (Hull Vol 9d p.275 / HUM/12a/490) or inspect the paywalled 1911 Hull Census schedule.",
       "events": [
         {
@@ -10333,6 +10820,34 @@ window.FAMILY_DATA = {
           "type": "Family",
           "place": "Bridlington, East Riding of Yorkshire",
           "detail": "Daughter Anne M Canal registered in Bridlington (YBMD BRI/61/146); first wife May V Canale later remarried John Ditchfield at St John's Methodist Church, Bridlington in 1946 (YBMD BRDF4/3/19)."
+        },
+        {
+          "year": "1911",
+          "date": "2 Apr 1911",
+          "type": "Census",
+          "place": "54 North Street, Hull",
+          "detail": "Age 7, b. Hull, with parents Antonio Canale & Benedetta Cialone (RG14/28759 SN 134)."
+        },
+        {
+          "year": "1921",
+          "date": "19 Jun 1921",
+          "type": "Census",
+          "place": "2 Rothbone Row, Bridlington",
+          "detail": "Age 17y 2m, Fishmonger ('Fish pade', own acct), stepson of Alfred Sunley & son of Benedetta (RG15/23865 Sch 342)."
+        },
+        {
+          "year": "1939",
+          "date": "29 Sep 1939",
+          "type": "Register",
+          "place": "3 Grange Road, Bridlington",
+          "detail": "DOB 05 Apr 1904, Lorry Driver (amended CANALE 20.2.68), with May V Canal & family (RG101/3174G/019/20)."
+        },
+        {
+          "year": "1944",
+          "date": "15 Jul 1944",
+          "type": "Divorce",
+          "place": "York Assizes (Driffield Times, p.3)",
+          "detail": "Divorce decree granted to May Valentine Canale citing Dorothy Lilian Rose Foster at Thompson St, Bridlington."
         }
       ],
       "sources": [
@@ -10381,14 +10896,13 @@ window.FAMILY_DATA = {
           "status": "Candidate",
           "citation": "FreeBMD 1885–1940: Only TWO Chalone marriages in all England & Wales — Hull 1916 (Angelina) and Bridlington 1917 (Benedetta). Shared Beverley/Holderness geography between Angelina Railton (née Chalone) and Filomena Spivey (née Canale, MMN Chalone).",
           "detail": "Hypothesis (not attached to tree): Angelina Chalone (b. c.1896, m. Frank Railton Dec 1916 Hull 9d/539, d. Dec 1945 Holderness age 49) & Benedetta Chalone (m. Alfred Sunley Dec 1917 Bridlington 9d/703) were maternal aunts or elder sisters/kin of Ralph Canale's mother née Chalone (Cialone), explaining both Filomena Canale's Beverley/Holderness settlement and Ralph's move to Bridlington; also note Leeds North Canale & Valento Italian community (Philomena Canale d. Mar 1934 Leeds North age 65; Antonio Valento b. 1898 Leeds North). How to prove: Order £3 GRO PDF of Raffaele Canale's Q2 1904 Hull birth (Vol 9d p.275) + 1911 Census lookup for Hull Humber sub-district (Canale/Chalone) + check St Charles Borromeo RC Church Hull baptismal registers."
+        },
+        {
+          "title": "1911 Hull, 1921 Bridlington, 1939 Register & 1944 Driffield Times",
+          "status": "Verified",
+          "citation": "TNA RG14/28759; RG15/23865; RG101/3174G/019/20; Driffield Times 15 Jul 1944 p.3"
         }
-      ],
-      "researchNextStep": {
-        "badge": "£3 GRO Digital Image",
-        "headline": "Unlock Raffaele Canale’s Italian Parents & Hull Humber Address",
-        "citation": "GRO Births Q2 1904 · CANALE Raffaele · Hull · Vol 9d, p.275 (YBMD HUM/12a/490)",
-        "unlocks": "Reveals his Italian father’s full forename & trade, mother’s full name (Chalone/Cialone), and Hull street address — immediately unlocking the 1911 Census, St Charles Borromeo RC registers, and TNA HO 396 Italian comune records."
-      }
+      ]
     },
     {
       "id": "p_m_dorothy_foster",
@@ -10494,13 +11008,16 @@ window.FAMILY_DATA = {
       "side": "megan",
       "relationToMegan": "Maternal 2× Great-Grandfather",
       "relationToRoot": "Wife's Maternal 2× Great-Grandfather",
-      "lifespan": "1893 – 1967",
-      "primaryPlace": "East Sculcoates & Drypool, Kingston upon Hull",
-      "occupation": "",
+      "lifespan": "18 Oct 1893 – 1967",
+      "primaryPlace": "Hull, HMS Berwick (Gibraltar), 26 James St & 22 16th Ave, Hull",
+      "occupation": "Royal Navy Seaman (J.5724, 1909–1916); Foundry Labourer, W. Boyd Holderness Rd (1921)",
       "likelyTrade": "East Hull dockland, shipping, or industrial trades (exact occupation on 1918 Bilton Grange marriage certificate)",
       "residences": [
         "East Sculcoates, Kingston upon Hull (1893)",
-        "Bilton Grange / Drypool, Kingston upon Hull (1918–1930)"
+        "Bilton Grange / Drypool, Kingston upon Hull (1918–1930)",
+        "HMS Berwick, Gibraltar (1911 Census)",
+        "26 James Street, Sculcoates, Hull (1921 Census)",
+        "22 16th Avenue, Hull (1939 Register)"
       ],
       "fatherId": null,
       "motherId": null,
@@ -10513,7 +11030,7 @@ window.FAMILY_DATA = {
       ],
       "otherMarriages": [],
       "siblingNotes": [],
-      "bio": "Born in East Sculcoates, Kingston upon Hull in late 1893. In the final year of the First World War (1918) he married young war widow Ethel May Johnson (née Hildreth) at St Philip's Church, Bilton Grange, Hull — stepping up as stepfather to her two young sons George and Edgar Johnson whose father had fallen in Flanders in July 1917. Together John and Ethel raised six children in East Hull between 1919 and 1930, beginning with Dorothy Lillian Rose Foster. John survived Ethel by six years, dying in Hull in spring 1967 aged 73.\n\nExact GRO birth registration locked: Q4 (Dec) 1893, Sculcoates, Vol 9d p.199 (East Sculcoates sub-district, YBMD EAS/53/202; descendant WikiTree profile gives exact DOB 18 October 1893, queued for £3 GRO PDF verification to reveal his parents). GRO marriage confirmed Q2 (Jun) 1918 Sculcoates Vol 9d p.289 (St Philips Bilton Grange, YBMD JB/3/272). All six children with Ethel May Hildreth verified in GRO births with MMN Hildreth (Sculcoates): Dorothy L R (Mar 1919), James F (Mar 1921), William H (Mar 1923), Peter (Jun 1925), Frederick J (Mar 1928), and Alfred (Sep 1930). HMCTS National Probate Calendar checked for 1967–1968 (no will proved).",
+      "bio": "Born in East Sculcoates, Kingston upon Hull in late 1893. In the final year of the First World War (1918) he married young war widow Ethel May Johnson (née Hildreth) at St Philip's Church, Bilton Grange, Hull — stepping up as stepfather to her two young sons George and Edgar Johnson whose father had fallen in Flanders in July 1917. Together John and Ethel raised six children in East Hull between 1919 and 1930, beginning with Dorothy Lillian Rose Foster. John survived Ethel by six years, dying in Hull in spring 1967 aged 73.\n\nExact GRO birth registration locked: Q4 (Dec) 1893, Sculcoates, Vol 9d p.199 (East Sculcoates sub-district, YBMD EAS/53/202; descendant WikiTree profile gives exact DOB 18 October 1893, queued for £3 GRO PDF verification to reveal his parents). GRO marriage confirmed Q2 (Jun) 1918 Sculcoates Vol 9d p.289 (St Philips Bilton Grange, YBMD JB/3/272). All six children with Ethel May Hildreth verified in GRO births with MMN Hildreth (Sculcoates): Dorothy L R (Mar 1919), James F (Mar 1921), William H (Mar 1923), Peter (Jun 1925), Frederick J (Mar 1928), and Alfred (Sep 1930). HMCTS National Probate Calendar checked for 1967–1968 (no will proved). Royal Navy service register ADM 188/658/5724 (Official No. J.5724) and GRO Q4 1893 Sculcoates Vol 9d p.199 lock his exact birthday to 18 October 1893 and mother's maiden name to Scott! Joining HMS Ganges as a Boy Second Class on 6 October 1909, he served aboard HMS Berwick (at Gibraltar on the 1911 Census, RG14/34972), New Zealand, Carnarvon, Europa, Monmouth, and Marlborough — wearing a left-forearm tattoo reading 'Sailor + Girl's head on L. f'arm' — before a wartime court-martial on 12 August 1915 ('using indecent language to, and attempting to strike superior officer — 2 years hard labour', Hull Prison) ended in his release and invaliding on 11 August 1916. By 1921 (26 James St, Sculcoates, RG15/23683 Sch 347) he laboured at W. Boyd's Holderness Road engineering foundry, raising Ethel's sons George & Edgar Johnson alongside young Dorothy & James F, and was recorded as Incapacitated at 22 16th Avenue, Hull in 1939.",
       "researchNotes": "CRITICAL GENEALOGICAL INTEGRITY AUDIT: Public WikiTree profile Foster-38320 erroneously conflates two separate Hull men: (a) 'John Foster', born 1891 West Sculcoates (YorkshireBMD WES/78/62, aged 9 in 1901 and 19 in 1911, son of accountant clerk Robert Foster & Jane Elizabeth Wray), and (b) our verified 'John George Foster', born Q4 1893 East Sculcoates (YorkshireBMD EAS/53/202), whose age 73 at death in Q2 1967 (GRO Deaths Jun 1967 Hull Vol 2A p.193) proves a 1893/94 birth year! Foster-38320 also mixed in an unrelated Hull marriage (John G Foster & Ethel G Latus). Accordingly, Robert Foster & Jane Wray are strictly REJECTED as parents here; fatherId and motherId remain null until the 1918 St Philip's Bilton Grange marriage certificate (YorkshireBMD JB/3/272) names John George Foster's actual father.",
       "events": [
         {
@@ -10538,18 +11055,39 @@ window.FAMILY_DATA = {
           "detail": "Died aged 73 in Hull registration district."
         },
         {
-          "year": "1893",
-          "date": "Q4 1893",
-          "type": "Birth",
-          "place": "East Sculcoates, Kingston upon Hull",
-          "detail": "GRO Births Dec 1893 Sculcoates Vol 9d p.199 (YBMD EAS/53/202; descendant lead gives 18 Oct 1893)."
-        },
-        {
           "year": "1919",
           "date": "1919 – 1930",
           "type": "Residence",
           "place": "Sculcoates, Kingston upon Hull",
           "detail": "Six verified children with Ethel May Hildreth (all GRO Sculcoates MMN Hildreth): Dorothy L R (1919), James F (1921), William H (1923), Peter (1925), Frederick J (1928), Alfred (1930)."
+        },
+        {
+          "year": "1893",
+          "date": "18 Oct 1893",
+          "type": "Birth",
+          "place": "Sculcoates, Kingston upon Hull",
+          "detail": "Exact DOB 18 Oct 1893 (ADM 188/658/5724 & 1939 Register); GRO Q4 1893 Sculcoates 9d/199 (MMN Scott)."
+        },
+        {
+          "year": "1909",
+          "date": "6 Oct 1909 – 11 Aug 1916",
+          "type": "Military Service",
+          "place": "Royal Navy (HMS Ganges, Berwick, New Zealand, Marlborough)",
+          "detail": "Official No. J.5724; tattoo 'Sailor + Girl's head on L. f'arm'; 1911 Gibraltar; court-martialed 12 Aug 1915 -> Hull Prison -> invalided 11 Aug 1916."
+        },
+        {
+          "year": "1921",
+          "date": "19 Jun 1921",
+          "type": "Census",
+          "place": "26 James Street, Sculcoates, Hull",
+          "detail": "28y 8m, General Labourer at W. Boyd Engineer Foundry, with Ethel May, stepsons George & Edgar Johnson, Dorothy (2) & James F (0) (RG15/23683 Sch 347)."
+        },
+        {
+          "year": "1939",
+          "date": "29 Sep 1939",
+          "type": "Register",
+          "place": "22 16th Avenue, Hull",
+          "detail": "DOB 18 Oct 1893, Incapacitated, with Ethel M & sons James F, Peter & Alfred (RG101/3145C/015/41)."
         }
       ],
       "sources": [
@@ -10583,13 +11121,23 @@ window.FAMILY_DATA = {
           "status": "Candidate",
           "citation": "Matches GRO Births Dec 1893 FOSTER John George (Sculcoates Vol 9d p.199) and YBMD East Sculcoates EAS/53/202.",
           "detail": "Hypothesis (not attached to tree): Exact date of birth of John George Foster (Q4 1893 Sculcoates Vol 9d p.199, YBMD EAS/53/202) is 18 October 1893 (per descendant WikiTree profile linking him to Ethel May Hildreth, b. 2 Oct 1889, d. 8 Feb 1961, and son James Patrick Foster, 1920/21–1983). How to prove: Order £3 GRO PDF of John George Foster's Q4 1893 Sculcoates birth (Vol 9d p.199) — reveals both parents' full names, street address in East Sculcoates, and father's occupation, immediately unlocking 1891/1901 censuses."
+        },
+        {
+          "title": "TNA ADM 188/658/5724 (Royal Navy Official No. J.5724)",
+          "status": "Verified",
+          "citation": "TNA ADM 188/658/5724 · John George Foster (b. 18 Oct 1893, Hull; HMS Berwick; 1915 Court-Martial)"
+        },
+        {
+          "title": "GRO Birth (MMN Scott), 1911 Gibraltar, 1921 & 1939 Hull Records",
+          "status": "Verified",
+          "citation": "GRO Q4 1893 Sculcoates 9d/199 (MMN Scott); TNA RG14/34972; RG15/23683 Sch 347; RG101/3145C/015/41"
         }
       ],
       "researchNextStep": {
         "badge": "£3 GRO Digital Image",
-        "headline": "Unlock John George Foster’s East Sculcoates Parents",
-        "citation": "GRO Births Q4 1893 · FOSTER John George · Sculcoates · Vol 9d, p.199 (YBMD EAS/53/202)",
-        "unlocks": "Immediately gives both parents’ full names, mother’s maiden name, father’s trade, and East Sculcoates address — unlocking 1891/1901 censuses and pushing Megan’s Foster line deep into the 1800s."
+        "headline": "Unlock Royal Navy Seaman John George Foster’s Foster & Scott Parents",
+        "citation": "GRO Births Q4 1893 · FOSTER John George (DOB 18 Oct 1893, MMN: Scott) · Sculcoates · Vol 9d, p.199 (YBMD EAS/53/202)",
+        "unlocks": "Exact DOB (18 Oct 1893) and mother’s maiden name (Scott) are now verified — this £3 GRO PDF instantly names his Foster father & Scott mother and links them straight into the 1891/1901 Hull censuses!"
       }
     },
     {
@@ -12748,11 +13296,11 @@ window.FAMILY_DATA = {
       "relationToRoot": "Wife's Maternal 2× Great-Uncle",
       "relationToMegan": "Maternal 2× Great-Uncle",
       "lifespan": "1891 – 1918",
-      "primaryPlace": "Bridlington & Kassel, Germany",
+      "primaryPlace": "14 Windsor Crescent, Bridlington · Quedlinburg POW Camp & Kassel, Germany",
       "occupation": "Clerk, Bridlington Town Clerk's Office; Private, 4th Bn Yorkshire Regiment (WWI)",
       "fatherId": "p_m_john_thomas_siddall",
       "motherId": "p_m_leonora_wilson",
-      "bio": "Eldest brother of Lenora Siddall, born in Bridlington in summer 1891. Before the First World War he served four years as a clerk in the Bridlington Town Clerk's office, living with his parents at 14 Windsor Crescent. Enlisting as Private #235021 in the 4th Battalion, Alexandra, Princess of Wales's Own (Yorkshire Regiment — the Green Howards), he was captured and held as a prisoner of war in Germany. Tragically, he died in captivity on 13 October 1918, aged 27 — just twenty-nine days before the Armistice. He is buried in Niederzwehren Cemetery, Kassel, Germany (Plot VIII.D.2), beneath the epitaph chosen by his grieving parents: 'GREATER LOVE HATH NO MAN', and his name is carved on the Bridlington Cenotaph.",
+      "bio": "Eldest brother of Lenora Siddall, born in Bridlington in summer 1891 to painter and decorator John Thomas Siddall and Leonora Wilson of 14 Windsor Crescent. Before enlisting he worked in the Bridlington Town Clerk's office and managed his father's painting business. Serving as Private #235021 in the 4th Battalion, Alexandra, Princess of Wales's Own (Yorkshire Regiment), the 3 January 1919 Bridlington Free Press (p.5) and 11 January 1919 Hull & East Yorkshire Times (p.6) record his extraordinary front-line endurance: in France since April 1915, twice wounded and twice invalided home to England, he returned to the line only to be captured on 20 May 1918 during the German Spring Offensive. He died in captivity at Quedlinburg German POW camp on 12 October 1918 aged 27 (interred 16 October; CWGC records 13 October 1918), just 29 days before the Armistice, and was later reinterred in CWGC Niederzwehren Cemetery, Kassel (Plot VIII.D.2) beneath the epitaph 'GREATER LOVE HATH NO MAN.'",
       "events": [
         {
           "year": "1891",
@@ -12774,6 +13322,20 @@ window.FAMILY_DATA = {
           "type": "Death",
           "place": "Kassel, Germany (POW)",
           "detail": "Died aged 27 as a British prisoner of war in Germany, 29 days before the Armistice; buried at Niederzwehren Cemetery, Kassel (Plot VIII.D.2)."
+        },
+        {
+          "year": "1915",
+          "date": "Apr 1915 – May 1918",
+          "type": "Military Service",
+          "place": "Western Front, France",
+          "detail": "4th Yorks (#235021); in France since April 1915, twice wounded & twice invalided to England; captured 20 May 1918."
+        },
+        {
+          "year": "1918",
+          "date": "12 Oct 1918 (CWGC 13 Oct; bur. 16 Oct)",
+          "type": "Death",
+          "place": "Quedlinburg POW Camp -> reinterred Kassel, Germany",
+          "detail": "Died as POW at Quedlinburg camp age 27 (Bridlington Free Press 3 Jan 1919 p.5); reinterred Niederzwehren Cemetery, Kassel (Plot VIII.D.2)."
         }
       ],
       "sources": [
@@ -12791,6 +13353,11 @@ window.FAMILY_DATA = {
           "title": "Bridlington WWI Roll of Honour",
           "status": "Verified",
           "citation": "Bridlington Cenotaph & Bridlington Free Press WWI Roll of Honour · notes 4 years as clerk in Bridlington Town Clerk's office"
+        },
+        {
+          "title": "Bridlington Free Press (3 Jan 1919, p.5) & Hull & E. Yorks Times (11 Jan 1919, p.6)",
+          "status": "Verified",
+          "citation": "BNA · Detailed obituary confirming France since Apr 1915, twice wounded, captured 20 May 1918, died Quedlinburg POW camp 12 Oct 1918"
         }
       ]
     },
@@ -13302,7 +13869,7 @@ window.FAMILY_DATA = {
       "primaryPlace": "Bridlington, East Riding of Yorkshire",
       "occupation": "Master Boatbuilder (Builder of the Coble 'Three Brothers')",
       "fatherId": "p_m_francis_siddall_1828",
-      "bio": "First cousin of John Thomas Siddall and the most celebrated boatbuilder in Bridlington's maritime history. Born shortly before his ship's-carpenter father Francis Siddall died in 1864, Baker Siddall founded the Bow Street boatbuilding workshop where — alongside his sons including Percy (1892–1968) and grandson Jack (1920–1972) — he crafted classic Yorkshire sailing cobles. His 1912 masterpiece, the 40-foot sailing coble 'Three Brothers' (National Historic Vessel No. 2463), still sails out of Bridlington Harbour more than a century later. He died on 4 October 1940 at 29 Marshall Avenue, Bridlington.",
+      "bio": "First cousin of John Thomas Siddall and the most celebrated boatbuilder in Bridlington's maritime history. Born shortly before his ship's-carpenter father Francis Siddall died in 1864, Baker Siddall founded the Bow Street boatbuilding workshop where — alongside his sons including Percy (1892–1968) and grandson Jack (1920–1972) — he crafted classic Yorkshire sailing cobles. His 1912 masterpiece, the 40-foot sailing coble 'Three Brothers' (National Historic Vessel No. 2463), still sails out of Bridlington Harbour more than a century later. He died on 4 October 1940 at 29 Marshall Avenue, Bridlington. A charming 10 April 1986 Bridlington Free Press feature (p.22) recalled that when Baker built the 40-foot sailing coble 'Three Brothers' at his Bow Street workshop in 1912, the workshop doors and part of the brickwork had to be physically removed to launch her — all for £75 for the hull plus £5 for sails and ironwork!",
       "events": [
         {
           "year": "1912",
@@ -13339,6 +13906,11 @@ window.FAMILY_DATA = {
           "title": "National Probate Calendar (1942)",
           "status": "Verified",
           "citation": "1942 Probate Calendar (Sibree/Siddall page) · Baker Siddall of 29 Marshall Avenue, Bridlington, died 4 Oct 1940"
+        },
+        {
+          "title": "Bridlington Free Press (10 Apr 1986, p.22)",
+          "status": "Verified",
+          "citation": "BNA · Bridlington Free Press, 10 April 1986, p.22 (Bow Street launch of Three Brothers)"
         }
       ]
     },
@@ -13779,7 +14351,7 @@ window.FAMILY_DATA = {
       "marriages": [
         {
           "spouseId": "p_m_ann_maria_ashbridge",
-          "date": "Q4 (Oct–Dec) 1858",
+          "date": "27 Oct 1858",
           "place": "Holy Trinity (Hull Minster), Kingston upon Hull"
         }
       ],
@@ -13868,6 +14440,11 @@ window.FAMILY_DATA = {
           "title": "Bridlington Cemetery Monumental Inscription",
           "status": "Verified",
           "citation": "Bridlington Cemetery headstone (GENUKI Ref Siddall0893) · Jackson Siddall d. Nov 20th 1909 aged 76, Ann Maria d. Dec 24th 1898 aged 61, son Edward Ashbridge Siddall d. May 15th 1895"
+        },
+        {
+          "title": "Holy Trinity Marriage Register (27 Oct 1858)",
+          "status": "Verified",
+          "citation": "East Riding Archives PE158/50 p.218 No.436 (Gregory's Buildings, Ship Carpenter)"
         }
       ],
       "researchNotes": "Parentage from Thomas Siddall & Elizabeth Jackson (m. 8 Apr 1815 Bridlington Priory) rests on four converging primary indicators: (1) unique maternal-surname forename 'Jackson', (2) exact birthplace Bridlington Quay, (3) identical trade (Ship's Carpenter), and (4) living immediately beside brothers William (b.1820) and Francis (b.1828, traced directly to Thomas & Elizabeth in SMHC) on North Street. Consulting the 1841/1851 Bridlington census or Bridlington Priory parish register (~1834) at East Riding Archives will supply the exact baptism date."
@@ -13887,11 +14464,11 @@ window.FAMILY_DATA = {
       "marriages": [
         {
           "spouseId": "p_m_jackson_siddall",
-          "date": "Q4 (Oct–Dec) 1858",
+          "date": "27 Oct 1858",
           "place": "Holy Trinity (Hull Minster), Kingston upon Hull"
         }
       ],
-      "bio": "Born in the Humber-side village of Hessle around 1837 (just prior to civil registration), Ann Maria married Bridlington Quay ship's carpenter Jackson Siddall at Holy Trinity, Hull (Hull Minster) in late 1858. Known affectionately as 'Rosina' on the 1861 census and 'Maria' in 1871, she honoured her own maiden surname on her youngest son, Edward Ashbridge Siddall (1867–1895). She died on Christmas Eve, 24 December 1898, aged 61, and rests with Jackson and Edward in Bridlington Cemetery.\n\nExact GRO marriage reference verified: Q4 (Dec) 1858, Hull, Vol 9d p.364 (Holy Trinity, YBMD HD/18/436). FreeCEN 1861–1871 and 1885 Kelly's Directory establish the contemporary Hessle Ashbridge network (agricultural labourer John Ashbridge b. 1792 Anlaby & wife Mary b. 1796 Riplingham on North Gate, Hessle; cattle dealer Thomas Ashbridge of Hessle; and Hessle-born carter Benjamin Ashbridge b. c.1842). Because Ann Maria was born c.1837 (just prior to civil registration; no GRO birth match 1837–1840), ordering the 1858 Holy Trinity marriage entry (Hull 9d/364) will directly reveal her father's name and occupation.",
+      "bio": "Born in the Humber-side village of Hessle around 1837 (just prior to civil registration), Ann Maria married Bridlington Quay ship's carpenter Jackson Siddall at Holy Trinity, Hull (Hull Minster) in late 1858. Known affectionately as 'Rosina' on the 1861 census and 'Maria' in 1871, she honoured her own maiden surname on her youngest son, Edward Ashbridge Siddall (1867–1895). She died on Christmas Eve, 24 December 1898, aged 61, and rests with Jackson and Edward in Bridlington Cemetery.\n\nExact GRO marriage reference verified: Q4 (Dec) 1858, Hull, Vol 9d p.364 (Holy Trinity, YBMD HD/18/436). FreeCEN 1861–1871 and 1885 Kelly's Directory establish the contemporary Hessle Ashbridge network (agricultural labourer John Ashbridge b. 1792 Anlaby & wife Mary b. 1796 Riplingham on North Gate, Hessle; cattle dealer Thomas Ashbridge of Hessle; and Hessle-born carter Benjamin Ashbridge b. c.1842). Because Ann Maria was born c.1837 (just prior to civil registration; no GRO birth match 1837–1840), ordering the 1858 Holy Trinity marriage entry (Hull 9d/364) will directly reveal her father's name and occupation. The original 27 October 1858 Holy Trinity, Hull marriage register (PE158/50 p.218 No.436, residence Cattle's Place, witnesses Thomas Thompson & Elizabeth Elsen) names her father as labourer John Ashbridge — linking straight to the 1841/1851 Hessle household of Riplingham-born John Ashbriggs and Aike-born Elizabeth.",
       "events": [
         {
           "year": "1837",
@@ -13940,15 +14517,16 @@ window.FAMILY_DATA = {
           "title": "GRO Marriages Index (FreeBMD)",
           "status": "Verified",
           "citation": "GRO Marriages Dec 1858 · ASHBRIDGE Ann Maria & SIDDALL Jackson · Hull · Vol 9d, p.364"
+        },
+        {
+          "title": "Holy Trinity Marriage (27 Oct 1858) & 1841/1851 Hessle Censuses",
+          "status": "Verified",
+          "citation": "PE158/50 p.218 No.436; TNA HO107/1232/7 f.35 p.13 & HO107/2360 f.510 p.29"
         }
       ],
       "researchNotes": "Strong candidate parents live in Hessle on the 1871 census (RG10/4776, North Gate, Hessle): agricultural labourer John Ashbridge (79, b. Anlaby) and Mary (75, b. Riplingham), living next door to railway platelayer John Ashbridge (49, b. Paull) and near Hessle-born Benjamin Ashbridge (b. Q3 1840 Sculcoates Vol 22 p.460). Because Hessle parish baptisms for 1835–1838 are not yet on FreeREG and 1841/1851 Hessle census returns are not yet on FreeCEN, her parents are not linked until confirmed by the 1858 Holy Trinity marriage certificate.",
-      "researchNextStep": {
-        "badge": "£12.50 GRO Marriage",
-        "headline": "Unlock Ann Maria Ashbridge’s Hessle Father & Trade",
-        "citation": "GRO Marriages Q4 1858 · ASHBRIDGE Ann Maria & SIDDALL Jackson · Hull · Vol 9d, p.364 (Holy Trinity · YBMD HD/18/436)",
-        "unlocks": "Reveals Ann Maria’s father’s name and occupation in Hessle (linking her into the documented 1861/1871 Hessle Ashbridge families on North Gate)."
-      }
+      "fatherId": "p_m_john_ashbridge",
+      "motherId": "p_m_elizabeth_ashbridge"
     },
     {
       "id": "p_m_william_siddall_1820",
@@ -14159,7 +14737,7 @@ window.FAMILY_DATA = {
           "place": "Spalding, Lincolnshire"
         }
       ],
-      "bio": "Born in the Fenland market town of Spalding, Lincolnshire around 1839, Elizabeth Jane Russell was working as an unmarried twenty-two-year-old charwoman lodging with shepherd John Rawden's family on Little Drove in Weston, Moulton in April 1861 — just nineteen schedules away from Long Sutton master blacksmith William Wilson. They married in Spalding in late 1861 and journeyed north across the Humber to Cottingham, Patrington (where daughter Leonora was born in 1865), and Bridlington. She lived to see the final summer of the First World War, dying in Bridlington in Q3 1918 aged 78.\n\nExact GRO Birth Registration locked: Q4 (Dec) 1839, Spalding, Lincolnshire, Vol 14, p.531 ('Russell, Elizabeth Jane')! Neither Spalding 1841/1851 FreeCEN nor Spalding 1839–41 FreeREG baptisms capture her childhood household, making this single £3 GRO Birth PDF a guaranteed instant unlock of both her parents and father's trade. HMCTS 1918–1919 probate check confirmed no will proved.",
+      "bio": "Born in the Fenland market town of Spalding, Lincolnshire around 1839, Elizabeth Jane Russell was working as an unmarried twenty-two-year-old charwoman lodging with shepherd John Rawden's family on Little Drove in Weston, Moulton in April 1861 — just nineteen schedules away from Long Sutton master blacksmith William Wilson. They married in Spalding in late 1861 and journeyed north across the Humber to Cottingham, Patrington (where daughter Leonora was born in 1865), and Bridlington. She lived to see the final summer of the First World War, dying in Bridlington in Q3 1918 aged 78.\n\nExact GRO Birth Registration locked: Q4 (Dec) 1839, Spalding, Lincolnshire, Vol 14, p.531 ('Russell, Elizabeth Jane')! Neither Spalding 1841/1851 FreeCEN nor Spalding 1839–41 FreeREG baptisms capture her childhood household, making this single £3 GRO Birth PDF a guaranteed instant unlock of both her parents and father's trade. HMCTS 1918–1919 probate check confirmed no will proved. Original Spalding parish records lock her baptism to 3 November 1839 at St Mary & St Nicholas, Spalding (p.232) as daughter of unmarried mother Rebecca Russell (aged 20 on Holbeach Road, Spalding on the 1841 Census, HO107/610/9 f.6 p.5).",
       "events": [
         {
           "year": "1839",
@@ -14198,10 +14776,10 @@ window.FAMILY_DATA = {
         },
         {
           "year": "1839",
-          "date": "Q4 1839",
-          "type": "Birth",
-          "place": "Spalding, Lincolnshire",
-          "detail": "Birth registered Q4 (Dec) 1839: GRO Births Dec 1839 RUSSELL Elizabeth Jane, Spalding, Vol 14 p.531."
+          "date": "3 Nov 1839",
+          "type": "Baptism",
+          "place": "St Mary & St Nicholas, Spalding, Lincs",
+          "detail": "Baptised daughter of unmarried mother Rebecca Russell (p.232)."
         }
       ],
       "sources": [
@@ -14229,15 +14807,15 @@ window.FAMILY_DATA = {
           "title": "GRO Births Index (FreeBMD)",
           "status": "Verified",
           "citation": "GRO Births Dec 1839 · RUSSELL, Elizabeth Jane · Spalding · Vol 14, p.531"
+        },
+        {
+          "title": "Spalding Baptism (3 Nov 1839) & 1841 Census",
+          "status": "Verified",
+          "citation": "St Mary & St Nicholas Spalding p.232 & TNA HO107/610/9 f.6 p.5"
         }
       ],
       "researchNotes": "Ordering the Dec 1861 Spalding marriage certificate (Vol 7a p.696) will supply her father's name and occupation.",
-      "researchNextStep": {
-        "badge": "£3 GRO Digital Image",
-        "headline": "Instantly Unlock Elizabeth Jane Russell’s Spalding Parents",
-        "citation": "GRO Births Q4 1839 · RUSSELL Elizabeth Jane · Spalding · Vol 14, p.531",
-        "unlocks": "Bypasses the Spalding 1841/1851 census transcription gap in one £3 click, revealing both parents’ names and father’s Fenland occupation."
-      }
+      "motherId": "p_m_rebecca_russell"
     },
     {
       "id": "p_m_robert_jarvis_1814",
@@ -14249,17 +14827,17 @@ window.FAMILY_DATA = {
       "side": "megan",
       "relationToRoot": "Wife's Maternal 4× Great-Grandfather",
       "relationToMegan": "Maternal 4× Great-Grandfather",
-      "lifespan": "c. 1814 – 1899",
+      "lifespan": "16 Mar 1814 – 1899",
       "primaryPlace": "Sculcoates & Hull, East Riding of Yorkshire",
       "occupation": "Master Paper Hanger (1861); Paper Hanging Merchant (1871)",
       "marriages": [
         {
           "spouseId": "p_m_harriett_jarvis",
-          "date": "c. 1835 (pre-civil registration)",
-          "place": "Yorkshire or Lincolnshire"
+          "date": "1 Jun 1835",
+          "place": "Holy Trinity (Hull Minster), Kingston upon Hull"
         }
       ],
-      "bio": "Born in Hull around 1814, Robert Jarvis Sr. was a successful Victorian decorative tradesman who built a thriving paper-hanging business on Waterloo Street in St Paul's, West Sculcoates — recorded as a Master Paper Hanger at 8 Waterloo Street in 1861 and elevated to 'Paper Hanging Merchant' next door at 9 Waterloo Street by 1871. Alongside his Gainsborough-born wife Harriett, he raised at least seven children including paper hangers William W (b. c.1836) and Robert Jr. (1839), servant Mary (c.1841), and pupil teacher Walsam Jarvis (1854). He lived to the eve of the twentieth century, dying in Hull in late 1899 aged 85.\n\nYorkshireBMD sub-district tracking precisely dates his family's relocation within Hull: five consecutive children — Robert (1839, MYT/2/197), Mary (1841, MYT/4/159), Henry (1847, MYT/14/47), Walsam (Sep 1854, GRO Hull Vol 9d p.185 / YBMD MYT/30/126), and Harriet (1856, MYT/34/223) — were born in Myton before youngest son Albert J (1858, WES/14/24) was registered in West Sculcoates, pinpointing the move to Waterloo Street to 1856–1858! Notably, pupil-teacher son 'Walsam' used the spelling 'Walsham Jarvis' throughout adulthood (married Q1 1879 Sculcoates Vol 9d p.193; died Q2 1937 Bedford Vol 3b p.349 aged 83), strengthening the Gainsborough 'Walsham' maiden-name hypothesis for Harriett — alongside a newly found 1892 Sculcoates death for 'Harriet Kirk Jarvis' (aged 73) requiring GRO verification. Robert Sr.'s death was registered in Myton (YBMD MYT/4A/498, aged 85, Q4 1899). HMCTS 1899–1900 probate calendars confirmed no will was proved for Robert Sr.",
+      "bio": "Born in Hull around 1814, Robert Jarvis Sr. was a successful Victorian decorative tradesman who built a thriving paper-hanging business on Waterloo Street in St Paul's, West Sculcoates — recorded as a Master Paper Hanger at 8 Waterloo Street in 1861 and elevated to 'Paper Hanging Merchant' next door at 9 Waterloo Street by 1871. Alongside his Gainsborough-born wife Harriett, he raised at least seven children including paper hangers William W (b. c.1836) and Robert Jr. (1839), servant Mary (c.1841), and pupil teacher Walsam Jarvis (1854). He lived to the eve of the twentieth century, dying in Hull in late 1899 aged 85.\n\nYorkshireBMD sub-district tracking precisely dates his family's relocation within Hull: five consecutive children — Robert (1839, MYT/2/197), Mary (1841, MYT/4/159), Henry (1847, MYT/14/47), Walsam (Sep 1854, GRO Hull Vol 9d p.185 / YBMD MYT/30/126), and Harriet (1856, MYT/34/223) — were born in Myton before youngest son Albert J (1858, WES/14/24) was registered in West Sculcoates, pinpointing the move to Waterloo Street to 1856–1858! Notably, pupil-teacher son 'Walsam' used the spelling 'Walsham Jarvis' throughout adulthood (married Q1 1879 Sculcoates Vol 9d p.193; died Q2 1937 Bedford Vol 3b p.349 aged 83), strengthening the Gainsborough 'Walsham' maiden-name hypothesis for Harriett — alongside a newly found 1892 Sculcoates death for 'Harriet Kirk Jarvis' (aged 73) requiring GRO verification. Robert Sr.'s death was registered in Myton (YBMD MYT/4A/498, aged 85, Q4 1899). HMCTS 1899–1900 probate calendars confirmed no will was proved for Robert Sr. Original Hull parish registers lock his exact birth to 16 March 1814 (baptised 4 May 1814 at Holy Trinity, abode Chariot Street, parents Robert Jarvis & Ann Richardson who married at All Saints Sculcoates on 26 July 1802) and his 1 June 1835 Holy Trinity wedding to Harriet Kirk Thompson (living on Garden Street in 1841 & 70 Spencer Street as a Paper Stainer in 1851).",
       "events": [
         {
           "year": "1814",
@@ -14295,6 +14873,20 @@ window.FAMILY_DATA = {
           "type": "Residence",
           "place": "Myton, Kingston upon Hull",
           "detail": "Son Walsam (later 'Walsham') Jarvis registered in Myton (GRO Sep 1854 Hull 9d/185; YBMD MYT/30/126); family moved from Myton to Waterloo Street, West Sculcoates between 1856 (Harriet MYT/34/223) and 1858 (Albert J WES/14/24)."
+        },
+        {
+          "year": "1814",
+          "date": "16 Mar 1814 (bap. 4 May 1814)",
+          "type": "Birth",
+          "place": "Chariot Street, Holy Trinity, Hull",
+          "detail": "Born 16 Mar 1814, baptised 4 May 1814, parents Robert & Ann Jarvis."
+        },
+        {
+          "year": "1835",
+          "date": "1 Jun 1835",
+          "type": "Marriage",
+          "place": "Holy Trinity (Hull Minster), Hull",
+          "detail": "Married Harriet Kirk Thompson (solving son Walsam Jarvis's Q3 1854 MMN Kirk!)."
         }
       ],
       "sources": [
@@ -14317,13 +14909,20 @@ window.FAMILY_DATA = {
           "title": "YorkshireBMD & GRO Indexes (Hull)",
           "status": "Verified",
           "citation": "YBMD Births Myton: Robert (1839 MYT/2/197), Mary (1841 MYT/4/159), Henry (1847 MYT/14/47), Walsam (1854 MYT/30/126; GRO Sep 1854 Hull 9d/185), Harriet (1856 MYT/34/223); West Sculcoates: Albert J (1858 WES/14/24); Death 1899 Myton MYT/4A/498 (Robert Jarvis, age 85)"
+        },
+        {
+          "title": "Holy Trinity Baptism (1814), Marriage (1835) & 1841/1851 Censuses",
+          "status": "Verified",
+          "citation": "Holy Trinity PRs (4 May 1814 & 1 Jun 1835); TNA HO107/1231/12 f.21 p.35 & 1851 70 Spencer St Hull"
         }
       ],
-      "researchNotes": "Because eldest son William W Jarvis was born c.1836 (before July 1837 civil registration), Robert and Harriett's marriage (~1835) sits in pre-1837 Hull or Gainsborough parish registers not yet indexed on FreeREG. Ordering son Robert (1839, Myton) or Walsam's (Sep 1854 Hull Vol 9d p.185) GRO birth certificate will confirm Harriett's exact maiden name."
+      "researchNotes": "Because eldest son William W Jarvis was born c.1836 (before July 1837 civil registration), Robert and Harriett's marriage (~1835) sits in pre-1837 Hull or Gainsborough parish registers not yet indexed on FreeREG. Ordering son Robert (1839, Myton) or Walsam's (Sep 1854 Hull Vol 9d p.185) GRO birth certificate will confirm Harriett's exact maiden name.",
+      "fatherId": "p_m_robert_jarvis_1780",
+      "motherId": "p_m_ann_richardson"
     },
     {
       "id": "p_m_harriett_jarvis",
-      "name": "Harriett Jarvis",
+      "name": "Harriett Kirk Jarvis (née Thompson)",
       "shortName": "Harriett Jarvis",
       "sex": "F",
       "generation": 7,
@@ -14336,11 +14935,11 @@ window.FAMILY_DATA = {
       "marriages": [
         {
           "spouseId": "p_m_robert_jarvis_1814",
-          "date": "c. 1835 (pre-civil registration)",
-          "place": "Yorkshire or Lincolnshire"
+          "date": "1 Jun 1835",
+          "place": "Holy Trinity (Hull Minster), Kingston upon Hull"
         }
       ],
-      "bio": "Born in the Trentside market town of Gainsborough, Lincolnshire around 1819, Harriett married Hull master paper hanger Robert Jarvis Sr. before 1836 and raised a large household of seven children on Waterloo Street in West Sculcoates — including son Walsam Jarvis (b. 1854), who became a school pupil teacher by age sixteen.\n\nHer son Walsam (b. Q3 1854 Myton, Hull) consistently used the spelling 'Walsham Jarvis' in adulthood (m. Q1 1879 Sculcoates; d. Q2 1937 Bedford age 83), sharpening the Gainsborough 'Walsham' maiden-name hypothesis. Meanwhile, GRO/YBMD Deaths Q3 1892 Sculcoates (East Sculcoates EAS/33/357, Vol 9d p.122) records a 'Harriet Kirk Jarvis' aged 73 (born c.1819 — exact birth-year match!), making a £3 GRO PDF of Walsam Jarvis's 1854 birth certificate (Hull 9d/185) the single cleanest £3 unlock for Harriett's verified maiden surname.",
+      "bio": "Born in the Trentside market town of Gainsborough, Lincolnshire around 1819, Harriett married Hull master paper hanger Robert Jarvis Sr. before 1836 and raised a large household of seven children on Waterloo Street in West Sculcoates — including son Walsam Jarvis (b. 1854), who became a school pupil teacher by age sixteen.\n\nHer son Walsam (b. Q3 1854 Myton, Hull) consistently used the spelling 'Walsham Jarvis' in adulthood (m. Q1 1879 Sculcoates; d. Q2 1937 Bedford age 83), sharpening the Gainsborough 'Walsham' maiden-name hypothesis. Meanwhile, GRO/YBMD Deaths Q3 1892 Sculcoates (East Sculcoates EAS/33/357, Vol 9d p.122) records a 'Harriet Kirk Jarvis' aged 73 (born c.1819 — exact birth-year match!), making a £3 GRO PDF of Walsam Jarvis's 1854 birth certificate (Hull 9d/185) the single cleanest £3 unlock for Harriett's verified maiden surname. The 1 June 1835 Holy Trinity, Hull marriage register finally solves the mystery behind son Walsam Jarvis's Q3 1854 Hull birth (MMN 'Kirk'): she married Robert Jarvis under the full name Harriet Kirk Thompson!",
       "events": [
         {
           "year": "1819",
@@ -14385,16 +14984,15 @@ window.FAMILY_DATA = {
           "status": "Candidate",
           "citation": "GRO Births Sep 1854 JARVIS Walsam (Hull 9d/185); Marriages Mar 1879 JARVIS Walsham (Sculcoates 9d/193); Deaths Jun 1937 JARVIS Walsham age 83 (Bedford 3b/349). GRO Deaths Sep 1892 JARVIS Harriet Kirk age 73 (Sculcoates 9d/122; YBMD East Sculcoates EAS/33/357).",
           "detail": "Hypothesis (not attached to tree): Harriett Jarvis (b. c.1819 Gainsborough, Lincs, m. Robert Jarvis bef. 1836) had maiden surname 'Walsham' (proven by son Walsam using 'Walsham Jarvis' as an adult in 1879 marriage & 1937 death, plus eldest son William W Jarvis b. c.1836!) OR 'Kirk' (from GRO Deaths Sep 1892 Sculcoates Vol 9d p.122 / YBMD EAS/33/357: 'Harriet Kirk Jarvis', aged 73 -> b. c.1819). How to prove: Order £3 GRO PDF of Walsam Jarvis's Q3 1854 Hull birth (Vol 9d p.185) or Robert Jarvis Jr.'s 1839 Myton birth (YBMD MYT/2/197) — immediately states Harriett's maiden name."
+        },
+        {
+          "title": "Holy Trinity, Hull Marriage Register (1 Jun 1835)",
+          "status": "Verified",
+          "citation": "Yorkshire Marriages · Robert Jarvis & Harriet Kirk Thompson (solves Walsam Jarvis Q3 1854 MMN Kirk)"
         }
       ],
       "researchNotes": "Two compelling maiden-name clues await GRO birth certificate confirmation: (1) GRO Deaths Sep 1892 Sculcoates Vol 9d p.122 records 'Harriet Kirk Jarvis', aged 73 (exact birth year 1819!); and (2) her son born Q3 1854 Hull (Vol 9d p.185) was given the rare forename 'Walsam' (possibly Lincolnshire surname Walsham). Neither surname is asserted as her maiden name without the 1839/1854 birth certificate.",
-      "occupation": "Master Paper Hanger's Wife (1861–1871 Censuses)",
-      "researchNextStep": {
-        "badge": "£3 GRO Digital Image",
-        "headline": "Prove Harriett Jarvis’s Maiden Name (‘Walsham’ vs ‘Kirk’)",
-        "citation": "GRO Births Q3 1854 · JARVIS Walsam · Hull · Vol 9d, p.185 (YBMD MYT/30/126)",
-        "unlocks": "Directly prints Harriett’s maiden surname — settling whether she was born Walsham (echoed by adult son Walsham Jarvis) or Kirk (1892 Sculcoates death ‘Harriet Kirk Jarvis’, age 73) in Gainsborough."
-      }
+      "occupation": "Master Paper Hanger's Wife (1861–1871 Censuses)"
     },
     {
       "id": "p_m_john_whorter",
@@ -14606,17 +15204,17 @@ window.FAMILY_DATA = {
       "side": "megan",
       "relationToRoot": "Wife's Maternal 4× Great-Grandfather",
       "relationToMegan": "Maternal 4× Great-Grandfather",
-      "lifespan": "c. 1809 – 1869",
-      "primaryPlace": "City of London & Sculcoates, Hull",
+      "lifespan": "1810 – 1869",
+      "primaryPlace": "Southwark (London) & Sculcoates, Kingston upon Hull",
       "occupation": "Outdoor Officer, H.M. Customs",
       "marriages": [
         {
           "spouseId": "p_m_jane_christopher",
-          "date": "bef. 1834",
-          "place": "Kingston upon Hull (likely)"
+          "date": "23 May 1831",
+          "place": "St Mary's Church, Lowgate, Kingston upon Hull"
         }
       ],
-      "bio": "Born in the City of London around 1809, Charles John Christopher brought a metropolitan Crown posting north to England's third-busiest port, serving as an Outdoor Officer of H.M. Customs at Kingston upon Hull — boarding incoming North Sea merchant ships to inspect cargo and enforce customs duties. Settled with his Hull-born wife Jane at 14 Russell Place, St Paul's, West Sculcoates (where his marble-mason son George and lath-render son Alfred also lived in 1861), he died in Sculcoates in late 1869 aged 60.\n\nYorkshireBMD civil registration records lock his family's Hull footprint: son Alfred Christopher was registered in Myton, Hull in 1841 (YBMD MYT/4/125), son George married Ann Gray at All Saints, Sculcoates in 1858 (HAS/11/388), and son Alfred married Alice M Erington at St Paul's, Sculcoates in 1866 (STPL/3/418). Widowed wife Jane's newly found 1871 census also reveals an unmarried elder daughter, Emma Christopher (b. c.1836 Hull). HMCTS National Probate Calendar (1869–1870) confirmed no will was proved; TNA series CUST 39 (Board of Customs Establishment & Pension Lists for the Port of Hull) is queued as a Kew lookup since CUST 39 is not individually name-indexed online.",
+      "bio": "Born in the City of London around 1809, Charles John Christopher brought a metropolitan Crown posting north to England's third-busiest port, serving as an Outdoor Officer of H.M. Customs at Kingston upon Hull — boarding incoming North Sea merchant ships to inspect cargo and enforce customs duties. Settled with his Hull-born wife Jane at 14 Russell Place, St Paul's, West Sculcoates (where his marble-mason son George and lath-render son Alfred also lived in 1861), he died in Sculcoates in late 1869 aged 60.\n\nYorkshireBMD civil registration records lock his family's Hull footprint: son Alfred Christopher was registered in Myton, Hull in 1841 (YBMD MYT/4/125), son George married Ann Gray at All Saints, Sculcoates in 1858 (HAS/11/388), and son Alfred married Alice M Erington at St Paul's, Sculcoates in 1866 (STPL/3/418). Widowed wife Jane's newly found 1871 census also reveals an unmarried elder daughter, Emma Christopher (b. c.1836 Hull). HMCTS National Probate Calendar (1869–1870) confirmed no will was proved; TNA series CUST 39 (Board of Customs Establishment & Pension Lists for the Port of Hull) is queued as a Kew lookup since CUST 39 is not individually name-indexed online. Original parish records confirm he was baptised in Southwark, London in 1810 and married Jane Middleton at St Mary's, Hull on 23 May 1831 (PE 185/18 p.68; witnesses M. Christopher & Caroline Peach Christopher), corroborated by son Alfred Christopher's Q1 1841 Hull birth (MMN Middleton).",
       "events": [
         {
           "year": "1809",
@@ -14638,6 +15236,20 @@ window.FAMILY_DATA = {
           "type": "Death",
           "place": "Sculcoates, Kingston upon Hull",
           "detail": "Died aged 60 (GRO Deaths Dec 1869 Vol 9d p.123)."
+        },
+        {
+          "year": "1810",
+          "date": "1810",
+          "type": "Baptism",
+          "place": "Southwark, London",
+          "detail": "Baptised in Southwark, London."
+        },
+        {
+          "year": "1831",
+          "date": "23 May 1831",
+          "type": "Marriage",
+          "place": "St Mary's Church, Hull",
+          "detail": "Married Jane Middleton (PE 185/18 p.68; witnesses M. Christopher & Caroline Peach Christopher)."
         }
       ],
       "sources": [
@@ -14655,19 +15267,18 @@ window.FAMILY_DATA = {
           "title": "YorkshireBMD (Hull)",
           "status": "Verified",
           "citation": "Birth 1841 Myton MYT/4/125 (Alfred Christopher); Marriages 1858 All Saints Sculcoates HAS/11/388 (George Christopher & Ann Gray) & 1866 St Paul Sculcoates STPL/3/418 (Alfred Christopher & Alice M Erington)"
+        },
+        {
+          "title": "St Mary's Hull Marriage (23 May 1831) & Southwark Baptism (1810)",
+          "status": "Verified",
+          "citation": "PE 185/18 p.68 & GRO Births Q1 1841 Hull (Alfred Christopher, MMN Middleton)"
         }
       ],
-      "researchNotes": "As an H.M. Customs Outdoor Officer, his service appointment and transfer from London to Hull may survive in The National Archives CUST 39 series (Customs Establishment Books).",
-      "researchNextStep": {
-        "badge": "£3 GRO Digital Image",
-        "headline": "Unlock Jane Christopher’s Maiden Name & H.M. Customs Dossier",
-        "citation": "GRO Births 1841 · CHRISTOPHER Alfred · Myton, Hull (YBMD MYT/4/125) + TNA Series CUST 39 (Port of Hull Staff Lists)",
-        "unlocks": "The 1841 birth image unlocks wife Jane’s maiden surname, while Kew’s CUST 39 Customs Books record Charles’s exact City of London parish of birth, appointment date, and Hull transfer."
-      }
+      "researchNotes": "As an H.M. Customs Outdoor Officer, his service appointment and transfer from London to Hull may survive in The National Archives CUST 39 series (Customs Establishment Books)."
     },
     {
       "id": "p_m_jane_christopher",
-      "name": "Jane Christopher",
+      "name": "Jane Christopher (née Middleton)",
       "shortName": "Jane Christopher",
       "sex": "F",
       "generation": 7,
@@ -14680,11 +15291,11 @@ window.FAMILY_DATA = {
       "marriages": [
         {
           "spouseId": "p_m_charles_john_christopher",
-          "date": "bef. 1834",
-          "place": "Kingston upon Hull (likely)"
+          "date": "23 May 1831",
+          "place": "St Mary's Church, Lowgate, Kingston upon Hull"
         }
       ],
-      "bio": "Born in Hull around 1810, Jane married London-born H.M. Customs officer Charles John Christopher and raised sons George (marble mason) and Alfred (lath render) at 14 Russell Place in West Sculcoates. She survived Charles by nine years, dying in Sculcoates in spring 1878 aged 68.\n\n1871 Census unlocked! Widowed in late 1869, Jane Christopher (age 65, b. Hull) was enumerated in April 1871 at 73 Marlborough Terrace, St Paul's, West Sculcoates (RG10/4785, ED 23, Fol 84, p.7, Sch. 38) alongside unmarried daughter Emma Christopher (35, b. Hull) and two young lodgers — including 21-year-old marble mason's labourer James Parker, likely working alongside Jane's marble-mason son George Christopher who lived just three folios away at 4 Marlborough Crescent (ED 23, Fol 87, p.13, Sch. 78)! HMCTS 1878 probate check confirmed no will proved.",
+      "bio": "Born in Hull around 1810, Jane married London-born H.M. Customs officer Charles John Christopher and raised sons George (marble mason) and Alfred (lath render) at 14 Russell Place in West Sculcoates. She survived Charles by nine years, dying in Sculcoates in spring 1878 aged 68.\n\n1871 Census unlocked! Widowed in late 1869, Jane Christopher (age 65, b. Hull) was enumerated in April 1871 at 73 Marlborough Terrace, St Paul's, West Sculcoates (RG10/4785, ED 23, Fol 84, p.7, Sch. 38) alongside unmarried daughter Emma Christopher (35, b. Hull) and two young lodgers — including 21-year-old marble mason's labourer James Parker, likely working alongside Jane's marble-mason son George Christopher who lived just three folios away at 4 Marlborough Crescent (ED 23, Fol 87, p.13, Sch. 78)! HMCTS 1878 probate check confirmed no will proved. Her maiden surname is now verified as Middleton via both her 23 May 1831 marriage to Charles John Christopher at St Mary's, Hull (PE 185/18 p.68) and son Alfred Christopher's Q1 1841 Hull birth (MMN Middleton).",
       "events": [
         {
           "year": "1810",
@@ -14730,6 +15341,11 @@ window.FAMILY_DATA = {
           "title": "1871 UK Census (FreeCEN)",
           "status": "Verified",
           "citation": "RG10/4785, ED 23, Folio 84, Page 7, Schedule 38 · 73 Marlborough Terrace, St Paul's, West Sculcoates, Hull"
+        },
+        {
+          "title": "St Mary's Hull Marriage Register (23 May 1831)",
+          "status": "Verified",
+          "citation": "PE 185/18 p.68 · Charles John Christopher & Jane Middleton"
         }
       ],
       "occupation": "H.M. Customs Officer's Wife (1861 Census)"
@@ -14914,7 +15530,7 @@ window.FAMILY_DATA = {
           "place": "Bridlington Priory, East Riding of Yorkshire"
         }
       ],
-      "bio": "Patriarch of Bridlington's famous Siddall dynasty of ship's carpenters and coble-builders. Born in Scarborough around 1791–92, he moved south down the Yorkshire coast and married Bridlington-born Elizabeth Jackson at Bridlington Priory on 8 April 1815. Recorded as a shipwright/ship's carpenter across the 1841, 1851, and 1871 censuses, he was remarkably still working as a Ship Carpenter at age 79 at 7 Rope Walk, Bridlington Quay in April 1871 — disproving an earlier secondary-source claim that he died in 1863. He passed away in Bridlington in spring 1874, aged 81, leaving sons William, Francis, and Jackson (and grandson Baker Siddall) to carry his boatbuilding craft into the twentieth century.\n\nHMCTS National Probate Calendar sweeps (1874–1875 for Thomas; 1888–1889 for Elizabeth; 1909–1910 for son Jackson) confirmed none left proved wills at York or London. Scarborough parish registers for 1790–1793 are not yet transcribed on FreeREG (leaving St Mary, Scarborough original/Findmypast parish images as the targeted next step for Thomas's baptism).",
+      "bio": "Patriarch of Bridlington's famous Siddall dynasty of ship's carpenters and coble-builders. Born in Scarborough around 1791–92, he moved south down the Yorkshire coast and married Bridlington-born Elizabeth Jackson at Bridlington Priory on 8 April 1815. Recorded as a shipwright/ship's carpenter across the 1841, 1851, and 1871 censuses, he was remarkably still working as a Ship Carpenter at age 79 at 7 Rope Walk, Bridlington Quay in April 1871 — disproving an earlier secondary-source claim that he died in 1863. He passed away in Bridlington in spring 1874, aged 81, leaving sons William, Francis, and Jackson (and grandson Baker Siddall) to carry his boatbuilding craft into the twentieth century.\n\nHMCTS National Probate Calendar sweeps (1874–1875 for Thomas; 1888–1889 for Elizabeth; 1909–1910 for son Jackson) confirmed none left proved wills at York or London. Scarborough parish registers for 1790–1793 are not yet transcribed on FreeREG (leaving St Mary, Scarborough original/Findmypast parish images as the targeted next step for Thomas's baptism). Original Bridlington Priory marriage entry (8 April 1815, PE 153/25 p.25 No.73) confirms both Thomas and Elizabeth signed their own names (witnessed by Mary Ripley & Robert Usher), followed across Cliff Street Square (1841), 1851, and Rope Walk (1861).",
       "events": [
         {
           "year": "1792",
@@ -14960,6 +15576,11 @@ window.FAMILY_DATA = {
           "title": "England & Wales Death Index",
           "status": "Verified",
           "citation": "GRO Deaths Jun 1874 · SIDDALL Thomas (aged 81) · Bridlington · Vol 9d, p.191"
+        },
+        {
+          "title": "Bridlington Priory Marriage (8 Apr 1815) & 1841–1861 Censuses",
+          "status": "Verified",
+          "citation": "PE 153/25 p.25 No.73; TNA HO107/1213/7; HO107/2367; RG09/3613"
         }
       ],
       "researchNotes": "Correction to secondary literature: SMHC Article 709 states Thomas died in 1863, but the primary 1871 census (RG10/4812) and GRO Deaths Jun 1874 (Vol 9d p.191, age 81) prove he lived until 1874. SMHC also suggests his father was Thomas Siddall, tavern keeper of the King's Arms at 18 King Street, Scarborough (confirmed in 1829, 1834, and 1840 Scarborough trade directories); however, St Mary's Scarborough Monumental Inscription M33 records a Thomas Siddall who died 17 Sep 1841 aged 55 (born c.1786 — too young to father Thomas b. 1791/92 unless 55 was misread for 85 or the innkeeper was an elder brother). Consequently, Thomas Sr. is kept out of the verified parent links pending Scarborough St Mary baptism verification.",
@@ -15730,11 +16351,11 @@ window.FAMILY_DATA = {
       "branch": "webb",
       "side": "nathan",
       "relationToRoot": "Maternal 2× Great-Grandfather",
-      "lifespan": "c.1867–1911",
-      "primaryPlace": "Hutton Cranswick, East Riding of Yorkshire",
+      "lifespan": "1868 – 1911",
+      "primaryPlace": "Fridaythorpe, Beverley & Hutton Cranswick, East Riding of Yorkshire",
       "occupation": "Labourer",
       "fatherId": "p_william_turner_hutton",
-      "motherId": null,
+      "motherId": "p_mary_lakes",
       "marriages": [
         {
           "spouseId": "p_elizabeth_ann_bewell",
@@ -15742,7 +16363,7 @@ window.FAMILY_DATA = {
           "place": "St Peter, Hutton Cranswick, East Riding of Yorkshire"
         }
       ],
-      "bio": "Agricultural labourer of Hutton Cranswick on the edge of the Yorkshire Wolds, son of labourer William Turner. On 16 October 1898 he married Cranswick native Elizabeth Ann Bewell at St Peter's Church, Hutton Cranswick (recorded aged 28, bachelor). Together they had at least two children baptised at St Peter's — Charles (born 6 February 1903, Cranswick) and Mary Amelia (born 29 June 1906, Hutton). Tragically, Charles died young and was buried at St Peter's on 8 October 1911 aged 44 (abode: Hutton), leaving five-year-old Mary Amelia fatherless; his widow Elizabeth Ann followed less than two years later.",
+      "bio": "Agricultural labourer of Hutton Cranswick on the edge of the Yorkshire Wolds, son of labourer William Turner. On 16 October 1898 he married Cranswick native Elizabeth Ann Bewell at St Peter's Church, Hutton Cranswick (recorded aged 28, bachelor). Together they had at least two children baptised at St Peter's — Charles (born 6 February 1903, Cranswick) and Mary Amelia (born 29 June 1906, Hutton). Tragically, Charles died young and was buried at St Peter's on 8 October 1911 aged 44 (abode: Hutton), leaving five-year-old Mary Amelia fatherless; his widow Elizabeth Ann followed less than two years later. Original Fridaythorpe church records lock his exact baptism to 18 November 1868 (PE 49/3 p.81) as son of Epping, Essex-born agricultural labourer William Turner and Fridaythorpe native Mary Lakes (married 13 July 1863) — confirmed across the 1871/1881 Sellers Row, Fridaythorpe, 1901 Beverley St Mary, and 1911 Hutton Cranswick Censuses.",
       "siblingNotes": [],
       "events": [
         {
@@ -15779,6 +16400,20 @@ window.FAMILY_DATA = {
           "type": "Burial",
           "place": "St Peter, Hutton Cranswick, East Riding of Yorkshire",
           "detail": "Buried aged 44, abode Hutton (registered Q4 1911 Driffield)."
+        },
+        {
+          "year": "1868",
+          "date": "18 Nov 1868",
+          "type": "Baptism",
+          "place": "Fridaythorpe, East Riding of Yorkshire",
+          "detail": "Baptised son of William Turner (b. Epping, Essex) & Mary Ann Lakes (PE 49/3 p.81)."
+        },
+        {
+          "year": "1911",
+          "date": "2 Apr 1911",
+          "type": "Census",
+          "place": "Hutton Cranswick, Driffield",
+          "detail": "Age 44, Farm worker, b. Fridaythorpe, with Elizabeth Ann & 6 children (RG14/28856 SN 59)."
         }
       ],
       "sources": [
@@ -15807,16 +16442,15 @@ window.FAMILY_DATA = {
           "status": "Candidate",
           "citation": "Sole Charles Turner in the entire 1871 East Riding FreeCEN index (b. 1865–1872) whose father was an agricultural labourer named William Turner. However, Charles's Oct 1911 burial age (44 → c.1867) is 2 years older than a Q2 1869 birth, and he could alternatively have been born outside ERY or in 1866–1867.",
           "detail": "Hypothesis (not attached to tree): Candidate parents of Charles Turner (m. 1898 Hutton Cranswick age 28, d. 1911 age 44; father William Turner, Labourer): William Turner (b. c.1837 Epping, Essex, Agricultural Labourer) & Mary Lakes (b. c.1839 Fridaythorpe; m. Q3 1863 Pocklington Vol 9d p.101), whose son Charles Turner was registered Q2 1869 Pocklington Vol 9d p.57 (age 2 in 1871 Fridaythorpe RG10/4757/64/9). Next verification: Inspect 1901 and 1911 census schedules for Charles & Elizabeth Ann Turner in Hutton Cranswick to confirm Charles's exact stated birthplace and age."
+        },
+        {
+          "title": "Fridaythorpe Baptism (18 Nov 1868) & 1871–1911 Censuses",
+          "status": "Verified",
+          "citation": "PE 49/3 p.81; TNA RG10/4757; RG11/4731; RG13/4461; RG14/28856 SN 59"
         }
       ],
       "researchNotes": "A plausible candidate in the 1871 ERY census is Charles Turner (age 2, b. Fridaythorpe, GRO Jun 1869 Pocklington Vol 9d p.57), son of agricultural labourer William Turner (b. c.1837 Epping, Essex) and Mary Lakes (m. Q3 1863 Pocklington Vol 9d p.101), but because the 1911 burial age (44 → c.1867) differs slightly from 1898 marriage age (28 → c.1870) and Charles's 1901/1911 census birthplace has not been directly inspected, that Fridaythorpe link is kept strictly under candidate_leads until verified.",
-      "shortName": "Charles Turner",
-      "researchNextStep": {
-        "badge": "1901 / 1911 Census",
-        "headline": "Confirm Charles Turner’s Birthplace & Test Fridaythorpe Lead",
-        "citation": "1901 & 1911 England Censuses · Charles & Elizabeth Ann Turner · Hutton Cranswick, Driffield RD",
-        "unlocks": "Confirms Charles’s exact stated birthplace and age to verify whether labourer father William Turner was the Fridaythorpe/Epping family (1871 RG10/4757) or another East Riding Turner line."
-      }
+      "shortName": "Charles Turner"
     },
     {
       "id": "p_elizabeth_ann_bewell",
@@ -15910,13 +16544,19 @@ window.FAMILY_DATA = {
       "branch": "webb",
       "side": "nathan",
       "relationToRoot": "Maternal 3× Great-Grandfather",
-      "lifespan": "fl. 1898",
-      "primaryPlace": "East Riding of Yorkshire",
-      "occupation": "Labourer",
-      "fatherId": null,
+      "lifespan": "c.1837 – aft. 1881",
+      "primaryPlace": "Epping & Loughton (Essex) → Sellers Row, Fridaythorpe (East Yorkshire)",
+      "occupation": "Agricultural Labourer",
+      "fatherId": "p_charles_turner_epping",
       "motherId": null,
-      "marriages": [],
-      "bio": "Yorkshire labourer named as father of bridegroom Charles Turner on Charles's 16 October 1898 marriage entry at St Peter's Church, Hutton Cranswick (spelled 'Wiliam Turner' in the transcript).",
+      "marriages": [
+        {
+          "spouseId": "p_mary_lakes",
+          "date": "13 Jul 1863",
+          "place": "Fridaythorpe, East Riding of Yorkshire"
+        }
+      ],
+      "bio": "One of the greatest geographic surprises on Nathan's Yorkshire Wolds tree! Born around 1837 in Epping, Essex and recorded aged 13 in Loughton, Essex with widower father Charles Turner on the 1851 Census, William journeyed nearly 200 miles north to the highest village on the Yorkshire Wolds — Fridaythorpe — where he married labourer's daughter Mary Lakes on 13 July 1863 (PE 49/7 p.33 No.65). Living on Sellers Row, Fridaythorpe across the 1871 (RG10/4757 f.64 p.9) and 1881 (RG11/4731 f.70 p.9) Censuses, he and Mary raised Charles Turner (bap. 18 November 1868, named after William's Essex father!).",
       "events": [
         {
           "year": "1898",
@@ -15924,6 +16564,34 @@ window.FAMILY_DATA = {
           "type": "Child Married",
           "place": "St Peter, Hutton Cranswick, East Riding of Yorkshire",
           "detail": "Recorded as William Turner, Labourer, father of groom Charles Turner."
+        },
+        {
+          "year": "1837",
+          "date": "c.1837",
+          "type": "Birth",
+          "place": "Epping, Essex",
+          "detail": "Birthplace Epping, Essex consistently stated across 1851, 1871 & 1881 Censuses."
+        },
+        {
+          "year": "1851",
+          "date": "30 Mar 1851",
+          "type": "Census",
+          "place": "Loughton, Epping, Essex",
+          "detail": "Age 13, b. Epping, with widower father Charles Turner."
+        },
+        {
+          "year": "1863",
+          "date": "13 Jul 1863",
+          "type": "Marriage",
+          "place": "Fridaythorpe, East Riding of Yorkshire",
+          "detail": "Age 22, Labourer (father Charles Turner, Labourer) m. Mary Lakes (PE 49/7 p.33 No.65)."
+        },
+        {
+          "year": "1871",
+          "date": "2 Apr 1871",
+          "type": "Census",
+          "place": "Sellers Row, Fridaythorpe",
+          "detail": "Ag Lab, b. Epping, Essex, with Mary Ann & young Charles Turner (RG10/4757 f.64 p.9)."
         }
       ],
       "sources": [
@@ -15931,9 +16599,18 @@ window.FAMILY_DATA = {
           "title": "St Peter, Hutton Cranswick Marriage Register",
           "status": "Verified",
           "citation": "FreeREG · St Peter, Hutton Cranswick, ERY · 16 Oct 1898 · Groom father: Wiliam TURNER, Labourer · File line 828"
+        },
+        {
+          "title": "Fridaythorpe Marriage (13 Jul 1863) & 1851/1871/1881 Censuses",
+          "status": "Verified",
+          "citation": "PE 49/7 p.33 No.65; 1851 Loughton; TNA RG10/4757 f.64 p.9 & RG11/4731 f.70 p.9"
         }
       ],
-      "shortName": "William Turner"
+      "shortName": "William Turner",
+      "residences": [
+        "Loughton, Epping, Essex (1851 Census)",
+        "Sellers Row, Fridaythorpe, East Riding of Yorkshire (1871 & 1881 Censuses)"
+      ]
     },
     {
       "id": "p_henry_bewell",
@@ -15943,11 +16620,11 @@ window.FAMILY_DATA = {
       "branch": "webb",
       "side": "nathan",
       "relationToRoot": "Maternal 3× Great-Grandfather",
-      "lifespan": "c.1835–1904",
+      "lifespan": "1836 – 1904",
       "primaryPlace": "Bridlington & Hutton Cranswick, East Riding of Yorkshire",
       "occupation": "Agricultural / Farm Labourer",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "p_edward_bewell",
+      "motherId": "p_charlotte_greenley",
       "marriages": [
         {
           "spouseId": "p_elizabeth_davison",
@@ -15955,7 +16632,7 @@ window.FAMILY_DATA = {
           "place": "East Riding of Yorkshire"
         }
       ],
-      "bio": "Born in Bridlington around 1835–1836, recorded as 'John Henry Bewell' in the 1861 Hutton Cranswick census and thereafter simply as 'Henry Bewell'. He settled in Cranswick with Tibthorpe-born wife Elizabeth Davison, working the East Riding fields as an agricultural and farm labourer for more than forty years (enumerated at Main Street, Cranswick in 1891 with grandson Tom D. Bewell). He passed away in autumn 1904 and was buried at St Peter's, Hutton Cranswick on 5 November 1904 aged 69.",
+      "bio": "Born in Bridlington around 1835–1836, recorded as 'John Henry Bewell' in the 1861 Hutton Cranswick census and thereafter simply as 'Henry Bewell'. He settled in Cranswick with Tibthorpe-born wife Elizabeth Davison, working the East Riding fields as an agricultural and farm labourer for more than forty years (enumerated at Main Street, Cranswick in 1891 with grandson Tom D. Bewell). He passed away in autumn 1904 and was buried at St Peter's, Hutton Cranswick on 5 November 1904 aged 69. Bridlington Priory baptisms lock his exact baptism to 16 July 1836 (E-PE153-11 p.117) as son of Edward Bewell and Charlotte Greenley (married 26 May 1831 at Beeford), corroborated by the 1841 St John Street, Bridlington Census (HO107/1213/6 f.31 p.10) and his teenage 1851 posting as Farm Servant at Station House, Carnaby (HO107/2367 f.75 p.15).",
       "events": [
         {
           "year": "1835",
@@ -15991,6 +16668,20 @@ window.FAMILY_DATA = {
           "type": "Burial",
           "place": "St Peter, Hutton Cranswick, East Riding of Yorkshire",
           "detail": "Buried aged 69, abode Cranswick."
+        },
+        {
+          "year": "1836",
+          "date": "16 Jul 1836",
+          "type": "Baptism",
+          "place": "Bridlington Priory, East Riding of Yorkshire",
+          "detail": "Baptised son of Edward & Charlotte Bewell (E-PE153-11 p.117)."
+        },
+        {
+          "year": "1851",
+          "date": "30 Mar 1851",
+          "type": "Census",
+          "place": "Station House, Carnaby, Bridlington",
+          "detail": "Teenage Farm Servant (HO107/2367 f.75 p.15)."
         }
       ],
       "sources": [
@@ -16019,16 +16710,15 @@ window.FAMILY_DATA = {
           "status": "Candidate",
           "citation": "1861 St Mary's Bridlington census (RG9/3612, Folio 58, Page 9, Schedule 57, FreeCEN) enumerates Edward Bowell (70, Ag Lab, b. Keyingham), wife Charlotte (60, b. Ulrome), and cordwainer son Thomas (29, b. Lissett). They are the sole older Bewell/Bowell household in Bridlington, and John Henry Bewell named his own children Charlotte (c.1863) and Henry Edward (c.1865)! Furthermore, John Bewell (b. c.1789 Keyingham, age 82 in 1871 Keyingham RG10/4798/61/19) appears to be Edward's older brother.",
           "detail": "Hypothesis (not attached to tree): Parents of Henry (John Henry) Bewell (b. c.1835–36 Bridlington): Edward Bewell/Bowell (b. c.1791 Keyingham, Ag Lab, d. Q3 1862 Bridlington Vol 9d p.171) & Charlotte (b. c.1801 Ulrome, d. Q3 1866 Bridlington age 65 Vol 9d p.177). Next verification: Inspect Bridlington Priory baptisms (c.1834–1837) and 1841/1851 Bridlington censuses for Edward & Charlotte Bewell to prove John Henry was their son."
+        },
+        {
+          "title": "Bridlington Baptism (1836) & 1841/1851 Censuses",
+          "status": "Verified",
+          "citation": "E-PE153-11 p.117; TNA HO107/1213/6 f.31 p.10 & HO107/2367 f.75 p.15"
         }
       ],
       "researchNotes": "Strong candidate parents in Bridlington are Edward Bewell/Bowell (b. c.1791 Keyingham, Ag Lab, d. Q3 1862 Bridlington) and Charlotte (b. c.1801 Ulrome, d. Q3 1866 Bridlington age 65), enumerated in 1861 at St Mary's Bridlington (RG9/3612/58/9) — matching the exact names Henry gave his children Charlotte (1863) and Henry Edward (1865). Held in candidate_leads pending Bridlington Priory baptism verification (~1835–36).",
-      "shortName": "Henry Bewell",
-      "researchNextStep": {
-        "badge": "Parish / Archive Record",
-        "headline": "Verify Henry Bewell’s Bridlington Priory Parents (c. 1835)",
-        "citation": "East Riding Archives · Bridlington Priory Baptisms (c. 1834–1837) & 1841/1851 Bridlington Censuses",
-        "unlocks": "Tests whether John Henry Bewell was the son of Bridlington agricultural labourer Edward Bewell (b. Keyingham c. 1791) & Charlotte (b. Ulrome c. 1801) — matching his children’s names Charlotte & Henry Edward."
-      }
+      "shortName": "Henry Bewell"
     },
     {
       "id": "p_elizabeth_davison",
@@ -16038,11 +16728,11 @@ window.FAMILY_DATA = {
       "branch": "webb",
       "side": "nathan",
       "relationToRoot": "Maternal 3× Great-Grandmother",
-      "lifespan": "c.1837–1914",
-      "primaryPlace": "Tibthorpe & Hutton Cranswick, East Riding of Yorkshire",
+      "lifespan": "1837 – 1914",
+      "primaryPlace": "Kilham, Tibthorpe & Hutton Cranswick, East Riding of Yorkshire",
       "occupation": "Farm Labourer's Wife",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "p_william_davison",
+      "motherId": "p_mary_leadley",
       "marriages": [
         {
           "spouseId": "p_henry_bewell",
@@ -16050,7 +16740,7 @@ window.FAMILY_DATA = {
           "place": "East Riding of Yorkshire"
         }
       ],
-      "bio": "Born around 1837–1838 in the Wolds hamlet of Tibthorpe (parish of Kirkburn), five miles west of Driffield. Her maiden name 'Davison' is preserved directly in both her burial record ('Elizabeth Davison Bewell') and her grandson Tom D. Bewell's middle initial. Wife of farm labourer Henry Bewell on Main Street, Cranswick across five decades, she outlived both her husband (1904) and her youngest daughter Elizabeth Ann Turner (August 1913) before being laid to rest at St Peter's, Hutton Cranswick on 9 April 1914 aged 76.",
+      "bio": "Born around 1837–1838 in the Wolds hamlet of Tibthorpe (parish of Kirkburn), five miles west of Driffield. Her maiden name 'Davison' is preserved directly in both her burial record ('Elizabeth Davison Bewell') and her grandson Tom D. Bewell's middle initial. Wife of farm labourer Henry Bewell on Main Street, Cranswick across five decades, she outlived both her husband (1904) and her youngest daughter Elizabeth Ann Turner (August 1913) before being laid to rest at St Peter's, Hutton Cranswick on 9 April 1914 aged 76. Original Kilham parish registers lock her exact baptism to 5 February 1837 (PE71/7 p.96) as daughter of William Davison and Mary Leadley (married 21 December 1831 at Kilham, living on Middle Street, Kilham in 1841, HO107/1214/19 f.21 p.6).",
       "events": [
         {
           "year": "1837",
@@ -16079,6 +16769,20 @@ window.FAMILY_DATA = {
           "type": "Burial",
           "place": "St Peter, Hutton Cranswick, East Riding of Yorkshire",
           "detail": "Buried as 'Elizabeth Davison BEWELL', age 76, abode Cranswick."
+        },
+        {
+          "year": "1837",
+          "date": "5 Feb 1837",
+          "type": "Baptism",
+          "place": "All Saints, Kilham, East Riding of Yorkshire",
+          "detail": "Baptised daughter of William & Mary Davison (PE71/7 p.96)."
+        },
+        {
+          "year": "1841",
+          "date": "6 Jun 1841",
+          "type": "Census",
+          "place": "Middle Street, Kilham",
+          "detail": "Young child with parents William & Mary Davison (HO107/1214/19 f.21 p.6)."
         }
       ],
       "sources": [
@@ -16091,15 +16795,14 @@ window.FAMILY_DATA = {
           "title": "St Peter, Hutton Cranswick Burial Register & GRO Death Index",
           "status": "Verified",
           "citation": "FreeREG · St Peter, Hutton Cranswick · 9 Apr 1914 · Elizabeth Davison Bewell, age 76, Cranswick (File line 775); GRO Deaths Jun 1914 · BEWELL Elizabeth D (age 76) · Driffield · Vol 9d, p.403"
+        },
+        {
+          "title": "Kilham Baptism (5 Feb 1837) & 1841 Census",
+          "status": "Verified",
+          "citation": "PE71/7 p.96 & TNA HO107/1214/19 f.21 p.6"
         }
       ],
-      "shortName": "Elizabeth Davison",
-      "researchNextStep": {
-        "badge": "Parish / Archive Record",
-        "headline": "Unlock Elizabeth Davison’s Tibthorpe Parents (c. 1837)",
-        "citation": "East Riding Archives · Kirkburn / Tibthorpe Baptisms (c. 1836–1838) & 1851 Tibthorpe Census",
-        "unlocks": "Identifies Elizabeth Davison’s Wolds parents in Tibthorpe and pushes Joyce Webb’s newly opened maternal branch into Generation 7–8."
-      }
+      "shortName": "Elizabeth Davison"
     },
     {
       "id": "p_william_woodhead",
@@ -18626,6 +19329,5216 @@ window.FAMILY_DATA = {
         "citation": "Hampshire Record Office · Winchester Consistory & Archdeaconry Wills: William Silvester of East Meon (bur. 28 Jul 1673 & 23 Dec 1678)",
         "unlocks": "Distinguishes East Meon’s two contemporary William Silvesters — proving whether Margery’s father was William (bap. 5 Oct 1634, son of Hugh), which jumps Megan’s tree to Generation 14 (Jesse Silvester, 1593)!"
       }
+    },
+    {
+      "id": "p_m_antonio_canale",
+      "name": "Antonio Canale",
+      "shortName": "Antonio Canale",
+      "sex": "M",
+      "generation": 5,
+      "branch": "canale",
+      "side": "megan",
+      "relationToRoot": "Wife's Maternal 2× Great-Grandfather",
+      "relationToMegan": "Maternal 2× Great-Grandfather",
+      "lifespan": "c. 1871–1874 – after 1923",
+      "primaryPlace": "Cervaro (Frosinone, Italy), Hull (Yorkshire) & Felling-on-Tyne (Durham)",
+      "occupation": "Street Musician (1901), Boot Repairer (1905–1911), Confectioner & Ice Cream Maker (1921–1923)",
+      "fatherId": null,
+      "motherId": "p_m_pasqua_di_ponio",
+      "marriages": [
+        {
+          "spouseId": "p_m_benedetta_cialone",
+          "date": "c. 1895–1912 (unmarried union)",
+          "place": "Kingston upon Hull, East Riding of Yorkshire",
+          "note": "Recorded as 'Married 16 years' (7 children born, 5 living, 2 died) on the 1911 Hull Census (54 North Street, signed 'Antonio Canale'), but Benedetta testified under oath at Bridlington Police Court on 30 Nov 1917 that they had never legally married, lived together ~12 years, and parted ~4 years prior."
+        }
+      ],
+      "otherMarriages": [],
+      "residences": [
+        "Cervaro, Province of Terra di Lavoro / Frosinone, Lazio, Italy (birth c. 1871–1874)",
+        "1 Jackson Place, North Street, Kingston upon Hull (1901 Census — boarding with Andrea, Antonia & Benedetto Gargano)",
+        "30 North Street, Kingston upon Hull (1905 & 1909 Kelly's Directories; Nov 1907 home baptism of son Alfredus)",
+        "20 North Street, Kingston upon Hull (Aug 1909 baptism of daughter Rosa)",
+        "54 North Street, Kingston upon Hull (1911 Census — 4 rooms, Boot Repairer)",
+        "18 High Street West, Felling-on-Tyne, Heworth, Gateshead, Co. Durham (1921 Census & July 1923 SS Carmania passenger list)"
+      ],
+      "siblingNotes": [],
+      "bio": "Maternal great-great-grandfather of Megan Rose Wilson (née Garfield), born around 1871–1874 in the hilltop comune of Cervaro in the Cassinate valley (then Terra di Lavoro, Province of Caserta; since 1927 Province of Frosinone, Lazio, Italy). His recorded ages cluster tightly around 1871–1874: aged 30 in 1901, 40 in 1911, 47 years and 6 months in June 1921 (implying December 1873), and 49 on sailing to New York in July 1923. Migrating to Yorkshire as part of the late-19th-century Terra di Lavoro diaspora alongside allied Cervaro surnames (Coletta and Valente appear directly alongside Canale in Cervaro's 1865 civil birth register and later as godparents and in-laws to Antonio's children in Hull and Thirsk), he worked first as an itinerant street musician on Jackson Place off North Street, Hull (1901), before establishing himself as a self-employed boot repairer at 30 and 54 North Street (1905–1911). With Benedetta Cialone of Isola del Liri he raised a large Hull family — including Raffaele ('Ralph') Canale (b. 1904) and Rosa Canale (b. 1909) — before the couple separated around 1912–1913. By June 1921 Antonio had relocated north to 18 High Street West, Felling-on-Tyne, Gateshead, running his own confectionery and ice-cream business alone. On 28 July 1923, aged 49, he boarded the Cunard liner RMS Carmania at Liverpool (3rd class, Contract Ticket 8831), arriving in New York on 6 August 1923. Crucially, his 6 August 1923 New York arrival manifest (NARA M237/T715, indexed 'Antonio Conale') unlocked his Cervaro mother's exact name — Pasqua Di Ponio — and revealed he was sailing to join his Cervaro-born cousin Pasquale ('Pasquolo') Di Ponio (husband of Tommasina Canale) in Detroit, Michigan.",
+      "researchNotes": "Exact Italian hometown Cervaro locked by both the 1911 Hull Census ('Cervaro in Italy') and 1921 Gateshead Census ('Gervaro, Italy'). Critically distinguished from an unrelated homonym Antonio Canale of Cervaro (b. 1872, son of Luigi Canale & Olimpia Carcone, married Giuseppa D'Agostino, died 30 May 1923 in Montrose, Scotland — two months BEFORE our Antonio sailed from Liverpool on 28 July 1923). Cervaro civil records on Portale Antenati currently end at 1865 (Archivio di Stato di Caserta); post-1865 Tribunale di Cassino records were affected by WWII Battle of Monte Cassino losses and are not online. Next unlocking steps: (1) view the 6 Aug 1923 RMS Carmania NARA T715 arrival manifest on FamilySearch/Ellis Island (which records exact birthplace, US destination, and nearest relative in Cervaro/UK); (2) request Antonio's 1871–1874 birth act from Comune di Cervaro (Ufficio Stato Civile). MOTHER UNLOCKED (Dec 2026 Phase 2): Antonio Canale's 6 August 1923 NY SS Carmania Arrival Manifest (NARA M237/T715, indexed 'Antonio Conale', age 49, last res. 'Feiling, England') explicitly names his Mother as Pasqua Di Ponio and his US destination as cousin Pasquale ('Pasquolo') Di Ponio (b. 1886–88 Cervaro, wife Tommasina Canale, settled Detroit, MI by 1922–1940). Subsequent exhaustive Portale Antenati sweep of Cervaro Matrimoni 1850–1861 (an_ua20364498–an_ua20364509) and Cervaro Nati Letter C 1860–1865 (an_ua20364660–an_ua20364665) confirms ZERO pre-1862 marriage or pre-1866 Cervaro birth for [?] Canale & Pasqua Di Ponio — proving Antonio's parents married c. 1862–1873 (right after Antenati's Cervaro Matrimoni cutoff). Antonio's father's given name awaits either Comune di Cervaro / Santa Maria Maggiore 1871–1874 birth act, 1862–1873 marriage act, or a Caserta marginal marriage annotation on Pasqua Di Ponio's birth act (1837/1841/1844–1845 Cervaro or Sant'Elia Fiumerapido).",
+      "events": [
+        {
+          "year": "1873",
+          "date": "c. 1871–1874 (Dec 1873 per 1921 age 47y 6m)",
+          "type": "Birth",
+          "place": "Cervaro, Terra di Lavoro (Frosinone), Italy",
+          "detail": "Born in Cervaro; exact birth act pending post-1865 Comune di Cervaro lookup."
+        },
+        {
+          "year": "1901",
+          "date": "31 Mar 1901",
+          "type": "Census",
+          "place": "1 Jackson Place, North Street, Kingston upon Hull",
+          "detail": "Enumerated as 'Antonio Canola', boarder, married, age 30, Street Musician (own account), born Italy, in household of Andrea Gargano."
+        },
+        {
+          "year": "1905",
+          "date": "1905–1909",
+          "type": "Directory",
+          "place": "30 North Street, Kingston upon Hull",
+          "detail": "Listed in Kelly's Directories (1905 & 1909) as 'Canale, Antonio, boot repairer, 30 North street'."
+        },
+        {
+          "year": "1911",
+          "date": "2 Apr 1911",
+          "type": "Census",
+          "place": "54 North Street, Kingston upon Hull",
+          "detail": "Head, age 40, Boot Repairer (own account at home), born 'Cervaro in Italy' (Italian), signed 'Antonio Canale'; with Benedetta (32, b. L'Irisa), Angela (15), Mary (12), Celester (10), Ralph (7), Rose (1y 7m)."
+        },
+        {
+          "year": "1921",
+          "date": "19 Jun 1921",
+          "type": "Census",
+          "place": "18 High Street, Felling-on-Tyne, Gateshead, Co. Durham",
+          "detail": "Solo head, age 47y 6m, Confectionery & Ice Cream (own account at home), born 'Gervaro, Italy', signed 'Mr Canale'."
+        },
+        {
+          "year": "1923",
+          "date": "28 Jul – 6 Aug 1923",
+          "type": "Emigration",
+          "place": "Liverpool -> New York (RMS Carmania)",
+          "detail": "Departed Liverpool 28 Jul 1923 on Cunard SS Carmania (age 49, Confectioner, Italian citizen, last UK address 18 High St. W, Felling, Contract Ticket 8831); vessel arrived New York 6 Aug 1923."
+        },
+        {
+          "year": "1923",
+          "date": "6 Aug 1923",
+          "type": "Arrival",
+          "place": "New York, USA (RMS Carmania -> joining Detroit cousin)",
+          "detail": "Arrived New York on SS Carmania (indexed 'Antonio Conale', age 49, Italian, last res. Felling, England), naming Mother Pasqua Di Ponio and joining cousin Pasquale ('Pasquolo') Di Ponio (Cervaro-born, husband of Tommasina Canale, Detroit, Michigan)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "1911 England & Wales Census",
+          "status": "Verified",
+          "citation": "TNA RG14/28759 RG78/1651 RD522 SD1 ED10 SN134 · 54 North Street, Hull · Antonio Canale (40, Boot Repairer, b. Cervaro in Italy)"
+        },
+        {
+          "title": "1921 England & Wales Census",
+          "status": "Verified",
+          "citation": "TNA RG15/25114 RD557 RS1 ED19 Sch 279 · 18 High Street, Felling-on-Tyne, Gateshead · Antonia [Antonio] Canale (47y 6m, Confectionery/Ice Cream, b. Gervaro, Italy)"
+        },
+        {
+          "title": "UK Outward Passenger Lists (1923)",
+          "status": "Verified",
+          "citation": "TNA BT 27/1010/00/0005/P/0015F · SS Carmania, Liverpool to New York, departed 28 Jul 1923 · Antonio Canale, age 49, Confectioner, 18 High St. W, Felling"
+        },
+        {
+          "title": "1901 England & Wales Census",
+          "status": "Verified",
+          "citation": "TNA RG13/4498 f.82 p.7 sch.38 · 1 Jackson Pl., North St., Hull · Antonio Canola, 30, Street Musician, Italy"
+        },
+        {
+          "title": "St Patrick's RC Baptism Register (Hull)",
+          "status": "Verified",
+          "citation": "Middlesbrough Diocesan Archive · Baptisms of Alfredus (1906, f.114), Alfredus (1907, f.152), Rosa (1909, f.192) — children of Antonii & Benedettae Canale (olim Cialone/Chalone)"
+        },
+        {
+          "title": "Portale Antenati — Cervaro 1865 Civil Births (Clan Context)",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Stato civile napoleonico e della restaurazione · Cervaro · 1865 Nati (an_ua20364665) · https://antenati.cultura.gov.it/ark:/12657/an_ua20364665/04Q6GdQ"
+        },
+        {
+          "title": "New York Passenger Arrival Lists (6 Aug 1923 — SS Carmania)",
+          "status": "Verified",
+          "citation": "NARA M237 / T715 (via Findmypast, phase2_batch5_deep.md) · 'Antonio Conale', age 49, b. 1874 Italy, last res. Felling, England · Mother: Pasqua Di Ponio · Joining Cousin: Pasquolo [Pasquale] Di Ponio"
+        },
+        {
+          "title": "Portale Antenati — Cervaro Matrimoni 1850–1861 & Nati 1860–1865 Exhaustive Audit",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Cervaro · Matrimoni 1850–1861 (an_ua20364498–an_ua20364509) & Nati 1860–1865 (an_ua20364660–an_ua20364665)"
+        }
+      ],
+      "researchNextStep": {
+        "badge": "Italian Civil / Parish",
+        "headline": "Unlock Antonio Canale’s Father in Cervaro (Post-1865 Birth Act)",
+        "citation": "Comune di Cervaro (FR) / Parrocchia di Santa Maria Maggiore · Registro Nati 1871–1874 (priority: Dec 1873, mother Pasqua Di Ponio) & Matrimoni 1862–1873",
+        "unlocks": "Names Antonio Canale’s father — instantly chaining backward through Cervaro’s complete 1810–1865 registers already digitized on Portale Antenati!"
+      }
+    },
+    {
+      "id": "p_m_benedetta_cialone",
+      "name": "Benedetta Cialone (also Chalone, Canale, Sunley & Bianco)",
+      "shortName": "Benedetta Cialone",
+      "sex": "F",
+      "generation": 5,
+      "branch": "canale",
+      "side": "megan",
+      "relationToRoot": "Wife's Maternal 2× Great-Grandmother",
+      "relationToMegan": "Maternal 2× Great-Grandmother",
+      "lifespan": "27 May 1875 – 1949",
+      "primaryPlace": "Isola del Liri (Frosinone, Italy), Hull & Bridlington (East Yorkshire)",
+      "occupation": "Domestic Housemaid (1901), Boot Repairer's Assistant (1911), Organ Grinder (1921)",
+      "fatherId": "p_m_angelantonio_cialone",
+      "motherId": "p_m_eleonora_caringi",
+      "marriages": [
+        {
+          "spouseId": "p_m_antonio_canale",
+          "date": "c. 1895–1912 (unmarried union)",
+          "place": "Kingston upon Hull, East Riding of Yorkshire",
+          "note": "Long-term partner of Antonio Canale (~12 years); testified unmarried at Bridlington Police Court, 30 Nov 1917."
+        }
+      ],
+      "otherMarriages": [
+        {
+          "spouse": "Alfred Sunley (c. 1881–1934, Organ Grinder)",
+          "date": "Q4 (Oct–Dec) 1917",
+          "place": "Bridlington, East Riding of Yorkshire",
+          "note": "GRO Marriages Dec 1917 Bridlington Vol 9d p.703 (after Registrar-General consent noted in Bridlington Free Press, 30 Nov 1917). Sons Albert Sunley (b. c. 1918) and Alfred Sunley/Bianco (b. 1 Jul 1924). Alfred died Q1 1934 Hull (Vol 9d p.376)."
+        },
+        {
+          "spouse": "Giuseppe Bianco (5 Apr 1866 – 25 Aug 1951, Street Musician)",
+          "date": "Q3 (Jul–Sep) 1935",
+          "place": "Kingston upon Hull, East Riding of Yorkshire",
+          "note": "GRO Marriages Sep 1935 Hull Vol 9d p.802; living together at 19 Canning Street, Hull in 1939 Register (RG101/3163C/012/41)."
+        }
+      ],
+      "residences": [
+        "Contrada Selva (unnumbered house), Isola del Liri, Terra di Lavoro (Frosinone), Italy (birth, 27 May 1875)",
+        "10 Jackson Place, North Street, Kingston upon Hull (1901 Census — niece of Domenico & Dolorosa Di Felice)",
+        "30 & 20 & 54 North Street, Kingston upon Hull (1906–1912)",
+        "2 Rothbone Row, Bridlington, East Riding of Yorkshire (1917–1921 Census)",
+        "19 Canning Street, Kingston upon Hull (1939 Register)"
+      ],
+      "siblingNotes": [
+        {
+          "name": "Maria Rosa Cialone (1 Aug 1877 – 18 Nov 1940)",
+          "detail": "Full younger sister born 1 Aug 1877 at contrada la Selva, Isola del Liri to Angelantonio Cialone & Eleonora Caringi (Atto N. 178, Archivio di Stato di Frosinone, an_ua36010731/581rJbk). Marginal annotations prove she married Giuseppe Recchia (son of Francesco, of Sora) on 6 October 1896 and died in Isola del Liri on 18 November 1940 (Atto N. 113 Parte 1 Serie A) — living her whole life beside the Liri waterfalls while her older sister Benedetta weathered the Yorkshire coast and wartime Hull."
+        },
+        {
+          "name": "Rosa Cialone (d. 8 Nov 1835, Isola)",
+          "detail": "Older half-sister from father Angelantonio Cialone's first marriage (12 Jan 1833) to Cesarina Celestina Galante; died in infancy 8 Nov 1835 (Isola 1835 Morti Indice, an_ua20367802)."
+        }
+      ],
+      "bio": "Maternal great-great-grandmother of Megan Rose Wilson (née Garfield), whose exact birth record was unlocked in Italy's Portale Antenati to the very day recorded sixty-four years later on the 1939 England & Wales Register. Born at 2:20 PM on 27 May 1875 in an unnumbered peasant cottage in contrada Selva, Isola del Liri — the dramatic waterfall and paper-mill town of southern Lazio — she was the daughter of the 67-year-old contadino Angelantonio Cialone (born under Napoleonic rule in 1809!) and his 22-year-old second wife Eleonora Caringi. Neither parent could sign their name, and Benedetta likewise testified in Bridlington court in 1917 that she could neither read nor write; yet she preserved her exact birth date (27 May 1875) across six decades and named her eldest daughter Angelina (after her father Angelantonio). Leaving Isola del Liri for England as a young woman while her younger sister Maria Rosa stayed behind and married in Sora, Benedetta settled in Hull's Italian enclave off North Street (appearing as niece of Domenico and Dolorosa Di Felice in 1901) and spent twelve years with fellow Terra di Liri migrant Antonio Canale of Cervaro, bearing children Raffaele ('Ralph', 1904), two infant Alfreds (1906, 1907), Rosa (1909), and Filomena (1912). After leaving Canale due to ill-treatment around 1912–1913, she rebuilt her life in Bridlington as an independent organ grinder — smiling as she left Bridlington Police Court in November 1917 upon being discharged under the First Offenders' Act to marry fellow organ grinder Alfred Sunley, and famously defending her household in 1919 after a 'fair fight'. Following Sunley's death (1934), she married veteran Italian street musician Giuseppe Bianco in Hull (1935) and died in the Buckrose district in early 1949, aged 73.",
+      "researchNotes": "EXACT PRIMARY MATCH: 1939 Register (RG101/3163C/012/41) gives birth date '27 May 1875'; 1921 Census gives birthplace 'Italy Isilia de. Lir.' (1911: 'L'Irisa'); Isola del Liri 1875 Nati Atto N. 98 (an_ua36010729/wl416oE) records Benedetta Cialone born 27 May 1875 at 2:20 PM in contrada Selva, with ZERO marginal marriage note (confirming she left Isola del Liri unmarried). Checked 1874, 1876, and 1877 Isola del Liri Nati indexes confirming no other Benedetta Cialone was born in those years.",
+      "events": [
+        {
+          "year": "1875",
+          "date": "27 May 1875 (2:20 PM)",
+          "type": "Birth",
+          "place": "Contrada Selva, Isola del Liri, Terra di Lavoro (Frosinone), Italy",
+          "detail": "Atto di Nascita N. 98 (declared same day at 5:15 PM by father Angelantonio Cialone, age 67, contadino; mother Eleonora Caringi, age 22, contadina)."
+        },
+        {
+          "year": "1901",
+          "date": "31 Mar 1901",
+          "type": "Census",
+          "place": "10 Jackson Place, North Street, Kingston upon Hull",
+          "detail": "Enumerated as 'Benedetta Chalone', niece, single, age 28, Domestic Housemaid, born Italy, in household of Domenico & Dolorosa Di Felice."
+        },
+        {
+          "year": "1904",
+          "date": "5 Apr 1904",
+          "type": "Birth of Child",
+          "place": "Humber, Kingston upon Hull",
+          "detail": "Birth of son Raffaele ('Ralph') Canale (maternal great-grandfather of Megan)."
+        },
+        {
+          "year": "1911",
+          "date": "2 Apr 1911",
+          "type": "Census",
+          "place": "54 North Street, Kingston upon Hull",
+          "detail": "Enumerated as 'Benedetta Canale', wife, age 32, assisting in boot-repair business, born 'L'Irisa' [Isola del Liri], Italian."
+        },
+        {
+          "year": "1917",
+          "date": "30 Nov 1917 / Q4 1917",
+          "type": "Marriage",
+          "place": "Bridlington, East Riding of Yorkshire",
+          "detail": "Discharged under First Offenders' Act at Bridlington Police Court (Bridlington Free Press 30 Nov 1917) and married organ grinder Alfred Sunley (GRO Dec 1917 Bridlington 9d/703)."
+        },
+        {
+          "year": "1921",
+          "date": "19 Jun 1921",
+          "type": "Census",
+          "place": "2 Rothbone Row, Bridlington",
+          "detail": "Enumerated as 'Benedetta Sunley', 44y 1m, Organ Grinder (own account), born 'Italy Isilia de. Lir.', with Alfred Sunley and children Ralph, Rose, Philomena Canale & Albert Sunley."
+        },
+        {
+          "year": "1935",
+          "date": "Q3 1935",
+          "type": "Marriage",
+          "place": "Kingston upon Hull",
+          "detail": "Remarried street musician Giuseppe Bianco (GRO Sep 1935 Hull 9d/802)."
+        },
+        {
+          "year": "1939",
+          "date": "29 Sep 1939",
+          "type": "Register",
+          "place": "19 Canning Street, Kingston upon Hull",
+          "detail": "1939 Register (RG101/3163C/012/41): 'Bernadetta Bianco', exact DOB '27 May 1875', with Giuseppe Bianco (b. 5 Apr 1866, Street Musician)."
+        },
+        {
+          "year": "1949",
+          "date": "Q1 (Jan–Mar) 1949",
+          "type": "Death",
+          "place": "Buckrose (Bridlington), East Riding of Yorkshire",
+          "detail": "Died as 'Bernadetta Bianco', aged 73 (GRO Deaths Mar 1949 Buckrose Vol 2A p.21)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Portale Antenati — Isola del Liri 1875 Atto di Nascita N. 98",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Frosinone · Stato civile italiano · Isola del Liri · Registro 175 (Nati 1875), pag. 20, Atto N. 98 · https://antenati.cultura.gov.it/ark:/12657/an_ua36010729/wl416oE"
+        },
+        {
+          "title": "1939 England & Wales Register",
+          "status": "Verified",
+          "citation": "TNA RG101/3163C/012/41 · 19 Canning Street, Kingston upon Hull · Bernadetta Bianco, DOB 27 May 1875"
+        },
+        {
+          "title": "1921 England & Wales Census",
+          "status": "Verified",
+          "citation": "TNA RG15/23865 RD526 RS2 ED4 Sch 342 · 2 Rothbone Row, Bridlington · Benedetta Sunley, Organ Grinder, b. Italy Isilia de. Lir."
+        },
+        {
+          "title": "Bridlington Free Press (30 Nov 1917)",
+          "status": "Verified",
+          "citation": "Bridlington Free Press, 30 Nov 1917, p.2 · 'A Mix Up of Relationship. Bride Elect in Court. Case Under Aliens Order'"
+        },
+        {
+          "title": "GRO Death Index (1949)",
+          "status": "Verified",
+          "citation": "GRO Deaths Mar 1949 · BIANCO, Bernadetta, age 73 · Buckrose · Vol 2A, p.21"
+        }
+      ]
+    },
+    {
+      "id": "p_m_angelantonio_cialone",
+      "name": "Angelo Antonio (\"Angelantonio\") Cialone",
+      "shortName": "Angelantonio Cialone",
+      "sex": "M",
+      "generation": 6,
+      "branch": "canale",
+      "side": "megan",
+      "relationToRoot": "Wife's Maternal 3× Great-Grandfather",
+      "relationToMegan": "Maternal 3× Great-Grandfather",
+      "lifespan": "1 Jun 1809 – after Aug 1877",
+      "primaryPlace": "Isola del Liri (Contrada Selva), Terra di Lavoro (Frosinone), Italy",
+      "occupation": "Contadino (Peasant Farmer)",
+      "fatherId": "p_m_antonio_cialone",
+      "motherId": "p_m_antonia_altobelli",
+      "marriages": [
+        {
+          "spouseId": "p_m_eleonora_caringi",
+          "date": "18 Aug 1872",
+          "place": "Isola del Liri, Circondario di Sora, Terra di Lavoro, Italy"
+        }
+      ],
+      "otherMarriages": [
+        {
+          "spouse": "Cesarina Celestina Galante (b. c. 1802–1803, Isola; d. before Aug 1872)",
+          "date": "12 Jan 1833",
+          "place": "San Lorenzo Martire, Isola (Isola del Liri), Terra di Lavoro, Italy",
+          "note": "First marriage (Atto N. 3, an_ua20367753/04QdKXa), aged 23, with both parents Antonio Cialone & Antonia Altobelli alive and consenting. Cesarina (aged 30) was daughter of the late Loreto Galante & late Maria Angiola Alvini. Their daughter Rosa Cialone died 8 Nov 1835 (Isola 1835 Morti Indice)."
+        }
+      ],
+      "residences": [
+        "Università di Isola (Isola del Liri), Kingdom of Naples / Two Sicilies / Kingdom of Italy (1809–after Aug 1877)",
+        "Contrada Selva, Isola del Liri (1875 & 1877 births of daughters Benedetta and Maria Rosa)"
+      ],
+      "siblingNotes": [
+        {
+          "name": "Innocenzo Cialone (m. 7 Nov 1825, Isola)",
+          "detail": "Elder brother; married Arcangela Mostavoli in Isola on 7 November 1825, recorded as son of Antonio Cialone & Antonia Altobelli (Isola 1825 Matrimoni Indice #6, an_ua20367651)."
+        }
+      ],
+      "bio": "Maternal 3× great-grandfather of Megan Rose Wilson (née Garfield), whose remarkable lifespan bridged Napoleon's Italy and the birth of the unified Italian Kingdom. Born on 1 June 1809 in the first year of civil registration instituted under King Joachim Murat of Naples, Angelo Antonio was registered the very next day before Mayor Carlo di Fede by his 40-year-old peasant father Antonio Cialone (with parish priest Loreto Meduzzi, aged 76, serving as witness). He worked his entire life as a contadino (peasant farmer) in Isola del Liri, unable to sign his name yet deeply embedded in village life — standing alongside his 70-year-old father as marriage witnesses in 1840. First married at age 23 on 12 January 1833 to Cesarina Celestina Galante in the parish church of San Lorenzo Martire, he was left a widower in his sixties and remarried on 18 August 1872, aged 63, to 20-year-old Eleonora Caringi — a 43-year age gap that created an extraordinary chronological leap in the family tree. Six years later, on 11 February 1878, a clerk at the State Archive of Caserta inscribed a formal marginal annotation at the foot of Angelo Antonio's 1809 Napoleonic birth act recording his 1872 marriage to Eleonora Caringi — forging a legally unbroken link across sixty-nine years. Living in contrada Selva, he fathered Benedetta (27 May 1875, at age 65/66) and Maria Rosa (1 August 1877, at age 68 — recorded as '75' by the clerk).",
+      "researchNotes": "IRONCLAD PROOF: The 11 Feb 1878 Caserta archive marginal annotation directly on the 1 June 1809 birth act (an_ua20367899/Lz1vdqE) reads verbatim: 'A 18 Agosto 1872 l'Uff. dello Stato Civile d'Isola sposò Angelantonio Cialone con Eleonora Caringi. Caserta 11 Febbraio 1878.' This eliminates any possibility of homonym confusion (e.g., the younger paper-maker Angelo Antonio Cialone aged 36 in 1850). Isola del Liri Morti 1862–1892 are not yet on Portale Antenati, so his exact death date after 2 Aug 1877 remains to be checked in Comune di Isola del Liri / 1878–1892 Morti.",
+      "events": [
+        {
+          "year": "1809",
+          "date": "1 Jun 1809",
+          "type": "Birth",
+          "place": "Isola (Isola del Liri), Terra di Lavoro, Kingdom of Naples",
+          "detail": "Atto di Nascita N. 13 (declared 2 Jun 1809 by father Antonio Cialone, age 40, contadino; mother Antonia Altobelli). Annotated 11 Feb 1878 at Caserta with his 18 Aug 1872 marriage to Eleonora Caringi."
+        },
+        {
+          "year": "1833",
+          "date": "12 Jan 1833",
+          "type": "Marriage",
+          "place": "San Lorenzo Martire, Isola (Isola del Liri)",
+          "detail": "First marriage (Atto N. 3), aged 23, contadino, to Cesarina Celestina Galante (aged 30), with living parents Antonio Cialone & Antonia Altobelli consenting."
+        },
+        {
+          "year": "1840",
+          "date": "1840",
+          "type": "Witness",
+          "place": "Isola (Isola del Liri)",
+          "detail": "Stood as witness alongside his father Antonio Cialone (age 70) at Isola 1840 Matrimoni Act 20, recorded as Angelo Antonio Cialone, age 31, contadino."
+        },
+        {
+          "year": "1872",
+          "date": "18 Aug 1872",
+          "type": "Marriage",
+          "place": "Isola del Liri, Circondario di Sora, Terra di Lavoro",
+          "detail": "Second marriage (Atto N. 21), widower of Cesarina Galante, aged 63, contadino, to Eleonora Caringi (aged 20 completed)."
+        },
+        {
+          "year": "1875",
+          "date": "27 May 1875",
+          "type": "Birth of Child",
+          "place": "Contrada Selva, Isola del Liri",
+          "detail": "Declared birth of daughter Benedetta Cialone (Atto N. 98; age stated as 67)."
+        },
+        {
+          "year": "1877",
+          "date": "1 Aug 1877",
+          "type": "Birth of Child",
+          "place": "Contrada la Selva, Isola del Liri",
+          "detail": "Declared birth of daughter Maria Rosa Cialone (Atto N. 178; age stated as 75)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Portale Antenati — Isola 1809 Napoleonic Atto di Nascita N. 13 (with 1878 Margin Note)",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Stato civile napoleonico e della restaurazione · Isola · 1809 Nati, pag. 12, Num. 13 · https://antenati.cultura.gov.it/ark:/12657/an_ua20367899/Lz1vdqE"
+        },
+        {
+          "title": "Portale Antenati — Isola 1833 Atto di Matrimonio N. 3 (First Marriage)",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Isola · 1833 Matrimoni, pag. 4, Num. 3 · https://antenati.cultura.gov.it/ark:/12657/an_ua20367753/04QdKXa"
+        },
+        {
+          "title": "Portale Antenati — Isola del Liri 1872 Atto di Matrimonio N. 21 (Second Marriage)",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Frosinone · Stato civile italiano · Isola del Liri · Registro 622 (Matrimoni 1872), pag. 14, Atto N. 21 · https://antenati.cultura.gov.it/ark:/12657/an_ua36011243/wrP9xvG"
+        },
+        {
+          "title": "Portale Antenati — Isola del Liri 1875 & 1877 Nati (Daughters Benedetta & Maria Rosa)",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Frosinone · Isola del Liri · 1875 Nati Atto 98 (an_ua36010729/wl416oE) & 1877 Nati Atto 178 (an_ua36010731/581rJbk)"
+        }
+      ]
+    },
+    {
+      "id": "p_m_eleonora_caringi",
+      "name": "Eleonora Caringi",
+      "shortName": "Eleonora Caringi",
+      "sex": "F",
+      "generation": 6,
+      "branch": "canale",
+      "side": "megan",
+      "relationToRoot": "Wife's Maternal 3× Great-Grandmother",
+      "relationToMegan": "Maternal 3× Great-Grandmother",
+      "lifespan": "c. 1851–1852 – after Aug 1877",
+      "primaryPlace": "Isola del Liri (Contrada Selva), Terra di Lavoro (Frosinone), Italy",
+      "occupation": "Contadina (Peasant Farmer)",
+      "fatherId": "p_m_giuseppe_antonio_caringi",
+      "motherId": "p_m_vittoria_galante",
+      "marriages": [
+        {
+          "spouseId": "p_m_angelantonio_cialone",
+          "date": "18 Aug 1872",
+          "place": "Isola del Liri, Circondario di Sora, Terra di Lavoro, Italy"
+        }
+      ],
+      "otherMarriages": [],
+      "residences": [
+        "Isola del Liri, Terra di Lavoro (Frosinone), Italy (birth c. 1851–1852; 1872 marriage)",
+        "Contrada Selva, Isola del Liri (1875 & 1877)"
+      ],
+      "siblingNotes": [
+        {
+          "name": "Raffaele Caringi (b. 4 Jan 1853, Isola)",
+          "detail": "Younger brother born 4 Jan 1853 and baptised 5 Jan 1853 at San Lorenzo Martire, Isola, to Antonio Caringi & Vittoria Galante (1853 Nati Atto N. 4, an_ua20367943/5xPdrJV)."
+        },
+        {
+          "name": "Maria Caringi (b. 6 Dec 1853, Isola)",
+          "detail": "Younger sister born & baptised 6 Dec 1853 at San Lorenzo Martire, Isola, to Antonio Caringi & Vittoria Galante (1853 Nati Atto N. 154, an_ua20367943/5YDB1xB)."
+        }
+      ],
+      "bio": "Maternal 3× great-grandmother of Megan Rose Wilson (née Garfield), named in honour of her paternal grandmother Eleonora Persia of Castelluccio. Born around 1851–1852 shortly after her parents Giuseppe Antonio ('Antonio') Caringi and Vittoria Galante married in Castelluccio on 24 January 1851 and settled in Isola del Liri, Eleonora was recorded on her 18 August 1872 civil marriage act as 'aged 20 completed' ('di anni venti compiti'), born and domiciled in Isola del Liri, contadina, daughter of living contadini Antonio Caringi and Vittoria Galante. Marrying the 63-year-old widower Angelantonio Cialone in Isola del Liri in August 1872, she bore Benedetta Cialone on 27 May 1875 (aged 22) and Maria Rosa Cialone on 1 August 1877 (aged 26) in contrada Selva.",
+      "researchNotes": "Parentage locked by Isola del Liri 1872 Matrimoni Atto N. 21 ('figlia di Antonio, e Vittoria Galante'), corroborated by her parents' 1853 Isola births (Raffaele & Maria) and their 24 Jan 1851 Castelluccio marriage (where groom Giuseppe Antonio Caringi's late mother was Eleonora Persia — namesake of Eleonora Caringi). Not indexed in Isola or Castelliri 1851–1852 main Nati registers (including Isola Nov–Dec 1851 Supplemento checked page-by-page); likely registered in late 1851/1852 in neighbouring Sora (5 km away) or in Isola 1852 Supplemento / church baptism register.",
+      "events": [
+        {
+          "year": "1851",
+          "date": "c. 1851–1852",
+          "type": "Birth",
+          "place": "Isola del Liri (or Sora/Castelluccio), Terra di Lavoro, Italy",
+          "detail": "Aged '20 completed' on 18 Aug 1872, aged 22 in May 1875, aged 26 in Aug 1877."
+        },
+        {
+          "year": "1872",
+          "date": "18 Aug 1872",
+          "type": "Marriage",
+          "place": "Isola del Liri, Terra di Lavoro",
+          "detail": "Married widower Angelantonio Cialone (age 63) at Casa Comunale di Isola del Liri (Atto N. 21; banns published 12 & 19 May 1872)."
+        },
+        {
+          "year": "1875",
+          "date": "27 May 1875",
+          "type": "Birth of Child",
+          "place": "Contrada Selva, Isola del Liri",
+          "detail": "Birth of daughter Benedetta Cialone (Atto N. 98)."
+        },
+        {
+          "year": "1877",
+          "date": "1 Aug 1877",
+          "type": "Birth of Child",
+          "place": "Contrada la Selva, Isola del Liri",
+          "detail": "Birth of daughter Maria Rosa Cialone (Atto N. 178)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Portale Antenati — Isola del Liri 1872 Atto di Matrimonio N. 21",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Frosinone · Isola del Liri · Registro 622 (Matrimoni 1872), pag. 14, Atto N. 21 · https://antenati.cultura.gov.it/ark:/12657/an_ua36011243/wrP9xvG"
+        },
+        {
+          "title": "Portale Antenati — Isola del Liri 1875 Atto di Nascita N. 98 (Benedetta Cialone)",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Frosinone · Isola del Liri · 1875 Nati, pag. 20, Atto N. 98 · https://antenati.cultura.gov.it/ark:/12657/an_ua36010729/wl416oE"
+        },
+        {
+          "title": "Portale Antenati — Isola del Liri 1877 Atto di Nascita N. 178 (Maria Rosa Cialone)",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Frosinone · Isola del Liri · 1877 Nati, pag. 64, Atto N. 178 · https://antenati.cultura.gov.it/ark:/12657/an_ua36010731/581rJbk"
+        }
+      ]
+    },
+    {
+      "id": "p_m_antonio_cialone",
+      "name": "Antonio Cialone",
+      "shortName": "Antonio Cialone",
+      "sex": "M",
+      "generation": 7,
+      "branch": "canale",
+      "side": "megan",
+      "relationToRoot": "Wife's Maternal 4× Great-Grandfather",
+      "relationToMegan": "Maternal 4× Great-Grandfather",
+      "lifespan": "c. 1768–1769 – 12 Mar 1849",
+      "primaryPlace": "Isola (Isola del Liri), Terra di Lavoro (Frosinone), Italy",
+      "occupation": "Contadino (Peasant Farmer)",
+      "fatherId": "p_m_giovanbattista_cialone",
+      "motherId": "p_m_dorotea_cialone",
+      "marriages": [
+        {
+          "spouseId": "p_m_antonia_altobelli",
+          "date": "before 1809 (pre-civil registration)",
+          "place": "Isola (Isola del Liri), Kingdom of Naples"
+        }
+      ],
+      "otherMarriages": [],
+      "residences": [
+        "Isola (Isola del Liri), District of Sora, Terra di Lavoro (c. 1768–1849)"
+      ],
+      "siblingNotes": [
+        {
+          "name": "Evangelista Cialone (d. 10 Sep 1842, Isola — probable half-brother or brother)",
+          "detail": "Contadino of Isola, son of Giovan Battista Cialone & Domenica Saccucci (Isola 1842 Morti Indice #11, an_ua20367809), suggesting Giovan Battista Cialone may have married twice or the informants in 1849 remembered Dorotea's given name without her surname."
+        }
+      ],
+      "bio": "Maternal 4× great-grandfather of Megan Rose Wilson (née Garfield), born in Isola (Isola del Liri) around 1768–1769 during the reign of Ferdinand IV of Naples, son of Giovan Battista Cialone and Dorotea. Remarkably consistent across forty years of Napoleonic and Bourbon civil records, his age was recorded as 40 in June 1809 (when he registered his son Angelo Antonio's birth), 70 in 1840 (when father and son stood together as marriage witnesses), and 80 at his death at home on 12 March 1849. A lifelong contadino, he married Antonia Altobelli before civil registration began in 1809; both parents attended and consented to Angelo Antonio's first marriage in January 1833. Widowed in January 1836, Antonio lived another thirteen years until his death on 12 March 1849, reported to Mayor Giustiniano Nicolucci by peasant Giuseppe Rea and paper-maker ('Cartaro') Alfonso Venditti.",
+      "researchNotes": "Verified across five independent primary records: 1809 Birth Act N. 13 (age 40), 1825 Marriage Index (son Innocenzo), 1833 Marriage Act N. 3 (alive & consenting), 1836 Death Act N. 9 (Antonia Altobelli explicitly named 'Moglie di Antonio Cialone'), 1840 Marriage Witness (age 70), and 1849 Death Act N. 31 (died 12 Mar 1849, age 80, contadino, born Isola, son of fu Giovanbattista Cialone & fu Dorotea). Checked Isola Morti indexes 1840–1855 confirming no other Antonio Cialone died in that span.",
+      "events": [
+        {
+          "year": "1769",
+          "date": "c. 1768–1769",
+          "type": "Birth",
+          "place": "Isola (Isola del Liri), Kingdom of Naples",
+          "detail": "Age 40 in Jun 1809, age 70 in 1840, age 80 at death in Mar 1849."
+        },
+        {
+          "year": "1809",
+          "date": "2 Jun 1809",
+          "type": "Birth of Child",
+          "place": "Isola (Isola del Liri)",
+          "detail": "Declared birth of son Angelo Antonio Cialone (b. 1 Jun 1809) before Mayor Carlo di Fede (Num. 13)."
+        },
+        {
+          "year": "1833",
+          "date": "12 Jan 1833",
+          "type": "Witness",
+          "place": "Isola (Isola del Liri)",
+          "detail": "Present with wife Antonia Altobelli giving parental consent to son Angelo Antonio's first marriage."
+        },
+        {
+          "year": "1836",
+          "date": "21 Jan 1836",
+          "type": "Bereavement",
+          "place": "Isola (Isola del Liri)",
+          "detail": "Death of wife Antonia Altobelli, aged 59 ('Moglie di Antonio Cialone')."
+        },
+        {
+          "year": "1840",
+          "date": "1840",
+          "type": "Witness",
+          "place": "Isola (Isola del Liri)",
+          "detail": "Witness (aged 70, contadino) alongside son Angelo Antonio (aged 31) at Isola 1840 Matrimoni Act 20."
+        },
+        {
+          "year": "1849",
+          "date": "12 Mar 1849",
+          "type": "Death",
+          "place": "Isola (Isola del Liri), Terra di Lavoro",
+          "detail": "Died at home aged 80 (Atto di Morte N. 31, declared 13 Mar 1849); son of late Giovanbattista Cialone & late Dorotea."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Portale Antenati — Isola 1849 Atto di Morte N. 31",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Isola · 1849 Morti, pag. 17, f.138, Num. 31 · https://antenati.cultura.gov.it/ark:/12657/an_ua20367858/LejDvvl"
+        },
+        {
+          "title": "Portale Antenati — Isola 1809 Atto di Nascita N. 13 (Son Angelo Antonio)",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Isola · 1809 Nati, pag. 12, Num. 13 · https://antenati.cultura.gov.it/ark:/12657/an_ua20367899/Lz1vdqE"
+        },
+        {
+          "title": "Portale Antenati — Isola 1836 Atto di Morte N. 9 (Wife Antonia Altobelli)",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Isola · 1836 Morti, pag. 6, Num. 9 · https://antenati.cultura.gov.it/ark:/12657/an_ua20367844/0nED96n"
+        }
+      ]
+    },
+    {
+      "id": "p_m_antonia_altobelli",
+      "name": "Antonia Altobelli",
+      "shortName": "Antonia Altobelli",
+      "sex": "F",
+      "generation": 7,
+      "branch": "canale",
+      "side": "megan",
+      "relationToRoot": "Wife's Maternal 4× Great-Grandmother",
+      "relationToMegan": "Maternal 4× Great-Grandmother",
+      "lifespan": "c. 1776–1777 – 21 Jan 1836",
+      "primaryPlace": "Isola (Isola del Liri), Terra di Lavoro (Frosinone), Italy",
+      "occupation": "Contadina (Peasant Farmer)",
+      "fatherId": "p_m_giuseppe_altobelli",
+      "motherId": "p_m_vittoria_urbini",
+      "marriages": [
+        {
+          "spouseId": "p_m_antonio_cialone",
+          "date": "before 1809 (pre-civil registration)",
+          "place": "Isola (Isola del Liri), Kingdom of Naples"
+        }
+      ],
+      "otherMarriages": [],
+      "residences": [
+        "Isola (Isola del Liri), District of Sora, Terra di Lavoro (c. 1776–1836)"
+      ],
+      "siblingNotes": [],
+      "bio": "Maternal 4× great-grandmother of Megan Rose Wilson (née Garfield), born in Isola (Isola del Liri) around 1776–1777 to Giuseppe Altobelli and Vittoria Urbini. Married to contadino Antonio Cialone before civil registration began in 1809, she was mother of Innocenzo Cialone (m. 1825) and Angelo Antonio Cialone (b. 1 June 1809), attending Angelo Antonio's first wedding at San Lorenzo Martire in January 1833 to give her consent. She died at home in Isola on 21 January 1836, aged 59, explicitly recorded as 'Moglie di Antonio Cialone'.",
+      "researchNotes": "Native-resolution IIIF crop of Isola 1836 Morti Atto N. 9 (an_ua20367844/0nED96n) confirmed her mother's exact surname as 'Urbini' ('Vittoria Urbini' — a major Isola surname — correcting the slightly ambiguous cursive on the 1836 annual index).",
+      "events": [
+        {
+          "year": "1777",
+          "date": "c. 1776–1777",
+          "type": "Birth",
+          "place": "Isola (Isola del Liri), Kingdom of Naples",
+          "detail": "Aged 59 at death on 21 Jan 1836."
+        },
+        {
+          "year": "1809",
+          "date": "1 Jun 1809",
+          "type": "Birth of Child",
+          "place": "Isola (Isola del Liri)",
+          "detail": "Birth of son Angelo Antonio Cialone (Num. 13)."
+        },
+        {
+          "year": "1833",
+          "date": "12 Jan 1833",
+          "type": "Witness",
+          "place": "Isola (Isola del Liri)",
+          "detail": "Present with husband Antonio Cialone giving parental consent at son Angelo Antonio's first marriage."
+        },
+        {
+          "year": "1836",
+          "date": "21 Jan 1836",
+          "type": "Death",
+          "place": "Isola (Isola del Liri), Terra di Lavoro",
+          "detail": "Died at home aged 59 (Atto di Morte N. 9, declared 22 Jan 1836); contadina, daughter of late Giuseppe Altobelli & late Vittoria Urbini, wife of Antonio Cialone."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Portale Antenati — Isola 1836 Atto di Morte N. 9",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Isola · 1836 Morti, pag. 6, Num. 9 · https://antenati.cultura.gov.it/ark:/12657/an_ua20367844/0nED96n"
+        },
+        {
+          "title": "Portale Antenati — Isola 1809 Atto di Nascita N. 13 (Son Angelo Antonio)",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Isola · 1809 Nati, pag. 12, Num. 13 · https://antenati.cultura.gov.it/ark:/12657/an_ua20367899/Lz1vdqE"
+        }
+      ]
+    },
+    {
+      "id": "p_m_giuseppe_antonio_caringi",
+      "name": "Giuseppe Antonio Maria (\"Antonio\") Caringi",
+      "shortName": "Antonio Caringi",
+      "sex": "M",
+      "generation": 7,
+      "branch": "canale",
+      "side": "megan",
+      "relationToRoot": "Wife's Maternal 4× Great-Grandfather",
+      "relationToMegan": "Maternal 4× Great-Grandfather",
+      "lifespan": "17 May 1821 – after Aug 1872",
+      "primaryPlace": "Castelluccio (Castelliri) & Isola del Liri, Terra di Lavoro (Frosinone), Italy",
+      "occupation": "Contadino (Peasant Farmer)",
+      "fatherId": "p_m_sisto_caringi",
+      "motherId": "p_m_eleonora_persia",
+      "marriages": [
+        {
+          "spouseId": "p_m_vittoria_galante",
+          "date": "24 Jan 1851",
+          "place": "Castelluccio (Castelliri), District of Sora, Terra di Lavoro, Italy"
+        }
+      ],
+      "otherMarriages": [],
+      "residences": [
+        "Castelluccio (oggi Castelliri), District of Sora, Terra di Lavoro (birth 17 May 1821)",
+        "Isola (Isola del Liri), District of Sora, Terra di Lavoro (by Jan 1851–after Aug 1872)"
+      ],
+      "siblingNotes": [],
+      "bio": "Maternal 4× great-grandfather of Megan Rose Wilson (née Garfield), born and baptised on 17 May 1821 in Castelluccio (now Castelliri, 2 km northwest of Isola del Liri) as Giuseppe Antonio Maria Caringi, son of Sisto Caringi and Eleonora Persia. Both parents had died by September 1849 (his mother in January 1837, his father in Isola on 3 September 1849). Having settled just down the road in Isola as a contadino, he returned to Castelluccio on 24 January 1851, aged 29 (stated as 30), to marry 22-year-old Vittoria Galante, submitting his complete marriage processetto bundle containing birth extracts for both spouses and death extracts for both of his late parents (while swearing with four witnesses that the death place of his paternal grandfather Donato Caringi was unknown). Known in Isola civil records simply as 'Antonio Caringi', he and Vittoria named their daughter Eleonora after his late mother Eleonora Persia, and also baptised children Raffaele (4 Jan 1853) and Maria (6 Dec 1853) at San Lorenzo Martire in Isola. Both he and Vittoria were living as contadini in Isola del Liri when Eleonora married Angelantonio Cialone on 18 August 1872.",
+      "researchNotes": "Exact birth date 17 May 1821 unlocked from the certified birth extract bound inside his 1851 Castelluccio Matrimoni processetti (an_ua20363831/wbz3XPA), directly linking his marriage act (an_ua20363880/wkl3YKB) to Isola's 1853 Caringi births and 1872 Cialone-Caringi marriage.",
+      "events": [
+        {
+          "year": "1821",
+          "date": "17 May 1821",
+          "type": "Birth",
+          "place": "Castelluccio (Castelliri), Terra di Lavoro",
+          "detail": "Born & baptised 17 May 1821 (Atto di Nascita N. 21) as Giuseppe Antonio Maria Caringi, son of Sisto Caringi (age 45) & Eleonora Persia (age 37)."
+        },
+        {
+          "year": "1851",
+          "date": "24 Jan 1851",
+          "type": "Marriage",
+          "place": "Castelluccio (Castelliri), Terra di Lavoro",
+          "detail": "Civil & church marriage (Atto N. 2) to Vittoria Galante (age 22), recorded as Giuseppe Antonio Caringi, contadino domiciled in Isola."
+        },
+        {
+          "year": "1853",
+          "date": "4 Jan & 6 Dec 1853",
+          "type": "Birth of Child",
+          "place": "Isola (Isola del Liri)",
+          "detail": "Declared births of children Raffaele (Atto N. 4) and Maria (Atto N. 154) as 'Antonio Caringi', contadino, with wife Vittoria Galante."
+        },
+        {
+          "year": "1872",
+          "date": "18 Aug 1872",
+          "type": "Marriage of Child",
+          "place": "Isola del Liri",
+          "detail": "Living contadino in Isola del Liri at marriage of daughter Eleonora Caringi to Angelantonio Cialone (Atto N. 21)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Portale Antenati — Castelluccio 1851 Matrimoni Processetti (1821 Birth Extract)",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Castelluccio · 1851 Matrimoni, processetti, pag. 10 (extract of 1821 Nati Num. 21) · https://antenati.cultura.gov.it/ark:/12657/an_ua20363831/wbz3XPA"
+        },
+        {
+          "title": "Portale Antenati — Castelluccio 1851 Atto di Matrimonio N. 2",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Castelluccio · 1851 Matrimoni, pag. 5–6, Num. 2 · https://antenati.cultura.gov.it/ark:/12657/an_ua20363880/wkl3YKB"
+        },
+        {
+          "title": "Portale Antenati — Isola 1853 Nati (Children Raffaele & Maria)",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Isola · 1853 Nati, Atto N. 4 (an_ua20367943/5xPdrJV) & Atto N. 154 (an_ua20367943/5YDB1xB)"
+        }
+      ]
+    },
+    {
+      "id": "p_m_vittoria_galante",
+      "name": "Vittoria Galante",
+      "shortName": "Vittoria Galante",
+      "sex": "F",
+      "generation": 7,
+      "branch": "canale",
+      "side": "megan",
+      "relationToRoot": "Wife's Maternal 4× Great-Grandmother",
+      "relationToMegan": "Maternal 4× Great-Grandmother",
+      "lifespan": "26 Jan 1829 – after Aug 1872",
+      "primaryPlace": "Castelluccio (Castelliri) & Isola del Liri, Terra di Lavoro (Frosinone), Italy",
+      "occupation": "Contadina (Peasant Farmer)",
+      "fatherId": "p_m_francesco_antonio_galante",
+      "motherId": "p_m_caterina_viscogliosi",
+      "marriages": [
+        {
+          "spouseId": "p_m_giuseppe_antonio_caringi",
+          "date": "24 Jan 1851",
+          "place": "Castelluccio (Castelliri), District of Sora, Terra di Lavoro, Italy"
+        }
+      ],
+      "otherMarriages": [],
+      "residences": [
+        "Castelluccio (oggi Castelliri), Terra di Lavoro (1829–1851)",
+        "Isola (Isola del Liri), Terra di Lavoro (1851–after Aug 1872)"
+      ],
+      "siblingNotes": [],
+      "bio": "Maternal 4× great-grandmother of Megan Rose Wilson (née Garfield), born in Castelluccio (Castelliri) on 26 January 1829 and baptised the next day — just thirty-two days after her parents Francesco Antonio Galante and Caterina Viscogliosi celebrated their Christmas Day wedding at Santa Croce church on 25 December 1828. Raised as a contadina in Castelluccio, she married Isola-domiciled contadino Giuseppe Antonio ('Antonio') Caringi on 24 January 1851, two days before her twenty-second birthday, with both of her parents alive and present to give consent. Moving across the Liri to Isola del Liri, she raised Eleonora (b. c. 1851–1852), Raffaele (b. 4 Jan 1853), and Maria (b. 6 Dec 1853), and was living in Isola del Liri in August 1872.",
+      "researchNotes": "Exact birth date 26 Jan 1829 (bap. 27 Jan 1829, Atto N. 4) proven via the certified birth extract bound inside her 1851 marriage processetti (an_ua20363831/5GrYebE), locking her parents' ages (Francesco Galante age 30, Caterina Viscogliosi age 24) and matching their 25 Dec 1828 Christmas Day marriage to the exact year.",
+      "events": [
+        {
+          "year": "1829",
+          "date": "26 Jan 1829",
+          "type": "Birth",
+          "place": "Castelluccio (Castelliri), Terra di Lavoro",
+          "detail": "Born 26 Jan 1829, declared & baptised 27 Jan 1829 (Atto N. 4), daughter of Francesco Galante (age 30, contadino) & Caterina Viscogliosi (age 24)."
+        },
+        {
+          "year": "1851",
+          "date": "24 Jan 1851",
+          "type": "Marriage",
+          "place": "Castelluccio (Castelliri)",
+          "detail": "Married Giuseppe Antonio Caringi (Atto N. 2), with parents Francesco Galante & Caterina Viscogliosi consenting."
+        },
+        {
+          "year": "1853",
+          "date": "4 Jan & 6 Dec 1853",
+          "type": "Birth of Child",
+          "place": "Isola (Isola del Liri)",
+          "detail": "Births of children Raffaele and Maria Caringi (aged 23 in both acts)."
+        },
+        {
+          "year": "1872",
+          "date": "18 Aug 1872",
+          "type": "Marriage of Child",
+          "place": "Isola del Liri",
+          "detail": "Living contadina in Isola del Liri at marriage of daughter Eleonora Caringi to Angelantonio Cialone."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Portale Antenati — Castelluccio 1851 Matrimoni Processetti (1829 Birth Extract)",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Castelluccio · 1851 Matrimoni, processetti, pag. 11–12 (extract of 1829 Nati Num. 4) · https://antenati.cultura.gov.it/ark:/12657/an_ua20363831/5GrYebE"
+        },
+        {
+          "title": "Portale Antenati — Castelluccio 1851 Atto di Matrimonio N. 2",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Castelluccio · 1851 Matrimoni, pag. 5–6, Num. 2 · https://antenati.cultura.gov.it/ark:/12657/an_ua20363880/wkl3YKB"
+        }
+      ]
+    },
+    {
+      "id": "p_m_giovanbattista_cialone",
+      "name": "Giovan Battista Cialone",
+      "shortName": "Giovan Battista Cialone",
+      "sex": "M",
+      "generation": 8,
+      "branch": "canale",
+      "side": "megan",
+      "relationToRoot": "Wife's Maternal 5× Great-Grandfather",
+      "relationToMegan": "Maternal 5× Great-Grandfather",
+      "lifespan": "c. 1735–1748 – before Mar 1849",
+      "primaryPlace": "Isola (Isola del Liri), Terra di Lavoro, Kingdom of Naples",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_m_dorotea_cialone",
+          "date": "before c. 1768",
+          "place": "Isola (Isola del Liri), Kingdom of Naples"
+        }
+      ],
+      "otherMarriages": [],
+      "residences": [
+        "Isola (Isola del Liri), Kingdom of Naples"
+      ],
+      "siblingNotes": [],
+      "bio": "Maternal 5× great-grandfather of Megan Rose Wilson (née Garfield) and earliest verified patriarch of the Cialone line in Isola del Liri, living during the mid-18th-century Bourbon Kingdom of Naples. Named as the late father ('fu Giovanbattista Cialone') on the 12 March 1849 Isola death act of his 80-year-old son Antonio Cialone (born c. 1768–1769).",
+      "researchNotes": "Unlocked via Isola 1849 Morti Atto N. 31 (an_ua20367858/LejDvvl). Pre-1809 life events lie in the parish registers of San Lorenzo Martire, Isola del Liri.",
+      "events": [
+        {
+          "year": "1742",
+          "date": "c. 1735–1748",
+          "type": "Birth",
+          "place": "Isola (Isola del Liri), Kingdom of Naples",
+          "detail": "Estimated from birth of son Antonio Cialone (c. 1768–1769)."
+        },
+        {
+          "year": "1849",
+          "date": "before 12 Mar 1849",
+          "type": "Death",
+          "place": "Isola (Isola del Liri)",
+          "detail": "Recorded as deceased ('fu Giovanbattista Cialone') on son Antonio's 12 Mar 1849 death act."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Portale Antenati — Isola 1849 Atto di Morte N. 31 (Son Antonio Cialone)",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Isola · 1849 Morti, pag. 17, f.138, Num. 31 · https://antenati.cultura.gov.it/ark:/12657/an_ua20367858/LejDvvl"
+        }
+      ]
+    },
+    {
+      "id": "p_m_dorotea_cialone",
+      "name": "Dorotea (wife of Giovan Battista Cialone)",
+      "shortName": "Dorotea Cialone",
+      "sex": "F",
+      "generation": 8,
+      "branch": "canale",
+      "side": "megan",
+      "relationToRoot": "Wife's Maternal 5× Great-Grandmother",
+      "relationToMegan": "Maternal 5× Great-Grandmother",
+      "lifespan": "c. 1738–1750 – before Mar 1849",
+      "primaryPlace": "Isola (Isola del Liri), Terra di Lavoro, Kingdom of Naples",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_m_giovanbattista_cialone",
+          "date": "before c. 1768",
+          "place": "Isola (Isola del Liri), Kingdom of Naples"
+        }
+      ],
+      "otherMarriages": [],
+      "residences": [
+        "Isola (Isola del Liri), Kingdom of Naples"
+      ],
+      "siblingNotes": [],
+      "bio": "Maternal 5× great-grandmother of Megan Rose Wilson (née Garfield), named as 'fu Dorotea, si ignora il Cognome' (the late Dorotea, surname unknown to the 1849 declarants) on the 12 March 1849 Isola death act of her 80-year-old son Antonio Cialone.",
+      "researchNotes": "Her maiden surname was forgotten by the 1849 death informants (neighbours Giuseppe Rea and Alfonso Venditti, reporting the death of an 80-year-old man whose mother had likely died half a century earlier); pre-1809 parish marriage/baptism registers of San Lorenzo Martire, Isola del Liri would supply it.",
+      "events": [
+        {
+          "year": "1744",
+          "date": "c. 1738–1750",
+          "type": "Birth",
+          "place": "Isola (Isola del Liri), Kingdom of Naples",
+          "detail": "Estimated from birth of son Antonio Cialone (c. 1768–1769)."
+        },
+        {
+          "year": "1849",
+          "date": "before 12 Mar 1849",
+          "type": "Death",
+          "place": "Isola (Isola del Liri)",
+          "detail": "Recorded as deceased ('fu Dorotea, si ignora il Cognome') on son Antonio's 12 Mar 1849 death act."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Portale Antenati — Isola 1849 Atto di Morte N. 31 (Son Antonio Cialone)",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Isola · 1849 Morti, pag. 17, f.138, Num. 31 · https://antenati.cultura.gov.it/ark:/12657/an_ua20367858/LejDvvl"
+        }
+      ]
+    },
+    {
+      "id": "p_m_giuseppe_altobelli",
+      "name": "Giuseppe Altobelli",
+      "shortName": "Giuseppe Altobelli",
+      "sex": "M",
+      "generation": 8,
+      "branch": "canale",
+      "side": "megan",
+      "relationToRoot": "Wife's Maternal 5× Great-Grandfather",
+      "relationToMegan": "Maternal 5× Great-Grandfather",
+      "lifespan": "c. 1740–1755 – before Jan 1836",
+      "primaryPlace": "Isola (Isola del Liri), Terra di Lavoro, Kingdom of Naples",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_m_vittoria_urbini",
+          "date": "before c. 1776",
+          "place": "Isola (Isola del Liri), Kingdom of Naples"
+        }
+      ],
+      "otherMarriages": [],
+      "residences": [
+        "Isola (Isola del Liri), Kingdom of Naples"
+      ],
+      "siblingNotes": [],
+      "bio": "Maternal 5× great-grandfather of Megan Rose Wilson (née Garfield), named as the late father ('fu Giuseppe Altobelli') on the 21 January 1836 Isola death act of his 59-year-old daughter Antonia Altobelli (wife of Antonio Cialone).",
+      "researchNotes": "Unlocked via Isola 1836 Morti Atto N. 9 (an_ua20367844/0nED96n).",
+      "events": [
+        {
+          "year": "1748",
+          "date": "c. 1740–1755",
+          "type": "Birth",
+          "place": "Isola (Isola del Liri), Kingdom of Naples",
+          "detail": "Estimated from birth of daughter Antonia Altobelli (c. 1776–1777)."
+        },
+        {
+          "year": "1836",
+          "date": "before 21 Jan 1836",
+          "type": "Death",
+          "place": "Isola (Isola del Liri)",
+          "detail": "Recorded as deceased on daughter Antonia Altobelli's 21 Jan 1836 death act."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Portale Antenati — Isola 1836 Atto di Morte N. 9 (Daughter Antonia Altobelli)",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Isola · 1836 Morti, pag. 6, Num. 9 · https://antenati.cultura.gov.it/ark:/12657/an_ua20367844/0nED96n"
+        }
+      ]
+    },
+    {
+      "id": "p_m_vittoria_urbini",
+      "name": "Vittoria Urbini",
+      "shortName": "Vittoria Urbini",
+      "sex": "F",
+      "generation": 8,
+      "branch": "canale",
+      "side": "megan",
+      "relationToRoot": "Wife's Maternal 5× Great-Grandmother",
+      "relationToMegan": "Maternal 5× Great-Grandmother",
+      "lifespan": "c. 1745–1758 – before Jan 1836",
+      "primaryPlace": "Isola (Isola del Liri), Terra di Lavoro, Kingdom of Naples",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_m_giuseppe_altobelli",
+          "date": "before c. 1776",
+          "place": "Isola (Isola del Liri), Kingdom of Naples"
+        }
+      ],
+      "otherMarriages": [],
+      "residences": [
+        "Isola (Isola del Liri), Kingdom of Naples"
+      ],
+      "siblingNotes": [],
+      "bio": "Maternal 5× great-grandmother of Megan Rose Wilson (née Garfield), named as the late mother ('fu Vittoria Urbini') on the 21 January 1836 Isola death act of her daughter Antonia Altobelli (wife of Antonio Cialone). The Urbini family was long established in Isola del Liri.",
+      "researchNotes": "Exact spelling 'Urbini' verified via native-resolution IIIF crop of Isola 1836 Morti Atto N. 9 (an_ua20367844/0nED96n).",
+      "events": [
+        {
+          "year": "1750",
+          "date": "c. 1745–1758",
+          "type": "Birth",
+          "place": "Isola (Isola del Liri), Kingdom of Naples",
+          "detail": "Estimated from birth of daughter Antonia Altobelli (c. 1776–1777)."
+        },
+        {
+          "year": "1836",
+          "date": "before 21 Jan 1836",
+          "type": "Death",
+          "place": "Isola (Isola del Liri)",
+          "detail": "Recorded as deceased on daughter Antonia Altobelli's 21 Jan 1836 death act."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Portale Antenati — Isola 1836 Atto di Morte N. 9 (Daughter Antonia Altobelli)",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Isola · 1836 Morti, pag. 6, Num. 9 · https://antenati.cultura.gov.it/ark:/12657/an_ua20367844/0nED96n"
+        }
+      ]
+    },
+    {
+      "id": "p_m_sisto_caringi",
+      "name": "Sisto Caringi",
+      "shortName": "Sisto Caringi",
+      "sex": "M",
+      "generation": 8,
+      "branch": "canale",
+      "side": "megan",
+      "relationToRoot": "Wife's Maternal 5× Great-Grandfather",
+      "relationToMegan": "Maternal 5× Great-Grandfather",
+      "lifespan": "c. 1776–1779 – 3 Sep 1849",
+      "primaryPlace": "Castelluccio (Castelliri) & Isola (Isola del Liri), Terra di Lavoro, Italy",
+      "occupation": "Contadino (Peasant Farmer)",
+      "fatherId": "p_m_donato_caringi",
+      "motherId": "p_m_domenica_martino",
+      "marriages": [
+        {
+          "spouseId": "p_m_eleonora_persia",
+          "date": "before 1821",
+          "place": "Castelluccio (Castelliri), Terra di Lavoro"
+        }
+      ],
+      "otherMarriages": [],
+      "residences": [
+        "Castelluccio (oggi Castelliri), District of Sora, Terra di Lavoro (c. 1778–1837+)",
+        "Isola (Isola del Liri), District of Sora, Terra di Lavoro (death, 3 Sep 1849)"
+      ],
+      "siblingNotes": [],
+      "bio": "Maternal 5× great-grandfather of Megan Rose Wilson (née Garfield), born in Castelluccio (Castelliri) around 1776–1779 to Donato Caringi and Domenica Martino. A contadino who married Eleonora Persia of Castelluccio, he registered his son Giuseppe Antonio Maria Caringi's birth in Castelluccio on 17 May 1821 (stating his age as 45) and reported his wife Eleonora's death on 15 January 1837 alongside his brother-in-law Angelo Persia (stating his age as 58). In old age he moved across to Isola del Liri, where he died at home on 3 September 1849, aged 70 — his death reported by his nephew Domenico Persia of Castelluccio and neighbour Giovanni Giovannone of Isola.",
+      "researchNotes": "Cross-verified across four primary documents: 1821 birth of son Giuseppe Antonio (an_ua20363831/wbz3XPA), 1837 death of wife Eleonora Persia (an_ua20363831/wj93OAJ, age 58 -> b. c. 1778–1779), 1849 original Isola Death Act N. 75 (an_ua20367858/0AXBNNW, age 70, parents fu Donato Caringi & fu Domenica Martino, husband of fu Eleonora Persia), and the 1850 certified copy in his son's 1851 marriage processetti (an_ua20363831/5B2leXM, where the clerk wrote 'sessanta' instead of 'settanta').",
+      "events": [
+        {
+          "year": "1778",
+          "date": "c. 1776–1779",
+          "type": "Birth",
+          "place": "Castelluccio (Castelliri), Kingdom of Naples",
+          "detail": "Age 45 in May 1821, age 58 in Jan 1837, age 70 in Sep 1849."
+        },
+        {
+          "year": "1821",
+          "date": "17 May 1821",
+          "type": "Birth of Child",
+          "place": "Castelluccio (Castelliri)",
+          "detail": "Declared birth of son Giuseppe Antonio Maria Caringi (Num. 21)."
+        },
+        {
+          "year": "1837",
+          "date": "14 Jan 1837",
+          "type": "Bereavement",
+          "place": "Castelluccio (Castelliri)",
+          "detail": "Reported death of wife Eleonora Persia alongside brother-in-law Angelo Persia (Num. 1, age 58)."
+        },
+        {
+          "year": "1849",
+          "date": "3 Sep 1849",
+          "type": "Death",
+          "place": "Isola (Isola del Liri), Terra di Lavoro",
+          "detail": "Died at home aged 70 (Atto di Morte N. 75, declared 4 Sep 1849 by nephew Domenico Persia); son of fu Donato Caringi & fu Domenica Martino, widower of Eleonora Persia."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Portale Antenati — Isola 1849 Atto di Morte N. 75",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Isola · 1849 Morti, pag. 39, f.160, Num. 75 · https://antenati.cultura.gov.it/ark:/12657/an_ua20367858/0AXBNNW"
+        },
+        {
+          "title": "Portale Antenati — Castelluccio 1851 Matrimoni Processetti (Death Extract & 1821 Birth)",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Castelluccio · 1851 Matrimoni, processetti · https://antenati.cultura.gov.it/ark:/12657/an_ua20363831/5B2leXM"
+        }
+      ]
+    },
+    {
+      "id": "p_m_eleonora_persia",
+      "name": "Eleonora Persia",
+      "shortName": "Eleonora Persia",
+      "sex": "F",
+      "generation": 8,
+      "branch": "canale",
+      "side": "megan",
+      "relationToRoot": "Wife's Maternal 5× Great-Grandmother",
+      "relationToMegan": "Maternal 5× Great-Grandmother",
+      "lifespan": "c. 1783–1784 – 14 Jan 1837",
+      "primaryPlace": "Castelluccio (Castelliri), Terra di Lavoro (Frosinone), Italy",
+      "occupation": "Contadina (Peasant Farmer)",
+      "fatherId": "p_m_domenico_persia",
+      "motherId": "p_m_anna_maria_porretta",
+      "marriages": [
+        {
+          "spouseId": "p_m_sisto_caringi",
+          "date": "before 1821",
+          "place": "Castelluccio (Castelliri), Terra di Lavoro"
+        }
+      ],
+      "otherMarriages": [],
+      "residences": [
+        "Castelluccio (oggi Castelliri), District of Sora, Terra di Lavoro (c. 1783–1837)"
+      ],
+      "siblingNotes": [
+        {
+          "name": "Angelo Persia (b. c. 1799–1800, Castelluccio)",
+          "detail": "Younger brother, aged 37, contadino, who reported Eleonora's death alongside her husband Sisto Caringi on 15 January 1837 ('sorella di esso Angelo')."
+        }
+      ],
+      "bio": "Maternal 5× great-grandmother of Megan Rose Wilson (née Garfield) and namesake of her granddaughter Eleonora Caringi. Born in Castelluccio (Castelliri) around 1783–1784 (aged 37 when her son Giuseppe Antonio Maria Caringi was born on 17 May 1821), she was the daughter of contadino Domenico Persia and Anna Maria Porretta of Castelluccio. She died at home in Castelluccio at noon on 14 January 1837 (Act N. 1 of 1837, age loosely rounded to '40' by the illiterate declarants, her husband Sisto Caringi and younger brother Angelo Persia).",
+      "researchNotes": "Exact parents ('Domenico Persia defunto' & 'Anna Maria Porretta defunta') verified via native-resolution IIIF crop of her 1837 Estratto di Morte bound inside her son's 1851 Castelluccio marriage processetti (an_ua20363831/wj93OAJ).",
+      "events": [
+        {
+          "year": "1784",
+          "date": "c. 1783–1784",
+          "type": "Birth",
+          "place": "Castelluccio (Castelliri), Kingdom of Naples",
+          "detail": "Aged 37 at birth of son Giuseppe Antonio on 17 May 1821 (age rounded to '40' at death in 1837)."
+        },
+        {
+          "year": "1821",
+          "date": "17 May 1821",
+          "type": "Birth of Child",
+          "place": "Castelluccio (Castelliri)",
+          "detail": "Birth of son Giuseppe Antonio Maria Caringi (Num. 21)."
+        },
+        {
+          "year": "1837",
+          "date": "14 Jan 1837",
+          "type": "Death",
+          "place": "Castelluccio (Castelliri), Terra di Lavoro",
+          "detail": "Died at home at noon (Atto di Morte N. 1, declared 15 Jan 1837 by husband Sisto Caringi & brother Angelo Persia); daughter of late Domenico Persia & late Anna Maria Porretta."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Portale Antenati — Castelluccio 1851 Matrimoni Processetti (1837 Death Extract)",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Castelluccio · 1851 Matrimoni, processetti, pag. 14 (extract of 1837 Morti Num. 1) · https://antenati.cultura.gov.it/ark:/12657/an_ua20363831/wj93OAJ"
+        },
+        {
+          "title": "Portale Antenati — Castelluccio 1851 Matrimoni Processetti (1821 Birth Extract of Son)",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Castelluccio · 1851 Matrimoni, processetti, pag. 10 · https://antenati.cultura.gov.it/ark:/12657/an_ua20363831/wbz3XPA"
+        }
+      ]
+    },
+    {
+      "id": "p_m_francesco_antonio_galante",
+      "name": "Francesco Antonio Galante",
+      "shortName": "Francesco Galante",
+      "sex": "M",
+      "generation": 8,
+      "branch": "canale",
+      "side": "megan",
+      "relationToRoot": "Wife's Maternal 5× Great-Grandfather",
+      "relationToMegan": "Maternal 5× Great-Grandfather",
+      "lifespan": "c. 1798 – after Jan 1851",
+      "primaryPlace": "Castelluccio (Castelliri), Terra di Lavoro (Frosinone), Italy",
+      "occupation": "Contadino (Peasant Farmer)",
+      "fatherId": "p_m_loreto_galante",
+      "motherId": "p_m_rosaria_porretta",
+      "marriages": [
+        {
+          "spouseId": "p_m_caterina_viscogliosi",
+          "date": "25 Dec 1828",
+          "place": "Santa Croce, Castelluccio (Castelliri), Terra di Lavoro, Italy"
+        }
+      ],
+      "otherMarriages": [],
+      "residences": [
+        "Castelluccio (oggi Castelliri), District of Sora, Terra di Lavoro (c. 1798–after Jan 1851)"
+      ],
+      "siblingNotes": [
+        {
+          "name": "Lucia Galante (m. 18 Dec 1824, Castelluccio)",
+          "detail": "Sister who married Vincenzo Viscogliosi (brother of Caterina Viscogliosi!) on 18 December 1824 in Castelluccio (1824 Matrimoni Indice #6, an_ua20363797) — forming a classic brother-sister double alliance between the Galante and Viscogliosi families."
+        }
+      ],
+      "bio": "Maternal 5× great-grandfather of Megan Rose Wilson (née Garfield), born in Castelluccio (Castelliri) around 1798, son of contadino Loreto Galante and Rosaria Porretta, and grandson of Evangelista Galante. Four years after his sister Lucia married Vincenzo Viscogliosi, Francesco Antonio married Vincenzo's sister Caterina Viscogliosi on Christmas Day, 25 December 1828, at the parish church of Santa Croce in Castelluccio (aged 30; with local landowner Vincenzo Cialone among the witnesses). Because both his father Loreto and his paternal grandfather Evangelista Galante had already died, Francesco Antonio filed both of their death certificates in the 1828 marriage packet — unlocking the earliest verified Italian ancestor on Megan's tree (Generation 10). Thirty-two days after the Christmas wedding, on 26 January 1829, Caterina gave birth to their daughter Vittoria Galante. Both Francesco and Caterina were still living in Castelluccio when Vittoria married Giuseppe Antonio Caringi in January 1851.",
+      "researchNotes": "Exact 25 Dec 1828 marriage act (an_ua20363857/wQz1kQl & /Lyr3OyK) locks his age (30 -> b. c. 1798), matching age 30 on daughter Vittoria's 26 Jan 1829 birth act (an_ua20363831/5GrYebE) and explicitly naming paternal grandfather Evangelista Galante ('Avolo Paterno dello Sposo').",
+      "events": [
+        {
+          "year": "1798",
+          "date": "c. 1798",
+          "type": "Birth",
+          "place": "Castelluccio (Castelliri), Kingdom of Naples",
+          "detail": "Aged 30 at marriage on 25 Dec 1828 and at daughter Vittoria's birth on 26 Jan 1829."
+        },
+        {
+          "year": "1828",
+          "date": "25 Dec 1828",
+          "type": "Marriage",
+          "place": "Santa Croce, Castelluccio (Castelliri)",
+          "detail": "Christmas Day civil & church marriage (Atto N. 5) to Caterina Viscogliosi (age 23, b. Arpino), with mother Rosaria Porretta consenting."
+        },
+        {
+          "year": "1829",
+          "date": "26 Jan 1829",
+          "type": "Birth of Child",
+          "place": "Castelluccio (Castelliri)",
+          "detail": "Declared birth of daughter Vittoria Galante (Num. 4, bap. 27 Jan 1829)."
+        },
+        {
+          "year": "1851",
+          "date": "24 Jan 1851",
+          "type": "Marriage of Child",
+          "place": "Castelluccio (Castelliri)",
+          "detail": "Present with wife Caterina Viscogliosi giving consent to daughter Vittoria's marriage to Giuseppe Antonio Caringi."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Portale Antenati — Castelluccio 1828 Atto di Matrimonio N. 5 (Christmas Day)",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Castelluccio · 1828 Matrimoni, pag. 6–7, f.84–85, Num. 5 · https://antenati.cultura.gov.it/ark:/12657/an_ua20363857/wQz1kQl"
+        },
+        {
+          "title": "Portale Antenati — Castelluccio 1851 Matrimoni & Processetti",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Castelluccio · 1851 Matrimoni Num. 2 (an_ua20363880/wkl3YKB) & 1851 Processetti (an_ua20363831/5GrYebE)"
+        }
+      ]
+    },
+    {
+      "id": "p_m_caterina_viscogliosi",
+      "name": "Caterina Viscogliosi",
+      "shortName": "Caterina Viscogliosi",
+      "sex": "F",
+      "generation": 8,
+      "branch": "canale",
+      "side": "megan",
+      "relationToRoot": "Wife's Maternal 5× Great-Grandmother",
+      "relationToMegan": "Maternal 5× Great-Grandmother",
+      "lifespan": "c. 1805 – after Jan 1851",
+      "primaryPlace": "Arpino & Castelluccio (Castelliri), Terra di Lavoro (Frosinone), Italy",
+      "occupation": "Contadina (Peasant Farmer)",
+      "fatherId": "p_m_carlo_antonio_viscogliosi",
+      "motherId": "p_m_lucia_pantanella",
+      "marriages": [
+        {
+          "spouseId": "p_m_francesco_antonio_galante",
+          "date": "25 Dec 1828",
+          "place": "Santa Croce, Castelluccio (Castelliri), Terra di Lavoro, Italy"
+        }
+      ],
+      "otherMarriages": [],
+      "residences": [
+        "Arpino, District of Sora, Terra di Lavoro (birth, c. 1805)",
+        "Castelluccio (oggi Castelliri), District of Sora, Terra di Lavoro (by Dec 1828–after Jan 1851)"
+      ],
+      "siblingNotes": [
+        {
+          "name": "Vincenzo Viscogliosi (m. 18 Dec 1824, Castelluccio)",
+          "detail": "Brother who married Lucia Galante (sister of Francesco Antonio Galante) on 18 December 1824 in Castelluccio (1824 Matrimoni Indice #6, an_ua20363797)."
+        }
+      ],
+      "bio": "Maternal 5× great-grandmother of Megan Rose Wilson (née Garfield), born around 1805 in the ancient hilltop town of Arpino (famed Roman birthplace of Cicero, overlooking the Liri valley just 5 km from Isola del Liri), daughter of contadino Carlo Antonio Viscogliosi and the late Lucia Pantanella. Having moved with her father to neighbouring Castelluccio, she married Francesco Antonio Galante on Christmas Day, 25 December 1828, aged 23 — completing a sibling-swap alliance four years after her brother Vincenzo had married Francesco's sister Lucia. One month later, on 26 January 1829, she gave birth to Vittoria Galante, and lived in Castelluccio at least until Vittoria's wedding in January 1851.",
+      "researchNotes": "Birthplace Arpino, age 23 (Dec 1828) / 24 (Jan 1829), and exact spelling 'Caterina Viscogliosi' locked by both Castelluccio 1828 Matrimoni Act N. 5 (an_ua20363857/wQz1kQl) and 1829 Birth Extract (an_ua20363831/5GrYebE).",
+      "events": [
+        {
+          "year": "1805",
+          "date": "c. 1805",
+          "type": "Birth",
+          "place": "Arpino, Terra di Lavoro, Kingdom of Naples",
+          "detail": "Born in Arpino; aged 23 in Dec 1828 and 24 in Jan 1829."
+        },
+        {
+          "year": "1828",
+          "date": "25 Dec 1828",
+          "type": "Marriage",
+          "place": "Santa Croce, Castelluccio (Castelliri)",
+          "detail": "Christmas Day marriage (Atto N. 5) to Francesco Antonio Galante, with father Carlo Antonio Viscogliosi consenting."
+        },
+        {
+          "year": "1829",
+          "date": "26 Jan 1829",
+          "type": "Birth of Child",
+          "place": "Castelluccio (Castelliri)",
+          "detail": "Birth of daughter Vittoria Galante (Num. 4)."
+        },
+        {
+          "year": "1851",
+          "date": "24 Jan 1851",
+          "type": "Marriage of Child",
+          "place": "Castelluccio (Castelliri)",
+          "detail": "Present with husband Francesco Galante giving consent at daughter Vittoria's marriage."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Portale Antenati — Castelluccio 1828 Atto di Matrimonio N. 5",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Castelluccio · 1828 Matrimoni, pag. 6–7, Num. 5 · https://antenati.cultura.gov.it/ark:/12657/an_ua20363857/wQz1kQl"
+        },
+        {
+          "title": "Portale Antenati — Castelluccio 1851 Matrimoni Processetti (1829 Birth Extract)",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Castelluccio · 1851 Matrimoni, processetti, pag. 11 · https://antenati.cultura.gov.it/ark:/12657/an_ua20363831/5GrYebE"
+        }
+      ]
+    },
+    {
+      "id": "p_m_donato_caringi",
+      "name": "Donato Caringi",
+      "shortName": "Donato Caringi",
+      "sex": "M",
+      "generation": 9,
+      "branch": "canale",
+      "side": "megan",
+      "relationToRoot": "Wife's Maternal 6× Great-Grandfather",
+      "relationToMegan": "Maternal 6× Great-Grandfather",
+      "lifespan": "c. 1745–1758 – before Sep 1849",
+      "primaryPlace": "Castelluccio (Castelliri), Terra di Lavoro, Kingdom of Naples",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_m_domenica_martino",
+          "date": "before c. 1778",
+          "place": "Castelluccio (Castelliri), Kingdom of Naples"
+        }
+      ],
+      "otherMarriages": [],
+      "residences": [
+        "Castelluccio (oggi Castelliri), Kingdom of Naples"
+      ],
+      "siblingNotes": [],
+      "bio": "Maternal 6× great-grandfather of Megan Rose Wilson (née Garfield), named as the late father ('fu Donato Caringi') on the 3 September 1849 Isola death act of his 70-year-old son Sisto Caringi (born in Castelluccio c. 1776–1779). When his grandson Giuseppe Antonio Caringi married in January 1851, neither the groom nor his four witnesses knew the exact place of Donato's death — suggesting he had died decades earlier, likely before civil registration began in 1809.",
+      "researchNotes": "Unlocked via Isola 1849 Morti Atto N. 75 (an_ua20367858/0AXBNNW) and corroborated by the sworn affidavit regarding the paternal grandfather ('Avolo Paterno') in Castelluccio 1851 Matrimoni Act N. 2 (an_ua20363880/wj93aP8).",
+      "events": [
+        {
+          "year": "1752",
+          "date": "c. 1745–1758",
+          "type": "Birth",
+          "place": "Castelluccio (Castelliri), Kingdom of Naples",
+          "detail": "Estimated from birth of son Sisto Caringi (c. 1776–1779)."
+        },
+        {
+          "year": "1849",
+          "date": "before 3 Sep 1849",
+          "type": "Death",
+          "place": "Castelluccio / Sora district, Kingdom of Naples",
+          "detail": "Recorded as deceased on son Sisto Caringi's 3 Sep 1849 death act."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Portale Antenati — Isola 1849 Atto di Morte N. 75 (Son Sisto Caringi)",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Isola · 1849 Morti, pag. 39, f.160, Num. 75 · https://antenati.cultura.gov.it/ark:/12657/an_ua20367858/0AXBNNW"
+        }
+      ]
+    },
+    {
+      "id": "p_m_domenica_martino",
+      "name": "Domenica Martino",
+      "shortName": "Domenica Martino",
+      "sex": "F",
+      "generation": 9,
+      "branch": "canale",
+      "side": "megan",
+      "relationToRoot": "Wife's Maternal 6× Great-Grandmother",
+      "relationToMegan": "Maternal 6× Great-Grandmother",
+      "lifespan": "c. 1748–1760 – before Sep 1849",
+      "primaryPlace": "Castelluccio (Castelliri), Terra di Lavoro, Kingdom of Naples",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_m_donato_caringi",
+          "date": "before c. 1778",
+          "place": "Castelluccio (Castelliri), Kingdom of Naples"
+        }
+      ],
+      "otherMarriages": [],
+      "residences": [
+        "Castelluccio (oggi Castelliri), Kingdom of Naples"
+      ],
+      "siblingNotes": [],
+      "bio": "Maternal 6× great-grandmother of Megan Rose Wilson (née Garfield), named as the late mother ('fu Domenica Martino', also written 'Martini' in the 1850 extract) on the 3 September 1849 Isola death act of her son Sisto Caringi.",
+      "researchNotes": "Unlocked via Isola 1849 Morti Atto N. 75 (an_ua20367858/0AXBNNW).",
+      "events": [
+        {
+          "year": "1754",
+          "date": "c. 1748–1760",
+          "type": "Birth",
+          "place": "Castelluccio (Castelliri), Kingdom of Naples",
+          "detail": "Estimated from birth of son Sisto Caringi (c. 1776–1779)."
+        },
+        {
+          "year": "1849",
+          "date": "before 3 Sep 1849",
+          "type": "Death",
+          "place": "Castelluccio / Sora district",
+          "detail": "Recorded as deceased on son Sisto Caringi's 3 Sep 1849 death act."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Portale Antenati — Isola 1849 Atto di Morte N. 75 (Son Sisto Caringi)",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Isola · 1849 Morti, pag. 39, f.160, Num. 75 · https://antenati.cultura.gov.it/ark:/12657/an_ua20367858/0AXBNNW"
+        }
+      ]
+    },
+    {
+      "id": "p_m_domenico_persia",
+      "name": "Domenico Persia",
+      "shortName": "Domenico Persia",
+      "sex": "M",
+      "generation": 9,
+      "branch": "canale",
+      "side": "megan",
+      "relationToRoot": "Wife's Maternal 6× Great-Grandfather",
+      "relationToMegan": "Maternal 6× Great-Grandfather",
+      "lifespan": "c. 1750–1765 – before Jan 1837",
+      "primaryPlace": "Castelluccio (Castelliri), Terra di Lavoro, Kingdom of Naples",
+      "occupation": "Contadino (Peasant Farmer)",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_m_anna_maria_porretta",
+          "date": "before c. 1783",
+          "place": "Castelluccio (Castelliri), Kingdom of Naples"
+        }
+      ],
+      "otherMarriages": [],
+      "residences": [
+        "Castelluccio (oggi Castelliri), Kingdom of Naples"
+      ],
+      "siblingNotes": [],
+      "bio": "Maternal 6× great-grandfather of Megan Rose Wilson (née Garfield), contadino of Castelluccio (Castelliri), named as the late father ('Domenico Persia defunto di professione contadino domiciliato in Castelluccio') on the 14 January 1837 death act of his daughter Eleonora Persia (wife of Sisto Caringi).",
+      "researchNotes": "Unlocked via Eleonora Persia's 14 Jan 1837 Estratto di Morte bound in Castelluccio 1851 Matrimoni processetti (an_ua20363831/wj93OAJ).",
+      "events": [
+        {
+          "year": "1758",
+          "date": "c. 1750–1765",
+          "type": "Birth",
+          "place": "Castelluccio (Castelliri), Kingdom of Naples",
+          "detail": "Estimated from birth of daughter Eleonora Persia (c. 1783–1784)."
+        },
+        {
+          "year": "1837",
+          "date": "before 14 Jan 1837",
+          "type": "Death",
+          "place": "Castelluccio (Castelliri)",
+          "detail": "Recorded as deceased on daughter Eleonora Persia's 14 Jan 1837 death act."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Portale Antenati — Castelluccio 1851 Matrimoni Processetti (1837 Death Extract of Eleonora Persia)",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Castelluccio · 1851 Matrimoni, processetti, pag. 14 · https://antenati.cultura.gov.it/ark:/12657/an_ua20363831/wj93OAJ"
+        }
+      ]
+    },
+    {
+      "id": "p_m_anna_maria_porretta",
+      "name": "Anna Maria Porretta",
+      "shortName": "Anna Maria Porretta",
+      "sex": "F",
+      "generation": 9,
+      "branch": "canale",
+      "side": "megan",
+      "relationToRoot": "Wife's Maternal 6× Great-Grandmother",
+      "relationToMegan": "Maternal 6× Great-Grandmother",
+      "lifespan": "c. 1752–1766 – before Jan 1837",
+      "primaryPlace": "Castelluccio (Castelliri), Terra di Lavoro, Kingdom of Naples",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_m_domenico_persia",
+          "date": "before c. 1783",
+          "place": "Castelluccio (Castelliri), Kingdom of Naples"
+        }
+      ],
+      "otherMarriages": [],
+      "residences": [
+        "Castelluccio (oggi Castelliri), Kingdom of Naples"
+      ],
+      "siblingNotes": [],
+      "bio": "Maternal 6× great-grandmother of Megan Rose Wilson (née Garfield), domiciled in Castelluccio (Castelliri), named as the late mother ('Anna Maria Porretta defunta') on the 14 January 1837 death act of her daughter Eleonora Persia. She shared the Porretta surname with Rosaria Porretta (Megan's maternal 6× great-grandmother on the Galante line in the very same village).",
+      "researchNotes": "Exact surname 'Porretta' verified via native-resolution IIIF crop of Castelluccio 1851 Matrimoni processetti, pag. 14 (an_ua20363831/wj93OAJ).",
+      "events": [
+        {
+          "year": "1760",
+          "date": "c. 1752–1766",
+          "type": "Birth",
+          "place": "Castelluccio (Castelliri), Kingdom of Naples",
+          "detail": "Estimated from birth of daughter Eleonora Persia (c. 1783–1784)."
+        },
+        {
+          "year": "1837",
+          "date": "before 14 Jan 1837",
+          "type": "Death",
+          "place": "Castelluccio (Castelliri)",
+          "detail": "Recorded as deceased on daughter Eleonora Persia's 14 Jan 1837 death act."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Portale Antenati — Castelluccio 1851 Matrimoni Processetti (1837 Death Extract of Eleonora Persia)",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Castelluccio · 1851 Matrimoni, processetti, pag. 14 · https://antenati.cultura.gov.it/ark:/12657/an_ua20363831/wj93OAJ"
+        }
+      ]
+    },
+    {
+      "id": "p_m_loreto_galante",
+      "name": "Loreto Galante",
+      "shortName": "Loreto Galante",
+      "sex": "M",
+      "generation": 9,
+      "branch": "canale",
+      "side": "megan",
+      "relationToRoot": "Wife's Maternal 6× Great-Grandfather",
+      "relationToMegan": "Maternal 6× Great-Grandfather",
+      "lifespan": "c. 1760–1778 – before Dec 1824",
+      "primaryPlace": "Castelluccio (Castelliri), Terra di Lavoro, Kingdom of Naples",
+      "occupation": "Contadino (Peasant Farmer)",
+      "fatherId": "p_m_evangelista_galante",
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_m_rosaria_porretta",
+          "date": "before c. 1798",
+          "place": "Castelluccio (Castelliri), Kingdom of Naples"
+        }
+      ],
+      "otherMarriages": [],
+      "residences": [
+        "Castelluccio (oggi Castelliri), Kingdom of Naples"
+      ],
+      "siblingNotes": [],
+      "bio": "Maternal 6× great-grandfather of Megan Rose Wilson (née Garfield), contadino of Castelluccio (Castelliri), son of Evangelista Galante. Married to Rosaria ('Rosalia') Porretta, he fathered Francesco Antonio Galante (b. c. 1798) and Lucia Galante (m. Vincenzo Viscogliosi, 18 Dec 1824). He died before December 1824 ('fu Loreto' on Lucia's 1824 marriage index; his death extract was filed as Document 3 in son Francesco Antonio's 25 December 1828 marriage).",
+      "researchNotes": "Father Evangelista Galante explicitly verified via Document 4 of Castelluccio 1828 Matrimoni Act N. 5 (an_ua20363857/Lyr3OyK): 'Quarto = Atto di Morte di Evangelista Galante Avolo Paterno dello Sposo'.",
+      "events": [
+        {
+          "year": "1770",
+          "date": "c. 1760–1778",
+          "type": "Birth",
+          "place": "Castelluccio (Castelliri), Kingdom of Naples",
+          "detail": "Estimated from birth of son Francesco Antonio Galante (c. 1798)."
+        },
+        {
+          "year": "1824",
+          "date": "before 18 Dec 1824",
+          "type": "Death",
+          "place": "Castelluccio (Castelliri)",
+          "detail": "Already deceased ('fu Loreto') by daughter Lucia's 18 Dec 1824 wedding and son Francesco Antonio's 25 Dec 1828 wedding."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Portale Antenati — Castelluccio 1828 Atto di Matrimonio N. 5 (Son Francesco Antonio Galante)",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Castelluccio · 1828 Matrimoni, pag. 6–7, Num. 5 · https://antenati.cultura.gov.it/ark:/12657/an_ua20363857/wQz1kQl"
+        },
+        {
+          "title": "Portale Antenati — Castelluccio 1824 Matrimoni Indice #6 (Daughter Lucia Galante)",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Castelluccio · 1824 Matrimoni, indice (an_ua20363797)"
+        }
+      ]
+    },
+    {
+      "id": "p_m_rosaria_porretta",
+      "name": "Rosaria (\"Rosalia\") Porretta",
+      "shortName": "Rosaria Porretta",
+      "sex": "F",
+      "generation": 9,
+      "branch": "canale",
+      "side": "megan",
+      "relationToRoot": "Wife's Maternal 6× Great-Grandmother",
+      "relationToMegan": "Maternal 6× Great-Grandmother",
+      "lifespan": "c. 1765–1780 – after Dec 1828",
+      "primaryPlace": "Castelluccio (Castelliri), Terra di Lavoro (Frosinone), Italy",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_m_loreto_galante",
+          "date": "before c. 1798",
+          "place": "Castelluccio (Castelliri), Kingdom of Naples"
+        }
+      ],
+      "otherMarriages": [],
+      "residences": [
+        "Castelluccio (oggi Castelliri), District of Sora, Terra di Lavoro (to after Dec 1828)"
+      ],
+      "siblingNotes": [],
+      "bio": "Maternal 6× great-grandmother of Megan Rose Wilson (née Garfield), domiciled in Castelluccio (Castelliri). Widowed of Loreto Galante by 1824, she attended her son Francesco Antonio Galante's Christmas Day wedding to Caterina Viscogliosi on 25 December 1828 to give her formal maternal consent (unable to sign her name).",
+      "researchNotes": "Spelled 'Rosaria Porretta' in both the body and closing clause of Castelluccio 1828 Matrimoni Act N. 5 (an_ua20363857/wQz1kQl & /Lyr3OyK) and 'Rosalia Porretta' in the 1824 and 1828 annual marriage indexes.",
+      "events": [
+        {
+          "year": "1773",
+          "date": "c. 1765–1780",
+          "type": "Birth",
+          "place": "Castelluccio (Castelliri), Kingdom of Naples",
+          "detail": "Estimated from birth of son Francesco Antonio Galante (c. 1798)."
+        },
+        {
+          "year": "1828",
+          "date": "25 Dec 1828",
+          "type": "Marriage of Child",
+          "place": "Castelluccio (Castelliri)",
+          "detail": "Present at Santa Croce wedding of son Francesco Antonio Galante & Caterina Viscogliosi giving maternal consent."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Portale Antenati — Castelluccio 1828 Atto di Matrimonio N. 5",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Castelluccio · 1828 Matrimoni, pag. 6–7, Num. 5 · https://antenati.cultura.gov.it/ark:/12657/an_ua20363857/wQz1kQl"
+        }
+      ]
+    },
+    {
+      "id": "p_m_carlo_antonio_viscogliosi",
+      "name": "Carlo Antonio Viscogliosi",
+      "shortName": "Carlo Antonio Viscogliosi",
+      "sex": "M",
+      "generation": 9,
+      "branch": "canale",
+      "side": "megan",
+      "relationToRoot": "Wife's Maternal 6× Great-Grandfather",
+      "relationToMegan": "Maternal 6× Great-Grandfather",
+      "lifespan": "c. 1765–1785 – after Dec 1828",
+      "primaryPlace": "Arpino & Castelluccio (Castelliri), Terra di Lavoro (Frosinone), Italy",
+      "occupation": "Contadino (Peasant Farmer)",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_m_lucia_pantanella",
+          "date": "before c. 1805",
+          "place": "Arpino / Castelluccio, Terra di Lavoro"
+        }
+      ],
+      "otherMarriages": [],
+      "residences": [
+        "Arpino, District of Sora, Terra di Lavoro (c. 1805 birth of daughter Caterina)",
+        "Castelluccio (oggi Castelliri), District of Sora, Terra di Lavoro (by Dec 1824–after Dec 1828)"
+      ],
+      "siblingNotes": [],
+      "bio": "Maternal 6× great-grandfather of Megan Rose Wilson (née Garfield), contadino who lived in Arpino when his daughter Caterina was born around 1805 and later settled in Castelluccio (Castelliri). Widowed of Lucia Pantanella by December 1824, he saw two of his children marry into the Galante family of Castelluccio — son Vincenzo to Lucia Galante on 18 December 1824, and daughter Caterina to Francesco Antonio Galante on Christmas Day 25 December 1828, where Carlo Antonio attended in person to give his paternal consent.",
+      "researchNotes": "Verified in Castelluccio 1828 Matrimoni Act N. 5 ('Carlo Antonio Viscogliosi di professione Contadino domiciliato in Castelluccio', present and consenting — an_ua20363857/wQz1kQl & /Lyr3OyK) and 1824 Matrimoni Indice #6.",
+      "events": [
+        {
+          "year": "1775",
+          "date": "c. 1765–1785",
+          "type": "Birth",
+          "place": "Arpino / Sora district, Kingdom of Naples",
+          "detail": "Estimated from birth of daughter Caterina Viscogliosi (c. 1805)."
+        },
+        {
+          "year": "1824",
+          "date": "18 Dec 1824",
+          "type": "Marriage of Child",
+          "place": "Castelluccio (Castelliri)",
+          "detail": "Marriage of son Vincenzo Viscogliosi to Lucia Galante."
+        },
+        {
+          "year": "1828",
+          "date": "25 Dec 1828",
+          "type": "Marriage of Child",
+          "place": "Castelluccio (Castelliri)",
+          "detail": "Present giving paternal consent at Christmas Day wedding of daughter Caterina Viscogliosi to Francesco Antonio Galante."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Portale Antenati — Castelluccio 1828 Atto di Matrimonio N. 5",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Castelluccio · 1828 Matrimoni, pag. 6–7, Num. 5 · https://antenati.cultura.gov.it/ark:/12657/an_ua20363857/wQz1kQl"
+        }
+      ]
+    },
+    {
+      "id": "p_m_lucia_pantanella",
+      "name": "Lucia Pantanella",
+      "shortName": "Lucia Pantanella",
+      "sex": "F",
+      "generation": 9,
+      "branch": "canale",
+      "side": "megan",
+      "relationToRoot": "Wife's Maternal 6× Great-Grandmother",
+      "relationToMegan": "Maternal 6× Great-Grandmother",
+      "lifespan": "c. 1768–1788 – before Dec 1824",
+      "primaryPlace": "Arpino & Castelluccio (Castelliri), Terra di Lavoro, Kingdom of Naples",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_m_carlo_antonio_viscogliosi",
+          "date": "before c. 1805",
+          "place": "Arpino / Castelluccio, Terra di Lavoro"
+        }
+      ],
+      "otherMarriages": [],
+      "residences": [
+        "Arpino & Castelluccio (oggi Castelliri), Terra di Lavoro"
+      ],
+      "siblingNotes": [],
+      "bio": "Maternal 6× great-grandmother of Megan Rose Wilson (née Garfield), wife of Carlo Antonio Viscogliosi and mother of Vincenzo Viscogliosi (m. 1824) and Caterina Viscogliosi (b. c. 1805, Arpino). She died in Castelluccio before December 1824; her death extract was submitted as Document 5 of Caterina's Christmas Day 1828 marriage.",
+      "researchNotes": "Verified in Castelluccio 1828 Matrimoni Act N. 5 ('Lucia Pantanella defunta domiciliata in Castelluccio', Document 5 = Atto di Morte — an_ua20363857/wQz1kQl & /Lyr3OyK) and 1824 Matrimoni Indice #6.",
+      "events": [
+        {
+          "year": "1778",
+          "date": "c. 1768–1788",
+          "type": "Birth",
+          "place": "Arpino / Castelluccio, Kingdom of Naples",
+          "detail": "Estimated from birth of daughter Caterina Viscogliosi (c. 1805)."
+        },
+        {
+          "year": "1824",
+          "date": "before 18 Dec 1824",
+          "type": "Death",
+          "place": "Castelluccio (Castelliri)",
+          "detail": "Already deceased ('fu Lucia Pantanella') by son Vincenzo's 18 Dec 1824 wedding and daughter Caterina's 25 Dec 1828 wedding."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Portale Antenati — Castelluccio 1828 Atto di Matrimonio N. 5",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Castelluccio · 1828 Matrimoni, pag. 6–7, Num. 5 · https://antenati.cultura.gov.it/ark:/12657/an_ua20363857/Lyr3OyK"
+        }
+      ]
+    },
+    {
+      "id": "p_m_evangelista_galante",
+      "name": "Evangelista Galante",
+      "shortName": "Evangelista Galante",
+      "sex": "M",
+      "generation": 10,
+      "branch": "canale",
+      "side": "megan",
+      "relationToRoot": "Wife's Maternal 7× Great-Grandfather",
+      "relationToMegan": "Maternal 7× Great-Grandfather",
+      "lifespan": "c. 1725–1750 – before Dec 1828",
+      "primaryPlace": "Castelluccio (Castelliri), Terra di Lavoro, Kingdom of Naples",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [],
+      "otherMarriages": [],
+      "residences": [
+        "Castelluccio (oggi Castelliri), Kingdom of Naples"
+      ],
+      "siblingNotes": [],
+      "bio": "Maternal 7× great-grandfather of Megan Rose Wilson (née Garfield) and the earliest verified Italian ancestor unlocked in the Liri Valley civil archives — born in the second quarter of the 18th century (c. 1725–1750) in the Kingdom of Naples. Under the strict Napoleonic-Bourbon civil marriage code, when a groom's father was already deceased, the groom had to produce the death certificate of his paternal grandfather ('Avolo Paterno') to prove no living male ascendant's consent was required. Consequently, Document 4 of Francesco Antonio Galante's Christmas Day 1828 marriage act in Castelluccio explicitly records the death certificate of 'Evangelista Galante, Avolo Paterno dello Sposo' — carrying Megan's maternal Italian pedigree ten full generations deep into the early 1700s.",
+      "researchNotes": "Explicitly named in Castelluccio 1828 Matrimoni Act N. 5 (pag. 7, folio 85, an_ua20363857/Lyr3OyK): 'Quarto = Atto di Morte di Evangelista Galante Avolo Paterno dello Sposo.' Because the 1828 Castelluccio Matrimoni processetti bundle is preserved in the State Archive of Caserta, his exact death date and age may even survive inside that 1828 processetto!",
+      "events": [
+        {
+          "year": "1740",
+          "date": "c. 1725–1750",
+          "type": "Birth",
+          "place": "Castelluccio (Castelliri), Kingdom of Naples",
+          "detail": "Estimated as grandfather of Francesco Antonio Galante (b. c. 1798)."
+        },
+        {
+          "year": "1828",
+          "date": "before 25 Dec 1828",
+          "type": "Death",
+          "place": "Castelluccio (Castelliri)",
+          "detail": "Death certificate filed as Document 4 ('Avolo Paterno dello Sposo') at grandson Francesco Antonio Galante's 25 Dec 1828 wedding."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Portale Antenati — Castelluccio 1828 Atto di Matrimonio N. 5 (Document 4: Avolo Paterno)",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Castelluccio · 1828 Matrimoni, pag. 7, f.85, Num. 5 · https://antenati.cultura.gov.it/ark:/12657/an_ua20363857/Lyr3OyK"
+        }
+      ],
+      "researchNextStep": {
+        "badge": "Portale Antenati (Free)",
+        "headline": "Inspect Castelluccio 1828 Processetti Bundle #5 (Generation 11 Frontier!)",
+        "citation": "Archivio di Stato di Caserta · Castelluccio (Castelliri) · 1828 Matrimoni, processetti Bundle #5 (Docs 3–5: death extracts of Loreto & Evangelista Galante and Lucia Pantanella)",
+        "unlocks": "Exact death date, age, and potentially Generation 11 parents of Evangelista Galante (c.1700–1720) — pushing Megan’s Italian line into the early 1700s!"
+      }
+    },
+    {
+      "id": "p_m_pasqua_di_ponio",
+      "name": "Pasqua Di Ponio",
+      "shortName": "Pasqua Di Ponio",
+      "sex": "F",
+      "generation": 6,
+      "branch": "canale",
+      "side": "megan",
+      "relationToRoot": "Wife's Maternal 3× Great-Grandmother",
+      "relationToMegan": "Maternal 3× Great-Grandmother",
+      "lifespan": "c. 1840–1856 – after Aug 1923",
+      "primaryPlace": "Cervaro (Cassinate Valley, Frosinone / Terra di Lavoro), Italy",
+      "occupation": "Unknown (Cervaro, Italy)",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [],
+      "otherMarriages": [
+        {
+          "spouse": "Unidentified Canale (of Cervaro, Terra di Lavoro / Frosinone, Italy)",
+          "date": "c. 1862–1873 (after 1861 Cervaro civil marriage cutoff)",
+          "place": "Cervaro (or neighbouring Sant'Elia Fiumerapido), Terra di Lavoro, Italy",
+          "note": "Exhaustive sweep of Cervaro Matrimoni 1850–1861 (an_ua20364498–an_ua20364509) and Cervaro Nati 1860–1865 (an_ua20364660–an_ua20364665) rules out any Canale + Pasqua Di Ponio marriage prior to 1862 or child born in Cervaro prior to 1866. Antonio Canale was born c. 1871–1874 in Cervaro."
+        }
+      ],
+      "residences": [
+        "Cervaro, Province of Terra di Lavoro (since 1927 Frosinone), Lazio, Italy (c. 1871–1923)"
+      ],
+      "siblingNotes": [
+        {
+          "name": "Unnamed Di Ponio brother (father of Pasquale Di Ponio, b. c. 1886–1888, Cervaro -> Detroit, MI)",
+          "detail": "On his 6 August 1923 SS Carmania arrival manifest at New York, Antonio Canale named his mother as Pasqua Di Ponio and stated he was sailing to join his cousin Pasquale ('Pasquolo') Di Ponio (b. c. 1886–1888 in Cervaro, married Tommasina Canale, settled in Detroit, Michigan by 1922–1940). This confirms Pasqua Di Ponio had at least one Di Ponio brother in Cervaro whose son was named Pasquale Di Ponio — strongly pointing toward the Cervaro household of Pasquale Di Ponio & Anastasia Gargano (whose sons Vincenzo b. 1836, Giuseppe Antonio b. 1846, and Francesco Antonio b. 1851 would naturally name a son Pasquale after their father), though unverified until a primary post-1865 act links them."
+        }
+      ],
+      "bio": "Maternal 3× great-grandmother of Megan Rose Wilson (née Garfield) and mother of Antonio Canale (b. c. 1871–1874, Cervaro). Her exact maiden name was unlocked directly from Antonio Canale's 6 August 1923 New York arrival manifest aboard the Cunard liner SS Carmania (departed Liverpool 28 July 1923, indexed as 'Antonio Conale', age 49, last residence Felling, England), on which Antonio explicitly listed 'Pasqua Di Ponio' as his mother and nearest relative while travelling to join his Cervaro-born cousin 'Pasquolo' (Pasquale) Di Ponio (b. c. 1886–1888, married Tommasina Canale, later of Detroit, Michigan). The fact that Pasqua Di Ponio was still named as Antonio's nearest relative in August 1923 implies a birth date most likely between c. 1840 and 1856 (aged roughly 67–83 in 1923). An exhaustive sweep of Cervaro's digitized civil archive on Portale Antenati (Archivio di Stato di Caserta) proves that the Di Ponio surname was deeply rooted in Cervaro and already intermarrying repeatedly with the Canale clan across the 1830s–1860s (e.g., Francesco Di Ponio & Maria Giuseppa Canale; Gaetano Di Ponio & Cristina/Giustina Canale; Giovanni Canale & Giovanna Di Ponio), while also proving that Pasqua's own marriage to Antonio's Canale father took place after Portale Antenati's 1861 Cervaro marriage cutoff (c. 1862–1873).",
+      "researchNotes": "VERIFIED MOTHER OF ANTONIO CANALE via 6 Aug 1923 NY SS Carmania Arrival Manifest (NARA M237/T715, via Findmypast extraction in phase2_batch5_deep.md). STRICTLY SEPARATED FROM UNVERIFIED PARENTS: exhaustive scan of Cervaro Matrimoni 1850–1861 (an_ua20364498–an_ua20364509), Cervaro Nati Letter C 1860–1865 (an_ua20364660–an_ua20364665), and 27 indexed Cervaro Nati years 1831–1860/1862 (Letter P 'Ponio, di' & D/F) found ZERO pre-1862 Canale+Pasqua Di Ponio marriage and ZERO Pasqua Di Ponio birth in the indexed years. Parentage remains open across Cervaro's four unindexed/torn birth registers (1837 an_ua20364636; 1841 an_ua20364641 [index Letter P #94–#109 torn out]; 1844 an_ua20364644; 1845 an_ua20364645) or neighbouring Sant'Elia Fiumerapido (1838–1856 Nati). Notably, Cervaro 1845 Nati (an_ua20364645 p.151) proves Archivio di Stato di Caserta added post-1865 marginal marriage annotations directly onto pre-1865 birth acts — meaning locating Pasqua's birth act may reveal her 1866–1873 Canale husband directly in the margin!",
+      "events": [
+        {
+          "year": "1845",
+          "date": "c. 1840–1856",
+          "type": "Birth",
+          "place": "Cervaro (or Sant'Elia Fiumerapido), Terra di Lavoro (Frosinone), Italy",
+          "detail": "Estimated birth range based on son Antonio Canale's birth (c. 1871–1874) and her survival to August 1923. Not in the 27 indexed Cervaro Nati years (1831–1860); pending check of Cervaro's unindexed/torn 1837, 1841, 1844–1845 registers & Sant'Elia Fiumerapido."
+        },
+        {
+          "year": "1868",
+          "date": "c. 1862–1873",
+          "type": "Marriage",
+          "place": "Cervaro (or Sant'Elia Fiumerapido), Terra di Lavoro, Italy",
+          "detail": "Married [Unknown] Canale after Cervaro's 1861 digitized Matrimoni cutoff (all 1850–1861 Cervaro marriages and 1860–1865 Canale births checked with zero match)."
+        },
+        {
+          "year": "1873",
+          "date": "c. 1871–1874 (Dec 1873 per 1921 UK Census)",
+          "type": "Birth of Child",
+          "place": "Cervaro, Terra di Lavoro (Frosinone), Italy",
+          "detail": "Birth of son Antonio Canale in Cervaro."
+        },
+        {
+          "year": "1923",
+          "date": "6 Aug 1923",
+          "type": "Migration Record",
+          "place": "New York (SS Carmania Arrival Manifest)",
+          "detail": "Explicitly named as Mother ('Pasqua Di Ponio') & nearest relative by son Antonio Canale ('Antonio Conale', age 49, last res. Felling, England) on arrival at New York to join cousin Pasquale ('Pasquolo') Di Ponio."
+        }
+      ],
+      "sources": [
+        {
+          "title": "New York Passenger Arrival Lists (1923 — SS Carmania)",
+          "status": "Verified",
+          "citation": "NARA M237 / T715 (New York City Passenger Lists 1820–1957, via Findmypast, phase2_batch5_deep.md) · SS Carmania (dep. Liverpool 28 Jul 1923, arr. NY 6 Aug 1923) · 'Antonio Conale', age 49, b. 1874 Italy, last res. Felling, England · Mother: Pasqua Di Ponio · Joining Cousin: Pasquolo [Pasquale] Di Ponio"
+        },
+        {
+          "title": "Portale Antenati — Cervaro Matrimoni (1850–1861) & Nati (1831–1865) Archival Sweep",
+          "status": "Verified",
+          "citation": "Archivio di Stato di Caserta · Stato civile napoleonico e della restaurazione · Cervaro · Matrimoni 1850–1861 (an_ua20364498–an_ua20364509) & Nati / Nati, indice 1831–1865 (an_ua20364598–an_ua20364613, an_ua20364650–an_ua20364665) — establishing Cervaro Di Ponio–Canale clan context & post-1861 marriage boundary"
+        }
+      ],
+      "researchNextStep": {
+        "badge": "Portale Antenati (Free)",
+        "headline": "Locate Pasqua Di Ponio’s Birth Act & Possible Caserta Margin Marriage Note",
+        "citation": "Portale Antenati · Archivio di Stato di Caserta · Cervaro unindexed/torn Nati 1841 (an_ua20364641), 1844 (an_ua20364644), 1845 (an_ua20364645) & Sant'Elia Fiumerapido Nati 1838–1856 + Detroit cousin Pasquale Di Ponio Michigan records",
+        "unlocks": "Unlocks Pasqua Di Ponio’s Cervaro/Sant'Elia parents — and because Caserta archivists added post-1865 marriage margin notes onto 1840s Cervaro births, may reveal Antonio Canale’s father directly in the margin!"
+      }
+    },
+    {
+      "id": "p_thomas_frear",
+      "name": "Thomas Frear",
+      "sex": "M",
+      "generation": 8,
+      "branch": "wilson",
+      "side": "nathan",
+      "relationToRoot": "Paternal 5× Great-Grandfather",
+      "lifespan": "c.1781 – aft. 1853",
+      "primaryPlace": "Nunburnholme & Barmby on the Moor, East Riding of Yorkshire",
+      "occupation": "Agricultural Labourer",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_hannah_frear",
+          "date": "bef. 1826",
+          "place": "East Riding of Yorkshire"
+        }
+      ],
+      "residences": [
+        "Nunburnholme, East Riding of Yorkshire (1841 Census)"
+      ],
+      "bio": "True verified father of Ann Frear (wife of schoolmaster Thomas Brooks), established by the original 28 April 1853 marriage register of Barmby on the Moor (PR B M/7 p.31), which explicitly names Ann's father as Thomas Frear — correcting an earlier 1841 census hypothesis involving another Nunburnholme villager. On the 1841 Census of Nunburnholme (HO107/1219/16 f.3 p.1), Thomas Frear (aged 60, born c.1781 in Yorkshire) was recorded with wife Hannah Frear (45) and 15-year-old daughter Anne.",
+      "researchNotes": "Original church marriage entry (Barmby on the Moor, 28 Apr 1853, PR B M/7 p.31) conclusively locks Thomas Frear as Ann Frear's father and pairs with 1841 Nunburnholme HO107/1219/16 f.3 p.1 (Thomas 60, Hannah 45, Anne 15).",
+      "events": [
+        {
+          "year": "1781",
+          "date": "c.1781",
+          "type": "Birth",
+          "place": "Yorkshire",
+          "detail": "Aged 60 (rounded to 5) on the 1841 Nunburnholme Census."
+        },
+        {
+          "year": "1841",
+          "date": "6 Jun 1841",
+          "type": "Census",
+          "place": "Nunburnholme, East Riding of Yorkshire",
+          "detail": "Enumerated aged 60 with wife Hannah Frear (45) and daughter Anne (15) (HO107/1219/16 f.3 p.1)."
+        },
+        {
+          "year": "1853",
+          "date": "28 Apr 1853",
+          "type": "Marriage of Child",
+          "place": "Barmby on the Moor, East Riding of Yorkshire",
+          "detail": "Named as father of bride Ann Frear on her marriage to Thomas Brooks (PR B M/7 p.31)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Yorkshire Marriages — Barmby on the Moor (28 Apr 1853)",
+          "status": "Verified",
+          "citation": "East Riding Archives PR B M/7 p.31 · Thomas Brooks (37, father Thomas Brooks) & Ann Frear (27, father Thomas Frear)"
+        },
+        {
+          "title": "1841 England Census — Nunburnholme",
+          "status": "Verified",
+          "citation": "TNA HO107/1219/16 f.3 p.1 · Thomas Frear (60), Hannah Frear (45), Anne Frear (15)"
+        }
+      ]
+    },
+    {
+      "id": "p_hannah_frear",
+      "name": "Hannah Frear",
+      "sex": "F",
+      "generation": 8,
+      "branch": "wilson",
+      "side": "nathan",
+      "relationToRoot": "Paternal 5× Great-Grandmother",
+      "lifespan": "c.1796 – aft. 1841",
+      "primaryPlace": "Nunburnholme, East Riding of Yorkshire",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_thomas_frear",
+          "date": "bef. 1826",
+          "place": "East Riding of Yorkshire"
+        }
+      ],
+      "residences": [
+        "Nunburnholme, East Riding of Yorkshire (1841 Census)"
+      ],
+      "bio": "Wife of Thomas Frear and verified mother of Ann Frear (c.1825–1897) on the 1841 Nunburnholme Census (HO107/1219/16 f.3 p.1), where Hannah was recorded aged 45 alongside Thomas (60) and fifteen-year-old daughter Anne.",
+      "events": [
+        {
+          "year": "1796",
+          "date": "c.1796",
+          "type": "Birth",
+          "place": "Yorkshire",
+          "detail": "Aged 45 (rounded to 5) on the 1841 Nunburnholme Census."
+        },
+        {
+          "year": "1841",
+          "date": "6 Jun 1841",
+          "type": "Census",
+          "place": "Nunburnholme, East Riding of Yorkshire",
+          "detail": "Enumerated with husband Thomas Frear (60) and daughter Anne (15) (HO107/1219/16 f.3 p.1)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "1841 England Census — Nunburnholme",
+          "status": "Verified",
+          "citation": "TNA HO107/1219/16 f.3 p.1 · Thomas Frear (60), Hannah Frear (45), Anne Frear (15)"
+        }
+      ]
+    },
+    {
+      "id": "p_thomas_brooks_sr",
+      "name": "Thomas Brooks (Sr)",
+      "sex": "M",
+      "generation": 8,
+      "branch": "wilson",
+      "side": "nathan",
+      "relationToRoot": "Paternal 5× Great-Grandfather",
+      "lifespan": "fl. 1812 – 1853",
+      "primaryPlace": "East & West Ness (Stonegrave Parish), North Yorkshire",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_amelia_brooks",
+          "date": "bef. Nov 1812",
+          "place": "North Yorkshire"
+        }
+      ],
+      "bio": "Father of Hull schoolmaster Thomas Brooks (born 10 November 1812, baptised 6 December 1812 at Stonegrave, the parish serving East & West Ness, PR/STV 1/2), and again recorded as Thomas Brooks on his son's 28 April 1853 Barmby on the Moor marriage register.",
+      "events": [
+        {
+          "year": "1812",
+          "date": "6 Dec 1812",
+          "type": "Baptism of Child",
+          "place": "Stonegrave (East/West Ness), North Yorkshire",
+          "detail": "Son Thomas Brooks born 10 Nov 1812, baptised 6 Dec 1812 to Thomas & Amelia Brooks (PR/STV 1/2)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Stonegrave Parish Baptism Register (1812)",
+          "status": "Verified",
+          "citation": "North Yorkshire Archives PR/STV 1/2 · Thomas Brooks, b. 10 Nov 1812, bap. 6 Dec 1812, parents Thomas & Amelia Brooks"
+        },
+        {
+          "title": "Barmby on the Moor Marriage Register (28 Apr 1853)",
+          "status": "Verified",
+          "citation": "East Riding Archives PR B M/7 p.31 · groom Thomas Brooks, father Thomas Brooks"
+        }
+      ]
+    },
+    {
+      "id": "p_amelia_brooks",
+      "name": "Amelia Brooks",
+      "sex": "F",
+      "generation": 8,
+      "branch": "wilson",
+      "side": "nathan",
+      "relationToRoot": "Paternal 5× Great-Grandmother",
+      "lifespan": "fl. 1812",
+      "primaryPlace": "East & West Ness (Stonegrave Parish), North Yorkshire",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_thomas_brooks_sr",
+          "date": "bef. Nov 1812",
+          "place": "North Yorkshire"
+        }
+      ],
+      "bio": "Mother of Hull schoolmaster Thomas Brooks, recorded alongside husband Thomas Brooks on the 6 December 1812 Stonegrave baptism register (PR/STV 1/2, recording son Thomas's exact birth date of 10 November 1812).",
+      "events": [
+        {
+          "year": "1812",
+          "date": "6 Dec 1812",
+          "type": "Baptism of Child",
+          "place": "Stonegrave, North Yorkshire",
+          "detail": "Baptism of son Thomas Brooks (born 10 Nov 1812) (PR/STV 1/2)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Stonegrave Parish Baptism Register (1812)",
+          "status": "Verified",
+          "citation": "North Yorkshire Archives PR/STV 1/2 · Thomas & Amelia Brooks"
+        }
+      ]
+    },
+    {
+      "id": "p_thomas_brigham_1782",
+      "name": "Thomas Brigham",
+      "sex": "M",
+      "generation": 8,
+      "branch": "wilson",
+      "side": "nathan",
+      "relationToRoot": "Paternal 5× Great-Grandfather",
+      "lifespan": "c.1782 – 1831",
+      "primaryPlace": "Nunburnholme, East Riding of Yorkshire",
+      "occupation": "Yeoman Farmer (PCY Will Proved Jan 1833)",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_elizabeth_revis",
+          "date": "29 Dec 1808",
+          "place": "Nunburnholme, East Riding of Yorkshire"
+        }
+      ],
+      "bio": "Substantial Yorkshire Wolds yeoman farmer of Nunburnholme — father of Matthew Brigham (bap. 13 December 1818) and husband of Menethorpe-born Elizabeth Revis, whom he married at Nunburnholme on 29 December 1808 (Bishop's Transcript signed by churchwarden Richard Brigham). Buried at Nunburnholme in 1831 aged 49, leaving a Prerogative Court of York (PCY) Will proved in January 1833 (Vol. 187 f.3) and a thriving estate that his widow Elizabeth expanded to 347 acres employing five labourers by 1851.",
+      "events": [
+        {
+          "year": "1782",
+          "date": "c.1782",
+          "type": "Birth",
+          "place": "East Riding of Yorkshire",
+          "detail": "Aged 49 at burial in Nunburnholme in 1831."
+        },
+        {
+          "year": "1808",
+          "date": "29 Dec 1808",
+          "type": "Marriage",
+          "place": "Nunburnholme, East Riding of Yorkshire",
+          "detail": "Married Elizabeth Revis (Bishop's Transcript signed by Richd Brigham, Churchwarden)."
+        },
+        {
+          "year": "1818",
+          "date": "13 Dec 1818",
+          "type": "Baptism of Child",
+          "place": "Nunburnholme, East Riding of Yorkshire",
+          "detail": "Baptism of son Matthew Brigham (PR-NUM 4 p.5)."
+        },
+        {
+          "year": "1831",
+          "date": "1831 (Will proved Jan 1833)",
+          "type": "Burial",
+          "place": "Nunburnholme, East Riding of Yorkshire",
+          "detail": "Buried aged 49; PCY Will proved January 1833 (Vol. 187 f.3)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Yorkshire Marriages — Nunburnholme BT (29 Dec 1808)",
+          "status": "Verified",
+          "citation": "GBPRS/YORKSHIRE/007588402/00154 · Thomas Brigham & Elizabeth Revis (signed Richd Brigham, Churchwarden)"
+        },
+        {
+          "title": "Nunburnholme Baptism Register (13 Dec 1818)",
+          "status": "Verified",
+          "citation": "East Riding Archives PR-NUM 4 p.5 · Matthew Brigham, parents Thomas & Elizabeth Brigham"
+        },
+        {
+          "title": "Prerogative Court of York (PCY) Will Index (Jan 1833)",
+          "status": "Verified",
+          "citation": "Borthwick Institute PCY Vol. 187 f.3 · Will of Thomas Brigham of Nunburnholme (bur. 1831 age 49)"
+        }
+      ]
+    },
+    {
+      "id": "p_elizabeth_revis",
+      "name": "Elizabeth Brigham (née Revis)",
+      "sex": "F",
+      "generation": 8,
+      "branch": "wilson",
+      "side": "nathan",
+      "relationToRoot": "Paternal 5× Great-Grandmother",
+      "lifespan": "c.1787 – aft. 1851",
+      "primaryPlace": "Menethorpe & Nunburnholme, Yorkshire",
+      "occupation": "Farmer of 347 Acres Employing 5 Labourers (1851)",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_thomas_brigham_1782",
+          "date": "29 Dec 1808",
+          "place": "Nunburnholme, East Riding of Yorkshire"
+        }
+      ],
+      "bio": "Formidable widowed Yorkshire Wolds farmer. Born in Menethorpe near Malton around 1787, Elizabeth Revis married Nunburnholme yeoman Thomas Brigham on 29 December 1808. Left a widow in 1831 when Thomas died aged 49, she carried on the Wolds farm in her own right: on the 1851 Census of Nunburnholme (HO107/2357 f.403 p.9), 64-year-old widow Elizabeth Brigham was farming an impressive 347 acres and employing five labourers.",
+      "events": [
+        {
+          "year": "1787",
+          "date": "c.1787",
+          "type": "Birth",
+          "place": "Menethorpe, East Riding of Yorkshire",
+          "detail": "Aged 64, born Menethorpe, on 1851 Nunburnholme Census."
+        },
+        {
+          "year": "1808",
+          "date": "29 Dec 1808",
+          "type": "Marriage",
+          "place": "Nunburnholme, East Riding of Yorkshire",
+          "detail": "Married Thomas Brigham."
+        },
+        {
+          "year": "1851",
+          "date": "30 Mar 1851",
+          "type": "Census",
+          "place": "Nunburnholme, East Riding of Yorkshire",
+          "detail": "Widow, age 64, Farmer of 347 acres employing 5 labourers (HO107/2357 f.403 p.9)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "1851 England Census — Nunburnholme",
+          "status": "Verified",
+          "citation": "TNA HO107/2357 f.403 p.9 · Elizabeth Brigham (64, Widow, b. Menethorpe, Farmer of 347 acres employing 5 labourers)"
+        },
+        {
+          "title": "Yorkshire Marriages — Nunburnholme BT (29 Dec 1808)",
+          "status": "Verified",
+          "citation": "GBPRS/YORKSHIRE/007588402/00154 · Thomas Brigham & Elizabeth Revis"
+        }
+      ]
+    },
+    {
+      "id": "p_thomas_pape",
+      "name": "Thomas Pape",
+      "sex": "M",
+      "generation": 8,
+      "branch": "wilson",
+      "side": "nathan",
+      "relationToRoot": "Paternal 5× Great-Grandfather",
+      "lifespan": "fl. 1828 – 1846",
+      "primaryPlace": "Nunburnholme, East Riding of Yorkshire",
+      "occupation": "Farmer",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_anne_pipes",
+          "date": "30 Mar 1828",
+          "place": "Nunburnholme, East Riding of Yorkshire"
+        }
+      ],
+      "bio": "Nunburnholme farmer who married Anne Pipes at Nunburnholme on 30 March 1828, baptised daughter Dorothy Pape on 7 August 1831 (PR-NUM 4 p.17), and was named as Farmer on Dorothy's 25 April 1846 licence marriage to Matthew Brigham at St Margaret, Walmgate, York.",
+      "events": [
+        {
+          "year": "1828",
+          "date": "30 Mar 1828",
+          "type": "Marriage",
+          "place": "Nunburnholme, East Riding of Yorkshire",
+          "detail": "Married Anne Pipes at Nunburnholme."
+        },
+        {
+          "year": "1831",
+          "date": "7 Aug 1831",
+          "type": "Baptism of Child",
+          "place": "Nunburnholme, East Riding of Yorkshire",
+          "detail": "Baptism of daughter Dorothy Pape (PR-NUM 4 p.17)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Nunburnholme Parish Registers (1828 & 1831)",
+          "status": "Verified",
+          "citation": "East Riding Archives PR-NUM 4 p.17 · Thomas Pape & Anne Pipes (m. 30 Mar 1828; dau Dorothy bap. 7 Aug 1831)"
+        },
+        {
+          "title": "St Margaret Walmgate, York Marriage Register (25 Apr 1846)",
+          "status": "Verified",
+          "citation": "Borthwick PR-Y-MARG-13 p.96 · Dorothy Pape, dau of Thomas Pape, Farmer"
+        }
+      ]
+    },
+    {
+      "id": "p_anne_pipes",
+      "name": "Anne Pape (née Pipes)",
+      "sex": "F",
+      "generation": 8,
+      "branch": "wilson",
+      "side": "nathan",
+      "relationToRoot": "Paternal 5× Great-Grandmother",
+      "lifespan": "fl. 1828 – 1831",
+      "primaryPlace": "Nunburnholme, East Riding of Yorkshire",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": "p_elizabeth_pipes",
+      "marriages": [
+        {
+          "spouseId": "p_thomas_pape",
+          "date": "30 Mar 1828",
+          "place": "Nunburnholme, East Riding of Yorkshire"
+        }
+      ],
+      "siblingNotes": [
+        {
+          "name": "John Pipes (Farmer of 560 Acres, Town & South Methill Farm, Nunburnholme)",
+          "detail": "Brother who sheltered niece Dorothy Pape alongside their widowed mother Elizabeth Pipes (75) on the 1851 Nunburnholme Census (HO107/2357 f.407 p.16)."
+        }
+      ],
+      "bio": "Member of one of the largest farming dynasties in Nunburnholme: daughter of widow Elizabeth Pipes (b. c.1776) and sister of 560-acre farmer John Pipes of Town & South Methill Farm. Anne married fellow Nunburnholme farmer Thomas Pape on 30 March 1828 and baptised daughter Dorothy Pape on 7 August 1831.",
+      "events": [
+        {
+          "year": "1828",
+          "date": "30 Mar 1828",
+          "type": "Marriage",
+          "place": "Nunburnholme, East Riding of Yorkshire",
+          "detail": "Married Thomas Pape at Nunburnholme."
+        },
+        {
+          "year": "1831",
+          "date": "7 Aug 1831",
+          "type": "Baptism of Child",
+          "place": "Nunburnholme, East Riding of Yorkshire",
+          "detail": "Baptism of daughter Dorothy Pape (PR-NUM 4 p.17)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Nunburnholme Parish Registers (1828 & 1831)",
+          "status": "Verified",
+          "citation": "East Riding Archives PR-NUM 4 p.17 · Thomas Pape & Anne Pipes"
+        },
+        {
+          "title": "1851 England Census — Town & S Methill Farm, Nunburnholme",
+          "status": "Verified",
+          "citation": "TNA HO107/2357 f.407 p.16 · Uncle John Pipes (Farmer of 560 acres), grandmother Elizabeth Pipes (75, Widow) & Dorothy"
+        }
+      ]
+    },
+    {
+      "id": "p_elizabeth_pipes",
+      "name": "Elizabeth Pipes",
+      "sex": "F",
+      "generation": 9,
+      "branch": "wilson",
+      "side": "nathan",
+      "relationToRoot": "Paternal 6× Great-Grandmother",
+      "lifespan": "c.1776 – aft. 1851",
+      "primaryPlace": "Nunburnholme, East Riding of Yorkshire",
+      "occupation": "Widow of Nunburnholme Farming Dynasty",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [],
+      "bio": "Matriarch of Nunburnholme's 560-acre Pipes estate at Town & South Methill Farm. On the 1851 Nunburnholme Census (HO107/2357 f.407 p.16), seventy-five-year-old widow Elizabeth Pipes (born c.1776) lived alongside her son John Pipes (Farmer of 560 acres) and her granddaughter Dorothy Pape.",
+      "events": [
+        {
+          "year": "1776",
+          "date": "c.1776",
+          "type": "Birth",
+          "place": "Yorkshire",
+          "detail": "Aged 75, Widow, on 1851 Nunburnholme Census."
+        },
+        {
+          "year": "1851",
+          "date": "30 Mar 1851",
+          "type": "Census",
+          "place": "Town & S Methill Farm, Nunburnholme",
+          "detail": "Widow, age 75, with son John Pipes (Farmer of 560 acres) & granddaughter Dorothy (HO107/2357 f.407 p.16)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "1851 England Census — Nunburnholme",
+          "status": "Verified",
+          "citation": "TNA HO107/2357 f.407 p.16 · Elizabeth Pipes (75, Widow) & John Pipes (Farmer of 560 acres)"
+        }
+      ]
+    },
+    {
+      "id": "p_peter_fletcher",
+      "name": "Peter Fletcher",
+      "sex": "M",
+      "generation": 8,
+      "branch": "wilson",
+      "side": "nathan",
+      "relationToRoot": "Paternal 5× Great-Grandfather",
+      "lifespan": "1791 – aft. 1857",
+      "primaryPlace": "Beverley & High Street, Bridlington, East Riding of Yorkshire",
+      "occupation": "Druggist (1857) & Retired Grocer (1851)",
+      "fatherId": "p_john_fletcher_beverley",
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_dorothy_preston",
+          "date": "20 Aug 1815",
+          "place": "Bridlington Priory, East Riding of Yorkshire"
+        }
+      ],
+      "residences": [
+        "Beverley St Mary (bap. 1791)",
+        "High Street, Bridlington (1841 & 1851 Censuses)"
+      ],
+      "bio": "Baptised on 1 July 1791 at St Mary's Church, Beverley (son of John Fletcher), Peter Fletcher moved up the coast to Bridlington and married Dorothy Preston at Bridlington Priory on 20 August 1815 (with the consent of her father William Preston). A respected High Street shopkeeper recorded as a Retired Grocer on the 1851 Census (aged 59) and as a Druggist on son Joseph Fletcher's 1857 marriage register, Peter and Dorothy were also parents of elder son William Fletcher of 72 High Street — solving the £1,225 probate deed next door to Joseph Fletcher & Sons!",
+      "events": [
+        {
+          "year": "1791",
+          "date": "1 Jul 1791",
+          "type": "Baptism",
+          "place": "St Mary's Church, Beverley, East Riding of Yorkshire",
+          "detail": "Baptised son of John Fletcher."
+        },
+        {
+          "year": "1815",
+          "date": "20 Aug 1815",
+          "type": "Marriage",
+          "place": "Bridlington Priory, East Riding of Yorkshire",
+          "detail": "Married Dorothy Preston ('a Minor, with Consent of her natural & lawful Father') (PE 153/25)."
+        },
+        {
+          "year": "1841",
+          "date": "6 Jun 1841",
+          "type": "Census",
+          "place": "High Street, Bridlington",
+          "detail": "Enumerated with Dorothy and children including Joseph & elder brother William (HO107/1213/5 f.35A p.23)."
+        },
+        {
+          "year": "1851",
+          "date": "30 Mar 1851",
+          "type": "Census",
+          "place": "High Street, Bridlington",
+          "detail": "Aged 59, Retired Grocer, born Beverley, with wife Dorothy (58, Hair Cutter) (HO107/2367 f.88 p.17)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Beverley St Mary Baptism Register (1 Jul 1791)",
+          "status": "Verified",
+          "citation": "Yorkshire Baptisms · Peter Fletcher, father John Fletcher"
+        },
+        {
+          "title": "Bridlington Priory Marriage Register (20 Aug 1815 & 18 Nov 1857)",
+          "status": "Verified",
+          "citation": "East Riding Archives PE 153/25 (1815) & E-PE153-28 p.143 (1857, father of Joseph Fletcher, Druggist)"
+        },
+        {
+          "title": "1841 & 1851 England Censuses — High Street, Bridlington",
+          "status": "Verified",
+          "citation": "TNA HO107/1213/5 f.35A p.23 & HO107/2367 f.88 p.17"
+        }
+      ]
+    },
+    {
+      "id": "p_dorothy_preston",
+      "name": "Dorothy Fletcher (née Preston)",
+      "sex": "F",
+      "generation": 8,
+      "branch": "wilson",
+      "side": "nathan",
+      "relationToRoot": "Paternal 5× Great-Grandmother",
+      "lifespan": "1793 – aft. 1851",
+      "primaryPlace": "High Street, Bridlington, East Riding of Yorkshire",
+      "occupation": "Hair Cutter (1851 Census)",
+      "fatherId": "p_william_preston",
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_peter_fletcher",
+          "date": "20 Aug 1815",
+          "place": "Bridlington Priory, East Riding of Yorkshire"
+        }
+      ],
+      "bio": "Baptised in Bridlington on 6 August 1793 (daughter of William Preston), Dorothy Preston married Beverley-born Peter Fletcher at Bridlington Priory on 20 August 1815 — noted in the register as 'a Minor, with Consent of her natural & lawful Father'. On the 1851 High Street, Bridlington Census (HO107/2367 f.88 p.17), fifty-eight-year-old Dorothy ran her own distinctive Georgian/Victorian trade as a Hair Cutter alongside retired grocer Peter Fletcher.",
+      "events": [
+        {
+          "year": "1793",
+          "date": "6 Aug 1793",
+          "type": "Baptism",
+          "place": "Bridlington, East Riding of Yorkshire",
+          "detail": "Baptised daughter of William Preston."
+        },
+        {
+          "year": "1815",
+          "date": "20 Aug 1815",
+          "type": "Marriage",
+          "place": "Bridlington Priory, East Riding of Yorkshire",
+          "detail": "Married Peter Fletcher with consent of father William Preston (PE 153/25)."
+        },
+        {
+          "year": "1851",
+          "date": "30 Mar 1851",
+          "type": "Census",
+          "place": "High Street, Bridlington",
+          "detail": "Aged 58, Hair Cutter, born Bridlington (HO107/2367 f.88 p.17)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bridlington Priory Baptism (1793) & Marriage (1815)",
+          "status": "Verified",
+          "citation": "East Riding Archives PE 153/25 · Dorothy Preston (bap. 6 Aug 1793, dau of William Preston; m. 20 Aug 1815)"
+        },
+        {
+          "title": "1851 England Census — High Street, Bridlington",
+          "status": "Verified",
+          "citation": "TNA HO107/2367 f.88 p.17 · Dorothy Fletcher (58, Hair Cutter, b. Bridlington)"
+        }
+      ]
+    },
+    {
+      "id": "p_john_fletcher_beverley",
+      "name": "John Fletcher",
+      "sex": "M",
+      "generation": 9,
+      "branch": "wilson",
+      "side": "nathan",
+      "relationToRoot": "Paternal 6× Great-Grandfather",
+      "lifespan": "fl. 1791",
+      "primaryPlace": "Beverley, East Riding of Yorkshire",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [],
+      "bio": "Beverley resident named as father of Peter Fletcher at Peter's 1 July 1791 baptism at St Mary's Church, Beverley — earliest verified patriarch of the Fletcher line behind Bridlington's 'Joseph Fletcher & Sons'.",
+      "events": [
+        {
+          "year": "1791",
+          "date": "1 Jul 1791",
+          "type": "Baptism of Child",
+          "place": "St Mary's Church, Beverley",
+          "detail": "Baptism of son Peter Fletcher."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Beverley St Mary Baptism Register (1 Jul 1791)",
+          "status": "Verified",
+          "citation": "Yorkshire Baptisms · Peter Fletcher, father John Fletcher"
+        }
+      ]
+    },
+    {
+      "id": "p_william_preston",
+      "name": "William Preston",
+      "sex": "M",
+      "generation": 9,
+      "branch": "wilson",
+      "side": "nathan",
+      "relationToRoot": "Paternal 6× Great-Grandfather",
+      "lifespan": "fl. 1793 – 1815",
+      "primaryPlace": "Bridlington, East Riding of Yorkshire",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [],
+      "bio": "Bridlington resident named as father of Dorothy Preston at her 6 August 1793 baptism and explicitly noted as giving parental consent ('Consent of her natural & lawful Father') at her 20 August 1815 Bridlington Priory wedding to Peter Fletcher.",
+      "events": [
+        {
+          "year": "1793",
+          "date": "6 Aug 1793",
+          "type": "Baptism of Child",
+          "place": "Bridlington, East Riding of Yorkshire",
+          "detail": "Baptism of daughter Dorothy Preston."
+        },
+        {
+          "year": "1815",
+          "date": "20 Aug 1815",
+          "type": "Marriage of Child",
+          "place": "Bridlington Priory",
+          "detail": "Gave legal consent as natural & lawful father to minor daughter Dorothy Preston's marriage (PE 153/25)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bridlington Priory Registers (1793 & 1815)",
+          "status": "Verified",
+          "citation": "East Riding Archives PE 153/25 · William Preston"
+        }
+      ]
+    },
+    {
+      "id": "p_george_sawden_1807",
+      "name": "George Sawden",
+      "sex": "M",
+      "generation": 8,
+      "branch": "wilson",
+      "side": "nathan",
+      "relationToRoot": "Paternal 5× Great-Grandfather",
+      "lifespan": "c.1807 – aft. 1857",
+      "primaryPlace": "Bridlington & High Street, Sewerby, East Riding of Yorkshire",
+      "occupation": "Agricultural Labourer",
+      "fatherId": "p_george_sawden_1763",
+      "motherId": "p_rachel_sawden_1761",
+      "marriages": [],
+      "residences": [
+        "High Street, Sewerby, East Riding of Yorkshire (1841 & 1851 Censuses)"
+      ],
+      "bio": "Bridlington-born agricultural labourer living on High Street, Sewerby — named as Labourer and father of bride Rachel Sawden on Rachel's 18 November 1857 Bridlington Priory marriage to master butcher Joseph Fletcher (E-PE153-28 p.143). Recorded as a 44-year-old widower on the 1851 Sewerby Census (HO107/2367 f.279 p.11), and in 1841 in the very same High Street, Sewerby household alongside elderly George Sawden (78, b. c.1763) and Rachel Sawden (80, b. c.1761).",
+      "events": [
+        {
+          "year": "1807",
+          "date": "c.1807",
+          "type": "Birth",
+          "place": "Bridlington, East Riding of Yorkshire",
+          "detail": "Aged 44, born Bridlington, on 1851 Sewerby Census."
+        },
+        {
+          "year": "1841",
+          "date": "6 Jun 1841",
+          "type": "Census",
+          "place": "High Street, Sewerby",
+          "detail": "Enumerated in Sewerby household alongside elders George (78) & Rachel Sawden (80) (HO107/1213/12 f.5 p.4)."
+        },
+        {
+          "year": "1851",
+          "date": "30 Mar 1851",
+          "type": "Census",
+          "place": "High Street, Sewerby",
+          "detail": "Widower, age 44, Ag Lab, born Bridlington (HO107/2367 f.279 p.11)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bridlington Priory Marriage Register (18 Nov 1857)",
+          "status": "Verified",
+          "citation": "East Riding Archives E-PE153-28 p.143 · Rachel Sawden of Sewerby, dau of George Sawden, Labourer"
+        },
+        {
+          "title": "1841 & 1851 England Censuses — High Street, Sewerby",
+          "status": "Verified",
+          "citation": "TNA HO107/1213/12 f.5 p.4 & HO107/2367 f.279 p.11"
+        }
+      ]
+    },
+    {
+      "id": "p_george_sawden_1763",
+      "name": "George Sawden (Sr)",
+      "sex": "M",
+      "generation": 9,
+      "branch": "wilson",
+      "side": "nathan",
+      "relationToRoot": "Paternal 6× Great-Grandfather",
+      "lifespan": "c.1763 – aft. 1841",
+      "primaryPlace": "High Street, Sewerby, East Riding of Yorkshire",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_rachel_sawden_1761",
+          "date": "bef. 1807",
+          "place": "East Riding of Yorkshire"
+        }
+      ],
+      "bio": "Patriarch of the Sewerby Sawden household, born around 1763 during the early reign of King George III. Recorded aged 78 alongside 80-year-old Rachel Sawden (born c.1761) and younger George Sawden in the High Street, Sewerby household on the 1841 Census (HO107/1213/12 f.5 p.4).",
+      "researchNotes": "Parentage inferred from co-residence in the 1841 High Street Sewerby household (HO107/1213/12 f.5 p.4) and the exact transmission of both given names (George and Rachel) to the next two generations; pre-1812 Bridlington/Sewerby baptisms will confirm exact baptism date.",
+      "events": [
+        {
+          "year": "1763",
+          "date": "c.1763",
+          "type": "Birth",
+          "place": "Yorkshire",
+          "detail": "Aged 78 on the 1841 Sewerby Census."
+        },
+        {
+          "year": "1841",
+          "date": "6 Jun 1841",
+          "type": "Census",
+          "place": "High Street, Sewerby",
+          "detail": "Aged 78 alongside Rachel Sawden (80) and younger George Sawden (HO107/1213/12 f.5 p.4)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "1841 England Census — High Street, Sewerby",
+          "status": "Verified",
+          "citation": "TNA HO107/1213/12 f.5 p.4 · George Sawden (78) & Rachel Sawden (80)"
+        }
+      ]
+    },
+    {
+      "id": "p_rachel_sawden_1761",
+      "name": "Rachel Sawden (Sr)",
+      "sex": "F",
+      "generation": 9,
+      "branch": "wilson",
+      "side": "nathan",
+      "relationToRoot": "Paternal 6× Great-Grandmother",
+      "lifespan": "c.1761 – aft. 1841",
+      "primaryPlace": "High Street, Sewerby, East Riding of Yorkshire",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_george_sawden_1763",
+          "date": "bef. 1807",
+          "place": "East Riding of Yorkshire"
+        }
+      ],
+      "bio": "Born around 1761 — earliest verified ancestor on Nathan's paternal grandfather Wilson–Fletcher quadrant! Recorded aged 80 alongside 78-year-old George Sawden on High Street, Sewerby in 1841 (HO107/1213/12 f.5 p.4), passing her distinctive Christian name Rachel down to granddaughter Rachel Sawden (1836–1912), wife of Bridlington master butcher Joseph Fletcher.",
+      "events": [
+        {
+          "year": "1761",
+          "date": "c.1761",
+          "type": "Birth",
+          "place": "Yorkshire",
+          "detail": "Aged 80 on the 1841 Sewerby Census."
+        },
+        {
+          "year": "1841",
+          "date": "6 Jun 1841",
+          "type": "Census",
+          "place": "High Street, Sewerby",
+          "detail": "Aged 80 with George Sawden (78) (HO107/1213/12 f.5 p.4)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "1841 England Census — High Street, Sewerby",
+          "status": "Verified",
+          "citation": "TNA HO107/1213/12 f.5 p.4 · Rachel Sawden (80) & George Sawden (78)"
+        }
+      ]
+    },
+    {
+      "id": "p_john_moore_sr",
+      "name": "John Moore (Sr)",
+      "sex": "M",
+      "generation": 8,
+      "branch": "wilson",
+      "side": "nathan",
+      "relationToRoot": "Paternal 5× Great-Grandfather",
+      "lifespan": "fl. 1833 – 1858",
+      "primaryPlace": "Brompton / Filey District, North Yorkshire",
+      "occupation": "Labourer",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [],
+      "bio": "North Yorkshire labourer named as father of bridegroom John Moore (c.1835–1901) on the 3 October 1858 Filey church marriage register (PE 142/13 p.146).",
+      "events": [
+        {
+          "year": "1858",
+          "date": "3 Oct 1858",
+          "type": "Marriage of Child",
+          "place": "St Oswald's Church, Filey",
+          "detail": "Named as Labourer and father of groom John Moore (PE 142/13 p.146)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Filey Parish Marriage Register (3 Oct 1858)",
+          "status": "Verified",
+          "citation": "North Yorkshire Archives PE 142/13 p.146 · John Moore (father John Moore, Labourer) & Sarah Willis"
+        }
+      ]
+    },
+    {
+      "id": "p_nancy_hotham",
+      "name": "Nancy Willis (née Hotham)",
+      "sex": "F",
+      "generation": 8,
+      "branch": "wilson",
+      "side": "nathan",
+      "relationToRoot": "Paternal 5× Great-Grandmother",
+      "lifespan": "1806 – bef. 1861",
+      "primaryPlace": "Filey, North Yorkshire",
+      "occupation": "",
+      "fatherId": "p_william_hotham",
+      "motherId": "p_mary_hotham",
+      "marriages": [
+        {
+          "spouseId": "p_john_willis",
+          "date": "29 Oct 1833",
+          "place": "St Oswald's Church, Filey, North Yorkshire"
+        }
+      ],
+      "bio": "The long-sought namesake of Nancy Hotham Moore (c.1866–1916)! Baptised at Filey on 13 April 1806 (daughter of William & Mary Hotham), Nancy married Filey fisherman John Willis on 29 October 1833 (Filey Marriages p.49) and baptised daughter Sarah Willis on 26 June 1834 — solving why Sarah named her daughter 'Nancy Hotham Moore' thirty-two years later.",
+      "events": [
+        {
+          "year": "1806",
+          "date": "13 Apr 1806",
+          "type": "Baptism",
+          "place": "Filey, North Yorkshire",
+          "detail": "Baptised daughter of William & Mary Hotham."
+        },
+        {
+          "year": "1833",
+          "date": "29 Oct 1833",
+          "type": "Marriage",
+          "place": "Filey, North Yorkshire",
+          "detail": "Married Filey fisherman John Willis (Filey Marriages p.49)."
+        },
+        {
+          "year": "1834",
+          "date": "26 Jun 1834",
+          "type": "Baptism of Child",
+          "place": "Filey, North Yorkshire",
+          "detail": "Baptism of daughter Sarah Willis (Filey BT p.103, parents Jno & Ann)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Filey Parish Registers (1806, 1833 & 1834)",
+          "status": "Verified",
+          "citation": "Filey Baptisms (13 Apr 1806), Marriages (29 Oct 1833 p.49) & Filey BT p.103 (26 Jun 1834)"
+        }
+      ]
+    },
+    {
+      "id": "p_william_willis",
+      "name": "William Willis",
+      "sex": "M",
+      "generation": 9,
+      "branch": "wilson",
+      "side": "nathan",
+      "relationToRoot": "Paternal 6× Great-Grandfather",
+      "lifespan": "fl. 1806",
+      "primaryPlace": "Filey, North Yorkshire",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_jane_willis",
+          "date": "bef. Nov 1806",
+          "place": "Filey, North Yorkshire"
+        }
+      ],
+      "bio": "Filey resident and father of North Sea fisherman and coble co-owner John Willis (baptised 16 November 1806 at Filey, parents William & Jane Willis).",
+      "events": [
+        {
+          "year": "1806",
+          "date": "16 Nov 1806",
+          "type": "Baptism of Child",
+          "place": "Filey, North Yorkshire",
+          "detail": "Baptism of son John Willis."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Filey Parish Baptism Register (16 Nov 1806)",
+          "status": "Verified",
+          "citation": "Yorkshire Baptisms · John Willis, parents William & Jane Willis"
+        }
+      ]
+    },
+    {
+      "id": "p_jane_willis",
+      "name": "Jane Willis",
+      "sex": "F",
+      "generation": 9,
+      "branch": "wilson",
+      "side": "nathan",
+      "relationToRoot": "Paternal 6× Great-Grandmother",
+      "lifespan": "fl. 1806",
+      "primaryPlace": "Filey, North Yorkshire",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_william_willis",
+          "date": "bef. Nov 1806",
+          "place": "Filey, North Yorkshire"
+        }
+      ],
+      "bio": "Mother of Filey fisherman John Willis, recorded alongside husband William Willis at John's 16 November 1806 Filey baptism.",
+      "events": [
+        {
+          "year": "1806",
+          "date": "16 Nov 1806",
+          "type": "Baptism of Child",
+          "place": "Filey, North Yorkshire",
+          "detail": "Baptism of son John Willis."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Filey Parish Baptism Register (16 Nov 1806)",
+          "status": "Verified",
+          "citation": "Yorkshire Baptisms · John Willis, parents William & Jane Willis"
+        }
+      ]
+    },
+    {
+      "id": "p_william_hotham",
+      "name": "William Hotham",
+      "sex": "M",
+      "generation": 9,
+      "branch": "wilson",
+      "side": "nathan",
+      "relationToRoot": "Paternal 6× Great-Grandfather",
+      "lifespan": "fl. 1806",
+      "primaryPlace": "Filey, North Yorkshire",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_mary_hotham",
+          "date": "bef. Apr 1806",
+          "place": "Filey, North Yorkshire"
+        }
+      ],
+      "bio": "Filey patriarch of the Hotham line — father of Nancy Hotham (baptised 13 April 1806 at Filey, parents William & Mary Hotham).",
+      "events": [
+        {
+          "year": "1806",
+          "date": "13 Apr 1806",
+          "type": "Baptism of Child",
+          "place": "Filey, North Yorkshire",
+          "detail": "Baptism of daughter Nancy Hotham."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Filey Parish Baptism Register (13 Apr 1806)",
+          "status": "Verified",
+          "citation": "Yorkshire Baptisms · Nancy Hotham, parents William & Mary Hotham"
+        }
+      ]
+    },
+    {
+      "id": "p_mary_hotham",
+      "name": "Mary Hotham",
+      "sex": "F",
+      "generation": 9,
+      "branch": "wilson",
+      "side": "nathan",
+      "relationToRoot": "Paternal 6× Great-Grandmother",
+      "lifespan": "fl. 1806",
+      "primaryPlace": "Filey, North Yorkshire",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_william_hotham",
+          "date": "bef. Apr 1806",
+          "place": "Filey, North Yorkshire"
+        }
+      ],
+      "bio": "Mother of Filey's Nancy Hotham (baptised 13 April 1806, parents William & Mary Hotham).",
+      "events": [
+        {
+          "year": "1806",
+          "date": "13 Apr 1806",
+          "type": "Baptism of Child",
+          "place": "Filey, North Yorkshire",
+          "detail": "Baptism of daughter Nancy Hotham."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Filey Parish Baptism Register (13 Apr 1806)",
+          "status": "Verified",
+          "citation": "Yorkshire Baptisms · Nancy Hotham, parents William & Mary Hotham"
+        }
+      ]
+    },
+    {
+      "id": "p_herbert_charles_thomas",
+      "name": "Herbert Charles Thomas",
+      "sex": "M",
+      "generation": 5,
+      "branch": "thomas",
+      "side": "nathan",
+      "relationToRoot": "Maternal 2× Great-Grandfather",
+      "lifespan": "c.1870 – aft. 1921",
+      "primaryPlace": "Elvington, Swillington, Garforth & 82 Victor Street, Hull",
+      "occupation": "Railway Labourer (1891); Colliery Stoker (1901); Shipyard Worker, Earles Ship Building & Engineering Co. Hull (1921)",
+      "fatherId": "p_william_thomas_1833",
+      "motherId": "p_elizabeth_brown",
+      "marriages": [
+        {
+          "spouseId": "p_alice_clipson",
+          "date": "Q2 (Apr–Jun) 1905",
+          "place": "Tadcaster, West Riding of Yorkshire"
+        }
+      ],
+      "otherMarriages": [
+        {
+          "spouse": "Mary H (b. c.1875 Kippax, Yorks)",
+          "date": "bef. 1901",
+          "place": "West Riding of Yorkshire",
+          "note": "First marriage recorded on 1901 Census at Hawthorn Terrace, Swillington (RG13/4432 f.138 p.23) with infant daughter Doris E (b. Woodlesford)."
+        }
+      ],
+      "residences": [
+        "Town Street, Elvington, York (1871 & 1881 Censuses)",
+        "10 Thomas Street, West Leeds (1891 Census — with sister Eliza & brother-in-law Fred Rotherforth)",
+        "Hawthorn Terrace, Swillington, Tadcaster (1901 Census — Colliery Stoker)",
+        "Garforth, Tadcaster (1910–1911 Census)",
+        "82 Victor Street, Sculcoates, Kingston upon Hull (1921 Census)"
+      ],
+      "bio": "Cracking Nathan's maternal Thomas surname brick wall! Born in Elvington east of York around 1870–71 to house waggoner William Thomas and dressmaker Elizabeth Brown, Herbert Charles Thomas followed Yorkshire's industrial arteries from the railways of West Leeds (1891) to the coalmines of Swillington and Garforth (where he married Lincolnshire-born Alice Clipson in Q2 1905 and welcomed son Henry Thomas on 8 March 1910) before moving to 82 Victor Street, Hull, where the 1921 Census finds him employed at the great Earles Ship Building & Engineering Co.",
+      "events": [
+        {
+          "year": "1870",
+          "date": "c.1870–1871",
+          "type": "Birth",
+          "place": "Elvington, Yorkshire",
+          "detail": "Aged 0 on 1871 Elvington Census (RG10/4755 f.43 p.3), youngest son of William & Elizabeth Thomas."
+        },
+        {
+          "year": "1891",
+          "date": "5 Apr 1891",
+          "type": "Census",
+          "place": "10 Thomas Street, West Leeds",
+          "detail": "Railway Labourer, age 20, b. Elvington, with sister Clara A & married sister Eliza Rotherforth (RG12/3702 f.17 p.27)."
+        },
+        {
+          "year": "1901",
+          "date": "31 Mar 1901",
+          "type": "Census",
+          "place": "Hawthorn Terrace, Swillington, Tadcaster",
+          "detail": "Colliery stoker above ground, age 30, with 1st wife Mary H & dau Doris E (RG13/4432 f.138 p.23)."
+        },
+        {
+          "year": "1905",
+          "date": "Q2 1905",
+          "type": "Marriage",
+          "place": "Tadcaster, West Riding of Yorkshire",
+          "detail": "Married Alice Clipson (GRO Jun 1905 Tadcaster Vol 9c p.1508)."
+        },
+        {
+          "year": "1911",
+          "date": "2 Apr 1911",
+          "type": "Census",
+          "place": "Garforth, Tadcaster",
+          "detail": "With wife Alice and 1-year-old son Henry Thomas (RG14/28345 SN 69)."
+        },
+        {
+          "year": "1921",
+          "date": "19 Jun 1921",
+          "type": "Census",
+          "place": "82 Victor Street, Sculcoates, Hull",
+          "detail": "Age 50, b. Elvington, employed at Earles Ship Building & Engineering Co. Hull, with Alice, Henry (11y 3m) & family (RG15/23667 Sch 131)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "1921 England Census — 82 Victor Street, Hull",
+          "status": "Verified",
+          "citation": "TNA RG15/23667 Sch 131 · Herbert Charles Thomas (50, b. Elvington, Earles Ship Building), Alice (41, b. Barton), Henry (11y 3m, b. Garforth)"
+        },
+        {
+          "title": "GRO Birth Index of Son Henry Thomas (1910)",
+          "status": "Verified",
+          "citation": "GRO Births Q2 1910 Tadcaster Vol 9c p.1019 · THOMAS, Henry · MMN: Clipson"
+        },
+        {
+          "title": "GRO Marriage Index (Q2 1905) & 1871–1911 Censuses",
+          "status": "Verified",
+          "citation": "GRO Jun 1905 Tadcaster 9c/1508; RG10/4755 f.43 p.3; RG11/4729 f.4 p.2; RG12/3702; RG13/4432; RG14/28345 SN 69"
+        }
+      ]
+    },
+    {
+      "id": "p_alice_clipson",
+      "name": "Alice Thomas (née Clipson)",
+      "sex": "F",
+      "generation": 5,
+      "branch": "thomas",
+      "side": "nathan",
+      "relationToRoot": "Maternal 2× Great-Grandmother",
+      "lifespan": "c.1880 – aft. 1921",
+      "primaryPlace": "Barton-upon-Humber (Lincs), Garforth & 82 Victor Street, Hull",
+      "occupation": "",
+      "fatherId": "p_paul_clipson",
+      "motherId": "p_eliza_clipson",
+      "marriages": [
+        {
+          "spouseId": "p_herbert_charles_thomas",
+          "date": "Q2 (Apr–Jun) 1905",
+          "place": "Tadcaster, West Riding of Yorkshire"
+        }
+      ],
+      "residences": [
+        "Lower Ings, Barton-upon-Humber, Lincolnshire (1881 Census)",
+        "1 Branham Avenue, Drypool, Hull (1891 Census)",
+        "Garforth, Tadcaster (1911 Census)",
+        "82 Victor Street, Sculcoates, Hull (1921 Census)"
+      ],
+      "bio": "Born in Barton-upon-Humber on the south bank of the Humber around 1880, daughter of Market Rasen-born iron driller Paul Clipson and Eliza. Crossing the Humber to Drypool, Hull as a child (1891), Alice married Elvington-born Herbert Charles Thomas in Tadcaster in Q2 1905, bore Henry Thomas in Garforth on 8 March 1910 (MMN Clipson), and raised a large family at 82 Victor Street, Hull (1921) — including daughters working at Whites Sugar Mill Ltd and son William as a North Eastern Railway lad porter.",
+      "events": [
+        {
+          "year": "1880",
+          "date": "c.1880",
+          "type": "Birth",
+          "place": "Barton-upon-Humber, Lincolnshire",
+          "detail": "Aged 41, born Barton, Lincs, on 1921 Hull Census."
+        },
+        {
+          "year": "1905",
+          "date": "Q2 1905",
+          "type": "Marriage",
+          "place": "Tadcaster, West Riding of Yorkshire",
+          "detail": "Married Herbert Charles Thomas (GRO Jun 1905 Tadcaster 9c/1508)."
+        },
+        {
+          "year": "1921",
+          "date": "19 Jun 1921",
+          "type": "Census",
+          "place": "82 Victor Street, Sculcoates, Hull",
+          "detail": "Aged 41, with husband Herbert Charles Thomas, step-daughter Edith Clipson (17), Henry (11y 3m) & children (RG15/23667 Sch 131)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "1921 England Census — 82 Victor Street, Hull",
+          "status": "Verified",
+          "citation": "TNA RG15/23667 Sch 131 · Alice Thomas (41, b. Barton, Lincs)"
+        },
+        {
+          "title": "1881 & 1891 Censuses — Barton-upon-Humber & Drypool, Hull",
+          "status": "Verified",
+          "citation": "TNA RG11/3291 f.17 p.29 & RG12/3922 f.90 p.3 sch.16 · Paul & Eliza Clipson household"
+        }
+      ]
+    },
+    {
+      "id": "p_william_thomas_1833",
+      "name": "William Thomas",
+      "sex": "M",
+      "generation": 6,
+      "branch": "thomas",
+      "side": "nathan",
+      "relationToRoot": "Maternal 3× Great-Grandfather",
+      "lifespan": "c.1833 – aft. 1881",
+      "primaryPlace": "Acomb & Town Street, Elvington, Yorkshire",
+      "occupation": "House Waggoner (1871 Census)",
+      "fatherId": "p_william_thomas_sr",
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_elizabeth_brown",
+          "date": "5 Jan 1858",
+          "place": "St Margaret, Walmgate, York"
+        }
+      ],
+      "residences": [
+        "Town Street, Elvington, York (1871 & 1881 Censuses)"
+      ],
+      "bio": "Born in Acomb near York around 1833, son of farm labourer William Thomas. On 5 January 1858 he married Elvington native Elizabeth Brown at St Margaret's, Walmgate, York (the very same church where Nathan's paternal 4× great-grandparents Matthew Brigham and Dorothy Pape had married twelve years earlier!). Settling on Town Street in Elvington as a house waggoner, William and dressmaker Elizabeth raised six children including youngest son Herbert Charles Thomas (1870/71).",
+      "events": [
+        {
+          "year": "1833",
+          "date": "c.1833",
+          "type": "Birth",
+          "place": "Acomb, York, Yorkshire",
+          "detail": "Aged 38, born Acomb, on 1871 Elvington Census."
+        },
+        {
+          "year": "1858",
+          "date": "5 Jan 1858",
+          "type": "Marriage",
+          "place": "St Margaret, Walmgate, York",
+          "detail": "Married Elizabeth Brown (father Anthony Brown); witnesses James Brown & Mary Hardcastle."
+        },
+        {
+          "year": "1871",
+          "date": "2 Apr 1871",
+          "type": "Census",
+          "place": "Town Street, Elvington, York",
+          "detail": "Age 38, House waggoner, b. Acomb, with wife Elizabeth (31, Dressmaker) & 6 children incl. Herbert C (0) (RG10/4755 f.43 p.3)."
+        },
+        {
+          "year": "1881",
+          "date": "3 Apr 1881",
+          "type": "Census",
+          "place": "Town Street, Elvington, York",
+          "detail": "Town Street, Elvington household (RG11/4729 f.4 p.2)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "St Margaret Walmgate, York Marriage Register (5 Jan 1858)",
+          "status": "Verified",
+          "citation": "Yorkshire Marriages · William Thomas (son of William Thomas, Farm Labourer) & Elizabeth Brown (dau of Anthony Brown)"
+        },
+        {
+          "title": "1871 & 1881 England Censuses — Town Street, Elvington",
+          "status": "Verified",
+          "citation": "TNA RG10/4755 f.43 p.3 & RG11/4729 f.4 p.2"
+        }
+      ]
+    },
+    {
+      "id": "p_elizabeth_brown",
+      "name": "Elizabeth Thomas (née Brown)",
+      "sex": "F",
+      "generation": 6,
+      "branch": "thomas",
+      "side": "nathan",
+      "relationToRoot": "Maternal 3× Great-Grandmother",
+      "lifespan": "c.1840 – aft. 1881",
+      "primaryPlace": "Town Street, Elvington, Yorkshire",
+      "occupation": "Dressmaker (1871 Census)",
+      "fatherId": "p_anthony_brown",
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_william_thomas_1833",
+          "date": "5 Jan 1858",
+          "place": "St Margaret, Walmgate, York"
+        }
+      ],
+      "bio": "Born in Elvington, Yorkshire around 1840, daughter of labourer Anthony Brown. Married Acomb-born William Thomas at St Margaret, Walmgate, York on 5 January 1858 and combined raising six children on Town Street, Elvington with working as a village dressmaker (1871 Census).",
+      "events": [
+        {
+          "year": "1840",
+          "date": "c.1840",
+          "type": "Birth",
+          "place": "Elvington, Yorkshire",
+          "detail": "Aged 31, born Elvington, on 1871 Census."
+        },
+        {
+          "year": "1858",
+          "date": "5 Jan 1858",
+          "type": "Marriage",
+          "place": "St Margaret, Walmgate, York",
+          "detail": "Married William Thomas (witnesses James Brown & Mary Hardcastle)."
+        },
+        {
+          "year": "1871",
+          "date": "2 Apr 1871",
+          "type": "Census",
+          "place": "Town Street, Elvington, York",
+          "detail": "Age 31, Dressmaker, with husband William & 6 children (RG10/4755 f.43 p.3)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "St Margaret Walmgate, York Marriage Register (5 Jan 1858)",
+          "status": "Verified",
+          "citation": "Yorkshire Marriages · Elizabeth Brown, daughter of Anthony Brown, Labourer"
+        },
+        {
+          "title": "1871 England Census — Town Street, Elvington",
+          "status": "Verified",
+          "citation": "TNA RG10/4755 f.43 p.3"
+        }
+      ]
+    },
+    {
+      "id": "p_william_thomas_sr",
+      "name": "William Thomas (Sr)",
+      "sex": "M",
+      "generation": 7,
+      "branch": "thomas",
+      "side": "nathan",
+      "relationToRoot": "Maternal 4× Great-Grandfather",
+      "lifespan": "fl. 1833 – 1858",
+      "primaryPlace": "Acomb / York, Yorkshire",
+      "occupation": "Farm Labourer",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [],
+      "bio": "Earliest verified patriarch of Nathan's maternal Thomas surname line — named as Farm Labourer and father of bridegroom William Thomas on the 5 January 1858 marriage register of St Margaret, Walmgate, York.",
+      "events": [
+        {
+          "year": "1858",
+          "date": "5 Jan 1858",
+          "type": "Marriage of Child",
+          "place": "St Margaret, Walmgate, York",
+          "detail": "Named as Farm Labourer & father of groom William Thomas."
+        }
+      ],
+      "sources": [
+        {
+          "title": "St Margaret Walmgate, York Marriage Register (5 Jan 1858)",
+          "status": "Verified",
+          "citation": "Yorkshire Marriages · William Thomas, Farm Labourer"
+        }
+      ]
+    },
+    {
+      "id": "p_anthony_brown",
+      "name": "Anthony Brown",
+      "sex": "M",
+      "generation": 7,
+      "branch": "thomas",
+      "side": "nathan",
+      "relationToRoot": "Maternal 4× Great-Grandfather",
+      "lifespan": "fl. 1840 – 1858",
+      "primaryPlace": "Elvington / York, Yorkshire",
+      "occupation": "Labourer",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [],
+      "bio": "Yorkshire labourer named as father of bride Elizabeth Brown on her 5 January 1858 marriage to William Thomas at St Margaret, Walmgate, York.",
+      "events": [
+        {
+          "year": "1858",
+          "date": "5 Jan 1858",
+          "type": "Marriage of Child",
+          "place": "St Margaret, Walmgate, York",
+          "detail": "Named as Labourer & father of bride Elizabeth Brown."
+        }
+      ],
+      "sources": [
+        {
+          "title": "St Margaret Walmgate, York Marriage Register (5 Jan 1858)",
+          "status": "Verified",
+          "citation": "Yorkshire Marriages · Anthony Brown, Labourer"
+        }
+      ]
+    },
+    {
+      "id": "p_paul_clipson",
+      "name": "Paul Clipson (Clipsam)",
+      "sex": "M",
+      "generation": 6,
+      "branch": "thomas",
+      "side": "nathan",
+      "relationToRoot": "Maternal 3× Great-Grandfather",
+      "lifespan": "c.1845 – aft. 1891",
+      "primaryPlace": "Market Rasen, Barton-upon-Humber (Lincs) & Drypool, Hull",
+      "occupation": "Labourer (1871); Iron Driller (1881–1891)",
+      "fatherId": "p_robert_clipsam",
+      "motherId": "p_jane_clipsam",
+      "marriages": [
+        {
+          "spouseId": "p_eliza_clipson",
+          "date": "Q2 (Apr–Jun) 1864",
+          "place": "Sculcoates, Kingston upon Hull"
+        }
+      ],
+      "residences": [
+        "Market Rasen, Lincolnshire (1851 Census)",
+        "Beaumont Street, Southcoates, Sculcoates, Hull (1871 Census)",
+        "Lower Ings, Barton-upon-Humber, Lincolnshire (1881 Census)",
+        "1 Branham Avenue, Drypool, Hull (1891 Census)"
+      ],
+      "bio": "Born around 1845 in Market Rasen, Lincolnshire as Paul Clipsam (son of Robert & Jane Clipsam), Paul crossed the Humber back and forth across a lifetime in heavy metalwork — marrying Elizabeth in Sculcoates in Q2 1864 (9D/207), labouring in Southcoates (1871), and working as an Iron Driller at Lower Ings, Barton-upon-Humber (1881, where daughter Alice Clipson was born) and 1 Branham Avenue, Drypool, Hull (1891).",
+      "events": [
+        {
+          "year": "1851",
+          "date": "30 Mar 1851",
+          "type": "Census",
+          "place": "Market Rasen, Lincolnshire",
+          "detail": "Enumerated as Paul Clipsam with parents Robert (b. c.1806) & Jane (b. c.1809 Brigg) (HO107/2115 f.194 p.47)."
+        },
+        {
+          "year": "1864",
+          "date": "Q2 1864",
+          "type": "Marriage",
+          "place": "Sculcoates, Kingston upon Hull",
+          "detail": "GRO Marriages Jun 1864 Sculcoates Vol 9D p.207 (Paul Clipsom)."
+        },
+        {
+          "year": "1871",
+          "date": "2 Apr 1871",
+          "type": "Census",
+          "place": "Beaumont Street, Southcoates, Hull",
+          "detail": "Age 26, Lab, b. Market Rasen, with wife Elizabeth (23, b. Winterton) & 3 children (RG10/4779 f.127 p.44)."
+        },
+        {
+          "year": "1881",
+          "date": "3 Apr 1881",
+          "type": "Census",
+          "place": "Lower Ings, Barton-upon-Humber, Lincs",
+          "detail": "Iron Driller, b. Market Rasen, with Eliza & children including Alice (RG11/3291 f.17 p.29)."
+        },
+        {
+          "year": "1891",
+          "date": "5 Apr 1891",
+          "type": "Census",
+          "place": "1 Branham Avenue, Drypool, Hull",
+          "detail": "Iron Driller, with Eliza & family (RG12/3922 f.90 p.3 sch.16)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "1851–1891 England Censuses (Market Rasen, Southcoates, Barton & Drypool)",
+          "status": "Verified",
+          "citation": "TNA HO107/2115 f.194 p.47; RG10/4779 f.127 p.44; RG11/3291 f.17 p.29; RG12/3922 f.90 p.3"
+        },
+        {
+          "title": "GRO Marriage Index (Q2 1864)",
+          "status": "Verified",
+          "citation": "GRO Marriages Jun 1864 Sculcoates Vol 9D p.207 · Paul Clipsom"
+        }
+      ]
+    },
+    {
+      "id": "p_eliza_clipson",
+      "name": "Eliza (Elizabeth) Clipson",
+      "sex": "F",
+      "generation": 6,
+      "branch": "thomas",
+      "side": "nathan",
+      "relationToRoot": "Maternal 3× Great-Grandmother",
+      "lifespan": "c.1847 – aft. 1891",
+      "primaryPlace": "South Cockerington / Winterton (Lincs), Barton-upon-Humber & Drypool, Hull",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_paul_clipson",
+          "date": "Q2 (Apr–Jun) 1864",
+          "place": "Sculcoates, Kingston upon Hull"
+        }
+      ],
+      "bio": "Lincolnshire-born wife of iron driller Paul Clipson (birthplace given as Winterton in 1871 and South Cockerington in 1881/1891) and mother of Alice Clipson (wife of Herbert Charles Thomas). GRO Q2 1864 Sculcoates Vol 9D p.207 pairs Paul Clipsom with candidate bride Elizabeth Tock (pending certificate check).",
+      "researchNotes": "GRO Marriages Q2 1864 Sculcoates Vol 9D p.207 lists Elizabeth Tock and Martha Thompson on the same page as Paul Clipsom — strongly pointing to Elizabeth Tock (kept as unattached candidate until cert/parish check).",
+      "events": [
+        {
+          "year": "1847",
+          "date": "c.1847–1848",
+          "type": "Birth",
+          "place": "South Cockerington / Winterton, Lincolnshire",
+          "detail": "Aged 23 in 1871, born Lincolnshire."
+        },
+        {
+          "year": "1881",
+          "date": "3 Apr 1881",
+          "type": "Census",
+          "place": "Lower Ings, Barton-upon-Humber",
+          "detail": "With husband Paul Clipson and children incl. Alice (RG11/3291 f.17 p.29)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "1871–1891 Censuses (Southcoates, Barton & Drypool)",
+          "status": "Verified",
+          "citation": "TNA RG10/4779 f.127 p.44; RG11/3291 f.17 p.29; RG12/3922 f.90 p.3"
+        }
+      ]
+    },
+    {
+      "id": "p_robert_clipsam",
+      "name": "Robert Clipsam (Clipson)",
+      "sex": "M",
+      "generation": 7,
+      "branch": "thomas",
+      "side": "nathan",
+      "relationToRoot": "Maternal 4× Great-Grandfather",
+      "lifespan": "c.1806 – aft. 1851",
+      "primaryPlace": "Market Rasen, Lincolnshire",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_jane_clipsam",
+          "date": "bef. 1845",
+          "place": "Lincolnshire"
+        }
+      ],
+      "bio": "Born around 1806 in Lincolnshire; recorded with wife Jane (born c.1809 in Brigg) and young son Paul Clipsam in Market Rasen on the 1851 Census (HO107/2115 f.194 p.47).",
+      "events": [
+        {
+          "year": "1851",
+          "date": "30 Mar 1851",
+          "type": "Census",
+          "place": "Market Rasen, Lincolnshire",
+          "detail": "With wife Jane & son Paul Clipsam (HO107/2115 f.194 p.47)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "1851 England Census — Market Rasen",
+          "status": "Verified",
+          "citation": "TNA HO107/2115 f.194 p.47 · Robert & Jane Clipsam"
+        }
+      ]
+    },
+    {
+      "id": "p_jane_clipsam",
+      "name": "Jane Clipsam (Clipson)",
+      "sex": "F",
+      "generation": 7,
+      "branch": "thomas",
+      "side": "nathan",
+      "relationToRoot": "Maternal 4× Great-Grandmother",
+      "lifespan": "c.1809 – aft. 1851",
+      "primaryPlace": "Brigg & Market Rasen, Lincolnshire",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_robert_clipsam",
+          "date": "bef. 1845",
+          "place": "Lincolnshire"
+        }
+      ],
+      "bio": "Born in Brigg, Lincolnshire around 1809; recorded with husband Robert Clipsam and son Paul Clipsam in Market Rasen on the 1851 Census (HO107/2115 f.194 p.47).",
+      "events": [
+        {
+          "year": "1851",
+          "date": "30 Mar 1851",
+          "type": "Census",
+          "place": "Market Rasen, Lincolnshire",
+          "detail": "Born c.1809 Brigg, Lincs; with husband Robert & son Paul (HO107/2115 f.194 p.47)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "1851 England Census — Market Rasen",
+          "status": "Verified",
+          "citation": "TNA HO107/2115 f.194 p.47"
+        }
+      ]
+    },
+    {
+      "id": "p_george_william_turner",
+      "name": "George William (\"Harry\") Turner",
+      "sex": "M",
+      "generation": 6,
+      "branch": "thomas",
+      "side": "nathan",
+      "relationToRoot": "Maternal 3× Great-Grandfather",
+      "lifespan": "c.1860 – bef. Apr 1891",
+      "primaryPlace": "Passage Street, Kingston upon Hull",
+      "occupation": "Fisherman / Mariner",
+      "fatherId": "p_william_turner_sweep",
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_eliza_jane_wilson",
+          "date": "19 Dec 1883",
+          "place": "Holy Trinity (Hull Minster), Kingston upon Hull"
+        }
+      ],
+      "bio": "Hull fisherman and mariner whose dual identity was unlocked by matching two Holy Trinity, Hull church marriage registers: on 19 December 1883 (PE158/65 p.191), 23-year-old fisherman George William Turner of Passage Street (son of chimney sweep William Turner) married 20-year-old Eliza Jane Wilson. Dying young before April 1891 (leaving Eliza Jane a 27-year-old widowed net worker with Eliza J [7] and Fred [3] at 10 Waltham Terrace), he was remembered by his family nickname 'Harry Turner (deceased), Mariner' when son Fred married Alice Maud Mears at Hull Minster in 1910.",
+      "events": [
+        {
+          "year": "1860",
+          "date": "c.1860",
+          "type": "Birth",
+          "place": "Kingston upon Hull",
+          "detail": "Aged 23 at marriage in Dec 1883."
+        },
+        {
+          "year": "1883",
+          "date": "19 Dec 1883",
+          "type": "Marriage",
+          "place": "Holy Trinity (Hull Minster), Hull",
+          "detail": "Married Eliza Jane Wilson (PE158/65 p.191, Entry 382; father William Turner, Chimney Sweep)."
+        },
+        {
+          "year": "1890",
+          "date": "bef. Apr 1891",
+          "type": "Death",
+          "place": "Kingston upon Hull (or at sea)",
+          "detail": "Wife Eliza Jane enumerated as widowed by April 1891 (RG12/3941 f.123 p.5)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Holy Trinity (Hull Minster) Marriage Register (19 Dec 1883)",
+          "status": "Verified",
+          "citation": "East Riding Archives PE158/65 p.191 Entry 382 · George William Turner (23, Fisherman, son of William Turner, Chimney Sweep) & Eliza Jane Wilson"
+        },
+        {
+          "title": "Holy Trinity Marriage of Son Fred Turner (28 Aug 1910)",
+          "status": "Verified",
+          "citation": "East Riding Archives PE158/71 p.143 · father 'Harry Turner (deceased), Mariner'"
+        }
+      ]
+    },
+    {
+      "id": "p_eliza_jane_wilson",
+      "name": "Eliza Jane Atkinson (née Wilson, formerly Turner)",
+      "sex": "F",
+      "generation": 6,
+      "branch": "thomas",
+      "side": "nathan",
+      "relationToRoot": "Maternal 3× Great-Grandmother",
+      "lifespan": "c.1863 – aft. 1921",
+      "primaryPlace": "Passage St, Waltham Terrace, Porter St & 10 Emily St, Hull",
+      "occupation": "Net Worker (1891 Census)",
+      "fatherId": "p_william_edward_wilson",
+      "motherId": "p_jane_e_wilson",
+      "marriages": [
+        {
+          "spouseId": "p_george_william_turner",
+          "date": "19 Dec 1883",
+          "place": "Holy Trinity (Hull Minster), Kingston upon Hull"
+        }
+      ],
+      "otherMarriages": [
+        {
+          "spouse": "Henry Atkinson (b. c.1870, Lighterman)",
+          "date": "bet. 1891–1901",
+          "place": "Kingston upon Hull",
+          "note": "Living together at 1 Porter St, Sarah Anns Place (1901) & 10 Emily St, Sculcoates (1921), sheltering widowed stepson Fred Turner and his three motherless children!"
+        }
+      ],
+      "residences": [
+        "Passage Street, Hull (1883 marriage)",
+        "10 Waltham Terrace, Hull (1891 Census — widowed net worker with parents William E & Jane E Wilson)",
+        "1 Porter Street, Sarah Anns Place, Hull (1901 Census)",
+        "10 Emily Street, Sculcoates, Hull (1921 Census)"
+      ],
+      "bio": "Resilient Hull dockland matriarch who stepped in across two generations of bereavement. Daughter of Hull store keeper and dock labourer William Edward Wilson and Jane E Wilson, Eliza Jane married fisherman George William ('Harry') Turner at Holy Trinity on 19 December 1883 (signing with her mark X). Widowed by age 27, she worked as a net worker while living with her parents at 10 Waltham Terrace (1891) before remarrying Hull lighterman Henry Atkinson. When her son Fred Turner was himself left widowed after Alice Maud Mears died aged 26 in 1913, Eliza and Henry took Fred and all three motherless grandchildren — Frederick, Stanley, and eight-year-old Evelyn — into their home at 10 Emily Street, Sculcoates (1921).",
+      "events": [
+        {
+          "year": "1883",
+          "date": "19 Dec 1883",
+          "type": "Marriage",
+          "place": "Holy Trinity (Hull Minster), Hull",
+          "detail": "Married George William Turner (PE158/65 p.191; father William Edward Wilson, Store Keeper)."
+        },
+        {
+          "year": "1891",
+          "date": "5 Apr 1891",
+          "type": "Census",
+          "place": "10 Waltham Terrace, Hull",
+          "detail": "Widowed Net Worker, age 27, with parents William E & Jane E Wilson and children Eliza J (7) & Fred F Turner (3) (RG12/3941 f.123 p.5)."
+        },
+        {
+          "year": "1901",
+          "date": "31 Mar 1901",
+          "type": "Census",
+          "place": "1 Porter Street, Sarah Anns Place, Hull",
+          "detail": "With 2nd husband Henry Atkinson (30, Lighterman) & stepchildren Eliza Jane (16) & Fred Turner (13) (RG13/4499 f.149 p.7)."
+        },
+        {
+          "year": "1921",
+          "date": "19 Jun 1921",
+          "type": "Census",
+          "place": "10 Emily Street, Sculcoates, Hull",
+          "detail": "With husband Henry Atkinson, sheltering widowed son Frederick Turner (33) & grandchildren Frederick (10), Stanley (7) & Evelyn (8y 11m) (RG15/23683 Sch 297)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Holy Trinity Marriage (1883) & 1891/1901/1921 Hull Censuses",
+          "status": "Verified",
+          "citation": "PE158/65 p.191; TNA RG12/3941 f.123 p.5; RG13/4499 f.149 p.7; RG15/23683 Sch 297"
+        }
+      ]
+    },
+    {
+      "id": "p_william_turner_sweep",
+      "name": "William Turner (Chimney Sweep)",
+      "sex": "M",
+      "generation": 7,
+      "branch": "thomas",
+      "side": "nathan",
+      "relationToRoot": "Maternal 4× Great-Grandfather",
+      "lifespan": "fl. 1860 – 1883",
+      "primaryPlace": "Kingston upon Hull, East Riding of Yorkshire",
+      "occupation": "Chimney Sweep",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [],
+      "bio": "Victorian Hull chimney sweep — named as father of fisherman George William ('Harry') Turner on the 19 December 1883 marriage register of Holy Trinity, Hull (PE158/65 p.191).",
+      "events": [
+        {
+          "year": "1883",
+          "date": "19 Dec 1883",
+          "type": "Marriage of Child",
+          "place": "Holy Trinity, Hull",
+          "detail": "Named as Chimney Sweep & father of groom George William Turner (PE158/65 p.191)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Holy Trinity (Hull Minster) Marriage Register (19 Dec 1883)",
+          "status": "Verified",
+          "citation": "East Riding Archives PE158/65 p.191 Entry 382 · William Turner, Chimney Sweep"
+        }
+      ]
+    },
+    {
+      "id": "p_william_edward_wilson",
+      "name": "William Edward Wilson",
+      "sex": "M",
+      "generation": 7,
+      "branch": "thomas",
+      "side": "nathan",
+      "relationToRoot": "Maternal 4× Great-Grandfather",
+      "lifespan": "fl. 1863 – 1891",
+      "primaryPlace": "10 Waltham Terrace, Kingston upon Hull",
+      "occupation": "Store Keeper (1883); Dock Labourer (1891)",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_jane_e_wilson",
+          "date": "bef. 1863",
+          "place": "Kingston upon Hull"
+        }
+      ],
+      "bio": "Hull store keeper (1883) and dock labourer (1891) — a completely independent maternal Wilson line on Nathan's mother's side! Named as father and witness at daughter Eliza Jane Wilson's 19 December 1883 Hull Minster wedding, and head of the 10 Waltham Terrace household in 1891 (RG12/3941 f.123 p.5) sheltering widowed Eliza Jane and three-year-old grandson Fred Turner.",
+      "events": [
+        {
+          "year": "1883",
+          "date": "19 Dec 1883",
+          "type": "Marriage of Child",
+          "place": "Holy Trinity, Hull",
+          "detail": "Store Keeper; witnessed daughter Eliza Jane's wedding to George William Turner (PE158/65 p.191)."
+        },
+        {
+          "year": "1891",
+          "date": "5 Apr 1891",
+          "type": "Census",
+          "place": "10 Waltham Terrace, Hull",
+          "detail": "Dock Labourer, with wife Jane E (48), widowed daughter Elizabeth J Turner (27) & grandchildren Eliza J (7) & Fred F (3) (RG12/3941 f.123 p.5)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Holy Trinity Marriage (1883) & 1891 Hull Census",
+          "status": "Verified",
+          "citation": "PE158/65 p.191 & TNA RG12/3941 f.123 p.5 sch.30"
+        }
+      ]
+    },
+    {
+      "id": "p_jane_e_wilson",
+      "name": "Jane E Wilson",
+      "sex": "F",
+      "generation": 7,
+      "branch": "thomas",
+      "side": "nathan",
+      "relationToRoot": "Maternal 4× Great-Grandmother",
+      "lifespan": "c.1843 – aft. 1891",
+      "primaryPlace": "10 Waltham Terrace, Kingston upon Hull",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_william_edward_wilson",
+          "date": "bef. 1863",
+          "place": "Kingston upon Hull"
+        }
+      ],
+      "bio": "Hull-born wife of dock labourer William Edward Wilson; recorded aged 48 at 10 Waltham Terrace, Hull on the 1891 Census (RG12/3941 f.123 p.5) alongside widowed daughter Eliza Jane Turner and young grandson Fred Turner.",
+      "events": [
+        {
+          "year": "1891",
+          "date": "5 Apr 1891",
+          "type": "Census",
+          "place": "10 Waltham Terrace, Hull",
+          "detail": "Aged 48, born Hull (RG12/3941 f.123 p.5)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "1891 England Census — 10 Waltham Terrace, Hull",
+          "status": "Verified",
+          "citation": "TNA RG12/3941 f.123 p.5 sch.30"
+        }
+      ]
+    },
+    {
+      "id": "p_william_welburn",
+      "name": "William Welburn",
+      "sex": "M",
+      "generation": 8,
+      "branch": "thomas",
+      "side": "nathan",
+      "relationToRoot": "Maternal 5× Great-Grandfather",
+      "lifespan": "fl. 1821 – 1862",
+      "primaryPlace": "Scarborough District, Yorkshire",
+      "occupation": "Farmer",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [],
+      "bio": "Yorkshire farmer consistently named across BOTH of his son John Welburn's original Holy Trinity, Hull church marriage entries — first on 18 April 1850 (PE158/44 p.4, when John was a Mariner marrying jockey's daughter Elizabeth Garbutt) and again twelve years later on 13 October 1862 (PE158/54 p.6, when widowed John had become a Horn Shavings Manufacturer marrying Mary Ann Jackson).",
+      "events": [
+        {
+          "year": "1850",
+          "date": "18 Apr 1850",
+          "type": "Marriage of Child",
+          "place": "Holy Trinity, Hull",
+          "detail": "Named as Farmer & father of Mariner John Welburn (PE158/44 p.4)."
+        },
+        {
+          "year": "1862",
+          "date": "13 Oct 1862",
+          "type": "Marriage of Child",
+          "place": "Holy Trinity, Hull",
+          "detail": "Named again as Farmer & father of Horn Shavings Manufacturer John Welburn (PE158/54 p.6)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Holy Trinity (Hull Minster) Marriage Registers (1850 & 1862)",
+          "status": "Verified",
+          "citation": "East Riding Archives PE158/44 p.4 & PE158/54 p.6 · William Welburn, Farmer"
+        }
+      ]
+    },
+    {
+      "id": "p_john_jackson_hull",
+      "name": "John Jackson",
+      "sex": "M",
+      "generation": 8,
+      "branch": "thomas",
+      "side": "nathan",
+      "relationToRoot": "Maternal 5× Great-Grandfather",
+      "lifespan": "d. bef. Oct 1862",
+      "primaryPlace": "Grimsby (Lincs) / Kingston upon Hull",
+      "occupation": "Labourer",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [],
+      "bio": "Recorded as '(late) John Jackson, Labourer' on the 13 October 1862 Holy Trinity, Hull church marriage entry of his 30-year-old daughter Mary Ann Jackson to widower John Welburn (PE158/54 p.6).",
+      "events": [
+        {
+          "year": "1862",
+          "date": "bef. 13 Oct 1862",
+          "type": "Death",
+          "place": "Lincolnshire or Yorkshire",
+          "detail": "Recorded as deceased Labourer on daughter Mary Ann Jackson's 13 Oct 1862 marriage (PE158/54 p.6)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Holy Trinity (Hull Minster) Marriage Register (13 Oct 1862)",
+          "status": "Verified",
+          "citation": "East Riding Archives PE158/54 p.6 · Mary Ann Jackson (30), dau of (late) John Jackson, Labourer"
+        }
+      ]
+    },
+    {
+      "id": "p_mary_lakes",
+      "name": "Mary Ann Turner (née Lakes)",
+      "sex": "F",
+      "generation": 6,
+      "branch": "webb",
+      "side": "nathan",
+      "relationToRoot": "Maternal 3× Great-Grandmother",
+      "lifespan": "c.1838 – aft. 1881",
+      "primaryPlace": "Sellers Row, Fridaythorpe, East Riding of Yorkshire",
+      "occupation": "",
+      "fatherId": "p_robert_lakes",
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_william_turner_hutton",
+          "date": "13 Jul 1863",
+          "place": "Fridaythorpe, East Riding of Yorkshire"
+        }
+      ],
+      "residences": [
+        "Sellers Row, Fridaythorpe, East Riding of Yorkshire (1871 & 1881 Censuses)"
+      ],
+      "bio": "Born in the high Yorkshire Wolds village of Fridaythorpe around 1838, daughter of labourer Robert Lakes. On 13 July 1863 (PE 49/7 p.33 No.65), twenty-five-year-old Mary Lakes married Epping, Essex-born labourer William Turner at Fridaythorpe — raising son Charles Turner (baptised 18 November 1868) on Sellers Row, Fridaythorpe across the 1871 and 1881 Censuses.",
+      "events": [
+        {
+          "year": "1838",
+          "date": "c.1838",
+          "type": "Birth",
+          "place": "Fridaythorpe, East Riding of Yorkshire",
+          "detail": "Aged 25 at marriage in Jul 1863."
+        },
+        {
+          "year": "1863",
+          "date": "13 Jul 1863",
+          "type": "Marriage",
+          "place": "Fridaythorpe, East Riding of Yorkshire",
+          "detail": "Married William Turner (father Charles Turner) (PE 49/7 p.33 No.65; witnesses William Waters, Jane Lakes, David Cross, Levina Cooper)."
+        },
+        {
+          "year": "1868",
+          "date": "18 Nov 1868",
+          "type": "Baptism of Child",
+          "place": "Fridaythorpe, East Riding of Yorkshire",
+          "detail": "Baptism of son Charles Turner (PE 49/3 p.81)."
+        },
+        {
+          "year": "1871",
+          "date": "2 Apr 1871",
+          "type": "Census",
+          "place": "Sellers Row, Fridaythorpe",
+          "detail": "With husband William Turner (b. Epping, Essex) & son Charles (RG10/4757 f.64 p.9)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Fridaythorpe Marriage (1863) & Baptism (1868)",
+          "status": "Verified",
+          "citation": "East Riding Archives PE 49/7 p.33 No.65 & PE 49/3 p.81"
+        },
+        {
+          "title": "1871 & 1881 Censuses — Fridaythorpe",
+          "status": "Verified",
+          "citation": "TNA RG10/4757 f.64 p.9 & RG11/4731 f.70 p.9"
+        }
+      ]
+    },
+    {
+      "id": "p_charles_turner_epping",
+      "name": "Charles Turner (of Epping)",
+      "sex": "M",
+      "generation": 7,
+      "branch": "webb",
+      "side": "nathan",
+      "relationToRoot": "Maternal 4× Great-Grandfather",
+      "lifespan": "fl. 1837 – 1863",
+      "primaryPlace": "Epping & Loughton, Essex",
+      "occupation": "Labourer",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [],
+      "bio": "Unexpected southern English anchor on Nathan's maternal Webb–Turner line! Recorded as a widower in Loughton (Epping district, Essex) on the 1851 Census with his 13-year-old Epping-born son William Turner — and confirmed as Labourer Charles Turner on William's 13 July 1863 wedding in Fridaythorpe, Yorkshire (PE 49/7 p.33 No.65), explaining why William named his own Yorkshire-born son Charles Turner in 1868!",
+      "events": [
+        {
+          "year": "1851",
+          "date": "30 Mar 1851",
+          "type": "Census",
+          "place": "Loughton, Epping, Essex",
+          "detail": "Widower with 13-year-old Epping-born son William Turner."
+        },
+        {
+          "year": "1863",
+          "date": "13 Jul 1863",
+          "type": "Marriage of Child",
+          "place": "Fridaythorpe, East Riding of Yorkshire",
+          "detail": "Named as Labourer & father of groom William Turner (PE 49/7 p.33 No.65)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "1851 England Census — Loughton, Epping, Essex",
+          "status": "Verified",
+          "citation": "1851 Census · Loughton, Epping · Widower Charles Turner & son William Turner (13, b. Epping)"
+        },
+        {
+          "title": "Fridaythorpe Parish Marriage Register (13 Jul 1863)",
+          "status": "Verified",
+          "citation": "East Riding Archives PE 49/7 p.33 No.65 · father Charles Turner, Labourer"
+        }
+      ]
+    },
+    {
+      "id": "p_robert_lakes",
+      "name": "Robert Lakes",
+      "sex": "M",
+      "generation": 7,
+      "branch": "webb",
+      "side": "nathan",
+      "relationToRoot": "Maternal 4× Great-Grandfather",
+      "lifespan": "fl. 1838 – 1863",
+      "primaryPlace": "Fridaythorpe, East Riding of Yorkshire",
+      "occupation": "Labourer",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [],
+      "bio": "Fridaythorpe labourer named as father of bride Mary Lakes on her 13 July 1863 Fridaythorpe wedding to Epping-born William Turner (PE 49/7 p.33 No.65, witnessed by Jane Lakes).",
+      "events": [
+        {
+          "year": "1863",
+          "date": "13 Jul 1863",
+          "type": "Marriage of Child",
+          "place": "Fridaythorpe, East Riding of Yorkshire",
+          "detail": "Named as Labourer & father of bride Mary Lakes (PE 49/7 p.33 No.65)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Fridaythorpe Parish Marriage Register (13 Jul 1863)",
+          "status": "Verified",
+          "citation": "East Riding Archives PE 49/7 p.33 No.65 · Robert Lakes, Labourer"
+        }
+      ]
+    },
+    {
+      "id": "p_edward_bewell",
+      "name": "Edward Bewell",
+      "sex": "M",
+      "generation": 7,
+      "branch": "webb",
+      "side": "nathan",
+      "relationToRoot": "Maternal 4× Great-Grandfather",
+      "lifespan": "c.1796 – aft. 1841",
+      "primaryPlace": "Beeford & St John Street, Bridlington, East Riding of Yorkshire",
+      "occupation": "Labourer",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_charlotte_greenley",
+          "date": "26 May 1831",
+          "place": "Beeford, East Riding of Yorkshire"
+        }
+      ],
+      "residences": [
+        "Beeford (1831 marriage)",
+        "St John Street, Bridlington (1841 Census)"
+      ],
+      "bio": "Born around 1796 in Yorkshire, Edward Bewell married Charlotte Greenley at Beeford in Holderness on 26 May 1831 (GBPRS/YORKSHIRE/007588838/00594) before settling in Bridlington, where they baptised son Henry Bewell on 16 July 1836 (E-PE153-11 p.117) and lived on St John Street on the 1841 Census (HO107/1213/6 f.31 p.10).",
+      "events": [
+        {
+          "year": "1831",
+          "date": "26 May 1831",
+          "type": "Marriage",
+          "place": "Beeford, East Riding of Yorkshire",
+          "detail": "Married Charlotte Greenley (GBPRS/YORKSHIRE/007588838/00594)."
+        },
+        {
+          "year": "1836",
+          "date": "16 Jul 1836",
+          "type": "Baptism of Child",
+          "place": "Bridlington Priory, East Riding of Yorkshire",
+          "detail": "Baptism of son Henry Bewell (E-PE153-11 p.117)."
+        },
+        {
+          "year": "1841",
+          "date": "6 Jun 1841",
+          "type": "Census",
+          "place": "St John Street, Bridlington",
+          "detail": "Aged 45 (b. c.1796), with Charlotte & children (HO107/1213/6 f.31 p.10)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Beeford Marriage (1831) & Bridlington Baptism (1836)",
+          "status": "Verified",
+          "citation": "GBPRS/YORKSHIRE/007588838/00594 & East Riding Archives E-PE153-11 p.117"
+        },
+        {
+          "title": "1841 England Census — St John Street, Bridlington",
+          "status": "Verified",
+          "citation": "TNA HO107/1213/6 f.31 p.10"
+        }
+      ]
+    },
+    {
+      "id": "p_charlotte_greenley",
+      "name": "Charlotte Bewell (née Greenley)",
+      "sex": "F",
+      "generation": 7,
+      "branch": "webb",
+      "side": "nathan",
+      "relationToRoot": "Maternal 4× Great-Grandmother",
+      "lifespan": "c.1796 – aft. 1841",
+      "primaryPlace": "Beeford & St John Street, Bridlington, East Riding of Yorkshire",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_edward_bewell",
+          "date": "26 May 1831",
+          "place": "Beeford, East Riding of Yorkshire"
+        }
+      ],
+      "bio": "Married Edward Bewell at St Leonard's Church, Beeford on 26 May 1831, baptised son Henry Bewell at Bridlington on 16 July 1836, and appeared aged 45 on St John Street, Bridlington on the 1841 Census.",
+      "events": [
+        {
+          "year": "1831",
+          "date": "26 May 1831",
+          "type": "Marriage",
+          "place": "Beeford, East Riding of Yorkshire",
+          "detail": "Married Edward Bewell."
+        },
+        {
+          "year": "1841",
+          "date": "6 Jun 1841",
+          "type": "Census",
+          "place": "St John Street, Bridlington",
+          "detail": "Aged 45, with Edward & son Henry (HO107/1213/6 f.31 p.10)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Beeford Marriage (1831) & 1841 Bridlington Census",
+          "status": "Verified",
+          "citation": "GBPRS/YORKSHIRE/007588838/00594 & TNA HO107/1213/6 f.31 p.10"
+        }
+      ]
+    },
+    {
+      "id": "p_william_davison",
+      "name": "William Davison",
+      "sex": "M",
+      "generation": 7,
+      "branch": "webb",
+      "side": "nathan",
+      "relationToRoot": "Maternal 4× Great-Grandfather",
+      "lifespan": "c.1811 – aft. 1841",
+      "primaryPlace": "Middle Street, Kilham, East Riding of Yorkshire",
+      "occupation": "Labourer",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_mary_leadley",
+          "date": "21 Dec 1831",
+          "place": "All Saints, Kilham, East Riding of Yorkshire"
+        }
+      ],
+      "residences": [
+        "Middle Street, Kilham, East Riding of Yorkshire (1841 Census)"
+      ],
+      "bio": "Born around 1811 in Yorkshire, William Davison married Mary Leadley at All Saints Church, Kilham on 21 December 1831 (PE71/11 p.39; witnesses Thomas Leadley & Richard Mattby), baptised daughter Elizabeth Davison at Kilham on 5 February 1837 (PE71/7 p.96), and lived on Middle Street, Kilham in 1841 — the very same Wolds village where Elizabeth's orphaned granddaughter Mary Amelia Turner would work as a 14-year-old day girl eighty years later!",
+      "events": [
+        {
+          "year": "1831",
+          "date": "21 Dec 1831",
+          "type": "Marriage",
+          "place": "All Saints, Kilham",
+          "detail": "Married Mary Leadley (PE71/11 p.39)."
+        },
+        {
+          "year": "1837",
+          "date": "5 Feb 1837",
+          "type": "Baptism of Child",
+          "place": "All Saints, Kilham",
+          "detail": "Baptism of daughter Elizabeth Davison (PE71/7 p.96)."
+        },
+        {
+          "year": "1841",
+          "date": "6 Jun 1841",
+          "type": "Census",
+          "place": "Middle Street, Kilham",
+          "detail": "Aged 30, with wife Mary (30) & daughter Elizabeth (HO107/1214/19 f.21 p.6)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Kilham Parish Registers (1831 & 1837) & 1841 Census",
+          "status": "Verified",
+          "citation": "East Riding Archives PE71/11 p.39, PE71/7 p.96 & TNA HO107/1214/19 f.21 p.6"
+        }
+      ]
+    },
+    {
+      "id": "p_mary_leadley",
+      "name": "Mary Davison (née Leadley)",
+      "sex": "F",
+      "generation": 7,
+      "branch": "webb",
+      "side": "nathan",
+      "relationToRoot": "Maternal 4× Great-Grandmother",
+      "lifespan": "c.1811 – aft. 1841",
+      "primaryPlace": "Middle Street, Kilham, East Riding of Yorkshire",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_william_davison",
+          "date": "21 Dec 1831",
+          "place": "All Saints, Kilham, East Riding of Yorkshire"
+        }
+      ],
+      "bio": "Married William Davison at All Saints Church, Kilham on 21 December 1831 (witnessed by Thomas Leadley), baptised daughter Elizabeth Davison on 5 February 1837, and lived on Middle Street, Kilham in 1841.",
+      "events": [
+        {
+          "year": "1831",
+          "date": "21 Dec 1831",
+          "type": "Marriage",
+          "place": "All Saints, Kilham",
+          "detail": "Married William Davison (PE71/11 p.39; witness Thomas Leadley)."
+        },
+        {
+          "year": "1841",
+          "date": "6 Jun 1841",
+          "type": "Census",
+          "place": "Middle Street, Kilham",
+          "detail": "Aged 30, with William & daughter Elizabeth (HO107/1214/19 f.21 p.6)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Kilham Parish Registers (1831 & 1837) & 1841 Census",
+          "status": "Verified",
+          "citation": "PE71/11 p.39, PE71/7 p.96 & TNA HO107/1214/19 f.21 p.6"
+        }
+      ]
+    },
+    {
+      "id": "p_m_david_garfield",
+      "name": "David Garfield",
+      "sex": "M",
+      "generation": 6,
+      "branch": "garfield",
+      "side": "megan",
+      "relationToRoot": "Wife's Paternal 3× Great-Grandfather",
+      "relationToMegan": "Paternal 3× Great-Grandfather",
+      "lifespan": "1829 – aft. 1881",
+      "primaryPlace": "Bournheath (Claypit Lane), Bromsgrove, Worcestershire",
+      "occupation": "Nailer (Hand-Forged Nail Maker)",
+      "fatherId": "p_m_samuel_garfield",
+      "motherId": "p_m_mary_ann_spilsbury",
+      "marriages": [
+        {
+          "spouseId": "p_m_eliza_roberts",
+          "date": "2 Dec 1855",
+          "place": "Bromsgrove, Worcestershire"
+        }
+      ],
+      "residences": [
+        "Bournheath Flats, Catshill, Bromsgrove (1841 & 1851 Censuses)",
+        "Bournheath & Claypit Lane, Bromsgrove, Worcestershire (1871 & 1881 Censuses)"
+      ],
+      "bio": "Cracking Megan's direct Garfield surname brick wall! Baptised at Bromsgrove on 22 February 1829 (son of nailers Samuel Garfield and Mary Ann Spilsbury), David worked his entire life at the glowing backyard hearth of Bromsgrove's famous hand-forged nail-making trade. On 2 December 1855 he married Cotheridge-born gloveress and nailer Eliza Roberts at Bromsgrove, raising seven children on Claypit Lane in Bournheath — including George Garfield (born Q4 1866, MMN Roberts; working as a 14-year-old nailer in 1881 before enlisting in the Royal Garrison Artillery for twenty-one years!).",
+      "researchNotes": "Verified father of George Garfield via George's GRO birth Q4 1866 Bromsgrove Vol 6C p.400 (MMN Roberts), 1871 Bournheath (RG10/3072 f.97 p.8) & 1881 Claypit Lane (RG11/2939 f.89 p.13), and George's 1901/1911/1921 censuses giving exact birthplace Bournheath/Bromsgrove (plus George naming his own son David in 1910!). George's 26 Jan 1901 Bedhampton marriage recorded his father's forename as 'Edmund/Edward' — a clerical/oral slip at the altar.",
+      "events": [
+        {
+          "year": "1829",
+          "date": "22 Feb 1829",
+          "type": "Baptism",
+          "place": "Bromsgrove, Worcestershire",
+          "detail": "Baptised son of Samuel Garfield & Mary Anne."
+        },
+        {
+          "year": "1851",
+          "date": "30 Mar 1851",
+          "type": "Census",
+          "place": "Bournheath Flats, Catshill, Bromsgrove",
+          "detail": "Age 22, Nailer, living with parents Samuel (67) & Mary (57) (HO107/2047 f.392 p.18)."
+        },
+        {
+          "year": "1855",
+          "date": "2 Dec 1855",
+          "type": "Marriage",
+          "place": "Bromsgrove, Worcestershire",
+          "detail": "Aged 26, Nailer (father Samuel Garfield), married Eliza Roberts (25, father Joseph Roberts)."
+        },
+        {
+          "year": "1871",
+          "date": "2 Apr 1871",
+          "type": "Census",
+          "place": "Bournheath, Bromsgrove",
+          "detail": "Nailer, with wife Eliza & children incl. George Garfield (5) (RG10/3072 f.97 p.8 sch.50)."
+        },
+        {
+          "year": "1881",
+          "date": "3 Apr 1881",
+          "type": "Census",
+          "place": "Claypit Lane, Bournheath, Bromsgrove",
+          "detail": "Nailer, with Eliza & children incl. George (14, Nailer) (RG11/2939 f.89 p.13 sch.666)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bromsgrove Baptism (1829) & Marriage (2 Dec 1855)",
+          "status": "Verified",
+          "citation": "England Marriages 1538–1973 · David Garfield (26, father Samuel) & Eliza Roberts (25, father Joseph)"
+        },
+        {
+          "title": "1841–1881 Censuses — Bournheath, Bromsgrove",
+          "status": "Verified",
+          "citation": "TNA HO107/1195/5; HO107/2047 f.392 p.18; RG10/3072 f.97 p.8; RG11/2939 f.89 p.13"
+        },
+        {
+          "title": "GRO Birth Index of Son George Garfield (Q4 1866)",
+          "status": "Verified",
+          "citation": "GRO Births Q4 1866 Bromsgrove Vol 6C p.400 · GARFIELD, George · MMN: Roberts"
+        }
+      ]
+    },
+    {
+      "id": "p_m_eliza_roberts",
+      "name": "Eliza Garfield (née Roberts)",
+      "sex": "F",
+      "generation": 6,
+      "branch": "garfield",
+      "side": "megan",
+      "relationToRoot": "Wife's Paternal 3× Great-Grandmother",
+      "relationToMegan": "Paternal 3× Great-Grandmother",
+      "lifespan": "c.1830 – aft. 1881",
+      "primaryPlace": "Cotheridge & Bournheath (Bromsgrove), Worcestershire",
+      "occupation": "Gloveress & Nailer",
+      "fatherId": "p_m_joseph_roberts",
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_m_david_garfield",
+          "date": "2 Dec 1855",
+          "place": "Bromsgrove, Worcestershire"
+        }
+      ],
+      "bio": "Born in the Worcestershire village of Cotheridge near Worcester around 1830, daughter of Joseph Roberts. Working both as a traditional Worcestershire gloveress and alongside husband David Garfield at the Bournheath nailer's forge after their 2 December 1855 Bromsgrove wedding, she raised seven children on Claypit Lane — including Royal Garrison Artillery veteran George Garfield (born Q4 1866, MMN Roberts).",
+      "events": [
+        {
+          "year": "1830",
+          "date": "c.1830",
+          "type": "Birth",
+          "place": "Cotheridge, Worcestershire",
+          "detail": "Aged 25 at marriage in 1855; birthplace Cotheridge on 1871/1881 Censuses."
+        },
+        {
+          "year": "1855",
+          "date": "2 Dec 1855",
+          "type": "Marriage",
+          "place": "Bromsgrove, Worcestershire",
+          "detail": "Married David Garfield (father Joseph Roberts)."
+        },
+        {
+          "year": "1881",
+          "date": "3 Apr 1881",
+          "type": "Census",
+          "place": "Claypit Lane, Bournheath, Bromsgrove",
+          "detail": "Nailer, with David & 7 children incl. George (14, Nailer) (RG11/2939 f.89 p.13)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bromsgrove Marriage (2 Dec 1855) & 1871/1881 Censuses",
+          "status": "Verified",
+          "citation": "England Marriages 1538–1973; TNA RG10/3072 f.97 p.8; RG11/2939 f.89 p.13"
+        }
+      ]
+    },
+    {
+      "id": "p_m_joseph_roberts",
+      "name": "Joseph Roberts",
+      "sex": "M",
+      "generation": 7,
+      "branch": "garfield",
+      "side": "megan",
+      "relationToRoot": "Wife's Paternal 4× Great-Grandfather",
+      "relationToMegan": "Paternal 4× Great-Grandfather",
+      "lifespan": "fl. 1830 – 1855",
+      "primaryPlace": "Cotheridge / Bromsgrove, Worcestershire",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [],
+      "bio": "Named as father of bride Eliza Roberts on her 2 December 1855 Bromsgrove marriage to nailer David Garfield.",
+      "events": [
+        {
+          "year": "1855",
+          "date": "2 Dec 1855",
+          "type": "Marriage of Child",
+          "place": "Bromsgrove, Worcestershire",
+          "detail": "Named as father of bride Eliza Roberts."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bromsgrove Marriage Register (2 Dec 1855)",
+          "status": "Verified",
+          "citation": "England Marriages 1538–1973 · Eliza Roberts, father Joseph Roberts"
+        }
+      ]
+    },
+    {
+      "id": "p_m_samuel_garfield",
+      "name": "Samuel Garfield",
+      "sex": "M",
+      "generation": 7,
+      "branch": "garfield",
+      "side": "megan",
+      "relationToRoot": "Wife's Paternal 4× Great-Grandfather",
+      "relationToMegan": "Paternal 4× Great-Grandfather",
+      "lifespan": "1783 – aft. 1855",
+      "primaryPlace": "Bournheath Flats, Catshill, Bromsgrove, Worcestershire",
+      "occupation": "Nailer (Hand-Forged Nail Maker)",
+      "fatherId": "p_m_ralph_garfield_1734",
+      "motherId": "p_m_mary_brewer",
+      "marriages": [
+        {
+          "spouseId": "p_m_mary_ann_spilsbury",
+          "date": "25 Jul 1825",
+          "place": "Clent, Worcestershire"
+        }
+      ],
+      "residences": [
+        "Bournheath & Bournheath Flats, Catshill, Bromsgrove (1841 & 1851 Censuses)"
+      ],
+      "bio": "Baptised at Bromsgrove on 9 February 1783 (son of Ralph Garfield), Samuel Garfield was a lifelong Bromsgrove hand-forged nailer. On 25 July 1825 he married Mary Ann Spilsbury in neighbouring Clent, raising children David (bap. 22 Feb 1829), George (c.1833), and Ann (c.1836) — the entire family forging nails together at Bournheath Flats, Catshill on the 1841 and 1851 Censuses.",
+      "events": [
+        {
+          "year": "1783",
+          "date": "9 Feb 1783",
+          "type": "Baptism",
+          "place": "Bromsgrove, Worcestershire",
+          "detail": "Baptised 'Saml Garfield', son of Ralph Garfield (mother transcribed 'Ann' — likely clerical/index slip for Mary Brewer)."
+        },
+        {
+          "year": "1825",
+          "date": "25 Jul 1825",
+          "type": "Marriage",
+          "place": "Clent, Worcestershire",
+          "detail": "Married Mary Ann Spilsbury."
+        },
+        {
+          "year": "1829",
+          "date": "22 Feb 1829",
+          "type": "Baptism of Child",
+          "place": "Bromsgrove, Worcestershire",
+          "detail": "Baptism of son David Garfield."
+        },
+        {
+          "year": "1851",
+          "date": "30 Mar 1851",
+          "type": "Census",
+          "place": "Bournheath Flats, Catshill, Bromsgrove",
+          "detail": "Age 67, b. Bromsgrove, Nailer, with Mary (57, Nailer), David (22, Nailer), George (18) & Ann (15, Nailer) (HO107/2047 f.392 p.18)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bromsgrove Baptism (9 Feb 1783) & Clent Marriage (25 Jul 1825)",
+          "status": "Verified",
+          "citation": "Worcestershire Parish Registers · Saml Garfield (1783) & Samuel Garfield m. Mary Ann Spilsbury (1825)"
+        },
+        {
+          "title": "1841 & 1851 Censuses — Bournheath, Bromsgrove",
+          "status": "Verified",
+          "citation": "TNA HO107/1195/5 f.29 p.11 & HO107/2047 f.392 p.18 sch.71"
+        }
+      ]
+    },
+    {
+      "id": "p_m_mary_ann_spilsbury",
+      "name": "Mary Ann Garfield (née Spilsbury)",
+      "sex": "F",
+      "generation": 7,
+      "branch": "garfield",
+      "side": "megan",
+      "relationToRoot": "Wife's Paternal 4× Great-Grandmother",
+      "relationToMegan": "Paternal 4× Great-Grandmother",
+      "lifespan": "c.1794 – aft. 1851",
+      "primaryPlace": "Clent & Bournheath Flats, Bromsgrove, Worcestershire",
+      "occupation": "Nailer (1851 Census)",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_m_samuel_garfield",
+          "date": "25 Jul 1825",
+          "place": "Clent, Worcestershire"
+        }
+      ],
+      "bio": "Married Bromsgrove nailer Samuel Garfield at Clent, Worcestershire on 25 July 1825, baptised son David Garfield in Bromsgrove on 22 February 1829, and worked alongside her husband and children as a nailer at Bournheath Flats, Catshill on the 1851 Census (aged 57).",
+      "events": [
+        {
+          "year": "1825",
+          "date": "25 Jul 1825",
+          "type": "Marriage",
+          "place": "Clent, Worcestershire",
+          "detail": "Married Samuel Garfield."
+        },
+        {
+          "year": "1851",
+          "date": "30 Mar 1851",
+          "type": "Census",
+          "place": "Bournheath Flats, Catshill, Bromsgrove",
+          "detail": "Aged 57, Nailer, with Samuel & children (HO107/2047 f.392 p.18)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Clent Marriage (1825) & 1851 Catshill Census",
+          "status": "Verified",
+          "citation": "Worcestershire Marriages (25 Jul 1825) & TNA HO107/2047 f.392 p.18"
+        }
+      ]
+    },
+    {
+      "id": "p_m_ralph_garfield_1734",
+      "name": "Ralph (\"Ralf\") Garfield",
+      "sex": "M",
+      "generation": 8,
+      "branch": "garfield",
+      "side": "megan",
+      "relationToRoot": "Wife's Paternal 5× Great-Grandfather",
+      "relationToMegan": "Paternal 5× Great-Grandfather",
+      "lifespan": "c.1734 – 1814",
+      "primaryPlace": "Bromsgrove, Worcestershire",
+      "occupation": "Bromsgrove Parishioner (Nail-Making District)",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_m_mary_brewer",
+          "date": "20 Mar 1780",
+          "place": "Bromsgrove, Worcestershire"
+        }
+      ],
+      "bio": "Earliest verified patriarch of Megan's direct patrilineal Garfield surname line — pushing the Garfield name three full generations further back into Georgian Worcestershire (c.1734)! Married Mary Brewer at Bromsgrove on 20 March 1780 ('Ralf Garfield'), baptising children Henry (1780, bur. 1787), Samuel (9 February 1783), and George (1785). Buried at Bromsgrove on 13 December 1814 at the remarkable age of 80.",
+      "researchNextStep": {
+        "badge": "Parish / Archive Record",
+        "headline": "Push Megan’s Direct Garfield Surname Beyond 1734 Into 1600s Worcestershire",
+        "citation": "Worcestershire Archive & Archaeology Service · St John the Baptist, Bromsgrove Baptisms (1730–1738) & Pre-1780 Garfield Wills",
+        "unlocks": "Identifies Ralph Garfield’s (c.1734–1814) Bromsgrove parents and tests whether the Worcestershire nail-making Garfields connect to the nearby Warwickshire/Worcestershire Yeoman Garfields of the 1600s."
+      },
+      "events": [
+        {
+          "year": "1734",
+          "date": "c.1734",
+          "type": "Birth",
+          "place": "Bromsgrove, Worcestershire",
+          "detail": "Aged 80 at burial on 13 Dec 1814."
+        },
+        {
+          "year": "1780",
+          "date": "20 Mar 1780",
+          "type": "Marriage",
+          "place": "Bromsgrove, Worcestershire",
+          "detail": "Married Mary Brewer (England Marriages 1538–1973, indexed 'Ralf Garfield')."
+        },
+        {
+          "year": "1783",
+          "date": "9 Feb 1783",
+          "type": "Baptism of Child",
+          "place": "Bromsgrove, Worcestershire",
+          "detail": "Baptism of son Samuel Garfield (between Henry 1780 & George 1785)."
+        },
+        {
+          "year": "1814",
+          "date": "13 Dec 1814",
+          "type": "Burial",
+          "place": "Bromsgrove, Worcestershire",
+          "detail": "Buried aged 80 (National Burial Index & England Deaths & Burials)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bromsgrove Marriage (20 Mar 1780) & Burial (13 Dec 1814)",
+          "status": "Verified",
+          "citation": "England Marriages 1538–1973 (Ralf Garfield & Mary Brewer); National Burial Index (Ralph Garfield, bur. 13 Dec 1814, age 80)"
+        },
+        {
+          "title": "Bromsgrove Baptisms (1780–1785)",
+          "status": "Verified",
+          "citation": "Henry (1780), Saml (9 Feb 1783), George (1785)"
+        }
+      ]
+    },
+    {
+      "id": "p_m_mary_brewer",
+      "name": "Mary Garfield (née Brewer)",
+      "sex": "F",
+      "generation": 8,
+      "branch": "garfield",
+      "side": "megan",
+      "relationToRoot": "Wife's Paternal 5× Great-Grandmother",
+      "relationToMegan": "Paternal 5× Great-Grandmother",
+      "lifespan": "fl. 1780 – 1785",
+      "primaryPlace": "Bromsgrove, Worcestershire",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_m_ralph_garfield_1734",
+          "date": "20 Mar 1780",
+          "place": "Bromsgrove, Worcestershire"
+        }
+      ],
+      "bio": "Married Ralph ('Ralf') Garfield at Bromsgrove on 20 March 1780 and bore children Henry (1780), Samuel (9 February 1783), and George (1785). On Samuel's 1783 baptism transcript the mother's forename was transcribed as 'Ann' — almost certainly a clerical/index slip for Mary, as no other Ralph Garfield marriage existed in Bromsgrove across 1758–1782.",
+      "events": [
+        {
+          "year": "1780",
+          "date": "20 Mar 1780",
+          "type": "Marriage",
+          "place": "Bromsgrove, Worcestershire",
+          "detail": "Married Ralph ('Ralf') Garfield."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bromsgrove Marriage Register (20 Mar 1780)",
+          "status": "Verified",
+          "citation": "England Marriages 1538–1973 · Ralf Garfield & Mary Brewer"
+        }
+      ]
+    },
+    {
+      "id": "p_m_william_dixon",
+      "name": "William Dixon",
+      "sex": "M",
+      "generation": 7,
+      "branch": "garfield",
+      "side": "megan",
+      "relationToRoot": "Wife's Paternal 4× Great-Grandfather",
+      "relationToMegan": "Paternal 4× Great-Grandfather",
+      "lifespan": "fl. 1835 – 1854",
+      "primaryPlace": "Great/Little Missenden & Hughenden, Buckinghamshire",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [],
+      "bio": "Buckinghamshire Chilterns father of lace-maker Lucy Ann Dixon, named explicitly on Lucy Ann's 3 September 1854 marriage to Joseph Hatt at St Michael & All Angels, Hughenden. On the 1851 Little Missenden Census, young Lucy Anna Dixon was living with grandparents William and Rose Cook (maternal/paternal side under investigation).",
+      "events": [
+        {
+          "year": "1854",
+          "date": "3 Sep 1854",
+          "type": "Marriage of Child",
+          "place": "St Michael & All Angels, Hughenden, Bucks",
+          "detail": "Named as father of bride Lucy Ann Dixon."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Hughenden Parish Marriage Register (3 Sep 1854)",
+          "status": "Verified",
+          "citation": "St Michael & All Angels, Hughenden · Joseph Hatt (father Charles Hatt) & Lucy Ann Dixon (father William Dixon)"
+        }
+      ]
+    },
+    {
+      "id": "p_m_thomas_hatt",
+      "name": "Thomas Hatt",
+      "sex": "M",
+      "generation": 8,
+      "branch": "garfield",
+      "side": "megan",
+      "relationToRoot": "Wife's Paternal 5× Great-Grandfather",
+      "relationToMegan": "Paternal 5× Great-Grandfather",
+      "lifespan": "fl. 1803",
+      "primaryPlace": "Compton, Berkshire",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_m_honour_hatt",
+          "date": "bef. 1803",
+          "place": "Compton, Berkshire"
+        }
+      ],
+      "bio": "Earliest verified patriarch of the Berkshire Downs Hatt line — recorded alongside wife Honour Hatt as parents of Charles Hatt at Charles's 1803 baptism in Compton, Berkshire.",
+      "events": [
+        {
+          "year": "1803",
+          "date": "1803",
+          "type": "Baptism of Child",
+          "place": "Compton, Berkshire",
+          "detail": "Baptism of son Charles Hatt to Thomas & Honour Hatt."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Compton, Berkshire Parish Baptism Register (1803)",
+          "status": "Verified",
+          "citation": "Berkshire Baptisms · Charles Hatt, parents Thomas Hatt & Honour"
+        }
+      ]
+    },
+    {
+      "id": "p_m_honour_hatt",
+      "name": "Honour Hatt",
+      "sex": "F",
+      "generation": 8,
+      "branch": "garfield",
+      "side": "megan",
+      "relationToRoot": "Wife's Paternal 5× Great-Grandmother",
+      "relationToMegan": "Paternal 5× Great-Grandmother",
+      "lifespan": "fl. 1803",
+      "primaryPlace": "Compton, Berkshire",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_m_thomas_hatt",
+          "date": "bef. 1803",
+          "place": "Compton, Berkshire"
+        }
+      ],
+      "bio": "Bearing the evocative Georgian virtue name 'Honour', she was recorded alongside husband Thomas Hatt as mother of Charles Hatt at his 1803 baptism in Compton on the Berkshire Downs.",
+      "events": [
+        {
+          "year": "1803",
+          "date": "1803",
+          "type": "Baptism of Child",
+          "place": "Compton, Berkshire",
+          "detail": "Baptism of son Charles Hatt."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Compton, Berkshire Parish Baptism Register (1803)",
+          "status": "Verified",
+          "citation": "Berkshire Baptisms · Charles Hatt, parents Thomas Hatt & Honour"
+        }
+      ]
+    },
+    {
+      "id": "p_m_joseph_steele",
+      "name": "Joseph Steele",
+      "sex": "M",
+      "generation": 7,
+      "branch": "garfield",
+      "side": "megan",
+      "relationToRoot": "Wife's Paternal 4× Great-Grandfather",
+      "relationToMegan": "Paternal 4× Great-Grandfather",
+      "lifespan": "d. bef. 1861",
+      "primaryPlace": "Great Marlow, Buckinghamshire",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_m_mary_steele",
+          "date": "bef. 1853",
+          "place": "Buckinghamshire"
+        }
+      ],
+      "bio": "Father of Buckinghamshire chair polisher William George Steele (b. c.1853, Great Marlow), named on William's 21 September 1872 Lane End, Wycombe marriage to Rosa Anne Rolfe. Already deceased by April 1861, when young William lived in Great Marlow with his widowed mother Mary Steele.",
+      "events": [
+        {
+          "year": "1872",
+          "date": "21 Sep 1872",
+          "type": "Marriage of Child",
+          "place": "Lane End, Wycombe, Bucks",
+          "detail": "Named as father of groom William George Steele."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Lane End, Wycombe Marriage Register (21 Sep 1872)",
+          "status": "Verified",
+          "citation": "Buckinghamshire Marriages · William George Steele (father Joseph Steele) & Rosa Ann Rolfe"
+        }
+      ]
+    },
+    {
+      "id": "p_m_mary_steele",
+      "name": "Mary Steele",
+      "sex": "F",
+      "generation": 7,
+      "branch": "garfield",
+      "side": "megan",
+      "relationToRoot": "Wife's Paternal 4× Great-Grandmother",
+      "relationToMegan": "Paternal 4× Great-Grandmother",
+      "lifespan": "fl. 1853 – 1861",
+      "primaryPlace": "Great Marlow, Buckinghamshire",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_m_joseph_steele",
+          "date": "bef. 1853",
+          "place": "Buckinghamshire"
+        }
+      ],
+      "bio": "Widowed mother of young William George Steele on the 1861 Great Marlow, Buckinghamshire Census.",
+      "events": [
+        {
+          "year": "1861",
+          "date": "7 Apr 1861",
+          "type": "Census",
+          "place": "Great Marlow, Buckinghamshire",
+          "detail": "Widowed mother raising young William George Steele."
+        }
+      ],
+      "sources": [
+        {
+          "title": "1861 England Census — Great Marlow, Buckinghamshire",
+          "status": "Verified",
+          "citation": "1861 Census · Great Marlow · Widowed Mary Steele & son William George Steele"
+        }
+      ]
+    },
+    {
+      "id": "p_m_john_beynon",
+      "name": "John Beynon",
+      "sex": "M",
+      "generation": 7,
+      "branch": "clarke",
+      "side": "megan",
+      "relationToRoot": "Wife's Paternal 4× Great-Grandfather",
+      "relationToMegan": "Paternal 4× Great-Grandfather",
+      "lifespan": "c.1796 – bef. 1871",
+      "primaryPlace": "City Road, St Martin, Haverfordwest, Pembrokeshire",
+      "occupation": "Tin Man / Plumber",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_m_martha_phillips",
+          "date": "28 Oct 1823",
+          "place": "St Martin, Haverfordwest, Pembrokeshire"
+        }
+      ],
+      "residences": [
+        "City Road, St Martin, Haverfordwest, Pembrokeshire (1851 Census)"
+      ],
+      "bio": "Born in Haverfordwest, Pembrokeshire around 1796, John Beynon married fellow Haverfordwest native Martha Phillips at St Martin's Church on 28 October 1823 (HPR-25-9 p.38, witnesses John Edwards & William Lewis). Recorded as a Plumber on son William Beynon's 1874 marriage and as a 55-year-old Tin Man on City Road in St Martin's parish on the 1851 Census (HO107/2478 f.152 p.31) alongside wife Martha and children James (shoemaker), Martha, William (bap. 16 July 1837 at St Mary's), and Elinor.",
+      "events": [
+        {
+          "year": "1796",
+          "date": "c.1796",
+          "type": "Birth",
+          "place": "Haverfordwest, Pembrokeshire",
+          "detail": "Aged 55, born Haverfordwest, on 1851 Census."
+        },
+        {
+          "year": "1823",
+          "date": "28 Oct 1823",
+          "type": "Marriage",
+          "place": "St Martin, Haverfordwest, Pembrokeshire",
+          "detail": "Married Martha Phillips (HPR-25-9 p.38)."
+        },
+        {
+          "year": "1837",
+          "date": "16 Jul 1837",
+          "type": "Baptism of Child",
+          "place": "St Mary's, Haverfordwest",
+          "detail": "Baptism of son William Beynon."
+        },
+        {
+          "year": "1851",
+          "date": "30 Mar 1851",
+          "type": "Census",
+          "place": "City Road, St Martin, Haverfordwest",
+          "detail": "Age 55, Tin man, with wife Martha (56), James (22, Shoemaker) & wife Ann, Martha (16), William (13) & Elinor (8) (HO107/2478 f.152 p.31)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "St Martin, Haverfordwest Marriage Register (28 Oct 1823)",
+          "status": "Verified",
+          "citation": "Pembrokeshire Archives HPR-25-9 p.38 · John Beynon & Martha Phillips"
+        },
+        {
+          "title": "1851 Census — City Road, St Martin, Haverfordwest",
+          "status": "Verified",
+          "citation": "TNA HO107/2478 f.152 p.31 · John Beynon (55, Tin man) & Martha (56)"
+        },
+        {
+          "title": "St Mary's Haverfordwest Baptism (1837) & Marriage (1874)",
+          "status": "Verified",
+          "citation": "Pembrokeshire PRs · William Beynon bap. 16 Jul 1837; m. 6 Dec 1874 (father John Beynon, Plumber)"
+        }
+      ]
+    },
+    {
+      "id": "p_m_martha_phillips",
+      "name": "Martha Beynon (née Phillips)",
+      "sex": "F",
+      "generation": 7,
+      "branch": "clarke",
+      "side": "megan",
+      "relationToRoot": "Wife's Paternal 4× Great-Grandmother",
+      "relationToMegan": "Paternal 4× Great-Grandmother",
+      "lifespan": "c.1795 – aft. 1871",
+      "primaryPlace": "St Martin, Haverfordwest, Pembrokeshire",
+      "occupation": "Innkeeper (1871 Census)",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_m_john_beynon",
+          "date": "28 Oct 1823",
+          "place": "St Martin, Haverfordwest, Pembrokeshire"
+        }
+      ],
+      "bio": "Born in Haverfordwest around 1795, Martha Phillips married tin man and plumber John Beynon at St Martin's Church on 28 October 1823. After John's death, seventy-six-year-old widowed Martha ran a Haverfordwest inn in St Martin's parish on the 1871 Census (RG10/5527 f.41 p.20) with unmarried son William Beynon working as a domestic groom.",
+      "events": [
+        {
+          "year": "1823",
+          "date": "28 Oct 1823",
+          "type": "Marriage",
+          "place": "St Martin, Haverfordwest",
+          "detail": "Married John Beynon (HPR-25-9 p.38)."
+        },
+        {
+          "year": "1851",
+          "date": "30 Mar 1851",
+          "type": "Census",
+          "place": "City Road, St Martin, Haverfordwest",
+          "detail": "Aged 56, born Haverfordwest (HO107/2478 f.152 p.31)."
+        },
+        {
+          "year": "1871",
+          "date": "2 Apr 1871",
+          "type": "Census",
+          "place": "St Martin, Haverfordwest",
+          "detail": "Widowed Innkeeper, with son William Beynon (domestic Groom) (RG10/5527 f.41 p.20)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "St Martin, Haverfordwest Marriage (1823) & 1851/1871 Censuses",
+          "status": "Verified",
+          "citation": "HPR-25-9 p.38; TNA HO107/2478 f.152 p.31; RG10/5527 f.41 p.20"
+        }
+      ]
+    },
+    {
+      "id": "p_m_john_davies",
+      "name": "John Davies",
+      "sex": "M",
+      "generation": 7,
+      "branch": "clarke",
+      "side": "megan",
+      "relationToRoot": "Wife's Paternal 4× Great-Grandfather",
+      "relationToMegan": "Paternal 4× Great-Grandfather",
+      "lifespan": "fl. 1851 – 1874",
+      "primaryPlace": "Haverfordwest, Pembrokeshire",
+      "occupation": "Builder",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [],
+      "bio": "Haverfordwest builder named as father of bride Mary Jane Davies on her 6 December 1874 marriage to William Beynon at St Mary's Church, Haverfordwest.",
+      "events": [
+        {
+          "year": "1874",
+          "date": "6 Dec 1874",
+          "type": "Marriage of Child",
+          "place": "St Mary's, Haverfordwest",
+          "detail": "Named as Builder & father of bride Mary Jane Davies."
+        }
+      ],
+      "sources": [
+        {
+          "title": "St Mary's, Haverfordwest Marriage Register (6 Dec 1874)",
+          "status": "Verified",
+          "citation": "Pembrokeshire Marriages · William Beynon & Mary Jane Davies (father John Davies, Builder)"
+        }
+      ]
+    },
+    {
+      "id": "p_m_john_powell",
+      "name": "John Powell",
+      "sex": "M",
+      "generation": 7,
+      "branch": "clarke",
+      "side": "megan",
+      "relationToRoot": "Wife's Paternal 4× Great-Grandfather",
+      "relationToMegan": "Paternal 4× Great-Grandfather",
+      "lifespan": "fl. 1842 – 1861",
+      "primaryPlace": "Llanbedr, Crickhowell, Breconshire",
+      "occupation": "Farmer of 20 Acres (1861 Census)",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_m_ann_powell",
+          "date": "bef. 1842",
+          "place": "Breconshire"
+        }
+      ],
+      "bio": "Black Mountains smallholder farming 20 acres in Llanbedr, Crickhowell on the 1861 Census (RG09/4222 f.65 p.8 sch.43) alongside wife Ann Powell and daughter Margaret Powell — mere months before Margaret married John Gwenlan in Q4 1861.",
+      "events": [
+        {
+          "year": "1861",
+          "date": "7 Apr 1861",
+          "type": "Census",
+          "place": "Llanbedr, Crickhowell, Breconshire",
+          "detail": "Farmer of 20 acres, with wife Ann & daughter Margaret Powell (RG09/4222 f.65 p.8 sch.43)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "1861 Wales Census — Llanbedr, Crickhowell",
+          "status": "Verified",
+          "citation": "TNA RG09/4222 f.65 p.8 sch.43 · John Powell (Farmer of 20 acres), Ann Powell & Margaret Powell"
+        }
+      ]
+    },
+    {
+      "id": "p_m_ann_powell",
+      "name": "Ann Powell",
+      "sex": "F",
+      "generation": 7,
+      "branch": "clarke",
+      "side": "megan",
+      "relationToRoot": "Wife's Paternal 4× Great-Grandmother",
+      "relationToMegan": "Paternal 4× Great-Grandmother",
+      "lifespan": "fl. 1842 – 1861",
+      "primaryPlace": "Llanbedr, Crickhowell, Breconshire",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_m_john_powell",
+          "date": "bef. 1842",
+          "place": "Breconshire"
+        }
+      ],
+      "bio": "Wife of 20-acre Llanbedr farmer John Powell and mother of Margaret Powell (wife of John Gwenlan) on the 1861 Llanbedr, Crickhowell Census (RG09/4222 f.65 p.8 sch.43).",
+      "events": [
+        {
+          "year": "1861",
+          "date": "7 Apr 1861",
+          "type": "Census",
+          "place": "Llanbedr, Crickhowell, Breconshire",
+          "detail": "With husband John Powell & daughter Margaret (RG09/4222 f.65 p.8 sch.43)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "1861 Wales Census — Llanbedr, Crickhowell",
+          "status": "Verified",
+          "citation": "TNA RG09/4222 f.65 p.8 sch.43"
+        }
+      ]
+    },
+    {
+      "id": "p_m_john_ashbridge",
+      "name": "John Ashbridge (Ashbriggs)",
+      "sex": "M",
+      "generation": 7,
+      "branch": "jarvis",
+      "side": "megan",
+      "relationToRoot": "Wife's Maternal 4× Great-Grandfather",
+      "relationToMegan": "Maternal 4× Great-Grandfather",
+      "lifespan": "c.1820 – aft. 1858",
+      "primaryPlace": "Riplingham & North Gate, Hessle, East Riding of Yorkshire",
+      "occupation": "Agricultural Labourer",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_m_elizabeth_ashbridge",
+          "date": "bef. 1839",
+          "place": "East Riding of Yorkshire"
+        }
+      ],
+      "residences": [
+        "The Cottage, Hessle (1841 Census)",
+        "North Gate, Hessle (1851 Census)"
+      ],
+      "bio": "Born in the Yorkshire Wolds hamlet of Riplingham around 1820, John Ashbridge (spelled 'Ashbriggs' in early censuses) settled in Hessle on the north bank of the Humber with Aike-born wife Elizabeth, working as an agricultural labourer at The Cottage (1841) and North Gate (1851) and raising Maria (Ann Maria), Benjamin, and Elizabeth. Named as Labourer on daughter Ann Maria Ashbridge's 27 October 1858 Holy Trinity, Hull wedding to Bridlington ship's carpenter Jackson Siddall.",
+      "events": [
+        {
+          "year": "1820",
+          "date": "c.1820",
+          "type": "Birth",
+          "place": "Riplingham, East Riding of Yorkshire",
+          "detail": "Aged 31, born Riplingham, on 1851 Hessle Census."
+        },
+        {
+          "year": "1841",
+          "date": "6 Jun 1841",
+          "type": "Census",
+          "place": "The Cottage, Hessle",
+          "detail": "Enumerated as John Ashbriggs with Elizabeth & young daughter (HO107/1232/7 f.35 p.13)."
+        },
+        {
+          "year": "1851",
+          "date": "30 Mar 1851",
+          "type": "Census",
+          "place": "North Gate, Hessle",
+          "detail": "Age 31, Ag Lab, b. Riplingham, with Elizabeth (32, b. Aike), Maria (12, b. Hessle), Benjamin (8) & Elizabeth (7) (HO107/2360 f.510 p.29)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Holy Trinity (Hull Minster) Marriage Register (27 Oct 1858)",
+          "status": "Verified",
+          "citation": "East Riding Archives PE158/50 p.218 No.436 · Ann Maria Ashbridge, dau of John Ashbridge, Labourer"
+        },
+        {
+          "title": "1841 & 1851 England Censuses — Hessle",
+          "status": "Verified",
+          "citation": "TNA HO107/1232/7 f.35 p.13 & HO107/2360 f.510 p.29"
+        }
+      ]
+    },
+    {
+      "id": "p_m_elizabeth_ashbridge",
+      "name": "Elizabeth Ashbridge (Ashbriggs)",
+      "sex": "F",
+      "generation": 7,
+      "branch": "jarvis",
+      "side": "megan",
+      "relationToRoot": "Wife's Maternal 4× Great-Grandmother",
+      "relationToMegan": "Maternal 4× Great-Grandmother",
+      "lifespan": "c.1819 – aft. 1851",
+      "primaryPlace": "Aike & North Gate, Hessle, East Riding of Yorkshire",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_m_john_ashbridge",
+          "date": "bef. 1839",
+          "place": "East Riding of Yorkshire"
+        }
+      ],
+      "bio": "Born in the River Hull hamlet of Aike near Beverley around 1819; wife of Hessle agricultural labourer John Ashbridge ('Ashbriggs') and mother of Ann Maria Ashbridge (wife of Jackson Siddall).",
+      "events": [
+        {
+          "year": "1851",
+          "date": "30 Mar 1851",
+          "type": "Census",
+          "place": "North Gate, Hessle",
+          "detail": "Aged 32, born Aike, with John & children Maria (12), Benjamin (8), Elizabeth (7) (HO107/2360 f.510 p.29)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "1841 & 1851 England Censuses — Hessle",
+          "status": "Verified",
+          "citation": "TNA HO107/1232/7 f.35 p.13 & HO107/2360 f.510 p.29"
+        }
+      ]
+    },
+    {
+      "id": "p_m_robert_jarvis_1780",
+      "name": "Robert Jarvis (Sr)",
+      "sex": "M",
+      "generation": 8,
+      "branch": "jarvis",
+      "side": "megan",
+      "relationToRoot": "Wife's Maternal 5× Great-Grandfather",
+      "relationToMegan": "Maternal 5× Great-Grandfather",
+      "lifespan": "fl. 1802 – 1814",
+      "primaryPlace": "Sculcoates & Chariot Street, Kingston upon Hull",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_m_ann_richardson",
+          "date": "26 Jul 1802",
+          "place": "All Saints, Sculcoates, Kingston upon Hull"
+        }
+      ],
+      "bio": "Earliest verified patriarch of Megan's Hull Jarvis dynasty! Married Ann Richardson at All Saints Church, Sculcoates on 26 July 1802 (GBPRS/YORKSHIRE/007588609/00220) and lived on Chariot Street, Hull when their son Robert Jarvis (later Hull Master Paper Hanger) was born on 16 March 1814 and baptised at Holy Trinity on 4 May 1814.",
+      "events": [
+        {
+          "year": "1802",
+          "date": "26 Jul 1802",
+          "type": "Marriage",
+          "place": "All Saints, Sculcoates, Hull",
+          "detail": "Married Ann Richardson (GBPRS/YORKSHIRE/007588609/00220)."
+        },
+        {
+          "year": "1814",
+          "date": "4 May 1814",
+          "type": "Baptism of Child",
+          "place": "Holy Trinity (Hull Minster), Hull",
+          "detail": "Baptism of son Robert Jarvis (born 16 Mar 1814; abode Chariot Street)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "All Saints, Sculcoates Marriage Register (26 Jul 1802)",
+          "status": "Verified",
+          "citation": "GBPRS/YORKSHIRE/007588609/00220 · Robert Jarvis & Ann Richardson"
+        },
+        {
+          "title": "Holy Trinity, Hull Baptism Register (4 May 1814)",
+          "status": "Verified",
+          "citation": "Yorkshire Baptisms · Robert Jarvis (b. 16 Mar 1814, bap. 4 May 1814, parents Robert & Ann Jarvis, Chariot St)"
+        }
+      ]
+    },
+    {
+      "id": "p_m_ann_richardson",
+      "name": "Ann Jarvis (née Richardson)",
+      "sex": "F",
+      "generation": 8,
+      "branch": "jarvis",
+      "side": "megan",
+      "relationToRoot": "Wife's Maternal 5× Great-Grandmother",
+      "relationToMegan": "Maternal 5× Great-Grandmother",
+      "lifespan": "fl. 1802 – 1814",
+      "primaryPlace": "Sculcoates & Chariot Street, Kingston upon Hull",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_m_robert_jarvis_1780",
+          "date": "26 Jul 1802",
+          "place": "All Saints, Sculcoates, Kingston upon Hull"
+        }
+      ],
+      "bio": "Married Robert Jarvis at All Saints, Sculcoates on 26 July 1802 and baptised son Robert Jarvis (born 16 March 1814) at Holy Trinity, Hull on 4 May 1814 from Chariot Street.",
+      "events": [
+        {
+          "year": "1802",
+          "date": "26 Jul 1802",
+          "type": "Marriage",
+          "place": "All Saints, Sculcoates, Hull",
+          "detail": "Married Robert Jarvis."
+        },
+        {
+          "year": "1814",
+          "date": "4 May 1814",
+          "type": "Baptism of Child",
+          "place": "Holy Trinity, Hull",
+          "detail": "Baptism of son Robert Jarvis (b. 16 Mar 1814)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "All Saints Sculcoates Marriage (1802) & Holy Trinity Baptism (1814)",
+          "status": "Verified",
+          "citation": "GBPRS/YORKSHIRE/007588609/00220 & Holy Trinity Hull Baptisms (4 May 1814)"
+        }
+      ]
+    },
+    {
+      "id": "p_m_rebecca_russell",
+      "name": "Rebecca Russell",
+      "sex": "F",
+      "generation": 7,
+      "branch": "jarvis",
+      "side": "megan",
+      "relationToRoot": "Wife's Maternal 4× Great-Grandmother",
+      "relationToMegan": "Maternal 4× Great-Grandmother",
+      "lifespan": "c.1821 – aft. 1841",
+      "primaryPlace": "Holbeach Road, Spalding, Lincolnshire",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [],
+      "residences": [
+        "Holbeach Road, Spalding, Lincolnshire (1841 Census)"
+      ],
+      "bio": "Young unmarried Lincolnshire mother who baptised daughter Elizabeth Jane Russell at St Mary & St Nicholas, Spalding on 3 November 1839 (p.232). On the 1841 Census at Holbeach Road, Spalding (HO107/610/9 f.6 p.5), twenty-year-old Rebecca Russell lived with elderly Joshua Dawse (75) and daughters Margaret (5) and one-year-old Elizabeth.",
+      "events": [
+        {
+          "year": "1821",
+          "date": "c.1821",
+          "type": "Birth",
+          "place": "Lincolnshire",
+          "detail": "Aged 20 on the 1841 Spalding Census."
+        },
+        {
+          "year": "1839",
+          "date": "3 Nov 1839",
+          "type": "Baptism of Child",
+          "place": "St Mary & St Nicholas, Spalding, Lincs",
+          "detail": "Baptised daughter Elizabeth Jane Russell as unmarried mother (p.232)."
+        },
+        {
+          "year": "1841",
+          "date": "6 Jun 1841",
+          "type": "Census",
+          "place": "Holbeach Road, Spalding, Lincolnshire",
+          "detail": "Age 20, living with Joshua Dawse (75), Margerit (5) & Elizabeth (1) (HO107/610/9 f.6 p.5)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Spalding Parish Baptism Register (3 Nov 1839)",
+          "status": "Verified",
+          "citation": "St Mary & St Nicholas, Spalding p.232 · Elizabeth Jane Russell, dau of unmarried mother Rebecca Russell"
+        },
+        {
+          "title": "1841 England Census — Holbeach Road, Spalding",
+          "status": "Verified",
+          "citation": "TNA HO107/610/9 f.6 p.5 · Rebecca Russell (20) & Elizabeth (1)"
+        }
+      ]
     }
   ],
   "artifacts": [
@@ -20120,77 +26033,61 @@ window.FAMILY_DATA = {
     },
     {
       "id": "art_1841_nunburnholme_frear",
-      "title": "1841 Census: Francis & Isabella Frear — Nunburnholme (b. c.1781)",
-      "date": "6 Jun 1841",
+      "title": "1841 Census & 1853 Marriage: Thomas & Hannah Frear — Ann Frear's True Parents (Nunburnholme)",
+      "date": "6 Jun 1841 & 28 Apr 1853",
       "recordType": "UK Census Return",
       "category": "census",
       "branch": "wilson",
       "place": "Nunburnholme, East Riding of Yorkshire",
-      "plateHeading": "1841 England Census — Nunburnholme",
-      "plateExcerpt": "Francis Frear (60, Labourer, born c.1781), wife Bella (50), and six children including Ann Frear — Nathan's earliest verified ancestors on his paternal grandfather's line!",
-      "summary": "The earliest census household uncovered on Nathan's paternal grandfather's side (Branch 1): 60-year-old labourer Francis Frear and his 50-year-old wife Isabella ('Bella') raising a big Yorkshire Wolds family in Nunburnholme — including young Ann Frear, who would marry schoolmaster Thomas Brooks in 1853!",
-      "citation": "1841 England Census · HO107/1219, Book 16, Folio 4, Page 3 · Nunburnholme, Yorkshire",
-      "parsedOriginal": "1841 CENSUS — NUNBURNHOLME, POCKLINGTON, YORKSHIRE (HO107/1219/4/3)\nFrancis FRERE · 60 · Labourer · Yorkshire\nBella FRERE · 50 · Yorkshire\nMary (25), Ann (10), Daniel (9), Jane (6), Selina (4), James (2)",
-      "parsedModern": "In June 1841 (where adult ages were rounded down to multiples of 5), labourer Francis Frear (born c.1781) and wife Isabella lived in Nunburnholme with six children. Daughter Ann Frear married Thomas Brooks in 1853, and her granddaughter Annie Frear Brigham (1890) preserved the Frear maiden name.",
+      "plateHeading": "1841 Census (HO107/1219/16 f.3 p.1) & 1853 Barmby Moor Marriage (PR B M/7 p.31)",
+      "plateExcerpt": "Archive Correction: Barmby on the Moor's 28 April 1853 church marriage register names Ann Frear's father as THOMAS FREAR — locking her true 1841 Nunburnholme parents as Thomas Frear (60, b. c.1781) & Hannah Frear (45, b. c.1796) with Anne (15)!",
+      "summary": "An essential primary-source correction on Nathan's paternal grandfather's line: viewing the original 28 April 1853 Barmby on the Moor church marriage register (PR B M/7 p.31) proved that schoolmaster Thomas Brooks's bride Ann Frear was the daughter of Thomas Frear — matching the 1841 Nunburnholme household of Thomas Frear (60), Hannah Frear (45), and 15-year-old Anne (HO107/1219/16 f.3 p.1).",
+      "citation": "1841 England Census · TNA HO107/1219/16 f.3 p.1 (Nunburnholme) & Barmby on the Moor Marriage Register PR B M/7 p.31 (28 Apr 1853)",
+      "parsedOriginal": "1841 CENSUS — NUNBURNHOLME, YORKSHIRE (HO107/1219/16 f.3 p.1)\nThomas FREAR · 60 · Yorkshire (b. c.1781)\nHannah FREAR · 45 · Yorkshire (b. c.1796)\nAnne FREAR · 15 · Yorkshire (b. c.1825–26)\n\nBARMBY ON THE MOOR MARRIAGE REGISTER (28 APRIL 1853 · PR B M/7 p.31):\nThomas Brooks (37, Hull, father Thomas Brooks) married Ann Frear (27, Barmby Moor, father THOMAS FREAR).",
+      "parsedModern": "Original church marriage verification replaced an earlier Nunburnholme census assumption with Ann Frear's true parents: Thomas Frear (b. c.1781) and Hannah Frear (b. c.1796).",
       "householdRows": [
         {
-          "name": "Francis Frear (Frere)",
-          "rel": "Head",
+          "name": "Thomas Frear",
+          "rel": "Head (1841)",
           "age": "60",
           "occ": "Labourer",
           "born": "Yorkshire (c.1781)",
           "highlight": true
         },
         {
-          "name": "Isabella ('Bella') Frear",
-          "rel": "Wife",
-          "age": "50",
+          "name": "Hannah Frear",
+          "rel": "Wife (1841)",
+          "age": "45",
           "occ": "—",
-          "born": "Yorkshire (c.1791)",
+          "born": "Yorkshire (c.1796)",
           "highlight": true
         },
         {
-          "name": "Mary Frear",
-          "rel": "Daughter",
-          "age": "25",
-          "occ": "—",
-          "born": "Yorkshire"
-        },
-        {
-          "name": "Ann Frear",
-          "rel": "Daughter",
-          "age": "10*",
+          "name": "Anne (Ann) Frear",
+          "rel": "Daughter (1841)",
+          "age": "15",
           "occ": "—",
           "born": "Nunburnholme, Yorks",
           "highlight": true
-        },
-        {
-          "name": "Daniel & Jane Frear",
-          "rel": "Children",
-          "age": "9 & 6",
-          "occ": "—",
-          "born": "Nunburnholme, Yorks"
-        },
-        {
-          "name": "Selina & James Frear",
-          "rel": "Children",
-          "age": "4 & 2",
-          "occ": "—",
-          "born": "Nunburnholme, Yorks"
         }
       ],
       "personIds": [
-        "p_francis_frear",
-        "p_isabella_frear",
+        "p_thomas_frear",
+        "p_hannah_frear",
         "p_ann_frear"
       ],
       "topics": [
         {
+          "label": "Primary Correction",
+          "detail": "Original 28 Apr 1853 Barmby on the Moor marriage entry proved Thomas Frear (1841 Nunburnholme: Thomas 60 & Hannah 45) was Ann Frear's true father."
+        },
+        {
           "label": "Born c. 1781",
-          "detail": "Francis Frear is the earliest verified ancestor on Nathan's Wilson–Brigham paternal grandfather line."
+          "detail": "Thomas Frear (aged 60 in 1841) & Hannah Frear (45) anchor Ann Frear's Nunburnholme heritage."
         }
       ],
       "compareIds": [
+        "art_1808_1853_nunburnholme_farms_frear_correction",
         "art_1871_hull_schoolmaster",
         "art_photo_nunburnholme"
       ],
@@ -20541,17 +26438,22 @@ window.FAMILY_DATA = {
       "branch": "wilson",
       "place": "Nunburnholme, East Riding of Yorkshire",
       "image": "images/nunburnholme.jpg",
-      "summary": "Tucked in a wooded valley on the western edge of the Yorkshire Wolds — ancestral home of three intertwined lines on Nathan's paternal grandfather's side: Francis & Isabella Frear (b. c.1781), yeoman farmer Matthew Brigham & Dorothy Pape at Potterdown Hill Farm (76 acres), and William Brigham & Mary Brooks with 86-year-old retired schoolmaster Thomas Brooks in 1901.",
+      "summary": "Idyllic Yorkshire Wolds village anchoring Nathan's paternal grandfather line: Thomas & Hannah Frear (1841), 347-acre widowed farmer Elizabeth Brigham (née Revis) & 560-acre farmer John Pipes (1851), 76-acre Potterdown Hill farmer Matthew Brigham & Dorothy Pape, and William Brigham & Mary Brooks.",
       "citation": "Photograph: Wikimedia Commons / Geograph UK (Nunburnholme, East Riding of Yorkshire)",
       "personIds": [
-        "p_francis_frear",
-        "p_isabella_frear",
+        "p_thomas_frear",
+        "p_hannah_frear",
         "p_ann_frear",
         "p_matthew_brigham",
         "p_dorothy_pape",
         "p_william_brigham",
         "p_thomas_brigham",
-        "p_thomas_brooks"
+        "p_thomas_brooks",
+        "p_thomas_brigham_1782",
+        "p_elizabeth_revis",
+        "p_thomas_pape",
+        "p_anne_pipes",
+        "p_elizabeth_pipes"
       ],
       "topics": [
         {
@@ -21160,7 +27062,8 @@ window.FAMILY_DATA = {
           "label": "Meon to Solent",
           "detail": "Tracks the Norgate family southward from rural East Meon to Havant on the Solent coast."
         }
-      ]
+      ],
+      "compareIds": []
     },
     {
       "id": "art_m_1891_marlow_steele",
@@ -21340,7 +27243,8 @@ window.FAMILY_DATA = {
           "label": "Unique National Match",
           "detail": "The sole Garfield–Norgate marriage across the entire GRO index, verified on both pages."
         }
-      ]
+      ],
+      "compareIds": []
     },
     {
       "id": "art_m_1901_rhondda_petworth",
@@ -22407,7 +28311,8 @@ window.FAMILY_DATA = {
         "p_m_george_ashley",
         "p_m_margaret_drakes",
         "p_m_joseph_ashley"
-      ]
+      ],
+      "compareIds": []
     },
     {
       "id": "art_m_canale_1841_1891_caistor_south_st",
@@ -23207,7 +29112,8 @@ window.FAMILY_DATA = {
           "label": "Victorian Hull",
           "detail": "Rapidly growing Humber port where Sculcoates, Myton, and Drypool housed artisans, customs officers, and shipwrights."
         }
-      ]
+      ],
+      "compareIds": []
     },
     {
       "id": "art_m_1861_bridlington_siddall_brothers",
@@ -23363,7 +29269,8 @@ window.FAMILY_DATA = {
           "label": "Craft Trades",
           "detail": "Master paper hanging, marble masonry, plumbing, and decorative trades of Victorian Hull and Bridlington."
         }
-      ]
+      ],
+      "compareIds": []
     },
     {
       "id": "art_m_1871_bridlington_wilson",
@@ -23527,7 +29434,8 @@ window.FAMILY_DATA = {
           "label": "Bridlington",
           "detail": "East Riding coastal town anchoring multiple generations of the Canale, Jarvis, Siddall, Wilson, and Garfield families."
         }
-      ]
+      ],
+      "compareIds": []
     },
     {
       "id": "art_m_1902_whorter_probate",
@@ -23562,7 +29470,8 @@ window.FAMILY_DATA = {
           "label": "Whorter Line",
           "detail": "Hull shipbuilding line connecting marine architect John Whorter to 1751 Keddington Lockings."
         }
-      ]
+      ],
+      "compareIds": []
     },
     {
       "id": "art_m_1912_three_brothers_coble",
@@ -23607,18 +29516,18 @@ window.FAMILY_DATA = {
     },
     {
       "id": "art_m_1918_william_henry_siddall_pow",
-      "title": "1918 WWI CWGC Record: Private William Henry Siddall — POW at Kassel",
+      "title": "1918–1919 WWI CWGC & Press Record: Pte. William Henry Siddall — Quedlinburg POW Camp & Kassel",
       "date": "13 Oct 1918",
       "recordType": "Military & CWGC Record",
       "category": "military",
       "branch": "jarvis",
       "side": "megan",
-      "place": "Niederzwehren Cemetery, Kassel, Germany",
+      "place": "Quedlinburg POW Camp & Niederzwehren Cemetery, Kassel, Germany",
       "plateHeading": "Commonwealth War Graves Commission — Plot VIII.D.2",
-      "plateExcerpt": "Pte. William Henry Siddall (#235021, 4th Bn Yorkshire Regt), son of John Thomas & Leonora Siddall of 14 Windsor Crescent, Bridlington. Died 13 Oct 1918 aged 27. 'GREATER LOVE HATH NO MAN.'",
-      "summary": "Three sons of John Thomas and Leonora Siddall marched to war from 14 Windsor Crescent — William Henry, Oscar, and Ernest. Former Bridlington Town Clerk's office clerk William Henry died as a prisoner of war in Germany just 29 days before the Armistice.",
-      "citation": "Commonwealth War Graves Commission (Niederzwehren Cemetery, Kassel, Plot VIII.D.2) & Bridlington Free Press WWI Roll of Honour",
-      "parsedOriginal": "COMMONWEALTH WAR GRAVES COMMISSION\nSIDDALL, Private WILLIAM HENRY · Service No. 235021\n4th Battalion, Alexandra, Princess of Wales's Own (Yorkshire Regiment)\nDied 13 October 1918 · Age 27 (Prisoner of War in Germany)\nSon of John Thomas and Leonora Siddall, of 14, Windsor Crescent, Bridlington.\nBuried: Niederzwehren Cemetery, Kassel, Germany · Plot VIII. D. 2.\nPersonal Inscription: GREATER LOVE HATH NO MAN",
+      "plateExcerpt": "Pte. William Henry Siddall (#235021, 4th Yorks) — in France since Apr 1915, twice wounded, captured 20 May 1918, died at Quedlinburg German POW camp 12 Oct 1918 (bur. 16 Oct; CWGC 13 Oct), reinterred Kassel Plot VIII.D.2. 'GREATER LOVE HATH NO MAN.'",
+      "summary": "Combines CWGC Niederzwehren Cemetery records with the newly uncovered 3 January 1919 Bridlington Free Press (p.5) & 11 January 1919 Hull & East Yorkshire Times (p.6) obituary: formerly managing his father's painting business at 14 Windsor Crescent, William served in France from April 1915, was twice wounded and twice invalided home, was captured 20 May 1918, and died at Quedlinburg German POW camp on 12 October 1918 aged 27 before reinterment at Kassel.",
+      "citation": "CWGC Niederzwehren Cemetery, Kassel (Plot VIII.D.2); BNA Bridlington Free Press, 3 Jan 1919, p.5 & Hull & East Yorkshire Times, 11 Jan 1919, p.6",
+      "parsedOriginal": "COMMONWEALTH WAR GRAVES COMMISSION\nSIDDALL, Private WILLIAM HENRY · Service No. 235021\n4th Battalion, Alexandra, Princess of Wales's Own (Yorkshire Regiment)\nDied 13 October 1918 · Age 27 (Prisoner of War in Germany)\nSon of John Thomas and Leonora Siddall, of 14, Windsor Crescent, Bridlington.\nBuried: Niederzwehren Cemetery, Kassel, Germany · Plot VIII. D. 2.\nPersonal Inscription: GREATER LOVE HATH NO MAN\n\nBRIDLINGTON FREE PRESS (3 JAN 1919, p.5) & HULL & EAST YORKSHIRE TIMES (11 JAN 1919, p.6):\nPte. William Henry Siddall (#235021, 4th Yorks), age 27, formerly managing his father's Bridlington painting business (14 Windsor Crescent). In France since April 1915; twice wounded and twice invalided to England; taken prisoner 20 May 1918; died at Quedlinburg German POW camp 12 October 1918, interred 16 October 1918 (subsequently reinterred at Niederzwehren CWGC Cemetery, Kassel).",
       "parsedModern": "William Henry's younger brothers Oscar (Yorkshire Regt) and Ernest (Royal Engineers) both returned home to Bridlington — as did future brother-in-law Harold Jarvis (Royal Engineers) from 194 Quay Road.",
       "personIds": [
         "p_m_william_henry_siddall",
@@ -24240,12 +30149,15 @@ window.FAMILY_DATA = {
       "category": "place",
       "branch": "canale",
       "side": "megan",
-      "place": "Italy (Canale & Cialone Ancestral Origin), Italy (Exact Commune Pending)",
+      "place": "Liri & Cassinate Valleys (Isola del Liri, Castelliri, Arpino & Cervaro), Lazio, Italy",
       "image": "images/m_apennine_italy.jpg",
-      "summary": "The mountain spine of central-southern Italy — historic heartland of the Canale and Cialone ('Chalone') surnames from which Raffaele ('Ralph') Canale's Italian-born parents emigrated to the port of Hull prior to April 1904.",
+      "summary": "The rugged central-southern Apennine spine framing southern Lazio's Liri and Cassinate valleys — now locked via Portale Antenati to the exact ancestral communes of Isola del Liri (Cialone & Altobelli), Castelliri (Caringi, Galante, Persia & Porretta back to c.1725), Arpino (Viscogliosi), and Cervaro (Canale & Di Ponio).",
       "citation": "Photograph: Wikimedia Commons (Gran Sasso, Apennine Mountains, Italy)",
       "personIds": [
-        "p_m_ralph_canale"
+        "p_m_ralph_canale",
+        "p_m_antonio_canale",
+        "p_m_benedetta_cialone",
+        "p_m_pasqua_di_ponio"
       ],
       "topics": [
         {
@@ -24254,7 +30166,9 @@ window.FAMILY_DATA = {
         }
       ],
       "compareIds": [
-        "art_m_canale_1904_1912_humber"
+        "art_m_photo_isola_del_liri_cascata",
+        "art_m_photo_cervaro",
+        "art_m_1875_benedetta_cialone_birth"
       ]
     },
     {
@@ -24669,9 +30583,18 @@ window.FAMILY_DATA = {
         "p_elizabeth_ann_bewell"
       ],
       "topics": [
-        "Parish Register",
-        "Archival Breakthrough",
-        "East Yorkshire"
+        {
+          "label": "Parish Register",
+          "detail": "Primary archival context from St Peter, Hutton Cranswick, East Riding of Yorkshire (12 Aug 1906)."
+        },
+        {
+          "label": "Archival Breakthrough",
+          "detail": "Primary archival context from St Peter, Hutton Cranswick, East Riding of Yorkshire (12 Aug 1906)."
+        },
+        {
+          "label": "East Yorkshire",
+          "detail": "Primary archival context from St Peter, Hutton Cranswick, East Riding of Yorkshire (12 Aug 1906)."
+        }
       ],
       "compareIds": [
         "art_1898_turner_bewell_marr"
@@ -24699,9 +30622,18 @@ window.FAMILY_DATA = {
         "p_henry_bewell"
       ],
       "topics": [
-        "Parish Register",
-        "Marriage Record",
-        "East Yorkshire"
+        {
+          "label": "Parish Register",
+          "detail": "Primary archival context from St Peter, Hutton Cranswick, East Riding of Yorkshire (16 Oct 1898)."
+        },
+        {
+          "label": "Marriage Record",
+          "detail": "Primary archival context from St Peter, Hutton Cranswick, East Riding of Yorkshire (16 Oct 1898)."
+        },
+        {
+          "label": "East Yorkshire",
+          "detail": "Primary archival context from St Peter, Hutton Cranswick, East Riding of Yorkshire (16 Oct 1898)."
+        }
       ],
       "compareIds": [
         "art_1906_mary_amelia_turner_bap"
@@ -24730,9 +30662,18 @@ window.FAMILY_DATA = {
         "p_mary_amelia_turner"
       ],
       "topics": [
-        "Parish Register",
-        "Family Loss",
-        "East Yorkshire"
+        {
+          "label": "Parish Register",
+          "detail": "Primary archival context from St Peter, Hutton Cranswick, East Riding of Yorkshire (1904–1914)."
+        },
+        {
+          "label": "Family Loss",
+          "detail": "Primary archival context from St Peter, Hutton Cranswick, East Riding of Yorkshire (1904–1914)."
+        },
+        {
+          "label": "East Yorkshire",
+          "detail": "Primary archival context from St Peter, Hutton Cranswick, East Riding of Yorkshire (1904–1914)."
+        }
       ],
       "compareIds": [
         "art_1906_mary_amelia_turner_bap"
@@ -24759,10 +30700,22 @@ window.FAMILY_DATA = {
         "p_annie_ellen_biggins"
       ],
       "topics": [
-        "Parish Register",
-        "Archival Breakthrough",
-        "Pedigree Collapse",
-        "East Yorkshire"
+        {
+          "label": "Parish Register",
+          "detail": "Primary archival context from St Peter, Reighton, East Riding of Yorkshire (1 Jul 1906)."
+        },
+        {
+          "label": "Archival Breakthrough",
+          "detail": "Primary archival context from St Peter, Reighton, East Riding of Yorkshire (1 Jul 1906)."
+        },
+        {
+          "label": "Pedigree Collapse",
+          "detail": "Primary archival context from St Peter, Reighton, East Riding of Yorkshire (1 Jul 1906)."
+        },
+        {
+          "label": "East Yorkshire",
+          "detail": "Primary archival context from St Peter, Reighton, East Riding of Yorkshire (1 Jul 1906)."
+        }
       ],
       "compareIds": [
         "art_1858_woodhead_taylor_marr",
@@ -24791,9 +30744,18 @@ window.FAMILY_DATA = {
         "p_david_taylor"
       ],
       "topics": [
-        "Parish Register",
-        "Marriage Record",
-        "East Yorkshire"
+        {
+          "label": "Parish Register",
+          "detail": "Primary archival context from St Peter, Reighton, East Riding of Yorkshire (23 Nov 1858)."
+        },
+        {
+          "label": "Marriage Record",
+          "detail": "Primary archival context from St Peter, Reighton, East Riding of Yorkshire (23 Nov 1858)."
+        },
+        {
+          "label": "East Yorkshire",
+          "detail": "Primary archival context from St Peter, Reighton, East Riding of Yorkshire (23 Nov 1858)."
+        }
       ],
       "compareIds": [
         "art_1906_eliza_woodhead_reighton_bap"
@@ -24822,9 +30784,18 @@ window.FAMILY_DATA = {
         "p_annie_ellen_biggins"
       ],
       "topics": [
-        "School Board Records",
-        "Social History",
-        "East Yorkshire"
+        {
+          "label": "School Board Records",
+          "detail": "Primary archival context from Reighton & Speeton, East Riding of Yorkshire (1877–1901)."
+        },
+        {
+          "label": "Social History",
+          "detail": "Primary archival context from Reighton & Speeton, East Riding of Yorkshire (1877–1901)."
+        },
+        {
+          "label": "East Yorkshire",
+          "detail": "Primary archival context from Reighton & Speeton, East Riding of Yorkshire (1877–1901)."
+        }
       ],
       "compareIds": [
         "art_1911_reighton_coronation_sports"
@@ -24851,9 +30822,18 @@ window.FAMILY_DATA = {
         "p_eliza_woodhead"
       ],
       "topics": [
-        "Village Life",
-        "Edwardian Era",
-        "East Yorkshire"
+        {
+          "label": "Village Life",
+          "detail": "Primary archival context from Reighton, East Riding of Yorkshire (22 Jun 1911)."
+        },
+        {
+          "label": "Edwardian Era",
+          "detail": "Primary archival context from Reighton, East Riding of Yorkshire (22 Jun 1911)."
+        },
+        {
+          "label": "East Yorkshire",
+          "detail": "Primary archival context from Reighton, East Riding of Yorkshire (22 Jun 1911)."
+        }
       ],
       "compareIds": [
         "art_1906_eliza_woodhead_reighton_bap"
@@ -24880,9 +30860,18 @@ window.FAMILY_DATA = {
         "p_fred_fletcher"
       ],
       "topics": [
-        "Will & Probate",
-        "Historic Trade",
-        "East Yorkshire"
+        {
+          "label": "Will & Probate",
+          "detail": "Primary archival context from 80 High Street, Bridlington, East Riding of Yorkshire (25 Jun 1902)."
+        },
+        {
+          "label": "Historic Trade",
+          "detail": "Primary archival context from 80 High Street, Bridlington, East Riding of Yorkshire (25 Jun 1902)."
+        },
+        {
+          "label": "East Yorkshire",
+          "detail": "Primary archival context from 80 High Street, Bridlington, East Riding of Yorkshire (25 Jun 1902)."
+        }
       ],
       "compareIds": [
         "art_1933_1965_brigham_marshall_ave_probates"
@@ -24910,9 +30899,18 @@ window.FAMILY_DATA = {
         "p_nora_fletcher"
       ],
       "topics": [
-        "Will & Probate",
-        "Family Home",
-        "East Yorkshire"
+        {
+          "label": "Will & Probate",
+          "detail": "Primary archival context from 5 Marshall Avenue, Bridlington, East Riding of Yorkshire (1933–1965)."
+        },
+        {
+          "label": "Family Home",
+          "detail": "Primary archival context from 5 Marshall Avenue, Bridlington, East Riding of Yorkshire (1933–1965)."
+        },
+        {
+          "label": "East Yorkshire",
+          "detail": "Primary archival context from 5 Marshall Avenue, Bridlington, East Riding of Yorkshire (1933–1965)."
+        }
       ],
       "compareIds": [
         "art_1902_joseph_fletcher_probate"
@@ -24939,9 +30937,18 @@ window.FAMILY_DATA = {
         "p_robert_biggins"
       ],
       "topics": [
-        "Will & Probate",
-        "Domestic Service",
-        "East Yorkshire"
+        {
+          "label": "Will & Probate",
+          "detail": "Primary archival context from 4 Well Lane, Beverley, East Riding of Yorkshire (11 Sep 1886)."
+        },
+        {
+          "label": "Domestic Service",
+          "detail": "Primary archival context from 4 Well Lane, Beverley, East Riding of Yorkshire (11 Sep 1886)."
+        },
+        {
+          "label": "East Yorkshire",
+          "detail": "Primary archival context from 4 Well Lane, Beverley, East Riding of Yorkshire (11 Sep 1886)."
+        }
       ],
       "compareIds": [
         "art_1902_joseph_fletcher_probate"
@@ -24950,14 +30957,14 @@ window.FAMILY_DATA = {
     },
     {
       "id": "art_1850_1862_welburn_holy_trinity",
-      "title": "1850 & 1862 Holy Trinity, Hull Marriages of John Welburn (Hull Minster)",
-      "date": "1850 & 1862",
+      "title": "1850 – 1910 Four Family Weddings Inside Hull Minster (Welburn, Turner & Mears)",
+      "date": "1850 – 1910",
       "recordType": "Civil & Church Index",
       "category": "bmd",
       "branch": "thomas",
       "place": "Holy Trinity Church (Hull Minster), Kingston upon Hull",
       "plateHeading": "Two Generations of Welburn & Mears Vows at Hull Minster",
-      "plateExcerpt": "1850: John Welburn & Elizabeth Garbutt (HD/12/7) · 1862: John Welburn & Mary Ann Jackson (HD/22/12) · 1910: Fred Turner & Alice M Mears (HD/39/286) — all at Holy Trinity, Hull!",
+      "plateExcerpt": "1850: Mariner John Welburn (son of Farmer William Welburn) & Elizabeth Garbutt · 1862: Horn Shavings Manufacturer John Welburn & Mary Ann Jackson (dau of John Jackson) · 1883: Fisherman George William Turner (son of Chimney Sweep William Turner) & Eliza Jane Wilson · 1910: Coal Clerk Fred Turner & Alice Maud Mears — all four inside Holy Trinity (Hull Minster)!",
       "summary": "YorkshireBMD Hull marriage indexes reveal that Scarborough-born horn shavings manufacturer John Welburn wed BOTH his first wife Elizabeth Garbutt (1850, mother of William Garbutt Welburn 1853, d. early 1861 age 40) AND his second wife Mary Ann Jackson (1862, mother of twins Maria & Alfred 1867) at medieval Holy Trinity Church (Hull Minster) — the exact same church where his granddaughter Alice M. Mears married Fred Turner in 1910!",
       "citation": "YorkshireBMD Hull · Holy Trinity marriages HD/12/7 (1850), HD/22/12 (1862), HD/39/286 (1910); Myton birth MYT/27/383 (1853) & death MYT/41/119 (1861)",
       "parsedOriginal": "Holy Trinity, Hull: 1850 WELBURN John & GARBUTT Elizabeth (HD/12/7) | 1862 WELBURN John & JACKSON Mary A (HD/22/12) | 1910 TURNER Fred & MEARS Alice M (HD/39/286)",
@@ -24966,15 +30973,31 @@ window.FAMILY_DATA = {
         "p_john_welburn",
         "p_mary_ann_jackson",
         "p_alice_mears",
-        "p_fred_turner"
+        "p_fred_turner",
+        "p_william_welburn",
+        "p_john_jackson_hull",
+        "p_george_william_turner",
+        "p_eliza_jane_wilson",
+        "p_william_turner_sweep"
       ],
       "topics": [
-        "Historic Church",
-        "Kingston upon Hull",
-        "East Yorkshire"
+        {
+          "label": "Historic Church",
+          "detail": "Primary archival context from Holy Trinity Church (Hull Minster), Kingston upon Hull (1850 – 1910)."
+        },
+        {
+          "label": "Kingston upon Hull",
+          "detail": "Primary archival context from Holy Trinity Church (Hull Minster), Kingston upon Hull (1850 – 1910)."
+        },
+        {
+          "label": "East Yorkshire",
+          "detail": "Primary archival context from Holy Trinity Church (Hull Minster), Kingston upon Hull (1850 – 1910)."
+        }
       ],
       "compareIds": [
-        "art_1902_joseph_fletcher_probate"
+        "art_1902_joseph_fletcher_probate",
+        "art_1833_1862_filey_willis_hotham_welburn",
+        "art_1858_1939_thomas_clipson_turner_hull"
       ],
       "side": "nathan"
     },
@@ -25696,9 +31719,1867 @@ window.FAMILY_DATA = {
         "art_m_1923_welsh_peace_petition",
         "art_m_photo_menin_gate"
       ]
+    },
+    {
+      "id": "art_m_1875_benedetta_cialone_birth",
+      "title": "1875 Civil Birth Act of Benedetta Cialone — Isola del Liri",
+      "date": "27 May 1875",
+      "recordType": "Italian Civil Birth Act (Atto di Nascita)",
+      "category": "bmd",
+      "branch": "canale",
+      "side": "megan",
+      "place": "Contrada Selva, Isola del Liri, Province of Frosinone (Terra di Lavoro), Italy",
+      "plateHeading": "Comune di Isola del Liri — Registro 175 (Nati 1875), Atto N. 98",
+      "plateExcerpt": "«...alle ore pomeridiane due e minuti venti, del dì ventisette del corrente mese [27 Maggio 1875], nella casa posta in contrada Selva al numero senza, da Eleonora Caringi sua moglie contadina di anni ventidue... è nata una bambina... a cui dà il nome di Benedetta.»",
+      "summary": "The Rosetta Stone of Megan's Italian ancestry: Portale Antenati scan of Benedetta Cialone's exact 27 May 1875 birth act in Isola del Liri — matching to the very day the birth date '27 May 1875' recorded sixty-four years later on the 1939 England & Wales Register in Hull. Names her father Angelantonio Cialone (age 67, contadino) and mother Eleonora Caringi (age 22, contadina), living in contrada Selva.",
+      "citation": "Portale Antenati · Archivio di Stato di Frosinone · Stato civile italiano · Isola del Liri · Registro 175 (Nati 1875), pag. 20, Atto N. 98 · https://antenati.cultura.gov.it/ark:/12657/an_ua36010729/wl416oE",
+      "parsedOriginal": "Numero Novantotto — Benedetta Cialone. L'anno milleottocentosettantacinque, addì ventisette di Maggio a ore pomeridiane cinque e minuti quindici, nella Casa Comunale. Avanti di me Giuseppe Santarella Sindaco ed Uffiziale dello Stato Civile del Comune di Isola del Liri, è comparso Angelantonio Cialone, di anni sessantasette, contadino domiciliato in Isola del Liri, il quale mi ha dichiarato che alle ore pomeridiane due e minuti venti, del dì ventisette del corrente mese, nella casa posta in contrada Selva al numero senza, da Eleonora Caringi sua moglie contadina di anni ventidue seco lui convivente, è nata una bambina di sesso femminile che egli mi presenta, e a cui dà il nome di Benedetta. Testimoni: Michele Romano (50, contadino) e Giuseppe Romano (53, contadino). Non sottoscritto per non saper firmare.",
+      "parsedModern": "Isola del Liri Civil Birth Register, 1875, Act 98: On 27 May 1875 at 5:15 PM, Angelantonio Cialone (age 67, peasant farmer of Isola del Liri) appeared before Mayor Giuseppe Santarella to declare that at 2:20 PM that same day, 27 May 1875, in an unnumbered house in contrada Selva, his wife Eleonora Caringi (age 22, peasant farmer) gave birth to a baby girl named Benedetta. Neither father nor witnesses could sign. No marginal marriage note (confirming she emigrated unmarried).",
+      "personIds": [
+        "p_m_benedetta_cialone",
+        "p_m_angelantonio_cialone",
+        "p_m_eleonora_caringi"
+      ],
+      "topics": [
+        {
+          "label": "Italian Civil Registration",
+          "detail": "Original state civil registration act verified via Italy's official Ministero della Cultura Portale Antenati."
+        },
+        {
+          "label": "Isola del Liri",
+          "detail": "Dramatic river-island waterfall and paper-mill town in Terra di Lavoro (now Province of Frosinone, Lazio)."
+        },
+        {
+          "label": "Portale Antenati",
+          "detail": "Digitized primary manuscript held by Italy's Archivio di Stato di Frosinone or Archivio di Stato di Caserta."
+        },
+        {
+          "label": "Exact DOB Match",
+          "detail": "Exact 27 May 1875 date matched verbatim between Isola del Liri's 1875 birth act and Hull's 1939 England & Wales Register."
+        }
+      ],
+      "compareIds": [
+        "art_m_1872_cialone_caringi_marriage",
+        "art_m_1809_angelantonio_cialone_birth"
+      ]
+    },
+    {
+      "id": "art_m_1872_cialone_caringi_marriage",
+      "title": "1872 Civil Marriage Act of Angelantonio Cialone & Eleonora Caringi — Isola del Liri",
+      "date": "18 Aug 1872",
+      "recordType": "Italian Civil Marriage Act (Atto di Matrimonio)",
+      "category": "bmd",
+      "branch": "canale",
+      "side": "megan",
+      "place": "Isola del Liri, Circondario di Sora, Terra di Lavoro, Italy",
+      "plateHeading": "Comune di Isola del Liri — Registro 622 (Matrimoni 1872), Atto N. 21",
+      "plateExcerpt": "«Sono comparsi Angelantonio Cialone, vedovo della fu Cesarina Galante, di anni sessantatre, contadino... figlio del fu Antonio e della fu Antonia Altobelli; e Eleonora Caringi, nubile, di anni venti compiti, contadina... figlia di Antonio, e Vittoria Galante.»",
+      "summary": "Unlocks all four of Benedetta Cialone's grandparents in a single civil act: the 18 August 1872 wedding of 63-year-old widower Angelantonio Cialone (son of the late Antonio Cialone & late Antonia Altobelli) and 20-year-old Eleonora Caringi (daughter of living contadini Antonio Caringi & Vittoria Galante).",
+      "citation": "Portale Antenati · Archivio di Stato di Frosinone · Stato civile italiano · Isola del Liri · Registro 622 (Matrimoni 1872), pag. 14, Atto N. 21 · https://antenati.cultura.gov.it/ark:/12657/an_ua36011243/wrP9xvG",
+      "parsedOriginal": "Numero progressivo Ventuno — Angelantonio Cialone con Eleonora Caringi. L'anno milleottocentosettantadue nel giorno diciotto del mese di Agosto nella Casa Comunale di Isola del Liri Circondario di Sora Provincia di Terra di Lavoro alle ore dieci antimeridiane... Sono comparsi Angelantonio Cialone, vedovo della fu Cesarina Galante, di anni sessantatre, di professione contadino, nato e domiciliato in Isola del Liri, figlio del fu Antonio e della fu Antonia Altobelli; e Eleonora Caringi, nubile, di anni venti compiti, di professione contadina, nata e domiciliata in Isola del Liri, figlia di Antonio, e Vittoria Galante, ambedue di professione contadini domiciliati in Isola del Liri. Pubblicazioni eseguite nei giorni 12 e 19 Maggio 1872.",
+      "parsedModern": "Isola del Liri Civil Marriage Register, 1872, Act 21: Married 18 August 1872 at 10:00 AM before Acting Mayor Saverio Nicolucci — Angelantonio Cialone (widower of Cesarina Galante, age 63, contadino, born & resident Isola del Liri, son of late Antonio Cialone & late Antonia Altobelli) and Eleonora Caringi (spinster, age 20 completed, contadina, born & resident Isola del Liri, daughter of Antonio Caringi & Vittoria Galante, both living contadini of Isola del Liri). Neither bride nor groom could sign.",
+      "personIds": [
+        "p_m_angelantonio_cialone",
+        "p_m_eleonora_caringi",
+        "p_m_antonio_cialone",
+        "p_m_antonia_altobelli",
+        "p_m_giuseppe_antonio_caringi",
+        "p_m_vittoria_galante"
+      ],
+      "topics": [
+        {
+          "label": "Italian Civil Registration",
+          "detail": "Original state civil registration act verified via Italy's official Ministero della Cultura Portale Antenati."
+        },
+        {
+          "label": "Isola del Liri",
+          "detail": "Dramatic river-island waterfall and paper-mill town in Terra di Lavoro (now Province of Frosinone, Lazio)."
+        },
+        {
+          "label": "Generation 7 Unlock",
+          "detail": "Single 1872 Isola del Liri civil marriage act naming all four of Benedetta Cialone's grandparents."
+        }
+      ],
+      "compareIds": [
+        "art_m_1875_benedetta_cialone_birth",
+        "art_m_1809_angelantonio_cialone_birth"
+      ]
+    },
+    {
+      "id": "art_m_1809_angelantonio_cialone_birth",
+      "title": "1809 Napoleonic Birth Act of Angelo Antonio Cialone (with 1878 Caserta Margin Note)",
+      "date": "1 Jun 1809 (annotated 11 Feb 1878)",
+      "recordType": "Napoleonic Civil Birth Act (Atto di Nascita)",
+      "category": "bmd",
+      "branch": "canale",
+      "side": "megan",
+      "place": "Università di Isola (Isola del Liri), Kingdom of Naples",
+      "plateHeading": "Archivio di Stato di Caserta — Isola, Nati 1809, Num. 13",
+      "plateExcerpt": "«Il Signor Antonio Cialone... di professione Contadino, di anni quaranta... ha presentato un bambino... figlio di esso dichiarante Antonio Cialone e di Antonia Altobelli di lui Moglie... nato il giorno uno del mese di Giugno [1809]... Angelo Antonio.» Margin (1878): «A 18 Agosto 1872 l'Uff. dello Stato Civile d'Isola sposò Angelantonio Cialone con Eleonora Caringi. Caserta 11 Febbraio 1878.»",
+      "summary": "An extraordinary jewel of European civil genealogy: recorded in the very first year of Napoleonic civil registration in the Kingdom of Naples (1 June 1809), and formally annotated 69 years later by the Caserta archivist on 11 February 1878 with Angelo Antonio's 18 August 1872 marriage to Eleonora Caringi — creating a legally unbroken bridge from 1809 to Benedetta Cialone (1875) and modern Yorkshire.",
+      "citation": "Portale Antenati · Archivio di Stato di Caserta · Stato civile napoleonico e della restaurazione · Isola · 1809 Nati, pag. 12, Num. 13 · https://antenati.cultura.gov.it/ark:/12657/an_ua20367899/Lz1vdqE",
+      "parsedOriginal": "NUM. 13. Oggi che sono li Due del mese di Giugno del presente anno mille ottocento nove ad ore undici, è comparso avanti del Signor Sindaco di questa Università il Signor Antonio Cialone di detta Università di professione Contadino, di anni quaranta... ha presentato un bambino, che ha dichiarato esser figlio di esso dichiarante Antonio Cialone e di Antonia Altobelli di lui Moglie. Il quale è nato il giorno uno del mese di Giugno sudetto ad ore diecinove... se li sono imposti i seguenti nomi: di Angelo Antonio. Testimonj: Giuseppe Campanari (28, Sacerdote) e Loreto Meduzzi (76, Parroco). Carlo di Fede Sindaco. Annotazione: A 18 Agosto 1872 l'Uff. dello Stato Civile d'Isola sposò Angelantonio Cialone con Eleonora Caringi. Caserta 11 Febbraio 1878.",
+      "parsedModern": "Isola Napoleonic Birth Register, 1809, Act 13: Declared 2 June 1809 by Antonio Cialone (age 40, contadino, born c. 1768–1769) that his wife Antonia Altobelli gave birth on 1 June 1809 to a son named Angelo Antonio. Witnessed by priest Giuseppe Campanari (28) and parish priest Loreto Meduzzi (76). Annotated at Caserta on 11 February 1878 confirming his 18 August 1872 marriage to Eleonora Caringi.",
+      "personIds": [
+        "p_m_angelantonio_cialone",
+        "p_m_antonio_cialone",
+        "p_m_antonia_altobelli",
+        "p_m_eleonora_caringi"
+      ],
+      "topics": [
+        {
+          "label": "Napoleonic Era",
+          "detail": "Created in 1809 — the very first year civil registration was introduced in southern Italy under King Joachim Murat."
+        },
+        {
+          "label": "Kingdom of Naples",
+          "detail": "Recorded before Mayor Carlo di Fede of the Università di Isola under the Napoleonic Kingdom of Naples."
+        },
+        {
+          "label": "Marginal Annotation Proof",
+          "detail": "Official 11 Feb 1878 Caserta archive marginal note inscribed directly onto the 1809 birth act confirming the 1872 marriage."
+        },
+        {
+          "label": "Isola del Liri",
+          "detail": "Dramatic river-island waterfall and paper-mill town in Terra di Lavoro (now Province of Frosinone, Lazio)."
+        }
+      ],
+      "compareIds": [
+        "art_m_1872_cialone_caringi_marriage",
+        "art_m_1833_cialone_galante_marriage"
+      ]
+    },
+    {
+      "id": "art_m_1833_cialone_galante_marriage",
+      "title": "1833 First Marriage Act of Angelo Antonio Cialone & Cesarina Celestina Galante — Isola",
+      "date": "12 Jan 1833",
+      "recordType": "Bourbon Civil & Church Marriage Act",
+      "category": "bmd",
+      "branch": "canale",
+      "side": "megan",
+      "place": "San Lorenzo Martire, Isola (Isola del Liri), Terra di Lavoro",
+      "plateHeading": "Archivio di Stato di Caserta — Isola, Matrimoni 1833, Num. 3",
+      "plateExcerpt": "«Angelo Antonio Cialone, di anni ventitre, nato in Isola... figlio di Antonio Cialone di professione Contadino domiciliato ivi, e di Antonia Altobelli di professione Contadina domiciliata ivi, e Cesarina Celestina Galante, di anni trenta... Ed i Genitori dello Sposo presenti all'atto, e dando il loro consenso rispettivo.»",
+      "summary": "Documents Angelo Antonio Cialone's first marriage at age 23 to Cesarina Celestina Galante in San Lorenzo Martire church on 12 January 1833, proving both of his parents Antonio Cialone and Antonia Altobelli were alive in 1833 and locking the exact spelling of his first wife's name ('Cesarina Galante').",
+      "citation": "Portale Antenati · Archivio di Stato di Caserta · Isola · 1833 Matrimoni, pag. 4, f.56, Num. 3 · https://antenati.cultura.gov.it/ark:/12657/an_ua20367753/04QdKXa",
+      "parsedOriginal": "Num. d'ordine tre (3). L'anno mille ottocento trentatre il dì dodici del mese di Gennaro... Comune di Isola, Distretto di Sora, Provincia di Terra di Lavoro, sono comparsi Angelo Antonio Cialone di anni ventitre nato in Isola, Maggiore, Contadino, figlio di Antonio Cialone Contadino e di Antonia Altobelli Contadina, e Cesarina Celestina Galante di anni trenta, Contadina, nata in Isola, figlia di Loreto Galante defonto e di Maria Angiola Alvini difonta. Celebrazione canonica seguita il dì 12 Gennaro 1833 dal Parroco di San Lorenzo Martire.",
+      "parsedModern": "Isola Marriage Register, 1833, Act 3: On 12 January 1833, Angelo Antonio Cialone (age 23, contadino, son of living contadini Antonio Cialone & Antonia Altobelli) married Cesarina Celestina Galante (age 30, daughter of late Loreto Galante & late Maria Angiola Alvini) at the church of San Lorenzo Martire, with the groom's parents present and consenting.",
+      "personIds": [
+        "p_m_angelantonio_cialone",
+        "p_m_antonio_cialone",
+        "p_m_antonia_altobelli"
+      ],
+      "topics": [
+        {
+          "label": "San Lorenzo Martire",
+          "detail": "Historic main parish church of Isola del Liri where Angelantonio Cialone first married in 1833."
+        },
+        {
+          "label": "Kingdom of the Two Sicilies",
+          "detail": "Bourbon-era civil registration volume preserved in the Archivio di Stato di Caserta."
+        },
+        {
+          "label": "Isola del Liri",
+          "detail": "Dramatic river-island waterfall and paper-mill town in Terra di Lavoro (now Province of Frosinone, Lazio)."
+        }
+      ],
+      "compareIds": [
+        "art_m_1872_cialone_caringi_marriage",
+        "art_m_1809_angelantonio_cialone_birth"
+      ]
+    },
+    {
+      "id": "art_m_1836_antonia_altobelli_death",
+      "title": "1836 Civil Death Act of Antonia Altobelli (Wife of Antonio Cialone) — Isola",
+      "date": "21 Jan 1836",
+      "recordType": "Bourbon Civil Death Act (Atto di Morte)",
+      "category": "bmd",
+      "branch": "canale",
+      "side": "megan",
+      "place": "Isola (Isola del Liri), Terra di Lavoro, Kingdom of the Two Sicilies",
+      "plateHeading": "Archivio di Stato di Caserta — Isola, Morti 1836, Num. 9",
+      "plateExcerpt": "«...nel giorno ventuno del mese di [Gennajo 1836]... è morta nella sua abitazione Antonia Altobelli, nata in Isola, di anni cinquantanove, di professione Contadina... figlia di fu Giuseppe Altobelli e di fu Vittoria Urbini. E Moglie di Antonio Cialone.»",
+      "summary": "Explicitly connects Antonia Altobelli ('Moglie di Antonio Cialone', aged 59, b. c. 1776–1777) to Generation 8 parents Giuseppe Altobelli and Vittoria Urbini (born c. 1740–1758).",
+      "citation": "Portale Antenati · Archivio di Stato di Caserta · Isola · 1836 Morti, pag. 6, f.6, Num. 9 · https://antenati.cultura.gov.it/ark:/12657/an_ua20367844/0nED96n",
+      "parsedOriginal": "Num. d'ordine Nove (9). L'anno mille ottocentotrentasei, il dì ventidue del mese di Gennajo, alle ore diecisette, avanti di noi Vincenzo Silvestri Sindaco... Comune di Isola, distretto di Sora, provincia di Terra di Lavoro, sono comparsi Giacomo Antonio Giovannone (50, Contadino) e Vincenzo Trombetta (40, Coltivatore), i quali han dichiarato, che nel giorno ventuno del mese di sopra anno corrente, alle ore quattro, è morta nella sua abitazione Antonia Altobelli, nata in Isola, di anni cinquantanove, di professione Contadina, domiciliata ivi, figlia di fu Giuseppe Altobelli e di fu Vittoria Urbini. E Moglie di Antonio Cialone.",
+      "parsedModern": "Isola Death Register, 1836, Act 9: Declared 22 January 1836 that Antonia Altobelli (born Isola, age 59, peasant farmer) died at home on 21 January 1836; daughter of the late Giuseppe Altobelli and the late Vittoria Urbini, and wife of Antonio Cialone.",
+      "personIds": [
+        "p_m_antonia_altobelli",
+        "p_m_antonio_cialone",
+        "p_m_giuseppe_altobelli",
+        "p_m_vittoria_urbini"
+      ],
+      "topics": [
+        {
+          "label": "Generation 8 Unlock",
+          "detail": "Bourbon death act naming 18th-century parents born c.1735–1758."
+        },
+        {
+          "label": "Altobelli & Urbini",
+          "detail": "Native-resolution IIIF inspection confirmed exact maternal surname 'Urbini' (Vittoria Urbini)."
+        },
+        {
+          "label": "Isola del Liri",
+          "detail": "Dramatic river-island waterfall and paper-mill town in Terra di Lavoro (now Province of Frosinone, Lazio)."
+        }
+      ],
+      "compareIds": [
+        "art_m_1849_antonio_cialone_death"
+      ]
+    },
+    {
+      "id": "art_m_1849_antonio_cialone_death",
+      "title": "1849 Civil Death Act of Antonio Cialone (Aged 80) — Isola",
+      "date": "12 Mar 1849",
+      "recordType": "Bourbon Civil Death Act (Atto di Morte)",
+      "category": "bmd",
+      "branch": "canale",
+      "side": "megan",
+      "place": "Isola (Isola del Liri), Terra di Lavoro, Kingdom of the Two Sicilies",
+      "plateHeading": "Archivio di Stato di Caserta — Isola, Morti 1849, Num. 31",
+      "plateExcerpt": "«...nel giorno di jeri [12 Marzo 1849]... è morto nella sua abitazione Antonio Cialone, nato in Isola, di anni ottanta, di professione Contadino... figlio di fu Giovanbattista Cialone e di fu Dorotea, si ignora il Cognome.»",
+      "summary": "Unlocks Generation 8 on the patrilineal Cialone line: Antonio Cialone died at home in Isola on 12 March 1849 aged 80 (born c. 1768–1769, matching age 40 in 1809 and age 70 in 1840), naming his parents Giovan Battista Cialone and Dorotea (born c. 1735–1750).",
+      "citation": "Portale Antenati · Archivio di Stato di Caserta · Isola · 1849 Morti, pag. 17, f.138, Num. 31 · https://antenati.cultura.gov.it/ark:/12657/an_ua20367858/LejDvvl",
+      "parsedOriginal": "Num. d'ordine trentuno (31). L'anno mille ottocento quarantanove, il dì tredici del mese di Marzo, alle ore quindici, avanti di noi Giustiniano Nicolucci Sindaco... Comune di Isola, distretto di Sora, provincia di Terra di Lavoro, sono comparsi Giuseppe Rea (40, Contadino) ed Alfonso Venditti (26, Cartaro), i quali àn dichiarato, che nel giorno di jeri del mese di sopra anno corrente, alle ore ventidue, è morto nella sua abitazione Antonio Cialone, nato in Isola, di anni ottanta, di professione Contadino, domiciliato in Isola, figlio di fu Giovanbattista Cialone e di fu Dorotea, si ignora il Cognome.",
+      "parsedModern": "Isola Death Register, 1849, Act 31: Declared 13 March 1849 by peasant Giuseppe Rea and paper-maker ('Cartaro') Alfonso Venditti that Antonio Cialone (born Isola, age 80, peasant farmer) died at home on 12 March 1849; son of the late Giovan Battista Cialone and the late Dorotea (surname unknown).",
+      "personIds": [
+        "p_m_antonio_cialone",
+        "p_m_giovanbattista_cialone",
+        "p_m_dorotea_cialone"
+      ],
+      "topics": [
+        {
+          "label": "Generation 8 Unlock",
+          "detail": "Bourbon death act naming 18th-century parents born c.1735–1758."
+        },
+        {
+          "label": "Cialone Patriarch",
+          "detail": "Earliest verified patriarch of the Cialone line in Isola del Liri (Giovan Battista Cialone, b. c.1735–1748)."
+        },
+        {
+          "label": "Isola Paper Mills",
+          "detail": "Paper-maker ('Cartaro') Alfonso Venditti served as informant alongside peasant farmer Giuseppe Rea."
+        }
+      ],
+      "compareIds": [
+        "art_m_1836_antonia_altobelli_death",
+        "art_m_1809_angelantonio_cialone_birth"
+      ]
+    },
+    {
+      "id": "art_m_1851_caringi_galante_marriage_processetti",
+      "title": "1851 Marriage Act & Processetti Bundle of Giuseppe Antonio Caringi & Vittoria Galante — Castelluccio",
+      "date": "24 Jan 1851 (enclosing 1821, 1829, 1837 & 1849 extracts)",
+      "recordType": "Bourbon Marriage Act & Marriage Supplement Packet (Processetti)",
+      "category": "archive",
+      "branch": "canale",
+      "side": "megan",
+      "place": "Castelluccio (Castelliri), District of Sora, Terra di Lavoro, Italy",
+      "plateHeading": "Archivio di Stato di Caserta — Castelluccio, Matrimoni 1851 Num. 2 & Processetti Vol. 2",
+      "plateExcerpt": "«Giuseppe Antonio Caringi, di anni trenta, nato in Castelluccio, domiciliato in Isola, figlio di Sisto Caringi defunto e di Eleonora Persia defunta; e Vittoria Galante, di anni ventidue, nata in Castelluccio, figlia di Francesco Galante e di Caterina Viscogliosi.» Enclosing 1837 death extract of Eleonora Persia («figlia di Domenico Persia defunto e di Anna Maria Porretta defunta»).",
+      "summary": "A genealogical treasure chest: the 24 January 1851 wedding act of Eleonora Caringi's parents in Castelluccio (Castelliri) plus its intact 8-document processetti packet, delivering exact birth dates for Giuseppe Antonio Maria Caringi (17 May 1821) and Vittoria Galante (26 Jan 1829), Sisto Caringi's death extract (3 Sep 1849), and Eleonora Persia's 14 Jan 1837 death extract unlocking Generation 9 parents Domenico Persia & Anna Maria Porretta.",
+      "citation": "Portale Antenati · Archivio di Stato di Caserta · Castelluccio · 1851 Matrimoni Num. 2 (an_ua20363880/wkl3YKB) & 1851 Matrimoni, processetti pag. 8–14 (an_ua20363831/wbz3XPA, /5GrYebE, /5B2leXM, /wj93OAJ)",
+      "parsedOriginal": "Atto di Matrimonio N. 2 (24 Gennaro 1851, Castelluccio): Giuseppe Antonio Caringi (30, nato in Castelluccio, Contadino domiciliato in Isola, figlio di Sisto Caringi defunto e di Eleonora Persia defunta) con Vittoria Galante (22, nata e domiciliata in Castelluccio, Contadina, figlia di Francesco Galante e di Caterina Viscogliosi). Documenti nel Processetto Vol. 2: Primo — Atto di Nascita di Giuseppe Antonio Maria Caringi (17 Maggio 1821, Num. 21, da Sisto Caringi 45 e Eleonora Persia 37); Secondo — Atto di Nascita di Vittoria Galante (26 Gennaro 1829, Num. 4, da Francesco Galante 30 e Caterina Viscogliosi 24); Terzo — Estratto di Morte di Sisto Caringi (3 Settembre 1849, Isola Num. 75); Quarto — Estratto di Morte di Eleonora Persia (14 Gennaro 1837, Castelluccio Num. 1, moglie di Sisto Caringi 58, sorella di Angelo Persia 37, figlia di Domenico Persia defunto e di Anna Maria Porretta defunta).",
+      "parsedModern": "Castelluccio Marriage Act 2 (24 January 1851) & Processetti Bundle 2: Documents the marriage of Giuseppe Antonio Maria Caringi (b. 17 May 1821, Castelluccio; resident of Isola) to Vittoria Galante (b. 26 Jan 1829, Castelluccio), unlocking four Generation-8 parents (Sisto Caringi, Eleonora Persia, Francesco Galante, Caterina Viscogliosi) and — via Eleonora Persia's enclosed 14 Jan 1837 death certificate — Generation-9 ancestors Domenico Persia & Anna Maria Porretta.",
+      "personIds": [
+        "p_m_giuseppe_antonio_caringi",
+        "p_m_vittoria_galante",
+        "p_m_sisto_caringi",
+        "p_m_eleonora_persia",
+        "p_m_francesco_antonio_galante",
+        "p_m_caterina_viscogliosi",
+        "p_m_domenico_persia",
+        "p_m_anna_maria_porretta"
+      ],
+      "topics": [
+        {
+          "label": "Processetti Treasure Trove",
+          "detail": "Intact Bourbon marriage supplement bundle preserving certified birth and death extracts spanning 1821–1849."
+        },
+        {
+          "label": "Castelliri",
+          "detail": "Hilltop village 2 km northwest of Isola del Liri (historically 'Castelluccio', District of Sora)."
+        },
+        {
+          "label": "Generation 8 & 9 Unlock",
+          "detail": "Encloses certified extracts unlocking both Generation 8 parents and Generation 9 forebears Domenico Persia & Anna Maria Porretta."
+        }
+      ],
+      "compareIds": [
+        "art_m_1849_sisto_caringi_death",
+        "art_m_1828_galante_viscogliosi_christmas_marriage"
+      ]
+    },
+    {
+      "id": "art_m_1849_sisto_caringi_death",
+      "title": "1849 Civil Death Act of Sisto Caringi — Isola",
+      "date": "3 Sep 1849",
+      "recordType": "Bourbon Civil Death Act (Atto di Morte)",
+      "category": "bmd",
+      "branch": "canale",
+      "side": "megan",
+      "place": "Isola (Isola del Liri), Terra di Lavoro, Kingdom of the Two Sicilies",
+      "plateHeading": "Archivio di Stato di Caserta — Isola, Morti 1849, Num. 75",
+      "plateExcerpt": "«...nel giorno di jeri [3 Settembre 1849]... è morto nella sua abitazione Sisto Caringi, nato in Castelluccio, di anni settanta, di professione Contadino... figlio di fu Donato Caringi e di fu Domenica Martino, e marito della fu Eleonora Persia.»",
+      "summary": "Unlocks Generation 9 on the Caringi line (Donato Caringi & Domenica Martino, born c. 1745–1760) while linking Castelluccio-born Sisto Caringi (aged 70, widower of Eleonora Persia) directly to his death in Isola del Liri on 3 September 1849, reported by his nephew Domenico Persia.",
+      "citation": "Portale Antenati · Archivio di Stato di Caserta · Isola · 1849 Morti, pag. 39, f.160, Num. 75 · https://antenati.cultura.gov.it/ark:/12657/an_ua20367858/0AXBNNW",
+      "parsedOriginal": "Num. d'ordine settantacinque (75). L'anno mille ottocento quarantanove, il dì quattro del mese di Settembre, alle ore tredici, avanti di noi Giovan Battista Nicolamasi Primo Eletto ff. da Sindaco... Comune di Isola, sono comparsi Domenico Persia, nipote del defonto (33, Contadino, Castelluccio) e Giovanni Giovannone (40, Contadino, Isola), i quali àn dichiarato che nel giorno di jeri, alle ore quindici, è morto nella sua abitazione Sisto Caringi, nato in Castelluccio, di anni settanta, di professione Contadino, domiciliato in Castelluccio, figlio di fu Donato Caringi e di fu Domenica Martino, e marito della fu Eleonora Persia.",
+      "parsedModern": "Isola Death Register, 1849, Act 75: Declared 4 September 1849 by nephew Domenico Persia (age 33, of Castelluccio) and Giovanni Giovannone that Sisto Caringi (born Castelluccio, age 70, peasant farmer) died at home in Isola on 3 September 1849; son of the late Donato Caringi and the late Domenica Martino, and widower of Eleonora Persia.",
+      "personIds": [
+        "p_m_sisto_caringi",
+        "p_m_eleonora_persia",
+        "p_m_donato_caringi",
+        "p_m_domenica_martino"
+      ],
+      "topics": [
+        {
+          "label": "Generation 9 Unlock",
+          "detail": "Isola 1849 death act naming Castelluccio parents Donato Caringi & Domenica Martino."
+        },
+        {
+          "label": "Caringi & Martino",
+          "detail": "Direct maternal ancestors of Eleonora Caringi rooted in Castelluccio (Castelliri)."
+        },
+        {
+          "label": "Isola del Liri & Castelliri",
+          "detail": "Documents the short 2 km family move from Castelluccio down to Isola del Liri."
+        }
+      ],
+      "compareIds": [
+        "art_m_1851_caringi_galante_marriage_processetti"
+      ]
+    },
+    {
+      "id": "art_m_1828_galante_viscogliosi_christmas_marriage",
+      "title": "1828 Christmas Day Marriage Act of Francesco Antonio Galante & Caterina Viscogliosi — Castelluccio",
+      "date": "25 Dec 1828",
+      "recordType": "Bourbon Civil & Church Marriage Act",
+      "category": "bmd",
+      "branch": "canale",
+      "side": "megan",
+      "place": "Santa Croce, Castelluccio (Castelliri), Terra di Lavoro",
+      "plateHeading": "Archivio di Stato di Caserta — Castelluccio, Matrimoni 1828, Num. 5",
+      "plateExcerpt": "«L'anno mille ottocento ventotto il dì Venticinque del mese di Dicembre... Francesco Antonio Galante, di anni trenta, nato in Castelluccio... figlio di Loreto Galante defunto e di Rosaria Porretta; e Caterina Viscogliosi, di anni ventitre, nata in Arpino... figlia di Carlo Antonio Viscogliosi e di Lucia Pantanella defunta.» Document 4: «Quarto = Atto di Morte di Evangelista Galante Avolo Paterno dello Sposo.»",
+      "summary": "Carries Megan's Italian pedigree all the way to Generation 10 (c. 1725–1750)! Celebrated on Christmas Day 1828 at Santa Croce church in Castelluccio (32 days before daughter Vittoria's birth), this marriage unlocks four Generation-9 parents (Loreto Galante, Rosaria Porretta, Carlo Antonio Viscogliosi, Lucia Pantanella), bride Caterina's Arpino origin, AND Generation-10 paternal grandfather Evangelista Galante.",
+      "citation": "Portale Antenati · Archivio di Stato di Caserta · Castelluccio · 1828 Matrimoni, pag. 6–7, f.84–85, Num. 5 · https://antenati.cultura.gov.it/ark:/12657/an_ua20363857/wQz1kQl & https://antenati.cultura.gov.it/ark:/12657/an_ua20363857/Lyr3OyK",
+      "parsedOriginal": "Num. d'ordine Quinto (5). L'anno mille ottocento ventotto, il dì Venticinque del mese di Dicembre, alle ore sedici, avanti di Noi Domenico Serapiglia Sindaco... Comune di Castelluccio, Distretto di Sora, Provincia di Terra di Lavoro, sono comparsi Francesco Antonio Galante, di anni trenta, nato e domiciliato in Castelluccio, Contadino, figlio di Loreto Galante defunto e di Rosaria Porretta domiciliata in Castelluccio; e Caterina Viscogliosi, di anni ventitre, nata in Arpino, domiciliata in Castelluccio, figlia di Carlo Antonio Viscogliosi Contadino e di Lucia Pantanella defunta. Celebrazione canonica seguita il 25 Dicembre 1828 dal Parroco di Santa Croce. Documenti esibiti: 1° Atto di Nascita dello Sposo; 2° Atto di Nascita della Sposa; 3° Atto di Morte di Loreto Galante Padre dello Sposo; 4° Atto di Morte di Evangelista Galante Avolo Paterno dello Sposo; 5° Atto di Morte di Lucia Pantanella Madre della Sposa. Tra i testimoni: Vincenzo Cialone (24, Proprietario, Castelluccio).",
+      "parsedModern": "Castelluccio Marriage Register, 1828, Act 5: Married on Christmas Day, 25 December 1828 (both civilly and in Santa Croce church) — Francesco Antonio Galante (age 30, contadino of Castelluccio, son of late Loreto Galante & living Rosaria Porretta; grandson of the late Evangelista Galante) and Caterina Viscogliosi (age 23, born Arpino, daughter of living contadino Carlo Antonio Viscogliosi & late Lucia Pantanella). Witnessed by Vincenzo Cialone (24, landowner) and three neighbours.",
+      "personIds": [
+        "p_m_francesco_antonio_galante",
+        "p_m_caterina_viscogliosi",
+        "p_m_loreto_galante",
+        "p_m_rosaria_porretta",
+        "p_m_carlo_antonio_viscogliosi",
+        "p_m_lucia_pantanella",
+        "p_m_evangelista_galante"
+      ],
+      "topics": [
+        {
+          "label": "Generation 10 Unlock",
+          "detail": "Document 4 files the death certificate of paternal grandfather Evangelista Galante (b. c.1725–1750)."
+        },
+        {
+          "label": "Christmas Day Wedding",
+          "detail": "Celebrated civilly and canonically at Santa Croce church on 25 December 1828, 32 days before daughter Vittoria's birth."
+        },
+        {
+          "label": "Arpino",
+          "detail": "Ancient hilltop town overlooking the Liri valley — birthplace of Cicero and of Caterina Viscogliosi (b. c.1805)."
+        },
+        {
+          "label": "Castelliri",
+          "detail": "Hilltop village 2 km northwest of Isola del Liri (historically 'Castelluccio', District of Sora)."
+        },
+        {
+          "label": "Sibling-Swap Alliance",
+          "detail": "Caterina Viscogliosi married Francesco Antonio Galante four years after her brother Vincenzo married Francesco's sister Lucia."
+        }
+      ],
+      "compareIds": [
+        "art_m_1851_caringi_galante_marriage_processetti"
+      ]
+    },
+    {
+      "id": "art_m_1877_maria_rosa_cialone_and_cervaro_1865",
+      "title": "1877 Birth Act of Maria Rosa Cialone (Isola del Liri) & 1865 Cervaro Canale/Coletta/Valente Register",
+      "date": "1865 & 1 Aug 1877 (annotated to 18 Nov 1940)",
+      "recordType": "Italian Civil Birth Acts & Index (Portale Antenati)",
+      "category": "archive",
+      "branch": "canale",
+      "side": "megan",
+      "place": "Isola del Liri & Cervaro, Province of Frosinone (Terra di Lavoro), Italy",
+      "plateHeading": "Isola del Liri 1877 Nati Atto N. 178 & Cervaro 1865 Nati Indice",
+      "plateExcerpt": "Isola del Liri (1877): «Maria Rosa Cialone... da Angelantonio Cialone e Eleonora Caringi... Morta in Isola del Liri il 18-11-1940.» Cervaro (1865): Over a dozen Canale, Coletta & Valente births recorded before Mayor Luigi Canale Parola.",
+      "summary": "Pairs two illuminating primary records from the two ancestral communes: (1) the 1 August 1877 birth act of Benedetta's younger sister Maria Rosa Cialone in contrada la Selva, whose marginal notes trace her marriage (6 Oct 1896) and death in Isola del Liri on 18 November 1940 — while Benedetta lived in wartime Hull; and (2) Cervaro's 1865 birth register showing the deep concentration of Canale, Coletta, and Valente families in Antonio Canale's native town — the exact three surnames reunited in Hull and Thirsk in 1906–1926.",
+      "citation": "Portale Antenati · Isola del Liri 1877 Nati Atto N. 178 (https://antenati.cultura.gov.it/ark:/12657/an_ua36010731/581rJbk) & Cervaro 1865 Nati (https://antenati.cultura.gov.it/ark:/12657/an_ua20364665/04Q6GdQ, /wXRdov6, /04Q6GD2)",
+      "parsedOriginal": "Isola del Liri 1877 Nati, Numero 178: 2 Agosto 1877 — Angelantonio Cialone (75, contadino) dichiara la nascita il 1° Agosto 1877 in contrada la Selva di Maria Rosa da Eleonora Caringi (26, contadina). Annotazioni marginali: Coniugata con Recchia Giuseppe di Francesco da Sora il 6 Ottobre 1896; Morta in Isola del Liri il 18-11-1940 atto numero 113 Parte 1 Serie A. — Cervaro 1865 Nati (Archivio di Stato di Caserta): Sindaco Luigi Canale Parola; oltre dieci nascite Canale nel solo 1865 (Innocenzo, Ferdinando, Giuseppe, Maria Antonia, Antonio di Luciano, Paolo Giovanni, Antonia di Raffaele, Antonia di Giacomo, Antonia di Antonio, Benedetto di Giuseppe) affiancate da famiglie Coletta e Valente.",
+      "parsedModern": "Isola del Liri 1877 Birth Act 178 confirms Benedetta Cialone's full younger sister Maria Rosa (born 1 Aug 1877, married Giuseppe Recchia of Sora 6 Oct 1896, died in Isola del Liri 18 Nov 1940). Cervaro 1865 Birth Register confirms that Canale was one of the largest clans in Cervaro (even the Mayor was Luigi Canale Parola), living side-by-side with Coletta and Valente families — mirroring the Coletta godparents (1906 Hull) and Antonio Valente marriage (1926 Thirsk) of Antonio Canale's Yorkshire family.",
+      "personIds": [
+        "p_m_benedetta_cialone",
+        "p_m_angelantonio_cialone",
+        "p_m_eleonora_caringi",
+        "p_m_antonio_canale"
+      ],
+      "topics": [
+        {
+          "label": "Two Sisters Two Worlds",
+          "detail": "Maria Rosa Cialone (1877–1940) lived her entire life in Isola del Liri while elder sister Benedetta weathered wartime Hull & Bridlington."
+        },
+        {
+          "label": "Cervaro Diaspora Network",
+          "detail": "Cervaro's 1865 birth register shows Canale, Coletta & Valente families living side-by-side — the exact surnames reunited in Hull & Thirsk."
+        },
+        {
+          "label": "Coletta & Valente Connection",
+          "detail": "Luigi & Cristina Coletta stood as 1906 Hull godparents; Rosa Canale married Antonio Valente in Thirsk in 1926."
+        }
+      ],
+      "compareIds": [
+        "art_m_1875_benedetta_cialone_birth"
+      ]
+    },
+    {
+      "id": "art_m_1923_antonio_canale_carmania_manifest",
+      "title": "SS Carmania New York Arrival Manifest — Antonio Canale Naming Mother Pasqua Di Ponio (6 Aug 1923)",
+      "date": "6 Aug 1923",
+      "recordType": "US Passenger Arrival Manifest (NARA M237 / T715)",
+      "category": "migration",
+      "branch": "canale",
+      "side": "megan",
+      "place": "Liverpool -> New York (bound for Detroit, Michigan)",
+      "plateHeading": "NARA M237 / T715 · SS CARMANIA · NEW YORK · 6 AUGUST 1923",
+      "plateExcerpt": "Antonio Conale [Canale], age 49, Italy (Italian), last res. Feiling, England · Mother: Pasqua Di Ponio · Joining Cousin: Pasquolo [Pasquale] Di Ponio.",
+      "summary": "Paired with his 28 July 1923 Liverpool outward manifest (TNA BT 27/1010/00/0005/P/0015F), Antonio Canale's US arrival sheet breaks open the Cervaro maternal wall by preserving the exact maiden name of his mother — Pasqua Di Ponio — and connecting him to his Cervaro-born Detroit cousin Pasquale Di Ponio (married to Tommasina Canale).",
+      "citation": "NARA M237 / T715 (New York City Passenger Lists 1820–1957, via Findmypast, phase2_batch5_deep.md), corroborated by TNA BT 27/1010/00/0005/P/0015F (28 Jul 1923 Liverpool departure), 1922 Guglielmo Peirce manifest & 1940 US Census (NARA T627 Roll 1858, Detroit, MI).",
+      "parsedOriginal": "Passenger: Antonio Conale [Canale] · Age: 49 y (b. ~1874) · Nationality: Italy, Italian · Last Residence: Feiling [Felling], England · Ship: Carmania · Nearest Relative / Mother: Pasqua Di Ponio · Joining in US: Cousin Pasquolo [Pasquale] Di Ponio [1922 Guglielmo Peirce from Naples: Pasquale Di Ponio, 36, Cervaro, wife Tommasina Canale -> 1940 Census Detroit, MI].",
+      "parsedModern": "Antonio Canale (49, confectioner, formerly of 18 High Street West, Felling-on-Tyne, Gateshead) sailed from Liverpool on 28 July 1923 aboard Cunard's SS Carmania and landed in New York on 6 August 1923. He named his mother as Pasqua Di Ponio and travelled to join his Cervaro-born cousin Pasquale Di Ponio (married to Tommasina Canale) in Detroit, Michigan.",
+      "personIds": [
+        "p_m_antonio_canale",
+        "p_m_pasqua_di_ponio"
+      ],
+      "topics": [
+        {
+          "label": "Transatlantic Migration",
+          "detail": "Antonio Canale sailed Liverpool -> New York on Cunard SS Carmania (28 Jul – 6 Aug 1923, Contract Ticket 8831)."
+        },
+        {
+          "label": "SS Carmania",
+          "detail": "19,524-ton Cunard liner whose 6 Aug 1923 NY arrival manifest named Antonio's mother Pasqua Di Ponio."
+        },
+        {
+          "label": "Cervaro Chain Migration",
+          "detail": "Antonio sailed to join his Cervaro-born cousin Pasquale Di Ponio (married to Tommasina Canale) in Detroit, Michigan."
+        },
+        {
+          "label": "Detroit Italian Diaspora",
+          "detail": "Cousin Pasquale Di Ponio and wife Tommasina Canale settled in Detroit, Wayne County, Michigan by 1922–1940."
+        },
+        {
+          "label": "Di Ponio Surname Unlock",
+          "detail": "6 August 1923 New York arrival sheet preserved Antonio Canale's mother's exact name: Pasqua Di Ponio."
+        }
+      ],
+      "compareIds": []
+    },
+    {
+      "id": "art_m_1831_1865_cervaro_di_ponio_canale_audit",
+      "title": "Portale Antenati Cervaro Civil Archive Audit — The Intermarrying Di Ponio & Canale Clans (1831–1865)",
+      "date": "1831–1865",
+      "recordType": "Italian Civil Registration Archive Audit (Portale Antenati)",
+      "category": "archive",
+      "branch": "canale",
+      "side": "megan",
+      "place": "Cervaro, Distretto di Sora / Cassino, Terra di Lavoro (Frosinone), Italy",
+      "plateHeading": "ARCHIVIO DI STATO DI CASERTA · CERVARO · MATRIMONI 1850–1861 & NATI 1831–1865",
+      "plateExcerpt": "Systematic sweep of 12 Matrimoni & 27 Nati annual indexes proves deep Di Ponio–Canale intermarriage in Cervaro (Francesco Di Ponio & Maria Giuseppa Canale; Gaetano Di Ponio & Cristina Canale; Giovanni Canale & Giovanna Di Ponio) while proving Pasqua Di Ponio's Canale marriage occurred post-1861.",
+      "summary": "Complete index audit of Cervaro's digitized Bourbon and post-Unification registers on Portale Antenati (Archivio di Stato di Caserta). Establishes (1) the exact Cervaro orthographic split between 'Ponio, di' (indexed under P) and unrelated 'Fonzo, di' (indexed under F); (2) zero pre-1862 Canale + Pasqua Di Ponio marriage and zero pre-1866 Cervaro birth for the couple; (3) the complete roster of Cervaro Di Ponio households 1831–1865; and (4) the critical presence of post-1865 Caserta marginal marriage annotations on pre-1865 Cervaro birth acts (verified on 1845 Nati Act 149).",
+      "citation": "Portale Antenati (antenati.cultura.gov.it) · Archivio di Stato di Caserta · Stato civile napoleonico e della restaurazione · Cervaro: Matrimoni 1850–1861 (an_ua20364498–an_ua20364509), Nati & Nati indici 1831–1865 (an_ua20364598–an_ua20364613, an_ua20364644–an_ua20364645, an_ua20364650–an_ua20364665).",
+      "parsedOriginal": "Key Cervaro Di Ponio–Canale entries verified in original annual indexes: (1) Francesco Di Ponio & Maria Giuseppa Canale — children Benedetto (13 Feb 1833), Gaetano (14 Oct 1834), Agostino Antonio (14 Feb 1835), Anna Maria (14 Sep 1836), Rosa (24 Aug 1839), [1840–1845 gap], Agostino Antonio (25 Oct 1846), Giovanni Antonio (3 Jul 1850); (2) Gaetano Di Ponio (d. by Feb 1843) & Cristina/Giustina Canale — children Ferdinando Giuseppe (26 Feb 1835), Crescenzo Antonio (24 May 1838), Domenica Antonia (15 Aug 1840), Gaetano (posthumous, 23 Feb 1843), Tommasina Antonia (m. 19 Jul 1860 to Benedetto Antonio Soave of Sant'Elia, an_ua20364508 #24); (3) Pasquale Di Ponio & Anastasia (Elisabetta) Gargano — children Vincenzo (29 Apr 1836), Maddalena (19 Nov 1839), [1840–1845 gap], Giuseppe Antonio (2 Jan 1846), Maria Rosa (24 Feb 1849), Francesco Antonio (30 Jun 1851), Costanza Maria (5 Oct 1853); (4) Giovanni Canale & Giovanna Di Ponio — daughter Maria Carolina Canale (9 Sep 1848, an_ua20364612 #39). Marginal annotation proof: Cervaro 1845 Nati Act 149 (an_ua20364645 p.151) carries 'Caserta 20 ottobre 1869' margin note recording a 27 Jun 1869 Cervaro marriage.",
+      "parsedModern": "Cervaro's 1831–1865 civil registers confirm that the Canale and Di Ponio clans were tightly interwoven across generations in Cervaro, and prove that Antonio Canale's parents married after 1861 (c. 1862–1873). Unindexed/torn Cervaro birth registers for 1837, 1841, 1844, and 1845 (plus neighbouring Sant'Elia Fiumerapido) remain the prime targets to locate Pasqua Di Ponio's birth act — and potentially a Caserta marginal marriage annotation naming her Canale husband.",
+      "personIds": [
+        "p_m_pasqua_di_ponio",
+        "p_m_antonio_canale"
+      ],
+      "topics": [
+        {
+          "label": "Portale Antenati",
+          "detail": "Digitized primary manuscript held by Italy's Archivio di Stato di Frosinone or Archivio di Stato di Caserta."
+        },
+        {
+          "label": "Archivio di Stato di Caserta",
+          "detail": "Digitized Bourbon and post-Unification Cervaro civil registers swept across 1831–1865."
+        },
+        {
+          "label": "Cervaro Civil Registers",
+          "detail": "Complete 12-year Matrimoni (1850–1861) & 27-year Nati (1831–1865) index audit."
+        },
+        {
+          "label": "Di Ponio Clan",
+          "detail": "Mapped multiple intermarrying Di Ponio–Canale households in 19th-century Cervaro."
+        },
+        {
+          "label": "Marginal Marriage Annotations",
+          "detail": "Confirmed Caserta archivists added post-1865 marriage notes directly onto 1840s Cervaro birth acts."
+        }
+      ],
+      "compareIds": [
+        "art_m_1877_maria_rosa_cialone_and_cervaro_1865"
+      ]
+    },
+    {
+      "id": "art_m_1901_1911_1921_canale_censuses",
+      "title": "1901–1939 UK Censuses & Register: Antonio Canale & Benedetta Cialone Across Hull, Felling & Bridlington",
+      "date": "1901 – 1939",
+      "recordType": "UK Census & 1939 Register Dossier",
+      "category": "census",
+      "branch": "canale",
+      "side": "megan",
+      "place": "North St (Hull), 18 High St (Felling), 2 Rothbone Row & 3 Grange Rd (Bridlington)",
+      "plateHeading": "RG13/4498 · RG14/28759 · RG15/25114 · RG15/23865 · RG101/3163C & 3174G",
+      "plateExcerpt": "1911 Hull (54 North St): Antonio Canale (40, Boot Repairer, b. Cervaro in Italy) & Benedetta (32, b. L'Irisa [Isola del Liri]) — 1921 Felling: Antonio (47y 6m, Ice Cream) — 1921 Bridlington: Benedetta Sunley (Organ Grinder, b. Italy Isilia de. Lir.) — 1939 Hull: Bernadetta Bianco (exact DOB 27 May 1875)!",
+      "summary": "Four decades of British census schedules and 1939 Register pages trace Antonio Canale and Benedetta Cialone from their earliest Hull tenements on Jackson Place (1901) and 54 North Street (1911) through their separation — Antonio running an ice-cream shop in Felling-on-Tyne (1921) while Benedetta worked as an organ grinder at 2 Rothbone Row, Bridlington (1921) and lived at 19 Canning Street, Hull with street musician Giuseppe Bianco in 1939 (preserving her exact birth date, 27 May 1875, that unlocked Isola del Liri's archives!).",
+      "citation": "TNA RG13/4498 f.82 pp.7–8; Kelly's Hull 1905 & 1909; RG14/28759 SN134; RG15/25114 Sch279; RG15/23865 Sch342; RG101/3163C/012/41 & RG101/3174G/019/20",
+      "householdRows": [
+        {
+          "name": "Antonio Canale (signed)",
+          "rel": "Head (1911, 54 North St)",
+          "age": "40",
+          "occ": "Boot Repairer (own acct)",
+          "born": "Cervaro in Italy",
+          "highlight": true
+        },
+        {
+          "name": "Benedetta Canale",
+          "rel": "Wife (1911; 16 yrs, 7/5/2)",
+          "age": "32",
+          "occ": "Assisting in business",
+          "born": "L'Irisa [Isola del Liri]",
+          "highlight": true
+        },
+        {
+          "name": "Angela / Mary / Celester",
+          "rel": "Daughters (1911)",
+          "age": "15 / 12 / 10",
+          "occ": "Cotton spinning (Angela)",
+          "born": "Hull, Yorkshire"
+        },
+        {
+          "name": "Ralph & Rose Canale",
+          "rel": "Son & Daughter (1911)",
+          "age": "7 & 1y 7m",
+          "occ": "—",
+          "born": "Hull, Yorkshire",
+          "highlight": true
+        },
+        {
+          "name": "Antonio Canale ('Mr Canale')",
+          "rel": "Solo Head (1921, 18 High St Felling)",
+          "age": "47y 6m",
+          "occ": "Confectionery, Ice Cream",
+          "born": "Gervaro, Italy",
+          "highlight": true
+        },
+        {
+          "name": "Alfred & Benedetta Sunley",
+          "rel": "Heads (1921, 2 Rothbone Row Brid.)",
+          "age": "40 & 44y 1m",
+          "occ": "Organ Grinders (own acct)",
+          "born": "Bridlington / Isilia de. Lir.",
+          "highlight": true
+        },
+        {
+          "name": "Ralph, Rose & Philomena Canale",
+          "rel": "Stepchildren (1921 Bridlington)",
+          "age": "17y 2m / 11 / 8",
+          "occ": "Fishmonger ('Fish pade', Ralph)",
+          "born": "Hull, Yorkshire"
+        },
+        {
+          "name": "Giuseppe & Bernadetta Bianco",
+          "rel": "1939 Register (19 Canning St, Hull)",
+          "age": "b. 5 Apr 1866 / 27 May 1875",
+          "occ": "Street Musician / Unpaid",
+          "born": "Italy (Isola del Liri)",
+          "highlight": true
+        }
+      ],
+      "parsedOriginal": "1901 CENSUS (1 & 10 Jackson Pl., North St., Hull, RG13/4498 f.82 pp.7–8):\n  No. 1: Antonio Canola, Boarder, M, 30, Street Musician, Italy (with Andrea, Antonia & Benedetto Gargano).\n  No. 10: Benedetta Chalone, Niece, S, 28, Domestic Housemaid, Italy — household of Dominico (42, Street Musician) & Dolorosa Defelice (35), children Angelina (5), Mary (2), Celesta (3m).\n1905 & 1909 KELLY'S HULL DIRECTORIES: 'Canale, Antonio, boot repairer, 30 North street'.\n1911 CENSUS (54 North St., Hull, 4 rooms, RG14/28759 SN134, signed 'Antonio Canale'): Antonio (40, Boot Repairer, Cervaro in Italy), Benedetta (32, L'Irisa), Angela (15, Cotton spinning), Mary (12), Celester (10), Ralph (7), Rose (1y 7m); boarder Michael Fox (75, Irish).\n1921 CENSUS (18 High St., Felling-on-Tyne, RG15/25114 Sch 279): Antonia Canale, Male, 47y 6m, solo, Confectionery & Ice Cream, b. Gervaro, Italy.\n1921 CENSUS (2 Rothbone Row, Bridlington, RG15/23865 Sch 342): Alfred Sunley (40, Organ Grinder), Benedetta Sunley (44y 1m, Organ Grinder, b. Italy Isilia de. Lir.), Ralph Canale (17y 2m, Fishmonger), Rose (11y 10m), Philomena (8y 9m), Albert Sunley (2y 10m).\n1939 REGISTER: 19 Canning St, Hull (RG101/3163C/012/41): Giuseppe Bianco (05 Apr 1866, Street Musician), Bernadetta Bianco (27 May 1875), Alfred Sunley/Bianco (01 Jul 1924, Fruit Shop Errand Boy). 3 Grange Rd, Bridlington (RG101/3174G/019/20): Ralph Canale/Canal (05 Apr 1904, Lorry Driver; amended CANALE 20.2.68), May V Ditchfield/Canal (14 Feb 1899), Jean Grimshaw/Canal (28 May 1929).",
+      "parsedModern": "Together these records prove Antonio Canale's exact birthplace (Cervaro, Italy) and trade progression (street musician -> boot repairer -> Tyneside ice-cream maker), Benedetta Cialone's exact Italian birthplace (Isola del Liri) and exact birth date (27 May 1875), and Ralph Canale's career as a Bridlington fishmonger (1921) and lorry driver (1939).",
+      "personIds": [
+        "p_m_antonio_canale",
+        "p_m_benedetta_cialone",
+        "p_m_ralph_canale"
+      ],
+      "topics": [
+        {
+          "label": "Cervaro & Isola del Liri Locked",
+          "detail": "1911 Hull ('Cervaro in Italy' & 'L'Irisa') and 1921 Bridlington ('Isilia de. Lir.') pinpointed both exact Italian communes."
+        },
+        {
+          "label": "27 May 1875 DOB Key",
+          "detail": "Benedetta's exact 1939 Register birthday matched Act 98 of Isola del Liri's 1875 civil birth register to the exact day."
+        }
+      ],
+      "compareIds": [
+        "art_m_1875_benedetta_cialone_birth",
+        "art_m_1901_1912_st_patricks_hull_rc_baptisms",
+        "art_m_1923_antonio_canale_carmania_manifest"
+      ]
+    },
+    {
+      "id": "art_m_1901_1912_st_patricks_hull_rc_baptisms",
+      "title": "1901 – 1912 St Patrick's RC Church, Hull: Five Latin Baptisms of the Canale–Cialone Children",
+      "date": "1901 – 1912",
+      "recordType": "Roman Catholic Latin Baptism Register",
+      "category": "parish",
+      "branch": "canale",
+      "side": "megan",
+      "place": "St Patrick's RC Church, Spring Street, Kingston upon Hull",
+      "plateHeading": "Middlesbrough Diocesan Archive · St Patrick's, Spring Street, Hull (Latin Register)",
+      "plateExcerpt": "Alfredus (1906, f.114), Alfredus (1907, 'Domi bap. ob. pericul. mortis' at 30 North St, f.152), Rosa (1909, f.192, margin: 1926 Thirsk wedding to Antonio Valente), & Philomana Cheloni (1912, f.269 — '[Antonii et — crossed out] Benedetta [Canale — crossed out] Cheloni').",
+      "summary": "Extraordinary Latin Catholic baptismal entries from St Patrick's, Spring Street, Hull reveal the intimate spiritual and family world of Hull's Terra di Lavoro enclave: Luigi & Cristina Coletta and Cesare & Arcangela Russo standing as godparents, an emergency home baptism at 30 North Street in 1907 for a dying baby boy ('ob periculum mortis'), a Latin margin note recording Rosa Canale's 14 January 1926 marriage to Antonio Valente in Thirsk, and the poignant 1912 baptism of Philomana where Antonio Canale's name was physically crossed out right as the couple parted.",
+      "citation": "Middlesbrough Diocesan Archive · St Patrick's RC Baptism Register, Spring Street, Hull · ff. 4 (1901), 114 (1906), 152 (1907), 192 (1909), 269 (1912)",
+      "parsedOriginal": "1. Celesta Difelice (f.4): b. 16 Dec 1900, bap. 7 Mar 1901 — 'filia Domenicae et Benedettae Difelice (olim Cialone)'; pat. Cesare Russo & Arcangela Russo.\n2. Alfredus Canale (f.114): b. 15 Jan 1906, bap. 4 Mar 1906 — 'filius Antonii et Benedetta Canale (olim Cialone)'; pat. Luigi Coletta & Cristina Coletta (d. Q2 1907 Hull 9d/150 age 1).\n3. Alfredus Canale (f.152): b. 13 Nov 1907, bap. 13 Nov 1907 at 30 North St ('Domi bap. ob. pericul. mortis') — 'filius Antonii et Benedettae Canale'; pat. Cesero Rosso & Celesta Rosso (d. Q4 1908 Hull 9d/171 age 0).\n4. Rosa Canale (f.192): b. 24 Aug 1909, bap. 27 Aug 1909 (20 North St) — 'filia Antonii et Benedetta (olim Chalone)'; mat. Maria Anna Fox. Margin: 'Matrimonium contraxit cum Antonio Valente die 14 Januarii 1926 in Ecclesia Omnium Sanctorum apud Thirsk.'\n5. Philomana Cheloni (f.269): b. 16 Oct 1912, bap. 29 Dec 1912 — 'filia [Antonii et — crossed out] Benedetta [Canale — crossed out] Cheloni'; pat. Vincentius Rice & Emilia Rice.",
+      "parsedModern": "Five Latin baptisms link Benedetta Cialone's exact Italian surname ('olim Cialone') directly to Antonio Canale, confirm the tragic infant deaths of two baby sons named Alfredus (1906–07 & 1907–08), prove the 1926 Thirsk marriage of Rosa Canale to Cervaro-surnamed Antonio Valente, and capture in ink the exact winter of 1912 when Antonio and Benedetta parted.",
+      "personIds": [
+        "p_m_antonio_canale",
+        "p_m_benedetta_cialone",
+        "p_m_ralph_canale"
+      ],
+      "topics": [
+        {
+          "label": "Cervaro Godparents",
+          "detail": "Coletta and Valente appear directly alongside Canale in Cervaro's 1865 civil birth register and reunited in Hull & Thirsk."
+        },
+        {
+          "label": "1912 Crossed-Out Entry",
+          "detail": "The priest struck through 'Antonii et' and 'Canale' on Philomana's 29 Dec 1912 baptism — matching Benedetta's 1917 courtroom testimony that she left Antonio ~4 years earlier."
+        }
+      ],
+      "compareIds": [
+        "art_m_canale_1904_1912_humber",
+        "art_m_1917_1919_benedetta_court_press"
+      ]
+    },
+    {
+      "id": "art_m_1917_1919_benedetta_court_press",
+      "title": "1917 & 1919 Bridlington Police Court: Benedetta Cialone Under the Aliens Order & 'A Fair Fight'",
+      "date": "30 Nov 1917 & 30 Aug 1919",
+      "recordType": "Historical Newspaper Reports (BNA)",
+      "category": "newspaper",
+      "branch": "canale",
+      "side": "megan",
+      "place": "Bridlington Police Court, East Riding of Yorkshire",
+      "plateHeading": "Bridlington Free Press (30 Nov 1917, p.2) & Hull & East Yorkshire Times (30 Aug 1919, p.6)",
+      "plateExcerpt": "'A MIX UP OF RELATIONSHIP. BRIDE ELECT IN COURT. CASE UNDER ALIENS ORDER... The bride-elect left the court smiling.' — 'A FAIR FIGHT: This is the thanks I get for having taken her out of the workhouse and giving her a good home.'",
+      "summary": "Two unforgettable wartime and post-war Yorkshire courtroom reports bring illiterate Isola del Liri migrant Benedetta Cialone vividly to life. On 30 November 1917, prosecuted under the WWI Aliens Order for registering under the surname Canale, she testified that she had never legally married Antonio Canale, had lived with him 12 years before leaving 4 years prior due to ill-treatment, and could neither read nor write; discharged under the First Offenders' Act while awaiting Registrar-General consent to wed Bridlington organ grinder Alfred Sunley, 'the bride-elect left the court smiling.' Two years later (30 Aug 1919), fined 5s for a 'fair fight' with Jeanie Schofield, she retorted sharply about having taken Schofield out of the workhouse!",
+      "citation": "British Newspaper Archive · Bridlington Free Press, 30 Nov 1917, p.2 & Hull and East Yorkshire Times, 30 Aug 1919, p.6",
+      "parsedOriginal": "BRIDLINGTON FREE PRESS — 30 NOVEMBER 1917, p.2\n'A MIX UP OF RELATIONSHIP. BRIDE ELECT IN COURT. CASE UNDER ALIENS ORDER'\nBenedetta prosecuted for registering under the name Canale in December 1916. Testified she was never legally married to Anthon Canale, lived 12 years with him, left 4 years prior due to ill-treatment, and could not read or write. Discharged under the First Offenders' Act while bridegroom Alfred Sunley awaited Registrar-General consent: 'The bride-elect left the court smiling.'\n\nHULL AND EAST YORKSHIRE TIMES — 30 AUGUST 1919, p.6\n'BRIDLINGTON POLICE COURT — A \"Fair Fight.\"' Fined 5s for fighting Jeanie Schofield. Benedetta declared: 'This is the thanks I get for having taken her out of the workhouse and giving her a good home.'",
+      "parsedModern": "These two newspaper reports explain why no civil marriage existed for Antonio Canale & Benedetta Cialone, confirm Benedetta's illiteracy (matching her father's 1875 Isola del Liri birth act), date her marriage to Alfred Sunley to Q4 1917 (GRO 9d/703), and capture her unmistakable grit and voice.",
+      "personIds": [
+        "p_m_benedetta_cialone",
+        "p_m_antonio_canale"
+      ],
+      "topics": [
+        {
+          "label": "WWI Aliens Order",
+          "detail": "Foreign-born residents in coastal towns like Bridlington faced strict wartime registration rules under the 1914 Aliens Restriction Act."
+        },
+        {
+          "label": "Verbatim Voice",
+          "detail": "Two direct contemporary Yorkshire press quotes preserving the personality of Megan's Isola del Liri 2× great-grandmother."
+        }
+      ],
+      "compareIds": [
+        "art_m_1901_1912_st_patricks_hull_rc_baptisms",
+        "art_m_1901_1911_1921_canale_censuses"
+      ]
+    },
+    {
+      "id": "art_m_1944_canale_york_assizes_divorce",
+      "title": "15 July 1944 Driffield Times: York Assizes Divorce Decree — May Valentine Canale & Ralph Canale",
+      "date": "15 Jul 1944",
+      "recordType": "Historical Newspaper Report (BNA)",
+      "category": "newspaper",
+      "branch": "canale",
+      "side": "megan",
+      "place": "York Assizes / Grange Road & Thompson Street, Bridlington",
+      "plateHeading": "Driffield Times · Saturday 15 July 1944 · Page 3",
+      "plateExcerpt": "'LOCAL DIVORCES AT YORK ASSIZES' — Divorce decree granted to May Valentine Canale of Grange Road, Bridlington, citing Ralph Canale's relationship with Dorothy Lilian Rose Foster at Thompson Street, Bridlington.",
+      "summary": "Unlocks the exact legal transition between Ralph Canale's first marriage (to May Valentine Wilkinson/Ditchfield of Grange Road, Bridlington — mother of half-brother Peter Canal) and his Q2 1945 Bridlington marriage to Megan's great-grandmother Dorothy Lilian Rose Foster.",
+      "citation": "British Newspaper Archive · Driffield Times, 15 July 1944, p.3 ('Local Divorces at York Assizes') & 1939 Register RG101/3174G/019/20",
+      "parsedOriginal": "DRIFFIELD TIMES — 15 JULY 1944, p.3 ('LOCAL DIVORCES AT YORK ASSIZES'):\nDecree nisi granted at York Assizes to May Valentine Canale (of Grange Road, Bridlington) dissolving her 1927 Thirsk marriage to lorry driver Ralph Canale, citing Ralph Canale's relationship with Dorothy Lilian Rose Foster at Thompson Street, Bridlington. Ralph Canale and Dorothy Lilian Rose Foster married in Buckrose (Bridlington) in Q2 1945.",
+      "parsedModern": "Directly connects the 1939 Register household at 3 Grange Road, Bridlington (Ralph Canale, Lorry Driver, and May V Canal) to Ralph's 1945 marriage to Dorothy Foster, with whom he remained for forty years until his death in 1985.",
+      "personIds": [
+        "p_m_ralph_canale",
+        "p_m_dorothy_foster",
+        "p_m_peter_canal"
+      ],
+      "topics": [
+        {
+          "label": "York Assizes 1944",
+          "detail": "Explains the exact timing of Ralph Canale's Q2 1945 Buckrose marriage to Dorothy Foster."
+        }
+      ],
+      "compareIds": [
+        "art_m_canale_1985_gravestone",
+        "art_m_1901_1911_1921_canale_censuses"
+      ]
+    },
+    {
+      "id": "art_m_1886_1914_george_garfield_wo363",
+      "title": "WO 363 British Army Service Record: Bombardier George Garfield (RA/57312) — 21 Years, 7 Years in India & WWI",
+      "date": "6 Oct 1886 – 16 Oct 1914",
+      "recordType": "British Army Service Record (TNA WO 363)",
+      "category": "military",
+      "branch": "garfield",
+      "side": "megan",
+      "place": "Birmingham, Liverpool, India (1887–1894), Southwick Fort & Worcester",
+      "plateHeading": "TNA WO 363 · GBOR/WO363/4/G023648 · RA/57312 (16th Co. RGA) & 6/9544 (6th Bn Worcs Regt)",
+      "plateExcerpt": "Enlisted 6 Oct 1886 age 19 (b. Bromsgrove) · 5 ft 4¾ in, grey eyes, brown hair · INDIA: 7 years 44 days (4 Oct 1887 – 16 Nov 1894) · 4 Good Conduct badges · Long Service & Good Conduct Medal (£5 gratuity) · Exemplary character · 13d/day life pension · WWI Re-enlisted 16 Oct 1914 age 48!",
+      "summary": "One of the finest military dossiers in the entire archive: eleven surviving pages of TNA WO 363 'Burnt Documents' detail twenty-one unbroken years of Regular Army service by Megan's paternal 2× great-grandfather George Garfield in the Royal Garrison Artillery (1886–1907) — including over seven years posted in British India, an 'Exemplary' discharge with the Long Service & Good Conduct Medal, and a patriotic WWI re-enlistment at age 48 in October 1914 into the 6th Battalion Worcestershire Regiment!",
+      "citation": "The National Archives · WO 363 (First World War Burnt Documents) · GBOR/WO363/4/G023648 (images 03004–03014 & 00300)",
+      "parsedOriginal": "BRITISH ARMY SERVICE RECORD (TNA WO 363 · GBOR/WO363/4/G023648)\nName: George GARFIELD · Born: Bromsgrove, Worcestershire · Trade: Labourer (formerly 1st/2nd Bn Worcestershire Regt Militia)\nPhysical Description: Height 5 ft 4¾ in · Eyes: Grey · Hair: Brown · Complexion: Fresh · Distinguishing Mark: Mole inside left scapula.\n\n1. REGULAR ARMY — Regimental No. RA/57312 (16th Company, Royal Garrison Artillery):\n   • Enlisted: 6 October 1886 at Birmingham (age 19); joined RA at Liverpool 12 October 1886.\n   • Home Service: 6 Oct 1886 – 3 Oct 1887\n   • INDIA Service: 4 Oct 1887 – 16 Nov 1894 (7 years, 44 days)\n   • Home Service (incl. Fort Southwick, Portsmouth): 17 Nov 1894 – 5 Oct 1907\n   • Total Service: 21 years exact. Awards: 4 Good Conduct Badges; Long Service & Good Conduct Medal with £5 gratuity (1907). Character: Exemplary.\n   • Discharged: 5 Oct 1907 at Portsmouth with 13d/day pension for life (intended address: 109 Brighton Grove, Great Francis St, Birmingham).\n\n2. WORLD WAR I RE-ENLISTMENT — Regimental No. 6/9544 (6th Battalion, Worcestershire Regiment):\n   • Re-enlisted: 16 October 1914 at Worcester, aged 48 (Home Service).",
+      "parsedModern": "George Garfield served twenty-one full years in the Royal Garrison Artillery (1886–1907), spending more than seven years in India before returning to Portsmouth's Palmerston forts — where he married Mary Mabel Norgate in 1901 — and volunteered all over again at age 48 in October 1914 upon the outbreak of World War I.",
+      "personIds": [
+        "p_m_george_garfield",
+        "p_m_mary_norgate",
+        "p_m_david_garfield"
+      ],
+      "topics": [
+        {
+          "label": "7 Years in India",
+          "detail": "Served in British India from 4 October 1887 to 16 November 1894 (7 years, 44 days) with the Royal Garrison Artillery."
+        },
+        {
+          "label": "Exemplary & LSGC Medal",
+          "detail": "Earned 4 Good Conduct badges, the Long Service & Good Conduct Medal (£5 gratuity), and a 13d/day life pension."
+        },
+        {
+          "label": "WWI Volunteer at Age 48",
+          "detail": "Re-enlisted at Worcester on 16 October 1914 as #6/9544 in the 6th Battalion, Worcestershire Regiment."
+        }
+      ],
+      "compareIds": [
+        "art_m_1780_1921_garfield_bromsgrove_lineage",
+        "art_m_photo_southwick_fort"
+      ]
+    },
+    {
+      "id": "art_m_1780_1921_garfield_bromsgrove_lineage",
+      "title": "1780 – 1921 Bromsgrove Nailers to Bosham: Four Generations of the Garfield Surname Unlocked",
+      "date": "1780 – 1921",
+      "recordType": "Parish & UK Census Lineage Dossier",
+      "category": "census",
+      "branch": "garfield",
+      "side": "megan",
+      "place": "Bournheath (Bromsgrove), Fort Southwick, Chaddesley Corbett & Bosham",
+      "plateHeading": "Bromsgrove PRs (1780–1855) · HO107/2047 · RG10/3072 · RG11/2939 · RG13/1015 · RG14/17532 · RG15/05144",
+      "plateExcerpt": "Ralph Garfield (c.1734–1814) & Mary Brewer -> Nailers Samuel Garfield (1783) & Mary Ann Spilsbury -> Nailers David Garfield (1829) & Eliza Roberts -> Bombardier George Garfield (1866–1923) & Mary Mabel Norgate!",
+      "summary": "Cracks Megan's direct Garfield surname wall across four verified generations back to c.1734! Traces George Garfield (GRO Q4 1866 Bromsgrove 6C/400, MMN Roberts) backward from 8 Portland Terrace, Bosham (1921, H.M. Dockyard Portsmouth labourer), Outwood Cottage, Chaddesley Corbett (1911), and Fort Southwick (1901) right into the hand-forged nail-making hearths of Claypit Lane and Bournheath Flats, Bromsgrove (1881, 1871, 1851, 1841) and parish registers back to Ralph Garfield's 20 March 1780 Bromsgrove marriage and 1814 burial aged 80.",
+      "citation": "Bromsgrove PRs (1780, 1783, 1814, 1829, 1855); Clent PR (1825); St Thomas Bedhampton CHU 26/A/3/2 (26 Jan 1901); TNA HO107/1195/5, HO107/2047, RG10/3072, RG11/2939, RG13/1015, RG14/17532, RG15/05144, RG101/2582C & 2613A",
+      "householdRows": [
+        {
+          "name": "Samuel & Mary Garfield",
+          "rel": "1851 Bournheath Flats, Catshill",
+          "age": "67 & 57",
+          "occ": "Nailers",
+          "born": "Bromsgrove, Worcs",
+          "highlight": true
+        },
+        {
+          "name": "David, George & Ann Garfield",
+          "rel": "Children (1851 Catshill)",
+          "age": "22 / 18 / 15",
+          "occ": "Nailers",
+          "born": "Bromsgrove, Worcs",
+          "highlight": true
+        },
+        {
+          "name": "David & Eliza Garfield",
+          "rel": "1881 Claypit Lane, Bournheath",
+          "age": "52 & 50",
+          "occ": "Nailers",
+          "born": "Bromsgrove / Cotheridge",
+          "highlight": true
+        },
+        {
+          "name": "George Garfield",
+          "rel": "Son (1881 Claypit Lane)",
+          "age": "14",
+          "occ": "Nailer",
+          "born": "Bournheath, Worcs",
+          "highlight": true
+        },
+        {
+          "name": "George & May Garfield",
+          "rel": "1901 Fort Southwick, Purbrook",
+          "age": "33 & 20",
+          "occ": "Bombardier RGA",
+          "born": "Bourne Heath / Cosham",
+          "highlight": true
+        },
+        {
+          "name": "George & Mary Mabel Garfield",
+          "rel": "1911 Outwood Cottage, Chaddesley",
+          "age": "44 & 30",
+          "occ": "County Council Roadman",
+          "born": "Bourneheath / Cosham"
+        },
+        {
+          "name": "George & Mary Mabel Garfield",
+          "rel": "1921 8 Portland Terrace, Bosham",
+          "age": "54y 9m & 40",
+          "occ": "Lab., H.M. Dockyard Portsmouth",
+          "born": "Bromsgrove / Cosham",
+          "highlight": true
+        }
+      ],
+      "parsedOriginal": "PARISH CHAIN (WORCESTERSHIRE):\n• 20 Mar 1780 (Bromsgrove): Ralf Garfield m. Mary Brewer; children Henry (1780), Saml (bap. 9 Feb 1783), George (1785); Ralph bur. 13 Dec 1814 age 80 (b. c.1734).\n• 25 Jul 1825 (Clent): Samuel Garfield m. Mary Ann Spilsbury; son David bap. 22 Feb 1829 Bromsgrove.\n• 2 Dec 1855 (Bromsgrove): David Garfield (26, Nailer, father Samuel) m. Eliza Roberts (25, Gloveress & Nailer, b. c.1830 Cotheridge, father Joseph Roberts).\n• Q4 1866 (Bromsgrove Vol 6C p.400): George Garfield, MMN Roberts.\n• 26 Jan 1901 (St Thomas, Bedhampton, CHU 26/A/3/2 Entry 235): George Garfield (33, Soldier, Portchester; father written 'Edmund/Edward Garfield', clerical slip for David) m. Mary Mabel Norgate (20, father George Norgate).\n• 1939 REGISTER: John Garfield (17 Apr 1912) & Margery C Garfield (17 Jul 1912) at 4 Green Lane, Chichester (RG101/2582C/002/15); Mary Mabel Reed (08 Feb 1881) & George W Reed (07 Apr 1887) at 7 Portland Terrace North Rd, Broadbridge (RG101/2613A/009/39).",
+      "parsedModern": "Unbroken four-generation documentary chain connecting Megan's Chichester/Bosham Garfield family straight back to 18th-century Bromsgrove nail-makers Ralph Garfield (c.1734–1814), Samuel Garfield (1783), and David Garfield (1829).",
+      "personIds": [
+        "p_m_george_garfield",
+        "p_m_mary_norgate",
+        "p_m_john_garfield",
+        "p_m_david_garfield",
+        "p_m_eliza_roberts",
+        "p_m_samuel_garfield",
+        "p_m_mary_ann_spilsbury",
+        "p_m_ralph_garfield_1734",
+        "p_m_mary_brewer"
+      ],
+      "topics": [
+        {
+          "label": "Worcestershire Nailers",
+          "detail": "Bromsgrove and Bournheath were the heart of England's domestic hand-forged nail industry across three generations of Garfields."
+        },
+        {
+          "label": "1901 Altar Slip Resolved",
+          "detail": "The 1901 Bedhampton marriage listed 'Edmund/Edward' as George's father — transparently reconciled against his Q4 1866 Bromsgrove birth (MMN Roberts) and 1871/1881 Bournheath father David."
+        }
+      ],
+      "compareIds": [
+        "art_m_1886_1914_george_garfield_wo363",
+        "art_m_photo_bromsgrove"
+      ]
+    },
+    {
+      "id": "art_m_1909_1916_john_foster_rn_j5724",
+      "title": "Royal Navy Service Record (ADM 188/658/5724): John George Foster (J.5724) — HMS Berwick, Tattoo & 1915 Court-Martial",
+      "date": "6 Oct 1909 – 11 Aug 1916",
+      "recordType": "Royal Navy Seamen's Service Record (ADM 188)",
+      "category": "military",
+      "branch": "canale",
+      "side": "megan",
+      "place": "Hull, HMS Ganges, Gibraltar (HMS Berwick) & Hull Prison",
+      "plateHeading": "TNA ADM 188/658/5724 · Official No. J.5724 · John George Foster (b. 18 Oct 1893, Hull)",
+      "plateExcerpt": "Joined Boy II 6 Oct 1909 (HMS Ganges) · Ships: HMS Berwick (1911 Gibraltar), New Zealand, Carnarvon, Europa, Monmouth, Marlboro · Tattoo: 'Sailor + Girl's head on L. f'arm' · Court-martialed 12 Aug 1915 -> Hull Prison -> Invalided 11 Aug 1916.",
+      "summary": "Remarkable Royal Navy continuous-service sheet for Megan's maternal 2× great-grandfather John George Foster (born 18 October 1893, Hull; GRO Q4 1893 Sculcoates 9d/199 MMN Scott). Enlisting as a 15-year-old Boy Second Class in October 1909, he sailed aboard major armoured cruisers and battleships — including HMS Berwick at Gibraltar on the 1911 Census and HMS New Zealand & Marlborough — sporting a left-forearm tattoo of a sailor and a girl's head, before a wartime court-martial in August 1915 sent him to Hull Prison prior to his invaliding in August 1916.",
+      "citation": "TNA ADM 188/658/5724 (RN Official No. J.5724); 1911 Census RG14/34972 (HMS Berwick, Gibraltar); 1921 Census RG15/23683 Sch 347 (26 James St, Hull); 1939 Register RG101/3145C/015/41 (22 16th Ave, Hull)",
+      "parsedOriginal": "ROYAL NAVY REGISTER OF SEAMEN'S SERVICES (TNA ADM 188/658/5724)\nName: John George FOSTER · Official No.: J.5724 · Born: 18 October 1893, Hull, Yorkshire (GRO Q4 1893 Sculcoates 9d/199, MMN Scott).\nFormer Trade: Labourer · Distinguishing Marks / Tattoo: 'Sailor + Girl's head on L. f'arm'.\nService: Entered 6 October 1909 as Boy II (HMS Ganges). Served aboard HMS Berwick (enumerated Gibraltar, 1911 Census RG14/34972), HMS New Zealand, HMS Carnarvon, HMS Europa, HMS Monmouth, HMS Marlborough ('Marlboro').\nDisciplinary Entry: Court-martialed 12 August 1915 'for using indecent language to, and attempting to strike superior officer — sentence 2 years imprisonment with hard labour' (Hull Prison). Released & invalided from the Royal Navy 11 August 1916.\n\nPOST-WAR HULL RECORDS:\n• 1921 Census (26 James St, Sculcoates, RG15/23683 Sch 347): John George Foster (28y 8m, General Labourer at W. Boyd Engineer Foundry, Holderness Rd), wife Ethel May (30), stepsons George (9) & Edgar Johnson (6), children Dorothy (2) & James F (0).\n• 1939 Register (22 16th Avenue, Hull, RG101/3145C/015/41): John G Foster (18 Oct 1893, Incapacitated), Ethel M (02 Oct 1889), James F (26 Nov 1920, Tannery hide hauler), Peter (02 May 1925), Alfred (05 Sep 1930).",
+      "parsedModern": "Unlocks John George Foster's exact birthday (18 Oct 1893), mother's maiden name (Scott), dramatic seven-year Royal Navy career (including a vivid forearm tattoo and wartime court-martial), post-war foundry labour on Holderness Road, and loving adoption of war-widow Ethel May Hildreth's young sons George and Edgar Johnson.",
+      "personIds": [
+        "p_m_john_g_foster",
+        "p_m_ethel_hildreth",
+        "p_m_dorothy_foster"
+      ],
+      "topics": [
+        {
+          "label": "Forearm Tattoo",
+          "detail": "Physical description recorded verbatim: 'Sailor + Girl's head on L. f'arm'."
+        },
+        {
+          "label": "1915 Court-Martial",
+          "detail": "Sentenced 12 August 1915 to 2 years' hard labour in Hull Prison for using indecent language to and attempting to strike a superior officer; released & invalided 11 Aug 1916."
+        },
+        {
+          "label": "MMN Scott Unlocked",
+          "detail": "GRO Birth Index Q4 1893 Sculcoates Vol 9d p.199 confirms mother's maiden name Scott."
+        }
+      ],
+      "compareIds": [
+        "art_m_photo_hms_berwick",
+        "art_m_1944_canale_york_assizes_divorce"
+      ]
+    },
+    {
+      "id": "art_m_1939_1945_james_clarke_raf_bigamy",
+      "title": "1939 Register & 1945 Uxbridge Bigamy Summons: L.A.C. James George Clarke (RAF 571383) & Dorothy Gwenlan",
+      "date": "29 Sep 1939 & 28 Dec 1945",
+      "recordType": "1939 Register & BNA Newspaper Report",
+      "category": "newspaper",
+      "branch": "clarke",
+      "side": "megan",
+      "place": "288 Windsor Avenue, Hillingdon, Uxbridge, Middlesex",
+      "plateHeading": "1939 Register (RG101/0939A/021/21–22) · Buckinghamshire Advertiser & Uxbridge Gazette (28 Dec 1945, p.5)",
+      "plateExcerpt": "'ALLEGED BIGAMY SUMMONS' — RAF L.A.C. 571383 James George Clarke summoned at Uxbridge (prior 1933 Portsmouth marriage to Margaret Ada Bowden). Dorothy A. Gwenlan of Bognor testified: 'He has been an excellent husband and an excellent father: It is my wish to go through a proper ceremony of marriage with him.'",
+      "summary": "A stunning 20th-century archival twist behind Megan's paternal grandfather's maternal line: the 1939 Register at 288 Windsor Avenue, Hillingdon identifies James George Clarke (DOB 5 July 1911) as Royal Air Force Leading Aircraftman #571383 living alongside widowed Mary A Clarke (b. 23 May 1875, likely mother) and Dorothy A Clarke. Six years later, the 28 December 1945 Buckinghamshire Advertiser and Uxbridge & West Drayton Gazette reveal that James was summoned for bigamy over a prior Q4 1933 Portsmouth marriage to Margaret Ada Bowden — drawing a deeply moving courtroom defence from Dorothy Gwenlan!",
+      "citation": "TNA RG101/0939A/021/21–22 (288 Windsor Ave, Hillingdon); BNA Buckinghamshire Advertiser (28 Dec 1945, p.5) & Uxbridge & W. Drayton Gazette (28 Dec 1945, p.5); GRO Q4 1933 Portsmouth 2b/1396 & Q1 1937 Uxbridge 3a/200",
+      "parsedOriginal": "1939 REGISTER — 288 WINDSOR AVENUE, HILLINGDON, UXBRIDGE U.D. (ED BVAH):\n• Sch 209 (RG101/0939A/021/22): James G Clarke (DOB 05 Jul 1911, '571383 L.A.C. R.A.F.'), 2 closed records (Sonia & James T), Mary A Clarke (23 May 1875, Widowed, Private Means — prime mother candidate), Johanna E Czajkiwska (26 Sep 1887).\n• Sch 208 (RG101/0939A/021/21): Dorothy A Clarke (listed 07 Nov 1906 vs Nov 1908 birth) with Kathleen & Norman Clements.\n\nBUCKINGHAMSHIRE ADVERTISER & UXBRIDGE AND WEST DRAYTON GAZETTE — 28 DECEMBER 1945, p.5:\n'ALLEGED BIGAMY SUMMONS': James George Clarke summoned at Uxbridge for bigamy, having married Margaret Ada Bowden in Portsmouth (Q4 1933 Vol 2b p.1396) prior to marrying Dorothy Annie Gwenlan in Uxbridge (Q1 1937 Vol 3a p.200).\nDorothy A. Gwenlan (of Bognor) told the court: 'He has been an excellent husband and an excellent father: It is my wish to go through a proper ceremony of marriage with him.'",
+      "parsedModern": "Unlocks James George Clarke's exact middle name, birth date (5 July 1911), RAF service number (571383), prime mother candidate (widow Mary A Clarke, b. 23 May 1875), and an extraordinary postwar courtroom story proving the deep devotion between James and Dorothy Annie Gwenlan.",
+      "personIds": [
+        "p_m_james_clarke",
+        "p_m_dorothy_gwenlan",
+        "p_m_sonia_clarke"
+      ],
+      "topics": [
+        {
+          "label": "RAF No. 571383",
+          "detail": "Served as Leading Aircraftman (L.A.C.) in the Royal Air Force on the outbreak of WWII in September 1939."
+        },
+        {
+          "label": "Dorothy's 1945 Plea",
+          "detail": "Quoted verbatim in both the Buckinghamshire Advertiser and Uxbridge Gazette standing loyally by James in court."
+        }
+      ],
+      "compareIds": [
+        "art_m_1923_welsh_peace_petition"
+      ]
+    },
+    {
+      "id": "art_m_1802_1874_megan_victorian_marriages",
+      "title": "1802 – 1874 Megan's Seven Newly Unlocked Victorian & Regency Church Registers (Hull, Spalding, Chilterns & Wales)",
+      "date": "1802 – 1874",
+      "recordType": "Parish Marriage & Baptism Register Dossier",
+      "category": "parish",
+      "branch": "jarvis",
+      "side": "megan",
+      "place": "Hull Minster, St Mary's Hull, Spalding, Compton, Hughenden, Lane End & Haverfordwest",
+      "plateHeading": "PE158/50 · PE185/18 · GBPRS/007588609 · HPR-25-9 · RG09/4222 · HO107/610",
+      "plateExcerpt": "1858 Hull Minster: Jackson Siddall & Ann Maria Ashbridge (John & Elizabeth Ashbriggs) · 1835 Robert Jarvis & Harriet Kirk Thompson (parents Robert & Ann Richardson, m. 1802) · 1831 Charles John Christopher & Jane Middleton · 1839 Rebecca Russell (Spalding) · 1803 Compton Thomas & Honour Hatt · 1823 Haverfordwest John Beynon & Martha Phillips!",
+      "summary": "A single sweep of original Yorkshire, Lincolnshire, Chilterns, Berkshire, and Pembrokeshire parish registers unlocked SEVEN Victorian brick walls across Megan's Jarvis, Siddall, Garfield/Hatt/Steele, and Welsh Beynon/Powell lines in one stroke!",
+      "citation": "Hull Minster PE158/50 p.218 (1858) & 1835/1814 PRs; Sculcoates 1802 GBPRS/007588609/00220; St Mary's Hull PE185/18 p.68 (1831); Spalding PR p.232 (1839); Compton PR (1803); Hughenden (1854); Lane End (1872); Haverfordwest St Martin HPR-25-9 p.38 (1823) & St Mary's (1837/1874); 1861 Llanbedr RG09/4222",
+      "parsedOriginal": "1. 27 Oct 1858 (Holy Trinity Hull, PE158/50 p.218 No.436): Jackson Siddall (23, Ship Carpenter, son of Thomas) m. Ann Maria Ashbridge (21, dau of John Ashbridge, Labourer); 1841/1851 Hessle censuses lock John (b. 1820 Riplingham) & Elizabeth Ashbriggs (b. 1819 Aike).\n2. 1 Jun 1835 (Holy Trinity Hull): Robert Jarvis (b. 16 Mar 1814, bap. 4 May 1814 Chariot St, parents Robert & Ann Jarvis, who married as Robert Jarvis & Ann Richardson 26 Jul 1802 All Saints Sculcoates) m. Harriet Kirk Thompson (solving son Walsam Jarvis Q3 1854 MMN Kirk!).\n3. 23 May 1831 (St Mary's Hull, PE185/18 p.68): Charles John Christopher (bap. 1810 Southwark, London) m. Jane Middleton (confirming Alfred Christopher Q1 1841 MMN Middleton); witnesses M. Christopher & Caroline Peach Christopher.\n4. 3 Nov 1839 (St Mary & St Nicholas, Spalding p.232): Elizabeth Jane Russell bap. dau of unmarried mother Rebecca Russell (1841 Holbeach Rd Spalding HO107/610/9 f.6 p.5).\n5. 3 Sep 1854 (Hughenden): Joseph Hatt (son of Charles Hatt, bap. 1803 Compton, Berks to Thomas & Honour Hatt) m. Lucy Ann Dixon (dau of William Dixon; 1851 Little Missenden with grandparents William & Rose Cook).\n6. 21 Sep 1872 (Lane End, Wycombe): William George Steele (son of Joseph Steele & 1861 Great Marlow widow Mary Steele) m. Rosa Ann Rolfe (parish index gives father 'John Rolfe' vs verified 1861 Lane End father Robert Rolfe).\n7. 6 Dec 1874 (St Mary's Haverfordwest): William Beynon (bap. 16 Jul 1837, son of John Beynon, Tin Man/Plumber & Innkeeper Martha Phillips, m. 28 Oct 1823 St Martin HPR-25-9 p.38) m. Mary Jane Davies (dau of John Davies, Builder). Plus 1861 Llanbedr RG09/4222 f.65 p.8 locks Margaret Powell's parents John Powell (Farmer of 20 acres) & Ann Powell.",
+      "parsedModern": "Resolves seven separate end-of-line research frontiers across Yorkshire, Lincolnshire, Berkshire, Buckinghamshire, Pembrokeshire, and Breconshire — adding fourteen verified ancestors and three newly proven maiden names (Harriet Kirk Thompson, Jane Middleton, Martha Phillips).",
+      "personIds": [
+        "p_m_ann_maria_ashbridge",
+        "p_m_john_ashbridge",
+        "p_m_robert_jarvis_1814",
+        "p_m_harriett_jarvis",
+        "p_m_robert_jarvis_1780",
+        "p_m_ann_richardson",
+        "p_m_charles_john_christopher",
+        "p_m_jane_christopher",
+        "p_m_elizabeth_jane_russell",
+        "p_m_rebecca_russell",
+        "p_m_charles_hatt",
+        "p_m_thomas_hatt",
+        "p_m_william_steele",
+        "p_m_rosa_rolfe",
+        "p_m_william_beynon",
+        "p_m_john_beynon",
+        "p_m_martha_phillips",
+        "p_m_margaret_powell",
+        "p_m_john_powell"
+      ],
+      "topics": [
+        {
+          "label": "Seven Brick Walls Cracked",
+          "detail": "Simultaneously solved Ashbridge, Jarvis/Kirk, Christopher/Middleton, Russell, Hatt/Dixon/Steele, Beynon/Davies, and Powell."
+        },
+        {
+          "label": "1823 Haverfordwest Innkeeper",
+          "detail": "Martha Phillips (m. 1823) transitioned from tin man's wife (1851) to widowed innkeeper of St Martin's, Haverfordwest (1871)."
+        }
+      ],
+      "compareIds": []
+    },
+    {
+      "id": "art_m_1960_1974_loz_garfield_jazz_press",
+      "title": "1960 & 1974 Southern Press: Loz Garfield & the Solent City Jazzmen ('Authentic New Orleans Jazz')",
+      "date": "13 Apr 1960 & 1 Feb 1974",
+      "recordType": "Historical Newspaper Features (BNA)",
+      "category": "newspaper",
+      "branch": "garfield",
+      "side": "megan",
+      "place": "Portsmouth, Hampshire & Basingstoke",
+      "plateHeading": "Portsmouth Evening News (13 Apr 1960, p.12) & Reading Evening Post (1 Feb 1974, p.9)",
+      "plateExcerpt": "Portsmouth Evening News (13 Apr 1960, p.12, with band photograph): Laurence ('Loz') Garfield performing with the Solent City Jazzmen at the Summa Cum Laude Jazz Club — praised for 'authentic New Orleans jazz'!",
+      "summary": "Contemporary British Newspaper Archive press features capture Megan's grandfather Laurence ('Loz') Garfield at the height of Hampshire's post-war traditional jazz boom — from a 13 April 1960 Portsmouth Evening News band feature with the Solent City Jazzmen at the Summa Cum Laude Jazz Club through his 1974 Basingstoke trad-jazz appearance in the Reading Evening Post, decades before his 1993 studio album with Cuff Billett's New Europa Jazz Band.",
+      "citation": "British Newspaper Archive · Portsmouth Evening News, 13 April 1960, p.12 (with band photograph) & Reading Evening Post, 1 February 1974, p.9",
+      "parsedOriginal": "PORTSMOUTH EVENING NEWS — 13 APRIL 1960, p.12 (with band photo):\nFeature on the Solent City Jazzmen performing 'authentic New Orleans jazz' at the Summa Cum Laude Jazz Club, featuring clarinetist/saxophonist Loz Garfield.\n\nREADING EVENING POST — 1 FEBRUARY 1974, p.9:\nTraditional jazz feature covering Loz Garfield on the Basingstoke / Hampshire trad-jazz circuit.",
+      "parsedModern": "Extends Loz Garfield's documented performing career back to 1960 — over half a century of New Orleans traditional jazz across Portsmouth, Eastleigh, Basingstoke, and Gosport.",
+      "personIds": [
+        "p_m_laurance_garfield"
+      ],
+      "topics": [
+        {
+          "label": "Solent City Jazzmen",
+          "detail": "Featured with band photograph in the Portsmouth Evening News on 13 April 1960."
+        }
+      ],
+      "compareIds": [
+        "art_m_1959_2009_loz_sonia_jazz"
+      ]
+    },
+    {
+      "id": "art_m_1986_three_brothers_brickwork_press",
+      "title": "10 April 1986 Bridlington Free Press: Knocking Down Bow Street Brickwork to Launch 'Three Brothers' (1912)",
+      "date": "10 Apr 1986 (recalling 1912)",
+      "recordType": "Historical Newspaper Feature (BNA)",
+      "category": "newspaper",
+      "branch": "jarvis",
+      "side": "megan",
+      "place": "Bow Street Workshop, Bridlington, East Riding of Yorkshire",
+      "plateHeading": "Bridlington Free Press · 10 April 1986 · Page 22",
+      "plateExcerpt": "Built inside Baker Siddall's Bow Street workshop in 1912: the 40-foot sailing coble 'Three Brothers' was so grand that the workshop doors and part of the surrounding brickwork had to be knocked down to launch her! Hull cost £75, plus £5 for sails and irons.",
+      "summary": "A classic East Yorkshire maritime anecdote preserved in the 10 April 1986 Bridlington Free Press: when Megan's master boatbuilder cousin Baker Siddall completed the celebrated 40-foot coble 'Three Brothers' inside his Bow Street shed in 1912, workmen had to remove both the workshop doors and part of the brick wall to get her out to Bridlington Harbour — all for a build price of £75 for the hull and £5 for sails and ironwork!",
+      "citation": "British Newspaper Archive · Bridlington Free Press, 10 April 1986, p.22 (corroborating National Historic Ships UK #2463)",
+      "parsedOriginal": "BRIDLINGTON FREE PRESS — 10 APRIL 1986, p.22:\nRecalls the 1912 launch of the famous Bridlington sailing coble 'Three Brothers' from Baker Siddall's Bow Street workshop: to extract the finished coble from the shed, the doors and part of the brickwork had to be physically removed. Total original build cost: £75 for the hull plus £5 for sails and irons.",
+      "parsedModern": "Adds vivid workshop detail and exact 1912 build costs (£80 complete) to National Historic Ships UK vessel #2463, built by Bridlington's Siddall dynasty.",
+      "personIds": [
+        "p_m_baker_siddall",
+        "p_m_thomas_siddall_1792"
+      ],
+      "topics": [
+        {
+          "label": "£75 Hull + £5 Sails",
+          "detail": "Remarkable 1912 craftsmanship: the entire 40-foot oak-and-larch coble cost just £80 ready to sail."
+        },
+        {
+          "label": "Brickwork Removed",
+          "detail": "Bow Street's doors and brickwork had to be dismantled just to launch her."
+        }
+      ],
+      "compareIds": [
+        "art_m_1912_three_brothers_coble"
+      ]
+    },
+    {
+      "id": "art_1905_1918_mears_bna_orphan_homes",
+      "title": "1905 & 1918 Hull Press: S.T. 'Brough' Leaves Nine Children & Alfred Mears's Childhood at Newland Orphan Homes",
+      "date": "20 Feb 1905 & 15 Jun 1918",
+      "recordType": "Historical Newspaper Reports (BNA)",
+      "category": "newspaper",
+      "branch": "thomas",
+      "side": "nathan",
+      "place": "Kingston upon Hull (Harrow St & Newland Orphan Homes)",
+      "plateHeading": "Hull Daily Mail (20 Feb 1905, p.3) · Hull & E. Yorks Times (15 Jun 1918, p.5) · Leeds Mercury (21 Jan 1919, p.5)",
+      "plateExcerpt": "1905: 'Mears, the mate, has left nine children... There were some pathetic scenes when the sad news was broken to the wives and children.' — 1918 (with portrait!): Third Hand Alfred Welburn Mears (22, 3 Fern-grove, Harrow St) was raised at Newland Orphan Homes after his father drowned off Iceland before perishing when HMT 'Egret' was torpedoed by a German U-boat on 1 June 1918.",
+      "summary": "Contemporary Hull newspapers bridge the thirteen years between two shattering North Sea tragedies in the Mears family. On 20 February 1905, the Hull Daily Mail reported survivor cook Charles Carmichael's eyewitness account of S.T. 'Brough' striking Iceland's coast at 7 a.m. in a blinding snow squall and noted heartbreakingly that Second Hand Fergus Mears had left nine children. Thirteen years later, the 15 June 1918 Hull & East Yorkshire Times (publishing Alfred's portrait!) revealed that young Alfred Welburn Mears grew up at Hull's Sailors' Orphan Homes at Newland after losing his father, went to sea for four years, and lost his own life aged 22 aboard torpedoed HMT 'Egret'.",
+      "citation": "BNA · Hull Daily Mail, 20 Feb 1905, p.3 ('Hull Trawler Lost With Six Hands'); Hull & East Yorkshire Times, 15 Jun 1918, p.5 (with portrait); Leeds Mercury, 21 Jan 1919, p.5",
+      "parsedOriginal": "HULL DAILY MAIL — 20 FEBRUARY 1905, p.3 ('HULL TRAWLER LOST WITH SIX HANDS'):\n'Mears, the mate, has left nine children... There were some pathetic scenes when the sad news was broken to the wives and children.' Survivor cook Charles Carmichael described S.T. Brough striking at 7 a.m. in a blinding snow squall off Iceland.\n\nHULL & EAST YORKSHIRE TIMES — 15 JUNE 1918, p.5 (with portrait) & LEEDS MERCURY — 21 JANUARY 1919, p.5:\nReports the death of Third Hand Alfred Welburn Mears (aged 22, of 3 Fern-grove, Harrow Street, Hessle Road, Hull), revealing he had been raised at Newland Orphan Homes (Hull Sailors' Orphan Homes) following his father's drowning in 1905, had gone to sea for about four years, and was killed when HMT 'Egret' was torpedoed by a German U-boat on 1 June 1918.",
+      "parsedModern": "Unites the 1905 Iceland wreck and the 1918 U-boat torpedoing into a single deeply human Hull maritime chronicle, revealing Alfred Welburn Mears's poignant childhood at Newland Orphan Homes.",
+      "personIds": [
+        "p_fergus_mears",
+        "p_alfred_welburn_mears",
+        "p_maria_welburn",
+        "p_alice_mears"
+      ],
+      "topics": [
+        {
+          "label": "Left Nine Children",
+          "detail": "Verbatim 20 Feb 1905 Hull Daily Mail dispatch describing the breaking of the news along Hessle Road."
+        },
+        {
+          "label": "Newland Orphan Homes",
+          "detail": "15 Jun 1918 Hull & East Yorkshire Times revealed Alfred grew up at Hull's famed Sailors' Orphanage after Fergus's 1905 drowning."
+        }
+      ],
+      "compareIds": [
+        "art_1905_brough_iceland",
+        "art_1918_egret_ww1"
+      ]
+    },
+    {
+      "id": "art_1902_joseph_fletcher_obituary_press",
+      "title": "4 April 1902 Bridlington Free Press Obituary: Joseph Fletcher — Apprenticed at Age 8 & 12 Surviving Children",
+      "date": "4 Apr 1902 (plus 1815 & 1857 PRs)",
+      "recordType": "Historical Newspaper Obituary & Parish Records",
+      "category": "newspaper",
+      "branch": "wilson",
+      "side": "nathan",
+      "place": "11 & 80 High Street, Bridlington & Beverley St Mary",
+      "plateHeading": "Bridlington Free Press (4 Apr 1902, p.5) · Bridlington Priory (1815 & 1857)",
+      "plateExcerpt": "Apprenticed to butcher Robert Taylor at just AGE 8 · 45 years with J. Hobson of Hilderthorpe · Opened 11 High Street with sons George & Robert · Co-founder & Vice-President of Bridlington Butchers' Association · Survived by Mrs Fletcher & 12 children! Parents locked: Druggist Peter Fletcher (bap. 1791 Beverley) & Hair Cutter Dorothy Preston (bap. 1793 Bridlington).",
+      "summary": "Pairs the extraordinary 4 April 1902 Bridlington Free Press obituary of Nathan's master-butcher 4× great-grandfather Joseph Fletcher (revealing he began his butchery apprenticeship at age eight!) with the newly unlocked parish records tracing both his parents (Beverley-born druggist/grocer Peter Fletcher & Bridlington hair cutter Dorothy Preston, married 1815) and wife Rachel Sawden's Sewerby line back to 1761.",
+      "citation": "BNA Bridlington Free Press, 4 Apr 1902, p.5; Bridlington Priory PE 153/25 (20 Aug 1815) & E-PE153-28 p.143 (18 Nov 1857); Beverley St Mary (1 Jul 1791); TNA HO107/1213 & HO107/2367",
+      "parsedOriginal": "BRIDLINGTON FREE PRESS — 4 APRIL 1902, p.5 (OBITUARY OF JOSEPH FLETCHER):\nApprenticed to butcher Robert Taylor at the tender age of 8; worked 45 years for J. Hobson of Hilderthorpe before opening 'Joseph Fletcher & Sons' at 11 High Street with sons George & Robert; co-founder and Vice-President of the Bridlington Butchers' Association; survived by widow Rachel Fletcher and 12 children (estate £4,008 19s. 4d.).\n\nUNLOCKED PARISH PARENTS:\n• 18 Nov 1857 (Bridlington Priory, E-PE153-28 p.143, Licence): Joseph Fletcher (21, Butcher, son of Peter Fletcher, Druggist) m. Rachel Sawden (21, Sewerby, mark X, dau of George Sawden, Labourer).\n• 20 Aug 1815 (Bridlington Priory, PE 153/25): Peter Fletcher (bap. 1 Jul 1791 Beverley St Mary, son of John Fletcher; 1851 Retired Grocer) m. Dorothy Preston (bap. 6 Aug 1793 Bridlington, dau of William Preston; 'a Minor, with Consent of her natural & lawful Father'; 1851 Hair Cutter on High Street).\n• 1841 & 1851 Sewerby (HO107/1213/12 f.5 p.4 & HO107/2367 f.279 p.11): George Sawden (44, Widower, Ag Lab) with elders George Sawden (78, b. c.1763) & Rachel Sawden (80, b. c.1761).",
+      "parsedModern": "Illuminates a self-made Victorian Bridlington success story — from an eight-year-old butcher's apprentice to a £4,008 estate and civic leader — while pushing both Fletcher and Sawden pedigrees two generations deeper to 1761.",
+      "personIds": [
+        "p_joseph_fletcher",
+        "p_rachel_sawden",
+        "p_peter_fletcher",
+        "p_dorothy_preston",
+        "p_john_fletcher_beverley",
+        "p_william_preston",
+        "p_george_sawden_1807",
+        "p_george_sawden_1763",
+        "p_rachel_sawden_1761"
+      ],
+      "topics": [
+        {
+          "label": "Apprenticed at Age 8",
+          "detail": "Entered the butchery trade under Robert Taylor as an eight-year-old boy before spending 45 years with J. Hobson."
+        },
+        {
+          "label": "Hair Cutter Mother",
+          "detail": "1851 Census reveals Joseph's mother Dorothy Preston worked on Bridlington High Street as a Hair Cutter."
+        }
+      ],
+      "compareIds": [
+        "art_1902_joseph_fletcher_probate",
+        "art_1871_bridlington_neighbours"
+      ]
+    },
+    {
+      "id": "art_1808_1853_nunburnholme_farms_frear_correction",
+      "title": "1808 – 1853 Nunburnholme & Barmby Moor: 347- & 560-Acre Farms, PCY Will & Ann Frear's True Father",
+      "date": "1808 – 1853",
+      "recordType": "Yorkshire Parish Registers, Census & PCY Will",
+      "category": "parish",
+      "branch": "wilson",
+      "side": "nathan",
+      "place": "Nunburnholme, Barmby on the Moor, Stonegrave & St Margaret Walmgate (York)",
+      "plateHeading": "PR-NUM 4 · PR B M/7 p.31 · PR-Y-MARG-13 · PR/STV 1/2 · PCY Vol. 187 f.3 · HO107/2357",
+      "plateExcerpt": "28 Apr 1853 Barmby Moor: Ann Frear's father was THOMAS FREAR (1841 Nunburnholme: Thomas 60 & Hannah 45) — 1851 Nunburnholme: Widow Elizabeth Brigham (née Revis) farming 347 acres & Dorothy Pape's uncle John Pipes farming 560 acres!",
+      "summary": "A landmark archival verification sweep across Nunburnholme, Barmby on the Moor, York, and Stonegrave both resolves Ann Frear's true parentage (proving from the original 1853 church marriage register that her parents were Thomas & Hannah Frear!) and unveils two sprawling Yorkshire Wolds estates — 347 acres farmed by widow Elizabeth Brigham (née Revis, after husband Thomas Brigham's 1831 death & 1833 PCY Will) and 560 acres farmed by Dorothy Pape's uncle John Pipes alongside grandmother Elizabeth Pipes!",
+      "citation": "PR B M/7 p.31 (28 Apr 1853); PR/STV 1/2 (6 Dec 1812); PR-Y-MARG-13 p.96 (25 Apr 1846); PR-NUM 4 pp.5 & 17; Nunburnholme BT 29 Dec 1808 (GBPRS/007588402/00154); PCY Will Jan 1833 Vol. 187 f.3; TNA HO107/1219/16 f.3 p.1 & HO107/2357 ff.403 & 407",
+      "parsedOriginal": "1. CRITICAL CORRECTION — 28 Apr 1853 (Barmby on the Moor, PR B M/7 p.31): Thomas Brooks (37, Hull, father Thomas Brooks) m. Ann Frear (27, Barmby Moor, father THOMAS FREAR). Confirmed by 1841 Nunburnholme (HO107/1219/16 f.3 p.1): Thomas Frear (60), Hannah Frear (45), Anne (15)!\n2. 6 Dec 1812 (Stonegrave, PR/STV 1/2): Thomas Brooks born 10 Nov 1812, bap. 6 Dec 1812 to Thomas & Amelia Brooks (East/West Ness).\n3. 25 Apr 1846 (St Margaret Walmgate, York, PR-Y-MARG-13 p.96, by Licence): Matthew Brigham (24, Jobber, son of Thomas Brigham, Farmer) m. Dorothy Pape (22, dau of Thomas Pape, Farmer); witnesses George Brigham & Richd Robinson.\n4. 29 Dec 1808 (Nunburnholme BT): Thomas Brigham (c.1782–bur. 1831 age 49; PCY Will proved Jan 1833 Vol. 187 f.3) m. Elizabeth Revis (1851 HO107/2357 f.403 p.9: Widow age 64, b. Menethorpe, Farmer of 347 acres employing 5 labourers). Son Matthew bap. 13 Dec 1818 (PR-NUM 4 p.5).\n5. 30 Mar 1828 (Nunburnholme): Thomas Pape m. Anne Pipes; dau Dorothy Pape bap. 7 Aug 1831 (PR-NUM 4 p.17). 1851 Town & S Methill Farm (HO107/2357 f.407 p.16): Dorothy with uncle John Pipes (Farmer of 560 acres) & grandmother Elizabeth Pipes (75, Widow).",
+      "parsedModern": "Establishes the exact truth on Ann Frear's parentage while revealing that Nathan's paternal grandfather Brigham–Pape ancestors belonged to Nunburnholme's foremost yeoman farming families (347 and 560 acres!).",
+      "personIds": [
+        "p_ann_frear",
+        "p_thomas_frear",
+        "p_hannah_frear",
+        "p_thomas_brooks",
+        "p_thomas_brooks_sr",
+        "p_amelia_brooks",
+        "p_matthew_brigham",
+        "p_dorothy_pape",
+        "p_thomas_brigham_1782",
+        "p_elizabeth_revis",
+        "p_thomas_pape",
+        "p_anne_pipes",
+        "p_elizabeth_pipes"
+      ],
+      "topics": [
+        {
+          "label": "Archival Correction",
+          "detail": "Original 1853 Barmby Moor church marriage proved Thomas Frear (1841 Nunburnholme: Thomas 60 & Hannah 45) was Ann Frear's true father."
+        },
+        {
+          "label": "347 & 560 Acres",
+          "detail": "Widow Elizabeth Brigham farmed 347 acres and uncle John Pipes farmed 560 acres in 1851 Nunburnholme."
+        }
+      ],
+      "compareIds": [
+        "art_1841_nunburnholme_frear",
+        "art_1861_nunburnholme_brigham",
+        "art_1871_hull_schoolmaster"
+      ]
+    },
+    {
+      "id": "art_1858_1939_thomas_clipson_turner_hull",
+      "title": "1858 – 1939 Cracking Nathan's Maternal Hull Lines: Thomas (Elvington), Clipson (Market Rasen) & Fred Turner (Chimney Sweep)",
+      "date": "1858 – 1939",
+      "recordType": "UK Census, 1939 Register & Marriage Dossier",
+      "category": "census",
+      "branch": "thomas",
+      "side": "nathan",
+      "place": "Elvington, Market Rasen, Barton-upon-Humber, Garforth & Hull",
+      "plateHeading": "1939 Alaska Villas · 1921 82 Victor St & 10 Emily St · 1858 York & 1883/1910 Hull Minster Marriages",
+      "plateExcerpt": "Henry Thomas (b. 8 Mar 1910 Garforth, MMN Clipson) -> Herbert Charles Thomas (Earles Ship Building Co.) & Alice Clipson -> Acomb/Elvington William Thomas & Elizabeth Brown (m. 1858) + Market Rasen Paul & Robert Clipsam! Fred Turner (m. 28 Aug 1910 Alice Maud Mears) -> Fisherman George William ('Harry') Turner (son of Chimney Sweep William Turner) & Eliza Jane Wilson!",
+      "summary": "Shatters BOTH of Nathan's maternal 20th-century Hull brick walls simultaneously! Traces Henry Thomas (1910–1983, Motor Driver at Alaska Villas, Barnsley St in 1939) back through Earles Shipyard worker Herbert Charles Thomas & Alice Clipson (82 Victor St, 1921) to Elvington waggoners (1833) and Market Rasen iron drillers (1806) — and traces Fred Turner (widowed by Alice Maud Mears's tragic death aged 26 in Q4 1913) back through Hull Minster weddings (1910 & 1883) to fisherman George William Turner, chimney sweep William Turner, and Hull dock labourer William Edward Wilson!",
+      "citation": "TNA RG101/3161G/005/3; RG15/23667 Sch 131; RG15/23683 Sch 297; RG14/28345; RG14/28679; RG13/4432 & 4499; RG12/3702, 3922 & 3941; RG11/3291 & 4729; RG10/4755 & 4779; HO107/2115; PE158/65 p.191 & PE158/71 p.143; St Margaret Walmgate (5 Jan 1858)",
+      "householdRows": [
+        {
+          "name": "Henry & Eveline Thomas",
+          "rel": "1939 Alaska Villas, Barnsley St",
+          "age": "b. 8 Mar 1910 / 22 Jul 1912",
+          "occ": "Motor Driver (Heavy)",
+          "born": "Garforth / Hull",
+          "highlight": true
+        },
+        {
+          "name": "Frederick D Turner",
+          "rel": "Brother-in-law (1939)",
+          "age": "b. 24 Dec 1910",
+          "occ": "General Labourer",
+          "born": "Hull"
+        },
+        {
+          "name": "Herbert Charles & Alice Thomas",
+          "rel": "1921 82 Victor St, Hull",
+          "age": "50 & 41",
+          "occ": "Earles Ship Building Co.",
+          "born": "Elvington / Barton Lincs",
+          "highlight": true
+        },
+        {
+          "name": "Henry Thomas & family",
+          "rel": "Son (1921 82 Victor St)",
+          "age": "11y 3m",
+          "occ": "Scholar (with Edith Clipson, 17)",
+          "born": "Garforth, Yorks",
+          "highlight": true
+        },
+        {
+          "name": "Henry & Eliza Atkinson",
+          "rel": "1921 10 Emily St, Hull",
+          "age": "Stepfather & Mother",
+          "occ": "Lighterman (1901)",
+          "born": "Hull"
+        },
+        {
+          "name": "Frederick Turner (Widower)",
+          "rel": "Stepson (1921 10 Emily St)",
+          "age": "33",
+          "occ": "Hull Corporation Labourer",
+          "born": "Hull",
+          "highlight": true
+        },
+        {
+          "name": "Frederick, Stanley & Evelyn Turner",
+          "rel": "Grandchildren ('Mother Dead')",
+          "age": "10 / 7 / 8y 11m",
+          "occ": "Alice Maud Mears d. Q4 1913",
+          "born": "Hull",
+          "highlight": true
+        }
+      ],
+      "parsedOriginal": "A. THOMAS & CLIPSON LINE:\n• 1939 Register (Alaska Villas, Barnsley St, Hull, RG101/3161G/005/3): Henry Thomas (08 Mar 1910, Motor Driver Heavy Worker), Eveline Thomas (22 Jul 1912), Frederick D Turner (24 Dec 1910, General Labourer).\n• GRO Birth Q2 1910 Tadcaster 9c/1019: Henry Thomas, MMN Clipson -> 1911 Garforth (RG14/28345) & 1921 82 Victor St Hull (RG15/23667 Sch 131): Herbert Charles Thomas (50, b. Elvington, Earles Ship Building & Engineering Co.) & Alice Thomas (41, b. Barton, Lincs), m. Q2 1905 Tadcaster 9c/1508.\n• 5 Jan 1858 (St Margaret Walmgate, York): William Thomas (b. 1833 Acomb, House waggoner, son of William Thomas, Farm Labourer) m. Elizabeth Brown (b. 1840 Elvington, Dressmaker, dau of Anthony Brown); 1871/1881 Town St Elvington (RG10/4755, RG11/4729).\n• 1851 Market Rasen (HO107/2115 f.194 p.47) -> 1871 Southcoates -> 1881 Barton -> 1891 Drypool: Robert (c.1806) & Jane Clipsam (c.1809 Brigg) -> Iron Driller Paul Clipson (c.1845) & Eliza.\n\nB. FRED TURNER & ALICE MAUD MEARS LINE:\n• 28 Aug 1910 (Holy Trinity Hull, PE158/71 p.143): Fred Turner (23, Clerk, 2 Christies Entry, son of Harry Turner deceased, Mariner) m. Alice Maud Mears (23, 1 Belt's Place, dau of Sam Mears); witnesses James Eigan & Lily Atkinson. Alice Maud Turner died Q4 1913 Hull (9d/306, age 26).\n• 19 Dec 1883 (Holy Trinity Hull, PE158/65 p.191): George William Turner (23, Fisherman, son of William Turner, Chimney Sweep) m. Eliza Jane Wilson (20, mark X, dau of William Edward Wilson, Store Keeper); 1891 10 Waltham Terrace (RG12/3941 f.123 p.5): widowed Elizabeth J Turner (27, Net worker) & Fred F Turner (3) with William E & Jane E Wilson (48).",
+      "parsedModern": "Adds fifteen newly verified ancestors across Yorkshire and Lincolnshire, cracking both Henry Thomas's and Fred Turner's 20th-century Hull lineages.",
+      "personIds": [
+        "p_henry_thomas",
+        "p_herbert_charles_thomas",
+        "p_alice_clipson",
+        "p_william_thomas_1833",
+        "p_elizabeth_brown",
+        "p_paul_clipson",
+        "p_eliza_clipson",
+        "p_fred_turner",
+        "p_alice_mears",
+        "p_george_william_turner",
+        "p_eliza_jane_wilson",
+        "p_william_turner_sweep",
+        "p_william_edward_wilson"
+      ],
+      "topics": [
+        {
+          "label": "Earles Shipyard Hull",
+          "detail": "Herbert Charles Thomas worked at Hull's famed Earles Ship Building & Engineering Co. in 1921."
+        },
+        {
+          "label": "Chimney Sweep Ancestor",
+          "detail": "1883 Hull Minster marriage register identifies Fred Turner's grandfather William Turner as a Victorian Hull Chimney Sweep."
+        },
+        {
+          "label": "Alice Mears Died Aged 26",
+          "detail": "GRO Deaths Q4 1913 Hull Vol 9d p.306 confirms Alice Maud Turner née Mears died aged just 26, leaving baby Eveline motherless."
+        }
+      ],
+      "compareIds": [
+        "art_1905_1918_mears_bna_orphan_homes",
+        "art_1833_1862_filey_willis_hotham_welburn"
+      ]
+    },
+    {
+      "id": "art_1831_1939_webb_turner_epping_kilham",
+      "title": "1831 – 1939 From Epping, Essex to Fridaythorpe, Kilham & Bridlington: Webb, Turner, Bewell & Davison",
+      "date": "1831 – 1939",
+      "recordType": "Parish Registers, Censuses & 1939 Register",
+      "category": "census",
+      "branch": "webb",
+      "side": "nathan",
+      "place": "Epping/Loughton (Essex), Fridaythorpe, Beeford, Kilham & 54a High St Bridlington",
+      "plateHeading": "1939 54a High St · 1921 Kilham · 1863 Fridaythorpe · 1831 Beeford & Kilham",
+      "plateExcerpt": "Thomas Webb (DOB 10 Jun 1904, General Labourer) & orphaned Mary Amelia Turner (1921 Kilham Domestic Day Girl) -> Charles Turner (bap. 18 Nov 1868 Fridaythorpe) -> Epping, Essex-born William Turner (son of Loughton widower Charles Turner) & Mary Lakes -> Beeford 1831 Edward Bewell & Charlotte Greenley -> Kilham 1831 William Davison & Mary Leadley!",
+      "summary": "Unlocks three full generations across Nathan's maternal Webb–Turner–Bewell–Davison quadrant — including the astonishing discovery that Fridaythorpe labourer William Turner migrated nearly 200 miles north from Epping and Loughton, Essex, alongside the poignant 1921 Kilham Census showing fourteen-year-old orphan Mary Amelia Turner working as a Domestic Day Girl for farmer T. Hornby!",
+      "citation": "TNA RG101/3175E/017/22 (54a High St Bridlington); RG14/28893 SN171 (Anchor Yard); RG14/28856 SN59; RG15/23860 Sch8 (Kilham); RG10/4757 & RG11/4731; 1851 Loughton; PE 49/7 p.33 (1863) & PE 49/3 p.81 (1868); Beeford GBPRS/007588838/00594 (1831); Bridlington E-PE153-11 p.117 (1836); Kilham PE71/11 p.39 (1831) & PE71/7 p.96 (1837)",
+      "parsedOriginal": "1. THOMAS WEBB & MARY AMELIA TURNER:\n   • 1939 Register (54a High Street, Bridlington, RG101/3175E/017/22): Thomas Webb (DOB 10 Jun 1904, General Labourer), Mary A Webb (listed 29 Jun 1908 vs 1906 baptism), David Webb (20 Feb 1934), June A Ward/Webb (18 Jun 1937).\n   • 1911 Candidate (Anchor Yard, Quay Rd, Bridlington, RG14/28893 SN171): Tom Webb, Boarder, age 6, b. 1905 Hull, with Henry & Edith Mary Coulson.\n   • 1921 Census (Kilham, Lowthorpe, Driffield, RG15/23860 Sch 8): Orphaned Mary Turner (14y 3m, b. Cranswick), Domestic Day Girl for T. Hornby Farmer, living with George & Mary Scott.\n2. EPPING ESSEX -> FRIDAYTHORPE:\n   • 1851 Census (Loughton, Epping, Essex): widower Charles Turner & son William Turner (13, b. c.1837 Epping).\n   • 13 Jul 1863 (Fridaythorpe, PE 49/7 p.33 No.65): William Turner (22, Labourer, father Charles Turner) m. Mary Lakes (25, father Robert Lakes).\n   • 18 Nov 1868 (Fridaythorpe, PE 49/3 p.81): Charles Turner baptised to William & Mary Ann Turner (1871/1881 Sellers Row, Fridaythorpe).\n3. BEWELL & DAVISON:\n   • 26 May 1831 (Beeford): Edward Bewell m. Charlotte Greenley; son Henry Bewell bap. 16 Jul 1836 Bridlington (1841 St John St Bridlington; 1851 Carnaby Station House Farm Servant).\n   • 21 Dec 1831 (Kilham, PE71/11 p.39): William Davison m. Mary Leadley; dau Elizabeth Davison bap. 5 Feb 1837 Kilham (1841 Middle St Kilham).",
+      "parsedModern": "Pushes Nathan's Webb–Turner quadrant from a single 1906 brick wall all the way back to 1831 Beeford, 1831 Kilham, and 1837 Epping, Essex while documenting orphaned Mary Amelia Turner's teenage domestic service in Kilham.",
+      "personIds": [
+        "p_thomas_webb",
+        "p_mary_amelia_turner",
+        "p_charles_turner",
+        "p_william_turner_hutton",
+        "p_mary_lakes",
+        "p_charles_turner_epping",
+        "p_robert_lakes",
+        "p_henry_bewell",
+        "p_edward_bewell",
+        "p_charlotte_greenley",
+        "p_elizabeth_davison",
+        "p_william_davison",
+        "p_mary_leadley"
+      ],
+      "topics": [
+        {
+          "label": "Epping to East Yorkshire",
+          "detail": "William Turner journeyed from Epping Forest in Essex to Fridaythorpe on the high Yorkshire Wolds before 1863."
+        },
+        {
+          "label": "1921 Kilham Day Girl",
+          "detail": "Orphaned at seven, Mary Amelia Turner worked as a 14-year-old Domestic Day Girl in Kilham — the very parish where her grandmother Elizabeth Davison was baptised in 1837!"
+        }
+      ],
+      "compareIds": [
+        "art_1906_mary_amelia_turner_bap",
+        "art_photo_epping_loughton"
+      ]
+    },
+    {
+      "id": "art_1833_1862_filey_willis_hotham_welburn",
+      "title": "1833 – 1862 Filey & Hull Minster Marriages: John Willis & Nancy Hotham + Mariner/Horn-Shaver John Welburn",
+      "date": "1833 – 1862",
+      "recordType": "Original Church Marriage Registers",
+      "category": "parish",
+      "branch": "wilson",
+      "side": "nathan",
+      "place": "St Oswald's Filey & Holy Trinity (Hull Minster), Yorkshire",
+      "plateHeading": "Filey PRs (1806, 1833, 1834, 1858) · Holy Trinity Hull PE158/44 p.4 (1850) & PE158/54 p.6 (1862)",
+      "plateExcerpt": "29 Oct 1833 Filey: John Willis (bap. 1806 to William & Jane) m. Nancy Hotham (bap. 1806 to William & Mary) — solving why granddaughter Nancy Hotham Moore bore that exact middle name! — Plus 1850 & 1862 Hull Minster marriages of John Welburn (Mariner -> Horn Shavings Manufacturer, son of Farmer William Welburn).",
+      "summary": "Unlocks three Yorkshire maritime lineages in two iconic coastal churches: St Oswald's, Filey reveals that coble co-owner John Willis married Nancy Hotham in 1833 (instantly solving the origin of Nancy Hotham Moore's memorable middle name!), while Holy Trinity, Hull proves that eccentric 'Horn Shavings Manufacturer' John Welburn had earlier sailed as a Mariner (1850) and was the son of farmer William Welburn.",
+      "citation": "Filey Baptisms (1806) & Marriages (29 Oct 1833 p.49; 3 Oct 1858 PE 142/13 p.146); Filey BT p.103 (26 Jun 1834); Holy Trinity Hull PE158/44 p.4 (18 Apr 1850) & PE158/54 p.6 (13 Oct 1862)",
+      "parsedOriginal": "A. FILEY (MOORE, WILLIS & HOTHAM):\n• 3 Oct 1858 (Filey, PE 142/13 p.146, Banns): John Moore (Labourer, mark X, son of John Moore, Labourer) m. Sarah Willis (mark X, dau of John Willis, Fisherman).\n• 26 Jun 1834 (Filey BT p.103): Sarah Willis bap. dau of Jno & Ann Willis.\n• 29 Oct 1833 (Filey p.49): John Willis (bap. 16 Nov 1806, parents William & Jane Willis) m. Nancy Hotham (bap. 13 Apr 1806, parents William & Mary Hotham).\n\nB. HOLY TRINITY, HULL (WELBURN & JACKSON):\n• 18 Apr 1850 (PE158/44 p.4): John Welburn (Mariner, Upper Union St, son of William Welburn, Farmer) m. Elizabeth Garbutt (dau of late James Garbutt, Jockey).\n• 13 Oct 1862 (PE158/54 p.6): John Welburn (31, Widower, Horn Shavings Manufacturer, son of William Welburn, Farmer) m. Mary Ann Jackson (30, dau of late John Jackson, Labourer).",
+      "parsedModern": "Proves the exact Filey baptismal roots of both John Willis and Nancy Hotham (1806) and uncovers John Welburn's earlier career as a Hull mariner before becoming a horn shavings manufacturer.",
+      "personIds": [
+        "p_john_moore",
+        "p_john_moore_sr",
+        "p_sarah_moore",
+        "p_john_willis",
+        "p_nancy_hotham",
+        "p_william_willis",
+        "p_jane_willis",
+        "p_william_hotham",
+        "p_mary_hotham",
+        "p_john_welburn",
+        "p_william_welburn",
+        "p_mary_ann_jackson",
+        "p_john_jackson_hull"
+      ],
+      "topics": [
+        {
+          "label": "Nancy Hotham Solved",
+          "detail": "Sarah Willis's 1833 Filey mother Nancy Hotham passed her full name straight to granddaughter Nancy Hotham Moore (c.1866–1916)."
+        },
+        {
+          "label": "Mariner to Horn Shaver",
+          "detail": "Between his 1850 and 1862 Hull Minster weddings, John Welburn traded the sea for manufacturing horn shavings."
+        }
+      ],
+      "compareIds": []
+    },
+    {
+      "id": "art_1921_1939_brigham_marshall_ave_reserve",
+      "title": "1921 Census & 1939 Register: 5 Marshall Avenue, Bridlington — Lt. Thomas Matthew Brigham (Army Reserve No. 46532)",
+      "date": "19 Jun 1921 & 29 Sep 1939",
+      "recordType": "1921 Census & 1939 Register",
+      "category": "census",
+      "branch": "wilson",
+      "side": "nathan",
+      "place": "5 Marshall Avenue & Manor Street, Bridlington",
+      "plateHeading": "TNA RG101/3176G/015/17 (Sch 124) & 1921 Census · 5 Marshall Avenue, Bridlington",
+      "plateExcerpt": "Thomas Matthew Brigham (21 Jan 1892, General Joinery Contractor, Manor St) — 1939 marginal note: 'Lieutenant Reg. Army Reserve of Officers No. 46532'! With Norah (29 Apr 1892), Jean Brooks Brigham (05 Apr 1920, Shop Assistant Shoe Trade) & Guy Brooks Brigham (06 Dec 1921, Joiner).",
+      "summary": "Unveils a previously unknown military commission in Nathan's paternal Brigham line: alongside running his own Bridlington joinery contracting business on Manor Street and living with parents William & Mary Brigham at 5 Marshall Avenue (1921), Thomas Matthew Brigham held a Regular Army Reserve of Officers commission as Lieutenant No. 46532 on the eve of World War II!",
+      "citation": "TNA RG101/3176G/015/17 Sch 124 (29 Sep 1939) & 1921 England Census (5 Marshall Avenue, Bridlington)",
+      "householdRows": [
+        {
+          "name": "Thomas Matthew Brigham",
+          "rel": "Head (1939)",
+          "age": "b. 21 Jan 1892",
+          "occ": "General Joinery Contractor · Lt. Reg. Army Reserve #46532",
+          "born": "Nunburnholme, Yorks",
+          "highlight": true
+        },
+        {
+          "name": "Norah Brigham",
+          "rel": "Wife (1939)",
+          "age": "b. 29 Apr 1892",
+          "occ": "Unpaid Domestic Duties",
+          "born": "Bridlington, Yorks"
+        },
+        {
+          "name": "Jean Brooks Brigham",
+          "rel": "Daughter (1939)",
+          "age": "b. 05 Apr 1920",
+          "occ": "Shop Assistant, Shoe Trade",
+          "born": "Bridlington, Yorks",
+          "highlight": true
+        },
+        {
+          "name": "Guy Brooks Brigham",
+          "rel": "Son (1939)",
+          "age": "b. 06 Dec 1921",
+          "occ": "Joiner",
+          "born": "Bridlington, Yorks"
+        }
+      ],
+      "parsedOriginal": "1921 CENSUS (5 Marshall Avenue, Bridlington): Thomas Matthew Brigham (Joinery Contractor, Own Account, workplace Manor Street, Bridlington), Norah, parents William & Mary Brigham + 5 visitors.\n1939 REGISTER (5 Marshall Avenue, Bridlington, RG101/3176G/015/17 Sch 124): Thomas Matthew Brigham (21 Jan 1892, General Joinery Contractor; marginal note: 'Lieutenant Reg. Army Reserve of Officers No. 46532'), Norah Brigham (29 Apr 1892), Guy Brooks Brigham (06 Dec 1921, Joiner), Jean Brooks Brigham (05 Apr 1920, Shop Assistant Shoe Trade).",
+      "parsedModern": "Confirms Thomas Matthew Brigham's officer commission (#46532), Manor Street joinery workshop, and exact 1939 birth dates and trades of his wife Norah and children Jean and Guy.",
+      "personIds": [
+        "p_thomas_brigham",
+        "p_nora_fletcher",
+        "p_jean_brigham",
+        "p_william_brigham",
+        "p_mary_brooks"
+      ],
+      "topics": [
+        {
+          "label": "Lieutenant Reserve #46532",
+          "detail": "1939 Register marginal annotation records Thomas Matthew Brigham as 'Lieutenant Reg. Army Reserve of Officers No. 46532'."
+        }
+      ],
+      "compareIds": [
+        "art_1933_1965_brigham_marshall_ave_probates"
+      ]
+    },
+    {
+      "id": "art_m_photo_isola_del_liri_cascata",
+      "title": "Cascata Grande Waterfall & Castello Boncompagni-Viscogliosi, Isola del Liri",
+      "date": "2010 (Landmark c. 1735–1940)",
+      "recordType": "Historic Place Photograph",
+      "category": "place",
+      "branch": "canale",
+      "side": "megan",
+      "place": "Isola del Liri, Province of Frosinone (Lazio), Italy",
+      "image": "images/m_isola_del_liri_cascata.jpg",
+      "summary": "The iconic 27-metre Cascata Grande waterfall plunging straight through the centre of Isola del Liri beside Castello Boncompagni-Viscogliosi — ancestral town of Benedetta Cialone (b. 27 May 1875) across four verified generations back to Giovan Battista Cialone (c.1740).",
+      "citation": "Wikimedia Commons · File:Isola del Liri - Castello ducale e cascata - dicembre 2010.JPG (CC BY-SA 3.0)",
+      "personIds": [
+        "p_m_benedetta_cialone",
+        "p_m_angelantonio_cialone",
+        "p_m_antonio_cialone",
+        "p_m_antonia_altobelli"
+      ],
+      "topics": [
+        {
+          "label": "Cascata Grande",
+          "detail": "27-metre river waterfall powering Isola del Liri's famous 19th-century paper mills."
+        }
+      ],
+      "compareIds": [
+        "art_m_1875_benedetta_cialone_birth",
+        "art_m_photo_isola_del_liri_1862"
+      ]
+    },
+    {
+      "id": "art_m_photo_isola_del_liri_1862",
+      "title": "1862 Engraving of Isola del Liri's Cascata Grande (L'Illustration)",
+      "date": "1862",
+      "recordType": "19th-Century Archival Engraving",
+      "category": "place",
+      "branch": "canale",
+      "side": "megan",
+      "place": "Isola del Liri, Terra di Lavoro, Italy",
+      "image": "images/m_isola_del_liri_1862_engraving.jpg",
+      "summary": "Contemporary 1862 public-domain engraving from L'Illustration capturing Isola del Liri's roaring waterfall and castle just thirteen years before Benedetta Cialone's birth — during the lifetimes of Angelantonio Cialone (1809–aft.1877), Eleonora Caringi, and Giuseppe Antonio Caringi.",
+      "citation": "Wikimedia Commons · File:L'Illustration 1862 gravure Cascade d'Isola del Liri.jpg (Public Domain)",
+      "personIds": [
+        "p_m_angelantonio_cialone",
+        "p_m_eleonora_caringi",
+        "p_m_benedetta_cialone"
+      ],
+      "topics": [
+        {
+          "label": "1862 Engraving",
+          "detail": "Published the very year after Italian Unification, showing the Liri valley exactly as Benedetta's parents knew it."
+        }
+      ],
+      "compareIds": [
+        "art_m_1809_angelantonio_cialone_birth",
+        "art_m_photo_isola_del_liri_cascata"
+      ]
+    },
+    {
+      "id": "art_m_photo_cervaro",
+      "title": "Santuario della Madonna de' Piternis, Cervaro (Cassinate Valley)",
+      "date": "Contemporary (Hometown 1840–1923)",
+      "recordType": "Historic Place Photograph",
+      "category": "place",
+      "branch": "canale",
+      "side": "megan",
+      "place": "Cervaro, Province of Frosinone (Lazio), Italy",
+      "image": "images/m_cervaro_santuario.jpg",
+      "summary": "Landmark hillside sanctuary of Cervaro overlooking the Cassinate valley 7 km east of Monte Cassino — confirmed native comune of Antonio Canale (b. c.1871–1874) and his mother Pasqua Di Ponio.",
+      "citation": "Wikimedia Commons · File:Madonna de Piternis (Cervaro) 02.jpg (CC BY-SA 4.0)",
+      "personIds": [
+        "p_m_antonio_canale",
+        "p_m_pasqua_di_ponio"
+      ],
+      "topics": [
+        {
+          "label": "Cervaro Homeland",
+          "detail": "Hometown of the intermarrying Canale, Di Ponio, Coletta, and Valente clans."
+        }
+      ],
+      "compareIds": [
+        "art_m_1831_1865_cervaro_di_ponio_canale_audit",
+        "art_m_1923_antonio_canale_carmania_manifest"
+      ]
+    },
+    {
+      "id": "art_m_photo_castelliri",
+      "title": "Castelliri (formerly Castelluccio), Liri Valley",
+      "date": "Contemporary (Ancestral Village c.1725–1851)",
+      "recordType": "Historic Place Photograph",
+      "category": "place",
+      "branch": "canale",
+      "side": "megan",
+      "place": "Castelliri (Castelluccio), Province of Frosinone (Lazio), Italy",
+      "image": "images/m_castelliri.jpg",
+      "summary": "Hilltop view of Castelliri (recorded in 19th-century Bourbon registers as Castelluccio), 2 km above Isola del Liri — home to Santa Croce church and fifteen verified Caringi, Galante, Persia, Porretta, Martino, and Pantanella ancestors back to Evangelista Galante (c.1725–1750).",
+      "citation": "Wikimedia Commons · File:Panoramica_castelliri-notte_w1.jpg (CC BY-SA 3.0)",
+      "personIds": [
+        "p_m_evangelista_galante",
+        "p_m_francesco_antonio_galante",
+        "p_m_giuseppe_antonio_caringi",
+        "p_m_vittoria_galante"
+      ],
+      "topics": [
+        {
+          "label": "Generation 10 Cradle",
+          "detail": "Site of the Christmas Day 1828 Galante–Viscogliosi wedding naming 18th-century patriarch Evangelista Galante."
+        }
+      ],
+      "compareIds": [
+        "art_m_1828_galante_viscogliosi_christmas_marriage",
+        "art_m_1851_caringi_galante_marriage_processetti"
+      ]
+    },
+    {
+      "id": "art_m_photo_arpino",
+      "title": "Panorama of Arpino, Overlooking the Liri Valley",
+      "date": "Contemporary (Origin c.1775–1828)",
+      "recordType": "Historic Place Photograph",
+      "category": "place",
+      "branch": "canale",
+      "side": "megan",
+      "place": "Arpino, Province of Frosinone (Lazio), Italy",
+      "image": "images/m_arpino.jpg",
+      "summary": "Ancient Roman and Volscian citadel of Arpino — birthplace around 1805 of Megan's 5× great-grandmother Caterina Viscogliosi (daughter of Carlo Antonio Viscogliosi and Lucia Pantanella).",
+      "citation": "Wikimedia Commons · File:Arpino_panorama.jpg (CC BY-SA 3.0)",
+      "personIds": [
+        "p_m_caterina_viscogliosi",
+        "p_m_carlo_antonio_viscogliosi",
+        "p_m_lucia_pantanella"
+      ],
+      "topics": [
+        {
+          "label": "Birthplace of Cicero",
+          "detail": "Perched 5 km southeast of Isola del Liri; home of the Viscogliosi branch before moving to Castelluccio."
+        }
+      ],
+      "compareIds": [
+        "art_m_1828_galante_viscogliosi_christmas_marriage"
+      ]
+    },
+    {
+      "id": "art_m_photo_carmania_postcard",
+      "title": "Vintage Postcard of Cunard Liner RMS 'Carmania' (Antonio Canale's 1923 Ship)",
+      "date": "Early 20th Century (Voyage 28 Jul – 6 Aug 1923)",
+      "recordType": "Historical Maritime Postcard",
+      "category": "migration",
+      "branch": "canale",
+      "side": "megan",
+      "place": "Liverpool -> New York (North Atlantic)",
+      "image": "images/m_new_york_ellis_island.jpg",
+      "summary": "Public-domain vintage postcard of the Cunard liner RMS Carmania (1905) — the exact steamship aboard which Antonio Canale (age 49, confectioner of Felling-on-Tyne) sailed from Liverpool on 28 July 1923 to New York (arriving 6 August 1923) to join his Cervaro cousin Pasquale Di Ponio in Detroit.",
+      "citation": "Wikimedia Commons · File:The_Cunard_Liner_Carmania_Postcard.jpg (Public Domain)",
+      "personIds": [
+        "p_m_antonio_canale",
+        "p_m_pasqua_di_ponio"
+      ],
+      "topics": [
+        {
+          "label": "RMS Carmania",
+          "detail": "Famous 19,524-ton Cunard turbine liner on which Antonio Canale held 3rd-class Contract Ticket 8831."
+        }
+      ],
+      "compareIds": [
+        "art_m_1923_antonio_canale_carmania_manifest"
+      ]
+    },
+    {
+      "id": "art_m_photo_southwick_fort",
+      "title": "Fort Southwick, Portsdown Hill — 1901 Garrison of Bombardier George Garfield (RGA)",
+      "date": "Contemporary (Garrisoned 1901)",
+      "recordType": "Historic Place Photograph",
+      "category": "place",
+      "branch": "garfield",
+      "side": "megan",
+      "place": "Fort Southwick, Purbrook, Fareham, Hampshire",
+      "image": "images/m_southwick_fort.jpg",
+      "summary": "Victorian Palmerston fortress overlooking Portsmouth Harbour where Bombardier George Garfield (16th Co., Royal Garrison Artillery, veteran of 7 years in India) lived with new bride Mary Mabel Norgate on the 1901 Census.",
+      "citation": "Wikimedia Commons · File:Fort_Southwick_2b.jpg (CC BY 2.0)",
+      "personIds": [
+        "p_m_george_garfield",
+        "p_m_mary_norgate"
+      ],
+      "topics": [
+        {
+          "label": "Palmerston Fort",
+          "detail": "Key Victorian artillery fortress defending Portsmouth Dockyard — later D-Day nerve centre in 1944."
+        }
+      ],
+      "compareIds": [
+        "art_m_1886_1914_george_garfield_wo363"
+      ]
+    },
+    {
+      "id": "art_m_photo_bromsgrove",
+      "title": "Bromsgrove, Worcestershire — Four Generations of Garfield Nail-Makers (c.1734–1886)",
+      "date": "Contemporary (Garfield Homeland 1734–1886)",
+      "recordType": "Historic Place Photograph",
+      "category": "place",
+      "branch": "garfield",
+      "side": "megan",
+      "place": "Bromsgrove & Bournheath, Worcestershire",
+      "image": "images/m_bromsgrove_bournheath.jpg",
+      "summary": "Historic market town of Bromsgrove — parish centre for Bournheath and Catshill, where Megan's patrilineal Garfield ancestors forged hand-made nails from Ralph Garfield (c.1734–1814) through Samuel, David, and young George Garfield (b. 1866).",
+      "citation": "Geograph / Wikimedia Commons · File:The_Strand,_Bromsgrove_-_geograph.org.uk_-_6493592.jpg (CC BY-SA 2.0)",
+      "personIds": [
+        "p_m_ralph_garfield_1734",
+        "p_m_samuel_garfield",
+        "p_m_david_garfield",
+        "p_m_george_garfield"
+      ],
+      "topics": [
+        {
+          "label": "Nailers' Town",
+          "detail": "In Victorian Bromsgrove and Bournheath, entire households — fathers, mothers, and children — forged iron nails in backyard brewhouses."
+        }
+      ],
+      "compareIds": [
+        "art_m_1780_1921_garfield_bromsgrove_lineage"
+      ]
+    },
+    {
+      "id": "art_m_photo_hms_berwick",
+      "title": "Royal Navy Armoured Cruiser HMS 'Berwick' (John George Foster's 1911 Ship)",
+      "date": "c. 1903 – 1914",
+      "recordType": "Historical Naval Photograph",
+      "category": "military",
+      "branch": "canale",
+      "side": "megan",
+      "place": "Gibraltar & Home Waters (Royal Navy)",
+      "image": "images/m_hms_berwick_rn.jpg",
+      "summary": "Public-domain Edwardian photograph of the Monmouth-class armoured cruiser HMS Berwick — aboard which 17-year-old Hull seaman John George Foster (Official No. J.5724) was stationed at Gibraltar on census night, 2 April 1911 (RG14/34972).",
+      "citation": "Wikimedia Commons · File:HMS_Berwick.jpg (Public Domain)",
+      "personIds": [
+        "p_m_john_g_foster"
+      ],
+      "topics": [
+        {
+          "label": "HMS Berwick",
+          "detail": "9,800-ton Monmouth-class armoured cruiser where John George Foster served in 1911."
+        }
+      ],
+      "compareIds": [
+        "art_m_1909_1916_john_foster_rn_j5724"
+      ]
+    },
+    {
+      "id": "art_m_photo_quedlinburg",
+      "title": "Quedlinburg, Saxony-Anhalt — Site of Pte. William Henry Siddall's 1918 WWI POW Camp",
+      "date": "2022 (POW Camp 1918)",
+      "recordType": "Historic Place Photograph",
+      "category": "place",
+      "branch": "jarvis",
+      "side": "megan",
+      "place": "Quedlinburg, Saxony-Anhalt, Germany",
+      "image": "images/m_quedlinburg.jpg",
+      "summary": "Schlossberg and historic quarter of Quedlinburg, Germany — site of the WWI prisoner-of-war camp where Bridlington's Private William Henry Siddall (#235021, 4th Yorks) died in captivity on 12 October 1918 before later reinterment in CWGC Niederzwehren Cemetery, Kassel.",
+      "citation": "Wikimedia Commons · File:Quedlinburg, Schlossberg (November 2022).jpg (CC0 Public Domain)",
+      "personIds": [
+        "p_m_william_henry_siddall"
+      ],
+      "topics": [
+        {
+          "label": "Quedlinburg POW Camp",
+          "detail": "Confirmed by the 3 Jan 1919 Bridlington Free Press & 11 Jan 1919 Hull & East Yorkshire Times."
+        }
+      ],
+      "compareIds": [
+        "art_m_1918_william_henry_siddall_pow"
+      ]
+    },
+    {
+      "id": "art_photo_epping_loughton",
+      "title": "Epping High Street, Essex — Southern Origin of William Turner (b. c.1837)",
+      "date": "Contemporary (Turner Origin c.1837–1851)",
+      "recordType": "Historic Place Photograph",
+      "category": "place",
+      "branch": "webb",
+      "side": "nathan",
+      "place": "Epping & Loughton, Essex",
+      "image": "images/epping_loughton.jpg",
+      "summary": "Historic market town of Epping on the edge of Epping Forest — surprising southern birthplace of agricultural labourer William Turner (son of Loughton widower Charles Turner), who migrated nearly 200 miles north to Fridaythorpe in East Yorkshire.",
+      "citation": "Wikimedia Commons · File:UK_Epping_highstreet.jpg (CC BY-SA 3.0)",
+      "personIds": [
+        "p_charles_turner_epping",
+        "p_william_turner_hutton"
+      ],
+      "topics": [
+        {
+          "label": "Essex to Wolds",
+          "detail": "Unexpected 200-mile cross-country journey uniting Epping Forest with Fridaythorpe."
+        }
+      ],
+      "compareIds": [
+        "art_1831_1939_webb_turner_epping_kilham"
+      ]
+    },
+    {
+      "id": "art_photo_elvington",
+      "title": "Elvington, Near York — Ancestral Village of Nathan's Maternal Thomas Line",
+      "date": "Contemporary (Thomas Line 1840–1881)",
+      "recordType": "Historic Place Photograph",
+      "category": "place",
+      "branch": "thomas",
+      "side": "nathan",
+      "place": "Elvington, North Yorkshire",
+      "image": "images/elvington_york.jpg",
+      "summary": "Leafy Vale of York village on the River Derwent where Acomb-born house waggoner William Thomas and Elvington dressmaker Elizabeth Brown raised six children on Town Street — including Herbert Charles Thomas (1870/71), father of Henry Thomas.",
+      "citation": "Geograph / Wikimedia Commons · File:The_Grey_Horse_Elvington_-_geograph.org.uk_-_7304357.jpg (CC BY-SA 2.0)",
+      "personIds": [
+        "p_herbert_charles_thomas",
+        "p_william_thomas_1833",
+        "p_elizabeth_brown"
+      ],
+      "topics": [
+        {
+          "label": "Thomas Roots",
+          "detail": "Unlocks Nathan's maternal surname line back to 1833 Acomb & Elvington."
+        }
+      ],
+      "compareIds": [
+        "art_1858_1939_thomas_clipson_turner_hull"
+      ]
+    },
+    {
+      "id": "art_photo_fridaythorpe",
+      "title": "St Mary's Church, Fridaythorpe — 1863 Marriage & 1868 Baptism of the Turner Line",
+      "date": "Contemporary (Parish 1863–1881)",
+      "recordType": "Historic Place Photograph",
+      "category": "place",
+      "branch": "webb",
+      "side": "nathan",
+      "place": "Fridaythorpe, East Riding of Yorkshire",
+      "image": "images/fridaythorpe.jpg",
+      "summary": "Norman church of St Mary in Fridaythorpe — highest parish on the Yorkshire Wolds, where Epping-born William Turner married Mary Lakes on 13 July 1863 and baptised son Charles Turner on 18 November 1868.",
+      "citation": "Geograph / Wikimedia Commons · File:St. Mary's Church, Fridaythorpe - geograph.org.uk - 359494.jpg (CC BY-SA 2.0)",
+      "personIds": [
+        "p_william_turner_hutton",
+        "p_mary_lakes",
+        "p_charles_turner"
+      ],
+      "topics": [
+        {
+          "label": "Highest Wolds Parish",
+          "detail": "Chalk-hills church anchoring Nathan's newly unlocked Turner & Lakes line."
+        }
+      ],
+      "compareIds": [
+        "art_1831_1939_webb_turner_epping_kilham"
+      ]
+    },
+    {
+      "id": "art_photo_kilham",
+      "title": "All Saints Church, Kilham — 1831 Davison Marriage & 1921 Orphan Mary Amelia Turner",
+      "date": "Public Domain Historic View (1831–1921)",
+      "recordType": "Historic Place Photograph",
+      "category": "place",
+      "branch": "webb",
+      "side": "nathan",
+      "place": "Kilham, East Riding of Yorkshire",
+      "image": "images/kilham_yorks.jpg",
+      "summary": "Norman-doorway church of All Saints, Kilham — where William Davison and Mary Leadley married in 1831 and baptised Elizabeth Davison in 1837, and where Elizabeth's orphaned granddaughter Mary Amelia Turner worked as a 14-year-old day girl in 1921.",
+      "citation": "Wikimedia Commons · File:Kilham_church.jpg (Public Domain)",
+      "personIds": [
+        "p_william_davison",
+        "p_mary_leadley",
+        "p_elizabeth_davison",
+        "p_mary_amelia_turner"
+      ],
+      "topics": [
+        {
+          "label": "Full-Circle Village",
+          "detail": "Ninety years apart, both great-grandparents and their orphaned great-granddaughter lived in Kilham."
+        }
+      ],
+      "compareIds": [
+        "art_1831_1939_webb_turner_epping_kilham"
+      ]
     }
   ],
   "stories": [
+    {
+      "year": "1661",
+      "era": "Generation 12 · Restoration Hampshire",
+      "place": "All Saints, East Meon, Hampshire",
+      "title": "Beneath the Norman Tower: William Silvester & the East Meon Glaziers",
+      "body": "Less than a year after King Charles II returned to the English throne, on 31 March 1661, William Silvester carried his infant daughter Margery to the twelfth-century Tournai marble font of All Saints, East Meon. That single parchment line ('PR1 2 of 2, Entry #1') pushes Megan's verified ancestry to Generation 12. When Margery married William Norman in January 1682, tragedy followed swiftly — William died in May 1686 leaving a baby son — yet their Norman descendants stayed rooted in East Meon for over a century, rising into a skilled village craft as glaziers across two generations (John Norman, buried as 'Eastmeon, Glazier' in 1804, and his son Joseph).",
+      "personIds": [
+        "p_m_william_silvester_em",
+        "p_m_margery_silvester",
+        "p_m_william_norman_1665",
+        "p_m_john_norman",
+        "p_m_elizabeth_norman"
+      ],
+      "artifactId": "art_m_1661_east_meon_silvester_norman",
+      "side": "megan"
+    },
+    {
+      "year": "1680",
+      "era": "Generation 14 · Reign of King Charles II",
+      "place": "East Dereham, Norfolk",
+      "title": "Five Generations Under One Flint Tower: Charles Lock & Ann Burrell (1680)",
+      "body": "Three hundred and seventeen years before Nathan was born — while King Charles II still sat on the English throne — single man Charles Lock and single woman Ann Burrell stood at the altar of St Nicholas Church in East Dereham on 13 April 1680. Over the next 105 years, five unbroken verified generations of Nathan's ancestors would be baptised and married inside that exact same Norfolk church: daughter Judith Lock (1684), granddaughter Ann Hastings (1715), great-grandson John Secker (1735) and his brother Charles Secker (1740, carrying Charles Lock's name forward), Basket Maker John Secker (1758), and Samuel Secker (1785).",
+      "personIds": [
+        "p_charles_lock_1680",
+        "p_ann_burrell_1680",
+        "p_judith_lock_1684",
+        "p_john_hastings_1707",
+        "p_ann_hastings",
+        "p_john_secker_1712"
+      ],
+      "artifactId": "art_1680_lock_burrell_dereham",
+      "side": "nathan"
+    },
+    {
+      "year": "1682",
+      "era": "Generation 11 · Restoration Hampshire",
+      "place": "East Meon, Hampshire",
+      "title": "Restoration Vows in the South Downs: William Norman & Margery Silvester",
+      "body": "Late in the reign of King Charles II — on 16 January 1682 — William Norman and Margery Silvester (baptised at the same font on 31 March 1661 as daughter of Generation 12 patriarch William Silvester) exchanged marriage vows under the ancient Norman tower of All Saints, East Meon. Over the next two centuries, eight consecutive verified generations of their Silvester, Norman, and Norgate descendants would worship, marry, and labour beside the chalk headwaters of the River Meon.",
+      "personIds": [
+        "p_m_william_norman_1665",
+        "p_m_margery_silvester",
+        "p_m_william_norman_1685"
+      ],
+      "artifactId": "art_m_1682_east_meon_norman",
+      "side": "megan"
+    },
+    {
+      "year": "1697",
+      "era": "Generation 11 · Stuart Monmouthshire",
+      "place": "Llanddewi Rhydderch, Monmouthshire",
+      "title": "Four Thomas Gwenlans in the Latin Register of Llanddewi Rhydderch",
+      "body": "Three miles east of Abergavenny, the tiny church of St David at Llanddewi Rhydderch kept its records in rolling Latin and crisp seventeenth-century English. Beginning with the 1697 baptism of 'Lewis, ye son of Thomas wenlan' and continuing through burials of Thomas (1723) and his widow Anna ('Vidua', 1724), a 1725 Latin wedding to Maria Charles, and the 1759 banns signed 'Thos x Gwenlan & Anne x Powell', Sir Joseph Bradney's 1919 transcript preserves eleven full generations of Sonia Clarke's maternal line.",
+      "personIds": [
+        "p_m_thomas_gwenlan_1670",
+        "p_m_anna_gwenlan",
+        "p_m_thomas_gwenlan_1700",
+        "p_m_thomas_gwenlan_1729"
+      ],
+      "artifactId": "art_m_1697_bradney_gwenlan",
+      "side": "megan"
+    },
+    {
+      "year": "1726",
+      "era": "Generation 11 · Georgian Norfolk",
+      "place": "East Tuddenham, Norfolk",
+      "title": "Mary Lemmon & the East Tuddenham Mears Patriarch",
+      "body": "Fourteen years before Stephen Mears's 1740 baptism, East Tuddenham Archdeacon's Transcripts preserve the marriage of single parishioners James Meares and Mary Lemmon on 15 July 1726 at All Saints Church. Together they raised Charles (1726/27), Timothy (1727/28), James (1735), Stephen (1740), and Mary (1743) in East Tuddenham, where Mary was laid to rest forty years after her wedding on 3 November 1766.",
+      "personIds": [
+        "p_james_mears",
+        "p_mary_mears_sr",
+        "p_stephen_mears"
+      ],
+      "artifactId": "art_1726_meares_lemmon_tuddenham",
+      "side": "nathan"
+    },
     {
       "year": "1734",
       "era": "Generation 12 · Georgian Norfolk",
@@ -25728,6 +33609,88 @@ window.FAMILY_DATA = {
       "side": "nathan"
     },
     {
+      "year": "1748",
+      "era": "Generation 10 · Trentside North Lincolnshire",
+      "place": "Burton-upon-Stather & Nettleton, Lincolnshire",
+      "title": "The Weaver's Daughter Who Became a Midwife: Margaret Drake (1748–1861)",
+      "body": "Widowed at 35 when George Ashley died in South Kelsey in February 1837, Margaret vanished from standard Ashley indexes — until the 1841 Nettleton census revealed she had remarried labourer William Anyan in Q1 1840, keeping her four young Ashley children together under one roof. Her Nettleton marriage register explicitly named her father 'Francis Drake', and her 1851/1861 censuses (working as a village Maternity Nurse!) revealed her birthplace: Burton-upon-Stather. There St Andrew's registers unlocked three full generations — weaver Francis Drake & Jane Twidale (m. 1783), parents Thomas & Mary Twidle (1754–63), and grandparents John Drake & Ann Drinkal, married 10 November 1748!",
+      "personIds": [
+        "p_m_john_drake_1748",
+        "p_m_ann_drinkal_1748",
+        "p_m_francis_drake_1762",
+        "p_m_jane_twidale_1763",
+        "p_m_margaret_drakes"
+      ],
+      "artifactId": "art_m_1748_1840_drake_twidale_nettleton",
+      "side": "megan"
+    },
+    {
+      "year": "1751",
+      "era": "Generation 10 · Georgian Lincolnshire",
+      "place": "Keddington & Little Cawthorpe, Lincolnshire",
+      "title": "A Boxing Day Wedding & the Hidden Name 'Jemima'",
+      "body": "On Boxing Day 1751, John Locking and Elizabeth Andrew wed at St Margaret's Church in Keddington before settling four miles south in the tiny Lincolnshire Wolds parish of Little Cawthorpe — naming their eldest son Andrew Locking in 1755 after his mother's maiden surname. Their youngest son William (1768) married Jemima, whose daughter Hannah gave birth at age fifteen to base-born Jane Locking (bap. 15 Nov 1807). Sixty years later in Hull, Jane honoured the grandmother she had left behind in Little Cawthorpe by naming her own youngest daughter Jemima Whorter — leaving an unmistakable trail across four generations.",
+      "personIds": [
+        "p_m_john_locking_1751",
+        "p_m_elizabeth_andrew",
+        "p_m_william_locking_1768",
+        "p_m_jemima_locking",
+        "p_m_hannah_locking",
+        "p_m_jane_locking"
+      ],
+      "artifactId": "art_m_1807_jane_locking",
+      "side": "megan"
+    },
+    {
+      "year": "1751",
+      "era": "Generations 8–9 · Georgian South Downs",
+      "place": "Oxenbourne & Frogmore, East Meon, Hampshire",
+      "title": "Oxenbourne to Frogmore: Three Generations of Norgates Before Henry",
+      "body": "Long before Henry Norgate married Lucy Norman in 1832 — and witnessed his new brother-in-law Robert Norman's wedding to Elizabeth Chace forty-eight hours later — two earlier generations of Norgates had already worked the chalk hills of East Meon. Henry's grandparents Henry Norgate and Mary Sharps wed at All Saints on 7 November 1751; though Henry died a parish pauper in 1787, Mary lived on at Oxenbourne to the astonishing age of ninety-one (buried 1818). Their son William (1766–1840) married Mary Rogers (daughter of James Rodgers & Hannah Chace, wed 1762) in 1795; after losing infant twin daughters in January 1796, they raised four sons around Frogmore, including Henry (baptised 18 November 1804).",
+      "personIds": [
+        "p_m_henry_norgate_1725",
+        "p_m_mary_sharps",
+        "p_m_james_rodgers",
+        "p_m_hannah_chace",
+        "p_m_william_norgate_1766",
+        "p_m_mary_rogers",
+        "p_m_henry_norgate"
+      ],
+      "artifactId": "art_m_1751_1804_east_meon_norgate_rogers",
+      "side": "megan"
+    },
+    {
+      "year": "1758",
+      "era": "Generation 11 · Georgian Craftsmanship",
+      "place": "East Dereham, Norfolk",
+      "title": "The Clockmaker Whose Clocks Still Sell at Sotheby's: John Wenham of East Dereham",
+      "body": "When Basket Maker John Secker married Mary Wenham by licence at St Nicholas, East Dereham on 5 July 1782, the bride's father signed the register as Witness #1: John Wenham (c.1732–1823), explicitly inscribed as 'Clockmaker' upon his burial aged 91 (Entry #544, 6 May 1823) and 'Watchmaker' upon his widow Martha's burial in 1825. Celebrated by horologists as one of Georgian Norfolk's master clockmakers, 'Jno. Wenham, Dereham' crafted eight-foot inlaid mahogany and oak longcase clocks and gold-and-silver verge fusee pocket watches that still command international auctions at Sotheby's and Bonhams today — while his wife Elizabeth Andrews (1734–1778) anchors a second seventeenth-century East Dereham line back to George Andrews & Mary Sturmy's 9 December 1695 marriage!",
+      "personIds": [
+        "p_john_wenham_1732",
+        "p_elizabeth_andrews_1734",
+        "p_mary_wenham",
+        "p_john_secker_1758",
+        "p_henry_andrews_1700",
+        "p_george_andrews_1695"
+      ],
+      "artifactId": "art_1758_1823_wenham_clockmaker",
+      "side": "nathan"
+    },
+    {
+      "year": "1765",
+      "era": "Generation 10 · Georgian Lincolnshire",
+      "place": "Caistor, Lincolnshire",
+      "title": "A Century Inside Roman-Walled Caistor: Thomas & Mary Alcock",
+      "body": "Born around 1739/40 during the reign of King George II, Thomas Alcock and his wife Mary planted deep roots inside the hilltop market town of Caistor on the Lincolnshire Wolds. Between 1765 and 1780 they carried sons Thomas, Robert, and Edward to the medieval font of St Peter & St Paul's Church — beginning four consecutive generations of Alcock baptisms, weddings, and burials beneath the same limestone tower spanning nearly a full century until Ann Alcock's burial in 1861.",
+      "personIds": [
+        "p_m_thomas_alcock",
+        "p_m_mary_alcock",
+        "p_m_edward_alcock"
+      ],
+      "artifactId": "art_m_canale_1765_1861_caistor_parish",
+      "side": "megan"
+    },
+    {
       "year": "1767",
       "era": "Generation 10 · Twin November Weddings",
       "place": "Foulsham & Wymondham Abbey, Norfolk",
@@ -25741,6 +33704,36 @@ window.FAMILY_DATA = {
       ],
       "artifactId": "art_photo_wymondham_abbey",
       "side": "nathan"
+    },
+    {
+      "year": "1790",
+      "era": "Generation 8 · Georgian Hampshire",
+      "place": "Warnford, Hampshire",
+      "title": "A Father's Consent Under Hardwicke's Act: The 1790 Warnford Licence",
+      "body": "On 14 July 1790 — one year to the day after the storming of the Bastille — 30-year-old Warnford labourer and widower Thomas Norman applied to the Bishop of Winchester for a licence to marry 20-year-old Hannah Pink. Because Hannah was legally a minor under Hardwicke's Marriage Act of 1753, her father John Pink formally stood forth to record his consent — unlocking a rare 18th-century occupation and an extra generation in one crisp archival line.",
+      "personIds": [
+        "p_m_thomas_norman",
+        "p_m_hannah_pink",
+        "p_m_john_pink"
+      ],
+      "artifactId": "art_m_1790_winchester_licence",
+      "side": "megan"
+    },
+    {
+      "year": "1800",
+      "era": "Generation 8 · Trentside Villages",
+      "place": "Blyton & Beckingham, Nottinghamshire",
+      "title": "The Huckster & Cheesemonger of Beckingham",
+      "body": "On 10 September 1800, George Bradley of Beckingham crossed the River Trent to St Martin's Church in Blyton, Lincolnshire to marry Sarah Bemrose. Back in Beckingham, post-1813 parish registers preserve his lively Georgian trades — 'Huckster' in 1812 and 'Cheese Monger' in 1815 and 1818. His daughter Sarah Bradley (1809) married Beckingham labourer Joseph Gray in 1830; after enduring the winter loss of two toddlers within thirteen days (1839–40), their surviving daughter Anne Gray (1835) travelled down the Trent to Hull and married marble mason George Christopher.",
+      "personIds": [
+        "p_m_george_bradley",
+        "p_m_sarah_bemrose",
+        "p_m_sarah_bradley",
+        "p_m_joseph_gray",
+        "p_m_ann_gray"
+      ],
+      "artifactId": "art_m_1800_bradley_bemrose",
+      "side": "megan"
     },
     {
       "year": "1802",
@@ -25770,6 +33763,150 @@ window.FAMILY_DATA = {
       ],
       "artifactId": "art_1808_secker_mears_bap",
       "side": "nathan"
+    },
+    {
+      "year": "1809",
+      "era": "Napoleonic Kingdom of Naples",
+      "place": "Isola del Liri, Terra di Lavoro, Italy",
+      "title": "The Napoleonic Margin Note That Unlocked Six Italian Generations (1809–1878)",
+      "body": "When Benedetta Cialone's exact birth date on the 1939 England & Wales Register — 27 May 1875 — was matched to Act 98 in Isola del Liri's 1875 civil birth register, it revealed a startling twist: her peasant father Angelantonio Cialone was already in his mid-sixties when she was born to his 22-year-old second wife, Eleonora Caringi. Tracing their 18 August 1872 marriage back sixty-three years led straight to the very first year of Italian civil registration under Napoleon's brother-in-law, King Joachim Murat of Naples. There, in Isola's 1809 birth register (Act 13, 1 June 1809), sat Angelo Antonio Cialone's original birth record — and inscribed neatly beneath the mayor's signature was an official Caserta archive annotation written on 11 February 1878 explicitly confirming his 18 August 1872 marriage to Eleonora Caringi. That single 43-year age gap vaulted the family tree instantaneously from Victorian Hull straight back to the Kingdom of Naples of the 1740s.",
+      "personIds": [
+        "p_m_benedetta_cialone",
+        "p_m_angelantonio_cialone",
+        "p_m_eleonora_caringi",
+        "p_m_antonio_cialone",
+        "p_m_antonia_altobelli"
+      ],
+      "artifactId": "art_m_1809_angelantonio_cialone_birth",
+      "side": "megan"
+    },
+    {
+      "year": "1814",
+      "era": "Generations 7–8 · Napoleonic Yorkshire",
+      "place": "Norton-juxta-Malton, East Riding of Yorkshire",
+      "title": "Yorkshire Roots by the Derwent: Hildreth & Stamper",
+      "body": "While Napoleon's wars drew to a close in 1814, two future spouses were born in the same East Riding parish of Norton-juxta-Malton: brickmaker-to-be Francis Hildreth (son of Richard & Susannah) and Elizabeth Stamper (baptised 8 August 1814 to Robert Stamper & Ann Sharp). Their 1840 Norton marriage brought four children before Elizabeth's death in 1847 sent widowed Francis — newly remarried to Ellen Stamper — across the Humber in search of work in the Lincolnshire clay pits.",
+      "personIds": [
+        "p_m_francis_hildreth",
+        "p_m_elizabeth_stamper",
+        "p_m_richard_hildreth",
+        "p_m_robert_stamper"
+      ],
+      "artifactId": "art_m_canale_1814_1849_norton",
+      "side": "megan"
+    },
+    {
+      "year": "1815",
+      "era": "Generation 7 · Bridlington Harbour",
+      "place": "Bridlington Priory & Rope Walk, Bridlington Quay",
+      "title": "The Siddall Shipwrights & the Coble 'Three Brothers'",
+      "body": "Two months before Waterloo, Scarborough-born shipwright Thomas Siddall married Bridlington-born Elizabeth Jackson at Bridlington Priory on 8 April 1815 — launching a century-long Bridlington boatbuilding dynasty. Thomas was still listed as a working Ship Carpenter at 7 Rope Walk at age 79 (1871), while Elizabeth lived to 96 (1888). Their three sons — William (Master Boat Builder), Francis, and Jackson (Ship's Carpenter) — worked side by side on North Street, and Francis's son Baker Siddall crafted Bridlington's celebrated 1912 sailing coble 'Three Brothers' (National Historic Vessel No. 2463), which still sails out of Bridlington Harbour today.",
+      "personIds": [
+        "p_m_thomas_siddall_1792",
+        "p_m_elizabeth_jackson",
+        "p_m_jackson_siddall",
+        "p_m_william_siddall_1820",
+        "p_m_francis_siddall_1828",
+        "p_m_baker_siddall"
+      ],
+      "artifactId": "art_m_1912_three_brothers_coble",
+      "side": "megan"
+    },
+    {
+      "year": "1822",
+      "era": "Generation 8 · Regency Humber Shore",
+      "place": "South Ferriby & South Kelsey, Lincolnshire",
+      "title": "First Footsteps in South Ferriby: George Ashley & Margaret Drakes",
+      "body": "On 27 August 1822, Barton-upon-Humber bachelor George Ashley married South Ferriby spinster Margaret Drakes at St Nicholas's Church beside the Humber estuary. Settling south in South Kelsey, George worked as a labourer and welcomed son Joseph in 1833 before dying prematurely at age 37 in February 1837 — never knowing that his son and granddaughter would one day return to Margaret's home village of South Ferriby to meet a Yorkshire brickmaker.",
+      "personIds": [
+        "p_m_george_ashley",
+        "p_m_margaret_drakes",
+        "p_m_joseph_ashley"
+      ],
+      "artifactId": "art_m_canale_1822_1837_ashley",
+      "side": "megan"
+    },
+    {
+      "year": "1828",
+      "era": "Kingdom of the Two Sicilies",
+      "place": "Castelluccio (Castelliri) & Arpino, Terra di Lavoro, Italy",
+      "title": "Christmas Day at Santa Croce: A Sibling-Swap Alliance & a 1700s Patriarch",
+      "body": "On 18 December 1824 in the hilltop village of Castelluccio (today Castelliri, two kilometres above Isola del Liri), Vincenzo Viscogliosi married Lucia Galante. Almost exactly four years later — on Christmas Day, 25 December 1828 — Vincenzo's Arpino-born sister Caterina Viscogliosi married Lucia's brother Francesco Antonio Galante at the parish church of Santa Croce, completing a classic southern Italian brother-sister double alliance (with local landowner Vincenzo Cialone signing as witness). Because both Francesco's father Loreto Galante and his paternal grandfather Evangelista Galante had already passed away, the Bourbon civil code required Francesco to file both death certificates — preserving the name of Megan's maternal 7× great-grandfather Evangelista Galante (born c. 1725–1750). Thirty-two days after the Christmas wedding, Caterina gave birth to Vittoria Galante, whose own 1851 marriage packet in Castelluccio preserved four generations of Caringi, Persia, Porretta, and Martino forebears.",
+      "personIds": [
+        "p_m_francesco_antonio_galante",
+        "p_m_caterina_viscogliosi",
+        "p_m_evangelista_galante",
+        "p_m_loreto_galante",
+        "p_m_vittoria_galante",
+        "p_m_giuseppe_antonio_caringi"
+      ],
+      "artifactId": "art_m_1828_galante_viscogliosi_christmas_marriage",
+      "side": "megan"
+    },
+    {
+      "year": "1829",
+      "era": "Generation 7 · Humber Shipbuilding",
+      "place": "Louth, Lincolnshire & Drypool/Sculcoates, Hull",
+      "title": "From Louth Ship's Carpenter to Hull Marine Architect",
+      "body": "Hull-born ship's carpenter John Whorter was working along the Louth Navigation canal in Lincolnshire when he married Jane Locking at St James, Louth on 19 February 1829. Returning to Hull by 1834, he rose from Drypool Shipwright (1861) to the prestigious title of 'Shipwright & Marine Architect' at 1 Hudson's Terrace in West Sculcoates by 1871, while his eldest son Thomas became a Master Joiner and daughter Mary Ann trained as a milliner before marrying paper hanger Robert Jarvis.",
+      "personIds": [
+        "p_m_john_whorter",
+        "p_m_jane_locking",
+        "p_m_thomas_whorter_1829",
+        "p_m_mary_ann_whorter"
+      ],
+      "artifactId": "art_m_1861_drypool_whorter",
+      "side": "megan"
+    },
+    {
+      "year": "1840",
+      "era": "Generations 6–8 · Early Victorian Hampshire",
+      "place": "East Meon & West Meon, Hampshire",
+      "title": "A Double Sibling Wedding & the Under-Keeper of Westbury House",
+      "body": "On 12 December 1840, All Saints, East Meon hosted a remarkable double family wedding: Entries #35 and #36 record Riplington labourer Jonas Nash Jr. (son of gamekeeper and later estate bailiff Jonas Nash Sr.) marrying Harriett Hasted (daughter of Privett woodman Henry Hasted), immediately followed at the same altar by Harriett's brother Henry Hasted Jr. marrying Jonas's sister Ann Nash. Moving two miles west to West Meon — where daughter Jane Nash was born on 28 October 1843 — Jonas served as 'Under keeper to the Hon T.W. Gage' of Westbury House before returning to East Meon by 1861, bringing Jane directly into the parish of her future husband George Norgate.",
+      "personIds": [
+        "p_m_jonas_nash_sr",
+        "p_m_elizabeth_nash_1789",
+        "p_m_henry_hasted",
+        "p_m_jonas_nash_jr",
+        "p_m_harriett_hasted",
+        "p_m_jane_nash",
+        "p_m_george_norgate"
+      ],
+      "artifactId": "art_m_1840_east_meon_double_wedding",
+      "side": "megan"
+    },
+    {
+      "year": "1851",
+      "era": "Generation 6–9 · Wolds Estates & Cross-Country Journeys",
+      "place": "Nunburnholme, Barmby on the Moor, Epping (Essex) & Fridaythorpe",
+      "title": "347- & 560-Acre Wolds Farms, Ann Frear's True Father & an Essex Journey North",
+      "body": "Original Victorian parish registers reshaped two branches of Nathan's Yorkshire archive at once. In Barmby on the Moor, the 28 April 1853 church marriage register proved Ann Frear's father was Thomas Frear (with wife Hannah in 1841 Nunburnholme) — replacing an earlier 1841 census hypothesis — while 1851 Nunburnholme censuses revealed widow Elizabeth Brigham (née Revis) farming 347 acres and Dorothy Pape's uncle John Pipes farming 560 acres! Meanwhile, a 200-mile surprise emerged on Nathan's maternal Webb–Turner line: Fridaythorpe labourer William Turner (m. Mary Lakes, 1863) had grown up in Epping & Loughton, Essex with widower father Charles Turner!",
+      "personIds": [
+        "p_ann_frear",
+        "p_thomas_frear",
+        "p_elizabeth_revis",
+        "p_elizabeth_pipes",
+        "p_william_turner_hutton",
+        "p_charles_turner_epping"
+      ],
+      "artifactId": "art_1808_1853_nunburnholme_farms_frear_correction",
+      "side": "nathan"
+    },
+    {
+      "year": "1851",
+      "era": "Generations 8–9 · Victorian Caistor",
+      "place": "South Street, Caistor, Lincolnshire",
+      "title": "Fifty Years on South Street: Three Alcock Generations",
+      "body": "On census night 30 March 1851, seventy-one-year-old agricultural labourer Edward Alcock and his wife Ann Parkinson (74) lived on South Street, Caistor — just doors from their son Robert Alcock (40), who remained on South Street across five consecutive censuses from 1841 until 1891, when he was an 83-year-old widower cared for by his daughter. Edward died on Christmas Day 1860 aged 80, followed ten months later by Ann aged 84 after fifty-eight years of marriage.",
+      "personIds": [
+        "p_m_edward_alcock",
+        "p_m_ann_parkinson",
+        "p_m_robert_alcock",
+        "p_m_elizabeth_alcock"
+      ],
+      "artifactId": "art_m_canale_1841_1891_caistor_south_st",
+      "side": "megan"
     },
     {
       "year": "1851",
@@ -25820,6 +33957,90 @@ window.FAMILY_DATA = {
       "side": "nathan"
     },
     {
+      "year": "1861",
+      "era": "Generations 6–7 · Victorian Chilterns",
+      "place": "Hughenden & Great Marlow, Buckinghamshire",
+      "title": "Beechwood Chair Makers & Bucks Pillow Lace Makers",
+      "body": "In April 1861 two neighbouring cottages in Hughenden captured the twin cottage crafts of the Buckinghamshire Chilterns: at Boss Lane, Berkshire-born farm labourer Charles Hatt and lace-maker Hannah raised three Chair Maker sons and a Lace Maker daughter; minutes away at Wycombe Heath, their son Joseph ran a country carrier cart while his wife Lucy Ann made pillow lace. A generation later in Great Marlow, future in-law William Steele polished those very Chiltern Windsor chairs.",
+      "personIds": [
+        "p_m_charles_hatt",
+        "p_m_hannah_hatt",
+        "p_m_joseph_hatt",
+        "p_m_lucy_dixon",
+        "p_m_william_steele"
+      ],
+      "artifactId": "art_m_1861_hughenden_hatts",
+      "side": "megan"
+    },
+    {
+      "year": "1861",
+      "era": "Generations 6–7 · Victorian Chilterns",
+      "place": "Lane End & Little Missenden, Buckinghamshire",
+      "title": "Beechwood Chairmakers & Widowed Laundresses: Lane End and Windsor Lane",
+      "body": "Across the beechwoods of Buckinghamshire, newly verified census and civil records reveal parallel lives of craft and quiet grit. At Lane End in West Wycombe in 1861, chair maker Robert Rolfe and his three teenage sons shaped chair parts while Oxfordshire-born wife Harriet (née Dell) worked pillow lace beside ten-year-old Rosa Anne Rolfe. A few miles north on Windsor Lane in Little Missenden thirty years later, newly widowed Lucy Ann Hatt (née Dixon) — her husband Joseph having died in spring 1890 aged 52 — had traded her lace pillow for a washboard, earning her living as a laundress and charwoman while caring for her disabled daughter Margaret and twelve-year-old shepherd grandson Alfred.",
+      "personIds": [
+        "p_m_robert_rolfe",
+        "p_m_harriet_dell",
+        "p_m_rosa_rolfe",
+        "p_m_joseph_hatt",
+        "p_m_lucy_dixon",
+        "p_m_charles_hatt",
+        "p_m_hannah_hatt"
+      ],
+      "artifactId": "art_m_1861_lane_end_rolfe_chairmakers",
+      "side": "megan"
+    },
+    {
+      "year": "1861",
+      "era": "Generations 6–7 · South Downs Hampshire",
+      "place": "1 Spring Head, East Meon, Hampshire",
+      "title": "Beside the Headwaters of the Meon: Henry & George Norgate",
+      "body": "Living at 1 Spring Head beside the chalk springs of the River Meon in 1861, agricultural labourers Henry Norgate (56) and his son George (22) represented the final generation of East Meon farmhands before George married West Meon bride Jane Nash and moved down toward Portsmouth Harbour and Havant — where their daughter Mary Mabel would marry George Garfield forty years later.",
+      "personIds": [
+        "p_m_henry_norgate",
+        "p_m_lucy_norman",
+        "p_m_george_norgate"
+      ],
+      "artifactId": "art_m_1861_east_meon_norgate",
+      "side": "megan"
+    },
+    {
+      "year": "1861",
+      "era": "Generation 6 · The Lincolnshire Fens to Yorkshire",
+      "place": "Long Sutton, Weston & Bridlington",
+      "title": "Nineteen Doors Apart in Weston: A Blacksmith's Journey North",
+      "body": "Three generations of Fenland Wilsons — from labourer Ramford Wilson (m. 1786) to Long Sutton farrier William Wilson at 2 Crosses — culminated in twenty-three-year-old master blacksmith William Wilson (b. 1838). On 7 April 1861, William lodged on the Turnpike in tiny Weston, Lincolnshire just nineteen census schedules away from twenty-two-year-old Spalding-born charwoman Elizabeth Jane Russell on Little Drove. Married in Spalding eight months later, they forged northward across the Humber — stopping in Cottingham (1863) and Patrington (1865, where Leonora Wilson was born) before settling on Ings Lane in Bridlington by 1867.",
+      "personIds": [
+        "p_m_ramford_wilson",
+        "p_m_elizabeth_burton",
+        "p_m_william_wilson_1802",
+        "p_m_elizabeth_howard",
+        "p_m_william_wilson_1838",
+        "p_m_elizabeth_jane_russell",
+        "p_m_leonora_wilson"
+      ],
+      "artifactId": "art_m_1861_weston_wilson_russell",
+      "side": "megan"
+    },
+    {
+      "year": "1861",
+      "era": "Generation 6 · Victorian Hull",
+      "place": "Waterloo Street & Russell Place, West Sculcoates",
+      "title": "Two Streets Apart in Victorian Sculcoates",
+      "body": "On census night in April 1861, two families destined to unite thirty-four years later were already living just two streets apart inside St Paul's, West Sculcoates. At 8 Waterloo Street, Master Paper Hanger (later Paper Hanging Merchant) Robert Jarvis Sr. and his Gainsborough-born wife Harriett worked alongside sons William and Robert Jr. Around the corner at 14 Russell Place, City of London-born Outdoor Officer of H.M. Customs Charles John Christopher shared a roof with his journeyman marble-mason son George Christopher and Beckingham-born daughter-in-law Ann Gray.",
+      "personIds": [
+        "p_m_robert_jarvis_1814",
+        "p_m_harriett_jarvis",
+        "p_m_robert_jarvis_1839",
+        "p_m_charles_john_christopher",
+        "p_m_jane_christopher",
+        "p_m_george_christopher",
+        "p_m_ann_gray"
+      ],
+      "artifactId": "art_m_1861_sculcoates_jarvis_christopher",
+      "side": "megan"
+    },
+    {
       "year": "1863",
       "era": "Generation 6 · Filey Bay",
       "place": "Filey Parish Church, Yorkshire",
@@ -25853,171 +34074,32 @@ window.FAMILY_DATA = {
       "side": "nathan"
     },
     {
-      "year": "1881",
-      "era": "Generation 6–8 · The Great Northward Move",
-      "place": "Norfolk → Newington, Kingston upon Hull",
-      "title": "120 Miles North: Leaving Norfolk's Fields for Victorian Hull",
-      "body": "Hit hard by the Great Agricultural Depression of the 1870s, Charles and Sarah Ann Mears uprooted their Norfolk household from High Green, Runhall and moved 120 miles north to the booming Humber port of Hull — bringing not only teenage son Fergus, who wed Hull-born Maria Welburn in 1884, but even Charles's elderly father Samuel Secker Mears, who lived out his final years in Hull until age 80 (1888)!",
+      "year": "1871",
+      "era": "Generations 6–7 · The Humber Clay Pits",
+      "place": "South Ferriby, Lincolnshire",
+      "title": "Where Clay Met Brick: The South Ferriby Convergence",
+      "body": "In April 1871, the census enumerator for South Ferriby recorded two families within the exact same village walk: Yorkshire brickmakers Francis and Henry ('Harry') Hildreth at Ferriby Sluice, and Lincolnshire brickyard labourer Joseph Ashley (formerly a South Kelsey marine store dealer) with Caistor-born wife Elizabeth in The Village. Nine months later — on 27 December 1871 — Joseph's daughter Ann Ashley, fresh from domestic service at her uncle's Waddingham farm, married Henry Hildreth in South Ferriby.",
       "personIds": [
-        "p_charles_mears",
-        "p_sarah_ann_long",
-        "p_fergus_mears",
-        "p_maria_welburn",
-        "p_samuel_secker_mears"
+        "p_m_francis_hildreth",
+        "p_m_henry_hildreth",
+        "p_m_joseph_ashley",
+        "p_m_ann_ashley"
       ],
-      "artifactId": "art_photo_hull_minster",
-      "side": "nathan"
-    },
-    {
-      "year": "1905",
-      "era": "Generation 6 · North Atlantic Tragedy",
-      "place": "Cape Portland (Dyrhólaey), South Coast of Iceland",
-      "title": "Lost Off Iceland — Second Hand Fergus Mears & Steam Trawler 'Brough'",
-      "body": "Having journeyed 120 miles from rural Runhall, Norfolk to Hull as a youth, Fergus Mears rose to Second Hand (second-in-command) aboard the Beverley-built Hull iron steam trawler 'Brough' (No. 110774). Sailing out of Hull on 2 February 1905 for the Icelandic winter fishing grounds, 'Brough' ran aground near Cape Portland / Sandvik Bay on 11–12 February; Fergus Mears (~38) and spare hand Arthur Mingay perished on the weather watch, triggering a formal Board of Trade wreck inquiry in Hull.",
-      "personIds": [
-        "p_fergus_mears",
-        "p_maria_welburn",
-        "p_alice_mears"
-      ],
-      "artifactId": "art_1905_brough_iceland",
-      "side": "nathan"
-    },
-    {
-      "year": "1918",
-      "era": "Generation 5 · World War I at Sea",
-      "place": "Off Spurn Point, North Sea (Tower Hill Memorial)",
-      "title": "Like Father, Like Son — Third Hand Alfred Welburn Mears & HMT 'Egret'",
-      "body": "Thirteen years after losing his father off Iceland, 22-year-old Alfred Welburn Mears (younger brother of Alice M Mears) served in the Mercantile Marine as Third Hand aboard the Hull steam trawler 'Egret' (H.21). On 1 June 1918, two miles east-by-north of Spurn Lightvessel, 'Egret' was torpedoed and sunk without warning with 11 crew lost. His grieving mother Maria Mears of 3 Fern Grove, Harrow Street, Hull had now lost both husband and son to the North Sea; Alfred is commemorated forever on London's Tower Hill Memorial.",
-      "personIds": [
-        "p_alfred_welburn_mears",
-        "p_maria_welburn",
-        "p_alice_mears"
-      ],
-      "artifactId": "art_1918_egret_ww1",
-      "side": "nathan"
-    },
-    {
-      "year": "1920",
-      "era": "Generation 4 · Post-War Bridlington",
-      "place": "Bridlington & Sculcoates, Yorkshire",
-      "title": "The Interwar Generation Takes Root Along the Coast",
-      "body": "After World War I, Beverley-born Thomas Matthew Brigham married Bridlington-born Nora Moore Fletcher (1919), welcoming Jean Brookes Brigham on 5 April 1920; George Stellings Allison Jr married Eliza Margaret Woodhead in Bridlington (1923); Thomas Webb married Driffield-born Mary Amelia Turner in Bridlington (1933); and Henry Thomas married Hull-born Eveline Turner in Sculcoates (1936) before settling in Bridlington.",
-      "personIds": [
-        "p_jean_brigham",
-        "p_george_allison_jr",
-        "p_eliza_woodhead",
-        "p_henry_thomas",
-        "p_eveline_turner",
-        "p_thomas_webb",
-        "p_mary_amelia_turner"
-      ],
-      "artifactId": "art_photo_bridlington_priory",
-      "side": "nathan"
-    },
-    {
-      "year": "1965",
-      "era": "Generation 2–3 · The Buckrose Convergence",
-      "place": "Buckrose (Yorkshire) → Wiltshire → Yorkshire",
-      "title": "Four Grandparents, One District — And a Wiltshire Detour",
-      "body": "Remarkably, both sets of Nathan's grandparents married in Buckrose, East Riding of Yorkshire: Allan C Thomas & Joyce Webb in Q1 1960, and Allan J Wilson & Doreen Allison in Q2 1965. Allan and Doreen spent the late 1960s and early 1970s south in Wiltshire — where Matthew (Marlborough, 1967) and Mark (Swindon, 1971) were born — before returning north to Yorkshire, where Mark met Buckrose-born Samantha Jane Thomas.",
-      "personIds": [
-        "p_allan_j_wilson",
-        "p_doreen_allison",
-        "p_allan_c_thomas",
-        "p_joyce_webb",
-        "p_mark_wilson",
-        "p_matthew_wilson",
-        "p_samantha_thomas"
-      ],
-      "artifactId": "art_1965_buckrose_convergence",
-      "side": "nathan"
-    },
-    {
-      "year": "1997",
-      "era": "Generation 1 · The Archive Center",
-      "place": "Yorkshire, England",
-      "title": "Nathan Mark Wilson — Fourteen Generations Converge",
-      "body": "Born on 3 July 1997 — only months after his Bridlington great-grandmother Jean Brookes Brigham passed away at 76 — Nathan Mark Wilson unites four centuries of English regional history: Yorkshire Wolds labourers and fellmongers, Bridlington master butchers and joiners, a Victorian Hull horn shavings manufacturer, a Georgian Norfolk clockmaker, and fourteen verified generations reaching back to Charles Lock & Ann Burrell in 1680 East Dereham.",
-      "personIds": [
-        "p_nathan",
-        "p_sophie_wilson",
-        "p_mark_wilson",
-        "p_samantha_thomas"
-      ],
-      "artifactId": "art_photo_bridlington",
-      "side": "nathan"
-    },
-    {
-      "year": "1682",
-      "era": "Generation 11 · Restoration Hampshire",
-      "place": "East Meon, Hampshire",
-      "title": "Restoration Vows in the South Downs: William Norman & Margery Silvester",
-      "body": "Late in the reign of King Charles II — on 16 January 1682 — William Norman and Margery Silvester (baptised at the same font on 31 March 1661 as daughter of Generation 12 patriarch William Silvester) exchanged marriage vows under the ancient Norman tower of All Saints, East Meon. Over the next two centuries, eight consecutive verified generations of their Silvester, Norman, and Norgate descendants would worship, marry, and labour beside the chalk headwaters of the River Meon.",
-      "personIds": [
-        "p_m_william_norman_1665",
-        "p_m_margery_silvester",
-        "p_m_william_norman_1685"
-      ],
-      "artifactId": "art_m_1682_east_meon_norman",
+      "artifactId": "art_m_canale_1871_south_ferriby",
       "side": "megan"
     },
     {
-      "year": "1697",
-      "era": "Generation 11 · Stuart Monmouthshire",
-      "place": "Llanddewi Rhydderch, Monmouthshire",
-      "title": "Four Thomas Gwenlans in the Latin Register of Llanddewi Rhydderch",
-      "body": "Three miles east of Abergavenny, the tiny church of St David at Llanddewi Rhydderch kept its records in rolling Latin and crisp seventeenth-century English. Beginning with the 1697 baptism of 'Lewis, ye son of Thomas wenlan' and continuing through burials of Thomas (1723) and his widow Anna ('Vidua', 1724), a 1725 Latin wedding to Maria Charles, and the 1759 banns signed 'Thos x Gwenlan & Anne x Powell', Sir Joseph Bradney's 1919 transcript preserves eleven full generations of Sonia Clarke's maternal line.",
+      "year": "1875",
+      "era": "Post-Unification Italy & The British Diaspora",
+      "place": "Isola del Liri & Cervaro -> Kingston upon Hull",
+      "title": "From the Waterfall Paper Mills & Cervaro Hills to Hull's North Street",
+      "body": "Megan's two Italian great-great-grandparents were born thirty-five kilometres apart in the rugged Terra di Lavoro valleys south of Rome: Benedetta Cialone (27 May 1875) in contrada Selva on the edge of Isola del Liri — where a 27-metre waterfall roared through the town centre powering southern Italy's largest paper mills — and Antonio Canale (c. 1871–1874) in the Cassinate hilltop town of Cervaro. Although Isola del Liri boasted industrial mills run by French and Belgian entrepreneurs, rural poverty and post-unification taxation drove thousands of Terra di Lavoro peasants onto the migrant roads to Britain as street musicians, barrel-organ grinders, bootmakers, and ice-cream vendors. Cervaro's 1865 civil birth register shows Canale families living door-to-door with Coletta and Valente neighbours — the exact surnames that reappeared four decades later in Kingston upon Hull and Thirsk as godparents and in-laws to Antonio and Benedetta's Yorkshire-born children.",
       "personIds": [
-        "p_m_thomas_gwenlan_1670",
-        "p_m_anna_gwenlan",
-        "p_m_thomas_gwenlan_1700",
-        "p_m_thomas_gwenlan_1729"
+        "p_m_antonio_canale",
+        "p_m_benedetta_cialone",
+        "p_m_ralph_canale"
       ],
-      "artifactId": "art_m_1697_bradney_gwenlan",
-      "side": "megan"
-    },
-    {
-      "year": "1790",
-      "era": "Generation 8 · Georgian Hampshire",
-      "place": "Warnford, Hampshire",
-      "title": "A Father's Consent Under Hardwicke's Act: The 1790 Warnford Licence",
-      "body": "On 14 July 1790 — one year to the day after the storming of the Bastille — 30-year-old Warnford labourer and widower Thomas Norman applied to the Bishop of Winchester for a licence to marry 20-year-old Hannah Pink. Because Hannah was legally a minor under Hardwicke's Marriage Act of 1753, her father John Pink formally stood forth to record his consent — unlocking a rare 18th-century occupation and an extra generation in one crisp archival line.",
-      "personIds": [
-        "p_m_thomas_norman",
-        "p_m_hannah_pink",
-        "p_m_john_pink"
-      ],
-      "artifactId": "art_m_1790_winchester_licence",
-      "side": "megan"
-    },
-    {
-      "year": "1861",
-      "era": "Generations 6–7 · Victorian Chilterns",
-      "place": "Hughenden & Great Marlow, Buckinghamshire",
-      "title": "Beechwood Chair Makers & Bucks Pillow Lace Makers",
-      "body": "In April 1861 two neighbouring cottages in Hughenden captured the twin cottage crafts of the Buckinghamshire Chilterns: at Boss Lane, Berkshire-born farm labourer Charles Hatt and lace-maker Hannah raised three Chair Maker sons and a Lace Maker daughter; minutes away at Wycombe Heath, their son Joseph ran a country carrier cart while his wife Lucy Ann made pillow lace. A generation later in Great Marlow, future in-law William Steele polished those very Chiltern Windsor chairs.",
-      "personIds": [
-        "p_m_charles_hatt",
-        "p_m_hannah_hatt",
-        "p_m_joseph_hatt",
-        "p_m_lucy_dixon",
-        "p_m_william_steele"
-      ],
-      "artifactId": "art_m_1861_hughenden_hatts",
-      "side": "megan"
-    },
-    {
-      "year": "1861",
-      "era": "Generations 6–7 · South Downs Hampshire",
-      "place": "1 Spring Head, East Meon, Hampshire",
-      "title": "Beside the Headwaters of the Meon: Henry & George Norgate",
-      "body": "Living at 1 Spring Head beside the chalk springs of the River Meon in 1861, agricultural labourers Henry Norgate (56) and his son George (22) represented the final generation of East Meon farmhands before George married West Meon bride Jane Nash and moved down toward Portsmouth Harbour and Havant — where their daughter Mary Mabel would marry George Garfield forty years later.",
-      "personIds": [
-        "p_m_henry_norgate",
-        "p_m_lucy_norman",
-        "p_m_george_norgate"
-      ],
-      "artifactId": "art_m_1861_east_meon_norgate",
+      "artifactId": "art_m_1875_benedetta_cialone_birth",
       "side": "megan"
     },
     {
@@ -26035,6 +34117,66 @@ window.FAMILY_DATA = {
       "side": "megan"
     },
     {
+      "year": "1877",
+      "era": "Two Sisters, Two Worlds (1877–1949)",
+      "place": "Isola del Liri (Lazio) & Kingston upon Hull / Bridlington (Yorkshire)",
+      "title": "Two Sisters of Contrada Selva: Maria Rosa in Italy & Benedetta in Wartime Hull",
+      "body": "Two years after Benedetta Cialone was born in contrada Selva, Isola del Liri, her parents Angelantonio Cialone and Eleonora Caringi welcomed a second daughter, Maria Rosa Cialone, on 1 August 1877. The two sisters' fates diverged across Europe. Handwritten marginal annotations added decades later to Maria Rosa's 1877 Isola birth act trace a life rooted in the Liri Valley: she married Giuseppe Recchia of neighbouring Sora on 6 October 1896 and died in Isola del Liri on 18 November 1940, five months after Mussolini's Italy entered World War II. That very autumn, 1,600 kilometres to the north, her elder sister Benedetta — illiterate, thrice-partnered, former Bridlington organ grinder, and matriarch of a thriving East Yorkshire family — was living at 19 Canning Street in heavily bombed Hull with her Italian street-musician husband Giuseppe Bianco, surviving the Blitz before passing away in Bridlington in early 1949, aged 73.",
+      "personIds": [
+        "p_m_benedetta_cialone",
+        "p_m_angelantonio_cialone",
+        "p_m_eleonora_caringi"
+      ],
+      "artifactId": "art_m_1877_maria_rosa_cialone_and_cervaro_1865",
+      "side": "megan"
+    },
+    {
+      "year": "1878",
+      "era": "Generation 5–7 · Victorian Reighton",
+      "place": "Reighton & Speeton, East Riding of Yorkshire",
+      "title": "Fellmonger, Carrier & Coronation Runners: Three Generations in Reighton's Village Records",
+      "body": "Reighton's parish registers, Board School minutes (1877–1903), and Parish Magazines bring Nathan's Taylor and Woodhead forebears vividly to life. Patriarch David Taylor (born c.1800 Cottingham, married to Skipsea-born Fanny) was both Cattle Dealer and Fellmonger (hide dealer), still receiving School Board warnings just three days before his burial aged 78 on 21 April 1878. His son-in-law George Woodhead rose from labourer to village Carrier before dying at 32 in October 1866. A generation later, George's son William Woodhead was repeatedly cited by the School Board (1898–1901) for keeping children home to help the family — yet on King George V's Coronation Day (22 June 1911), under the glow of nine cliff-top bonfires, William's sons Hardy Taylor and George William Woodhead sprinted to 2nd and 1st place in Mr Coleman's field!",
+      "personIds": [
+        "p_david_taylor",
+        "p_fanny_taylor",
+        "p_george_woodhead",
+        "p_mary_taylor",
+        "p_william_woodhead"
+      ],
+      "artifactId": "art_1877_1901_reighton_school_board",
+      "side": "nathan"
+    },
+    {
+      "year": "1878",
+      "era": "Generation 7 · Victorian Kingston upon Hull",
+      "place": "Williamson Cottage, Wellington Mews, Hull",
+      "title": "From Louth Ship's Carpenter to Hull 'Gentleman': The Wills of John & Jane Whorter",
+      "body": "When John Whorter married base-born Little Cawthorpe native Jane Locking in Louth in 1829, the parish clerk wrote 'ship's carpenter'. Nearly half a century later — after raising six children in Hull and reaching the rank of 'Shipwright & Marine Architect' — John died on 11 July 1878 at Williamson Cottage, Wellington Mews, Hull, described in his York probate as 'Gentleman' (estate under £200, left wholly to Jane). Jane remained in their little cottage for fifteen more years until her own death on 26 February 1893, leaving a Will of her own (£21 6s. 8d.).",
+      "personIds": [
+        "p_m_john_whorter",
+        "p_m_jane_locking",
+        "p_m_thomas_whorter_1829"
+      ],
+      "artifactId": "art_m_1878_1893_whorter_probates",
+      "side": "megan"
+    },
+    {
+      "year": "1881",
+      "era": "Generation 6–8 · The Great Northward Move",
+      "place": "Norfolk → Newington, Kingston upon Hull",
+      "title": "120 Miles North: Leaving Norfolk's Fields for Victorian Hull",
+      "body": "Hit hard by the Great Agricultural Depression of the 1870s, Charles and Sarah Ann Mears uprooted their Norfolk household from High Green, Runhall and moved 120 miles north to the booming Humber port of Hull — bringing not only teenage son Fergus, who wed Hull-born Maria Welburn in 1884, but even Charles's elderly father Samuel Secker Mears, who lived out his final years in Hull until age 80 (1888)!",
+      "personIds": [
+        "p_charles_mears",
+        "p_sarah_ann_long",
+        "p_fergus_mears",
+        "p_maria_welburn",
+        "p_samuel_secker_mears"
+      ],
+      "artifactId": "art_photo_hull_minster",
+      "side": "nathan"
+    },
+    {
       "year": "1882",
       "era": "Generation 7 · Victorian Breconshire",
       "place": "Crickhowell & Llanbedr, Breconshire",
@@ -26045,6 +34187,71 @@ window.FAMILY_DATA = {
         "p_m_margaret_leonard"
       ],
       "artifactId": "art_m_1882_crickhowell_hedging",
+      "side": "megan"
+    },
+    {
+      "year": "1882",
+      "era": "Generations 5–8 · Industrial Wales & the First World War",
+      "place": "Abergavenny, Crickhowell & Penrhiwfer, South Wales",
+      "title": "From Abergavenny Poor House to 38 Pit Horses: New Voices from the Welsh Press",
+      "body": "Parish transcripts and National Library of Wales digitized newspapers add unforgettable texture to Megan's Welsh ancestors. In Monmouthshire, elderly Thomas Gwenlan ended his days as a pauper in Abergavenny Poor House in February 1838; thirty-four years later in Crickhowell, his grandson John buried three-year-old Llewelyn just twelve days after future miner Thomas Gwenlan was born. Yet in the Usk Valley the Gwenlans earned deep civic affection — James celebrated for forty years as carter for Crickhowell's seedsmen (1918), postman W. T. Gwenlan praised as 'a most courteous and efficient official' (1914), and grieving parents William ('Pte. W.') and Jennet commemorating fallen son Eddie Gwenlan again on the third anniversary of Ypres (10 May 1918). Meanwhile, down in the Rhondda, the 1882 Weekly Mail reveals the 38-horse underground stables of Penrhiwfer Colliery where Pembrokeshire migrant William Beynon worked as colliery horse keeper.",
+      "personIds": [
+        "p_m_thomas_gwenlan_1760",
+        "p_m_william_gwenlan",
+        "p_m_john_gwenlan",
+        "p_m_thomas_gwenlan_1872",
+        "p_m_william_beynon",
+        "p_m_mary_davies"
+      ],
+      "artifactId": "art_m_1913_1918_crickhowell_gwenlan_press",
+      "side": "megan"
+    },
+    {
+      "year": "1883",
+      "era": "Generation 4–7 · Unlocking Hull's Maternal Lines",
+      "place": "Elvington, Market Rasen & Kingston upon Hull",
+      "title": "Elvington Waggoners, Earles Shipyard & a Victorian Hull Chimney Sweep",
+      "body": "Both of Nathan's 20th-century Hull maternal walls fell together. Henry Thomas (born 8 March 1910, Garforth, MMN Clipson) traced straight back through Earles Ship Building & Engineering Co. worker Herbert Charles Thomas and Barton-born Alice Clipson (82 Victor Street, 1921) to Acomb/Elvington waggoner William Thomas (1833) and Market Rasen iron drillers Paul & Robert Clipsam. Beside them, two Hull Minster weddings (1910 & 1883) revealed that coal clerk Fred Turner (widowed when Alice Maud Mears died aged just 26 in Q4 1913) was the son of Hull fisherman George William ('Harry') Turner and grandson of Victorian chimney sweep William Turner!",
+      "personIds": [
+        "p_henry_thomas",
+        "p_herbert_charles_thomas",
+        "p_alice_clipson",
+        "p_fred_turner",
+        "p_george_william_turner",
+        "p_william_turner_sweep"
+      ],
+      "artifactId": "art_1858_1939_thomas_clipson_turner_hull",
+      "side": "nathan"
+    },
+    {
+      "year": "1886",
+      "era": "Generation 5–8 · Worcestershire Nailers & The Raj",
+      "place": "Bromsgrove (Worcestershire), India & Fort Southwick (Hampshire)",
+      "title": "From Claypit Lane Nail-Making to 21 Years in the Royal Garrison Artillery",
+      "body": "Born in Bournheath, Bromsgrove in late 1866 into four generations of Worcestershire hand-forged nail-makers (back to Ralph Garfield, c.1734–1814), fourteen-year-old nailer George Garfield laid down his hammer at nineteen and enlisted in the Royal Garrison Artillery (RA/57312) on 6 October 1886. Over twenty-one unbroken years — including 7 years and 44 days posted in India (1887–1894) — he rose to Bombardier at Fort Southwick, married Mary Mabel Norgate at Bedhampton (1901), earned an Exemplary character with the Long Service & Good Conduct Medal, and volunteered all over again at age 48 upon the outbreak of WWI in October 1914!",
+      "personIds": [
+        "p_m_george_garfield",
+        "p_m_david_garfield",
+        "p_m_samuel_garfield",
+        "p_m_ralph_garfield_1734"
+      ],
+      "artifactId": "art_m_1886_1914_george_garfield_wo363",
+      "side": "megan"
+    },
+    {
+      "year": "1895",
+      "era": "Generation 5 · From Hull Docks to Bridlington Bay",
+      "place": "Sculcoates, Hull & Quay Road, Bridlington",
+      "title": "Plumber George Henry Jarvis Moves to the Coast",
+      "body": "After marrying Florence Annie Christopher at All Saints, Sculcoates in spring 1895 — the very parish church where Florence's parents had wed in 1858 — Hull plumber George Henry Jarvis moved his young family north to 194 Quay Road, Bridlington around the turn of the century. There George Christopher Jarvis was born in March 1904, elder son Harold enlisted in the Royal Engineers in WWI, and George Henry lived to age 92 (1962), leaving an estate of £8,308.",
+      "personIds": [
+        "p_m_george_henry_jarvis",
+        "p_m_florence_christopher",
+        "p_m_harold_jarvis",
+        "p_m_george_christopher_jarvis",
+        "p_m_ethel_jarvis_parrott"
+      ],
+      "artifactId": "art_m_1895_jarvis_christopher_marriage",
       "side": "megan"
     },
     {
@@ -26065,133 +34272,18 @@ window.FAMILY_DATA = {
       "side": "megan"
     },
     {
-      "year": "1915",
-      "era": "Generation 5 · First World War",
-      "place": "Ypres, Belgium & Glyncorrwg, Glamorgan",
-      "title": "Frezenberg Ridge: Nephew Eddie Gwenlan & the Price of War",
-      "body": "On 8 May 1915, during the Second Battle of Ypres, twenty-year-old Private Edward ('Eddie') Gwenlan (#2023) of the 3rd Battalion Monmouthshire Regiment — eldest son of Thomas Gwenlan's elder brother William ('Pte. W.') and Jennet Gwenlan — was killed in action. Commemorated in the Abergavenny Chronicle in May 1916 and again on the third anniversary in May 1918, his sacrifice brought the horror of the trenches directly into the family kitchen at 10 Gadlys Terrace.",
+      "year": "1902",
+      "era": "Generation 6–7 · Victorian Bridlington",
+      "place": "11 & 80 High Street, Bridlington",
+      "title": "The £4,008 Master Butcher of Bridlington High Street",
+      "body": "From a modest cottage at 3 Garden Place in 1861, Bridlington butcher Joseph Fletcher built a thriving family enterprise — listed as 'Fletcher Joseph & Sons, 11 High street' in Bulmer's 1892 East Yorkshire Directory. When bachelor cordwainer William Fletcher died at 72 High Street on 1 April 1896 leaving £1,225, Joseph negotiated with his trustees that August to acquire the property. Six years to the exact day later, on 1 April 1902, Joseph passed away at 80 High Street leaving an astonishing estate of £4,008 19s. 4d. — over half a million pounds in modern value — to his widow Rachel (née Sawden).",
       "personIds": [
-        "p_m_thomas_gwenlan_1872",
-        "p_m_sarah_beynon"
+        "p_joseph_fletcher",
+        "p_rachel_sawden",
+        "p_fred_fletcher"
       ],
-      "artifactId": "art_m_1916_ypres_eddie_gwenlan",
-      "side": "megan"
-    },
-    {
-      "year": "1923",
-      "era": "Generation 5 · Interwar Wales",
-      "place": "10 Gadlys Terrace, Glyncorrwg, Glamorgan",
-      "title": "Signing for a Warless World: The 1923 Welsh Women's Peace Petition",
-      "body": "In 1923–1924, 390,296 women across Wales signed a seven-mile-long appeal to the women of the United States calling for global disarmament and a 'warless world'. From 10 Gadlys Terrace in the mining valley of Glyncorrwg, Megan's 2× great-grandmother Sarah Ann Gwenlan and her eldest daughter Mary Margaret added their ink signatures — preserved today in Box 33, Petition 192, Page 2 at the National Library of Wales.",
-      "personIds": [
-        "p_m_sarah_beynon",
-        "p_m_thomas_gwenlan_1872",
-        "p_m_dorothy_gwenlan"
-      ],
-      "artifactId": "art_m_1923_welsh_peace_petition",
-      "side": "megan"
-    },
-    {
-      "year": "1959",
-      "era": "Generation 3 · Postwar Sussex & Hampshire",
-      "place": "Chichester, Eastleigh & Gosport",
-      "title": "Loz & Sonia: Sixty Years of Marriage & Solent Traditional Jazz",
-      "body": "Born weeks apart in spring 1937 — Laurence ('Loz') Garfield in Chichester and Sonia Burl Gwenlan Clarke in Uxbridge — the two met in Chichester and wed in autumn 1959. While raising sons Jason and Leon in West Sussex and Hampshire, Loz built a celebrated reputation as a traditional New Orleans jazz clarinetist and tenor saxophonist with Cuff Billett's New Europa Jazz Band ('At Last!', Upbeat URCD329), touring Switzerland and playing Eastleigh's Concorde Club and Gosport Jazz Club into his eighties.",
-      "personIds": [
-        "p_m_laurance_garfield",
-        "p_m_sonia_clarke",
-        "p_m_jason_garfield",
-        "p_m_leon_garfield"
-      ],
-      "artifactId": "art_m_1959_2009_loz_sonia_jazz",
-      "side": "megan"
-    },
-    {
-      "year": "1995",
-      "era": "Generations 1–2 · Hampshire to East Yorkshire",
-      "place": "Gosport, Hampshire to Bridlington, Yorkshire",
-      "title": "From the Solent to Bridlington Bay: Garfield Meets Canale",
-      "body": "Born in Gosport in late 1967, Leon Jonathan Garfield journeyed north to East Yorkshire and married Maria Teresa Canale in Bridlington in 1995 — bringing together Hampshire jazz, Sussex downland farms, Chiltern chair-makers, and 350 years of Welsh valley and Monmouthshire heritage with Bridlington's Italian-Yorkshire Canale and Jarvis lines to welcome Megan and Jack.",
-      "personIds": [
-        "p_m_leon_garfield",
-        "p_m_megan",
-        "p_m_jack_garfield"
-      ],
-      "artifactId": "art_m_1967_1995_leon_bridlington",
-      "side": "megan"
-    },
-    {
-      "year": "1765",
-      "era": "Generation 10 · Georgian Lincolnshire",
-      "place": "Caistor, Lincolnshire",
-      "title": "A Century Inside Roman-Walled Caistor: Thomas & Mary Alcock",
-      "body": "Born around 1739/40 during the reign of King George II, Thomas Alcock and his wife Mary planted deep roots inside the hilltop market town of Caistor on the Lincolnshire Wolds. Between 1765 and 1780 they carried sons Thomas, Robert, and Edward to the medieval font of St Peter & St Paul's Church — beginning four consecutive generations of Alcock baptisms, weddings, and burials beneath the same limestone tower spanning nearly a full century until Ann Alcock's burial in 1861.",
-      "personIds": [
-        "p_m_thomas_alcock",
-        "p_m_mary_alcock",
-        "p_m_edward_alcock"
-      ],
-      "artifactId": "art_m_canale_1765_1861_caistor_parish",
-      "side": "megan"
-    },
-    {
-      "year": "1814",
-      "era": "Generations 7–8 · Napoleonic Yorkshire",
-      "place": "Norton-juxta-Malton, East Riding of Yorkshire",
-      "title": "Yorkshire Roots by the Derwent: Hildreth & Stamper",
-      "body": "While Napoleon's wars drew to a close in 1814, two future spouses were born in the same East Riding parish of Norton-juxta-Malton: brickmaker-to-be Francis Hildreth (son of Richard & Susannah) and Elizabeth Stamper (baptised 8 August 1814 to Robert Stamper & Ann Sharp). Their 1840 Norton marriage brought four children before Elizabeth's death in 1847 sent widowed Francis — newly remarried to Ellen Stamper — across the Humber in search of work in the Lincolnshire clay pits.",
-      "personIds": [
-        "p_m_francis_hildreth",
-        "p_m_elizabeth_stamper",
-        "p_m_richard_hildreth",
-        "p_m_robert_stamper"
-      ],
-      "artifactId": "art_m_canale_1814_1849_norton",
-      "side": "megan"
-    },
-    {
-      "year": "1822",
-      "era": "Generation 8 · Regency Humber Shore",
-      "place": "South Ferriby & South Kelsey, Lincolnshire",
-      "title": "First Footsteps in South Ferriby: George Ashley & Margaret Drakes",
-      "body": "On 27 August 1822, Barton-upon-Humber bachelor George Ashley married South Ferriby spinster Margaret Drakes at St Nicholas's Church beside the Humber estuary. Settling south in South Kelsey, George worked as a labourer and welcomed son Joseph in 1833 before dying prematurely at age 37 in February 1837 — never knowing that his son and granddaughter would one day return to Margaret's home village of South Ferriby to meet a Yorkshire brickmaker.",
-      "personIds": [
-        "p_m_george_ashley",
-        "p_m_margaret_drakes",
-        "p_m_joseph_ashley"
-      ],
-      "artifactId": "art_m_canale_1822_1837_ashley",
-      "side": "megan"
-    },
-    {
-      "year": "1851",
-      "era": "Generations 8–9 · Victorian Caistor",
-      "place": "South Street, Caistor, Lincolnshire",
-      "title": "Fifty Years on South Street: Three Alcock Generations",
-      "body": "On census night 30 March 1851, seventy-one-year-old agricultural labourer Edward Alcock and his wife Ann Parkinson (74) lived on South Street, Caistor — just doors from their son Robert Alcock (40), who remained on South Street across five consecutive censuses from 1841 until 1891, when he was an 83-year-old widower cared for by his daughter. Edward died on Christmas Day 1860 aged 80, followed ten months later by Ann aged 84 after fifty-eight years of marriage.",
-      "personIds": [
-        "p_m_edward_alcock",
-        "p_m_ann_parkinson",
-        "p_m_robert_alcock",
-        "p_m_elizabeth_alcock"
-      ],
-      "artifactId": "art_m_canale_1841_1891_caistor_south_st",
-      "side": "megan"
-    },
-    {
-      "year": "1871",
-      "era": "Generations 6–7 · The Humber Clay Pits",
-      "place": "South Ferriby, Lincolnshire",
-      "title": "Where Clay Met Brick: The South Ferriby Convergence",
-      "body": "In April 1871, the census enumerator for South Ferriby recorded two families within the exact same village walk: Yorkshire brickmakers Francis and Henry ('Harry') Hildreth at Ferriby Sluice, and Lincolnshire brickyard labourer Joseph Ashley (formerly a South Kelsey marine store dealer) with Caistor-born wife Elizabeth in The Village. Nine months later — on 27 December 1871 — Joseph's daughter Ann Ashley, fresh from domestic service at her uncle's Waddingham farm, married Henry Hildreth in South Ferriby.",
-      "personIds": [
-        "p_m_francis_hildreth",
-        "p_m_henry_hildreth",
-        "p_m_joseph_ashley",
-        "p_m_ann_ashley"
-      ],
-      "artifactId": "art_m_canale_1871_south_ferriby",
-      "side": "megan"
+      "artifactId": "art_1902_joseph_fletcher_probate",
+      "side": "nathan"
     },
     {
       "year": "1904",
@@ -26206,221 +34298,32 @@ window.FAMILY_DATA = {
       "side": "megan"
     },
     {
-      "year": "1917",
-      "era": "Generations 4–5 · The Great War & Renewal",
-      "place": "Drypool, Hull & Flanders, Belgium",
-      "title": "Loss in Flanders, New Life in Drypool: Ethel Hildreth & John Foster",
-      "body": "Twelve days before the Battle of Passchendaele opened, Hull mother Ethel May Johnson (née Hildreth) learned that her husband George Johnson had been killed in action in Flanders on 19 July 1917, leaving her with two young sons. A year later, in 1918, Ethel rebuilt her life by marrying East Sculcoates native John George Foster at St Philip's, Bilton Grange — welcoming Dorothy Lillian Rose Foster in Drypool in early 1919 as the first of six children.",
+      "year": "1905",
+      "era": "Generation 6 · North Atlantic Tragedy",
+      "place": "Cape Portland (Dyrhólaey), South Coast of Iceland",
+      "title": "Lost Off Iceland — Second Hand Fergus Mears & Steam Trawler 'Brough'",
+      "body": "Having journeyed 120 miles from rural Runhall, Norfolk to Hull as a youth, Fergus Mears rose to Second Hand (second-in-command) aboard the Beverley-built Hull iron steam trawler 'Brough' (No. 110774). Sailing out of Hull on 2 February 1905 for the Icelandic winter fishing grounds, 'Brough' ran aground near Cape Portland / Sandvik Bay on 11–12 February; Fergus Mears (~38) and spare hand Arthur Mingay perished on the weather watch, triggering a formal Board of Trade wreck inquiry in Hull.",
       "personIds": [
-        "p_m_ethel_hildreth",
-        "p_m_john_g_foster",
-        "p_m_dorothy_foster"
+        "p_fergus_mears",
+        "p_maria_welburn",
+        "p_alice_mears"
       ],
-      "artifactId": "art_m_canale_1911_1919_wwi_foster",
-      "side": "megan"
+      "artifactId": "art_1905_brough_iceland",
+      "side": "nathan"
     },
     {
-      "year": "1927",
-      "era": "Generations 3–4 · Interwar North Yorkshire",
-      "place": "Thirsk & York, North Yorkshire",
-      "title": "The Dropped 'e' — Solving the Mystery of Peter Canal",
-      "body": "When Hull-born Raffaele ('Ralph') Canale and his sister Rose moved inland to the market town of Thirsk in the mid-1920s, North Riding registrars clipped the final vowel off their Italian surname: Rose wed Antonico Valento as 'Rose Canal' (1926), and Ralph wed May V Wilkinson as 'Ralph Canal' (1927). All four children of that first marriage — Andrew, Jean, Peter (born 1931), and Anne — grew up as 'Canal', yet when Peter married at St Barnabas, York in 1953, the GRO cross-indexed him under BOTH Canale and Canal, sealing his link to younger Bridlington half-brother Ralph Malcolm Canale.",
+      "year": "1905",
+      "era": "Generation 5–6 · The Complete Mears Maritime Arc",
+      "place": "Cape Portland (Iceland) -> Newland Orphan Homes -> HMT 'Egret'",
+      "title": "Nine Fatherless Children, Newland Orphan Homes & HMT 'Egret' (1905–1918)",
+      "body": "Verbatim Hull press dispatches link Nathan's two North Sea tragedies across thirteen years. When S.T. 'Brough' struck off Iceland at 7 a.m. in a blinding snow squall (survivor cook Charles Carmichael), the 20 February 1905 Hull Daily Mail wrote that 'Mears, the mate, has left nine children... There were some pathetic scenes when the sad news was broken to the wives and children.' Thirteen years later, the 15 June 1918 Hull & East Yorkshire Times (publishing his portrait) revealed that young Alfred Welburn Mears grew up at Hull's Newland Orphan Homes after losing his father, went to sea for four years, and fell aged 22 aboard torpedoed HMT 'Egret'.",
       "personIds": [
-        "p_m_ralph_canale",
-        "p_m_peter_canal",
-        "p_m_ralph_m_canale"
+        "p_fergus_mears",
+        "p_alfred_welburn_mears",
+        "p_maria_welburn"
       ],
-      "artifactId": "art_m_canale_1927_1953_peter_canal",
-      "side": "megan"
-    },
-    {
-      "year": "1945",
-      "era": "Generations 3–4 · Wartime Bridlington",
-      "place": "Bridlington & Buckrose, East Riding of Yorkshire",
-      "title": "A Seaside Home & Restored Name: Ralph Canale & Dorothy Foster",
-      "body": "By early 1937 Ralph Canale had settled on the Yorkshire coast in Bridlington, where his path crossed with fellow Hull native Dorothy Lillian Rose Foster. Welcoming son Ralph Malcolm ('Malcolm') in early 1942 and younger brother David in 1947, Ralph and Dorothy wed in Buckrose in spring 1945 under the restored Italian spelling 'Canale'. Nearly half a century later they were laid to rest side by side in Bridlington Cemetery beneath the inscription: 'God is good, the Lord will provide.'",
-      "personIds": [
-        "p_m_ralph_canale",
-        "p_m_dorothy_foster",
-        "p_m_ralph_m_canale"
-      ],
-      "artifactId": "art_m_canale_1985_gravestone",
-      "side": "megan"
-    },
-    {
-      "year": "1995",
-      "era": "Generations 1–3 · Modern Bridlington",
-      "place": "Bridlington, East Riding of Yorkshire",
-      "title": "Three Generations in Bridlington: Canale, Jarvis & Garfield",
-      "body": "In September 1963 Ralph Malcolm ('Malcolm') Canale married Bridlington's Lenora Jarvis in Buckrose, welcoming daughter Maria Teresa Canale in early 1966. Twenty-nine years later, in 1995, Maria Teresa married Leon Jonathan Garfield in Bridlington — uniting her Italian-Hull, East Riding, and Georgian Lincolnshire ancestors with Leon's Hampshire, Chiltern, and Welsh heritage to form the family of Jack and Megan Rose Wilson (née Garfield).",
-      "personIds": [
-        "p_m_ralph_m_canale",
-        "p_m_maria_canale"
-      ],
-      "artifactId": "art_m_canale_1963_1995_anchors",
-      "side": "megan"
-    },
-    {
-      "year": "1751",
-      "era": "Generation 10 · Georgian Lincolnshire",
-      "place": "Keddington & Little Cawthorpe, Lincolnshire",
-      "title": "A Boxing Day Wedding & the Hidden Name 'Jemima'",
-      "body": "On Boxing Day 1751, John Locking and Elizabeth Andrew wed at St Margaret's Church in Keddington before settling four miles south in the tiny Lincolnshire Wolds parish of Little Cawthorpe — naming their eldest son Andrew Locking in 1755 after his mother's maiden surname. Their youngest son William (1768) married Jemima, whose daughter Hannah gave birth at age fifteen to base-born Jane Locking (bap. 15 Nov 1807). Sixty years later in Hull, Jane honoured the grandmother she had left behind in Little Cawthorpe by naming her own youngest daughter Jemima Whorter — leaving an unmistakable trail across four generations.",
-      "personIds": [
-        "p_m_john_locking_1751",
-        "p_m_elizabeth_andrew",
-        "p_m_william_locking_1768",
-        "p_m_jemima_locking",
-        "p_m_hannah_locking",
-        "p_m_jane_locking"
-      ],
-      "artifactId": "art_m_1807_jane_locking",
-      "side": "megan"
-    },
-    {
-      "year": "1800",
-      "era": "Generation 8 · Trentside Villages",
-      "place": "Blyton & Beckingham, Nottinghamshire",
-      "title": "The Huckster & Cheesemonger of Beckingham",
-      "body": "On 10 September 1800, George Bradley of Beckingham crossed the River Trent to St Martin's Church in Blyton, Lincolnshire to marry Sarah Bemrose. Back in Beckingham, post-1813 parish registers preserve his lively Georgian trades — 'Huckster' in 1812 and 'Cheese Monger' in 1815 and 1818. His daughter Sarah Bradley (1809) married Beckingham labourer Joseph Gray in 1830; after enduring the winter loss of two toddlers within thirteen days (1839–40), their surviving daughter Anne Gray (1835) travelled down the Trent to Hull and married marble mason George Christopher.",
-      "personIds": [
-        "p_m_george_bradley",
-        "p_m_sarah_bemrose",
-        "p_m_sarah_bradley",
-        "p_m_joseph_gray",
-        "p_m_ann_gray"
-      ],
-      "artifactId": "art_m_1800_bradley_bemrose",
-      "side": "megan"
-    },
-    {
-      "year": "1815",
-      "era": "Generation 7 · Bridlington Harbour",
-      "place": "Bridlington Priory & Rope Walk, Bridlington Quay",
-      "title": "The Siddall Shipwrights & the Coble 'Three Brothers'",
-      "body": "Two months before Waterloo, Scarborough-born shipwright Thomas Siddall married Bridlington-born Elizabeth Jackson at Bridlington Priory on 8 April 1815 — launching a century-long Bridlington boatbuilding dynasty. Thomas was still listed as a working Ship Carpenter at 7 Rope Walk at age 79 (1871), while Elizabeth lived to 96 (1888). Their three sons — William (Master Boat Builder), Francis, and Jackson (Ship's Carpenter) — worked side by side on North Street, and Francis's son Baker Siddall crafted Bridlington's celebrated 1912 sailing coble 'Three Brothers' (National Historic Vessel No. 2463), which still sails out of Bridlington Harbour today.",
-      "personIds": [
-        "p_m_thomas_siddall_1792",
-        "p_m_elizabeth_jackson",
-        "p_m_jackson_siddall",
-        "p_m_william_siddall_1820",
-        "p_m_francis_siddall_1828",
-        "p_m_baker_siddall"
-      ],
-      "artifactId": "art_m_1912_three_brothers_coble",
-      "side": "megan"
-    },
-    {
-      "year": "1829",
-      "era": "Generation 7 · Humber Shipbuilding",
-      "place": "Louth, Lincolnshire & Drypool/Sculcoates, Hull",
-      "title": "From Louth Ship's Carpenter to Hull Marine Architect",
-      "body": "Hull-born ship's carpenter John Whorter was working along the Louth Navigation canal in Lincolnshire when he married Jane Locking at St James, Louth on 19 February 1829. Returning to Hull by 1834, he rose from Drypool Shipwright (1861) to the prestigious title of 'Shipwright & Marine Architect' at 1 Hudson's Terrace in West Sculcoates by 1871, while his eldest son Thomas became a Master Joiner and daughter Mary Ann trained as a milliner before marrying paper hanger Robert Jarvis.",
-      "personIds": [
-        "p_m_john_whorter",
-        "p_m_jane_locking",
-        "p_m_thomas_whorter_1829",
-        "p_m_mary_ann_whorter"
-      ],
-      "artifactId": "art_m_1861_drypool_whorter",
-      "side": "megan"
-    },
-    {
-      "year": "1861",
-      "era": "Generation 6 · Victorian Hull",
-      "place": "Waterloo Street & Russell Place, West Sculcoates",
-      "title": "Two Streets Apart in Victorian Sculcoates",
-      "body": "On census night in April 1861, two families destined to unite thirty-four years later were already living just two streets apart inside St Paul's, West Sculcoates. At 8 Waterloo Street, Master Paper Hanger (later Paper Hanging Merchant) Robert Jarvis Sr. and his Gainsborough-born wife Harriett worked alongside sons William and Robert Jr. Around the corner at 14 Russell Place, City of London-born Outdoor Officer of H.M. Customs Charles John Christopher shared a roof with his journeyman marble-mason son George Christopher and Beckingham-born daughter-in-law Ann Gray.",
-      "personIds": [
-        "p_m_robert_jarvis_1814",
-        "p_m_harriett_jarvis",
-        "p_m_robert_jarvis_1839",
-        "p_m_charles_john_christopher",
-        "p_m_jane_christopher",
-        "p_m_george_christopher",
-        "p_m_ann_gray"
-      ],
-      "artifactId": "art_m_1861_sculcoates_jarvis_christopher",
-      "side": "megan"
-    },
-    {
-      "year": "1861",
-      "era": "Generation 6 · The Lincolnshire Fens to Yorkshire",
-      "place": "Long Sutton, Weston & Bridlington",
-      "title": "Nineteen Doors Apart in Weston: A Blacksmith's Journey North",
-      "body": "Three generations of Fenland Wilsons — from labourer Ramford Wilson (m. 1786) to Long Sutton farrier William Wilson at 2 Crosses — culminated in twenty-three-year-old master blacksmith William Wilson (b. 1838). On 7 April 1861, William lodged on the Turnpike in tiny Weston, Lincolnshire just nineteen census schedules away from twenty-two-year-old Spalding-born charwoman Elizabeth Jane Russell on Little Drove. Married in Spalding eight months later, they forged northward across the Humber — stopping in Cottingham (1863) and Patrington (1865, where Leonora Wilson was born) before settling on Ings Lane in Bridlington by 1867.",
-      "personIds": [
-        "p_m_ramford_wilson",
-        "p_m_elizabeth_burton",
-        "p_m_william_wilson_1802",
-        "p_m_elizabeth_howard",
-        "p_m_william_wilson_1838",
-        "p_m_elizabeth_jane_russell",
-        "p_m_leonora_wilson"
-      ],
-      "artifactId": "art_m_1861_weston_wilson_russell",
-      "side": "megan"
-    },
-    {
-      "year": "1895",
-      "era": "Generation 5 · From Hull Docks to Bridlington Bay",
-      "place": "Sculcoates, Hull & Quay Road, Bridlington",
-      "title": "Plumber George Henry Jarvis Moves to the Coast",
-      "body": "After marrying Florence Annie Christopher at All Saints, Sculcoates in spring 1895 — the very parish church where Florence's parents had wed in 1858 — Hull plumber George Henry Jarvis moved his young family north to 194 Quay Road, Bridlington around the turn of the century. There George Christopher Jarvis was born in March 1904, elder son Harold enlisted in the Royal Engineers in WWI, and George Henry lived to age 92 (1962), leaving an estate of £8,308.",
-      "personIds": [
-        "p_m_george_henry_jarvis",
-        "p_m_florence_christopher",
-        "p_m_harold_jarvis",
-        "p_m_george_christopher_jarvis",
-        "p_m_ethel_jarvis_parrott"
-      ],
-      "artifactId": "art_m_1895_jarvis_christopher_marriage",
-      "side": "megan"
-    },
-    {
-      "year": "1918",
-      "era": "Generation 4 · The Great War",
-      "place": "14 Windsor Crescent, Bridlington & Kassel, Germany",
-      "title": "'Greater Love Hath No Man': Three Brothers from Windsor Crescent",
-      "body": "During the First World War, Bridlington decorator John Thomas Siddall and Leonora Wilson watched three sons march away from 14 Windsor Crescent: William Henry (clerk for four years in the Bridlington Town Clerk's office, 4th Bn Yorkshire Regt), Oscar (Yorkshire Regt), and Ernest (Royal Engineers). Oscar and Ernest returned home — Oscar later living right next door to sister Lenora Jarvis at 25 Wellington Road — but eldest brother William Henry was captured and died as a prisoner of war in Germany on 13 October 1918, aged 27, just twenty-nine days before the Armistice. He lies in Niederzwehren Cemetery, Kassel beneath the words his parents chose: 'GREATER LOVE HATH NO MAN.'",
-      "personIds": [
-        "p_m_william_henry_siddall",
-        "p_m_oscar_siddall",
-        "p_m_ernest_siddall",
-        "p_m_john_thomas_siddall",
-        "p_m_leonora_wilson",
-        "p_m_lenora_siddall"
-      ],
-      "artifactId": "art_m_1918_william_henry_siddall_pow",
-      "side": "megan"
-    },
-    {
-      "year": "1942",
-      "era": "Generations 3–5 · A Bridlington Dynasty",
-      "place": "Bridlington, East Riding of Yorkshire",
-      "title": "Three Generations of Lenoras — And a Surprising Wilson Ancestor",
-      "body": "When Megan Rose Garfield married Nathan Mark Wilson, few realised that Megan's own maternal 2× great-grandmother had already borne the surname Wilson! Born Leonora Wilson in Patrington in 1865, she settled in Bridlington, married decorator John Thomas Siddall, and passed her rare melodious name straight down through three consecutive generations of Bridlington women: Leonora Wilson (1865–1948) -> daughter Lenora Siddall Jarvis (1902–1971, of 23 Wellington Road) -> granddaughter Lenora 'Leo' Jarvis Canale Bruce (1942–2025).",
-      "personIds": [
-        "p_m_leonora_wilson",
-        "p_m_lenora_siddall",
-        "p_m_george_christopher_jarvis",
-        "p_m_lenora_jarvis"
-      ],
-      "artifactId": "art_m_1948_leonora_siddall_probate",
-      "side": "megan"
-    },
-    {
-      "year": "2025",
-      "era": "Generation 3 · Living Memory",
-      "place": "Bridlington & Driffield, East Riding of Yorkshire",
-      "title": "Remembering 'Leo': Gardener, Volunteer & Naturalist (1942–2025)",
-      "body": "Known fondly as 'Leo' during her first marriage to Ralph Malcolm Canale (with whom she welcomed daughter Maria Teresa in 1966) and later married to Paul M Bruce (1982), Lenora Bruce spent her life rooted in Bridlington. Celebrated in her July 2025 obituary as a dedicated local volunteer, keen gardener, birdwatcher, and mothing enthusiast, she passed away peacefully at Riverhead Hall in Driffield on 11 July 2025 aged 83 — honoured with charitable tributes to the RSPB and the Alzheimer's Society.",
-      "personIds": [
-        "p_m_lenora_jarvis",
-        "p_m_paul_bruce"
-      ],
-      "artifactId": "art_m_2025_lenora_bruce_obituary",
-      "side": "megan"
+      "artifactId": "art_1905_1918_mears_bna_orphan_homes",
+      "side": "nathan"
     },
     {
       "year": "1906",
@@ -26457,34 +34360,161 @@ window.FAMILY_DATA = {
       "side": "nathan"
     },
     {
-      "year": "1878",
-      "era": "Generation 5–7 · Victorian Reighton",
-      "place": "Reighton & Speeton, East Riding of Yorkshire",
-      "title": "Fellmonger, Carrier & Coronation Runners: Three Generations in Reighton's Village Records",
-      "body": "Reighton's parish registers, Board School minutes (1877–1903), and Parish Magazines bring Nathan's Taylor and Woodhead forebears vividly to life. Patriarch David Taylor (born c.1800 Cottingham, married to Skipsea-born Fanny) was both Cattle Dealer and Fellmonger (hide dealer), still receiving School Board warnings just three days before his burial aged 78 on 21 April 1878. His son-in-law George Woodhead rose from labourer to village Carrier before dying at 32 in October 1866. A generation later, George's son William Woodhead was repeatedly cited by the School Board (1898–1901) for keeping children home to help the family — yet on King George V's Coronation Day (22 June 1911), under the glow of nine cliff-top bonfires, William's sons Hardy Taylor and George William Woodhead sprinted to 2nd and 1st place in Mr Coleman's field!",
+      "year": "1909",
+      "era": "Generation 5 · Royal Navy & WWI",
+      "place": "Hull, HMS 'Berwick' (Gibraltar) & Hull Prison",
+      "title": "Boy Seaman J.5724, a Left-Forearm Tattoo & a 1915 Court-Martial",
+      "body": "Royal Navy register ADM 188/658/5724 brings Megan's maternal 2× great-grandfather John George Foster (born 18 October 1893, Hull, MMN Scott) vividly out of the shadows. Joining HMS Ganges as a 15-year-old Boy Second Class in October 1909, he sailed aboard HMS Berwick (Gibraltar, 1911), New Zealand, Carnarvon, Europa, Monmouth, and Marlborough — wearing a left-forearm tattoo of a sailor and a girl's head — before a 12 August 1915 court-martial sent him to Hull Prison prior to his invaliding in 1916 and his post-war marriage to war widow Ethel May Hildreth.",
       "personIds": [
-        "p_david_taylor",
-        "p_fanny_taylor",
-        "p_george_woodhead",
-        "p_mary_taylor",
-        "p_william_woodhead"
+        "p_m_john_g_foster",
+        "p_m_ethel_hildreth",
+        "p_m_dorothy_foster"
       ],
-      "artifactId": "art_1877_1901_reighton_school_board",
+      "artifactId": "art_m_1909_1916_john_foster_rn_j5724",
+      "side": "megan"
+    },
+    {
+      "year": "1915",
+      "era": "Generation 5 · First World War",
+      "place": "Ypres, Belgium & Glyncorrwg, Glamorgan",
+      "title": "Frezenberg Ridge: Nephew Eddie Gwenlan & the Price of War",
+      "body": "On 8 May 1915, during the Second Battle of Ypres, twenty-year-old Private Edward ('Eddie') Gwenlan (#2023) of the 3rd Battalion Monmouthshire Regiment — eldest son of Thomas Gwenlan's elder brother William ('Pte. W.') and Jennet Gwenlan — was killed in action. Commemorated in the Abergavenny Chronicle in May 1916 and again on the third anniversary in May 1918, his sacrifice brought the horror of the trenches directly into the family kitchen at 10 Gadlys Terrace.",
+      "personIds": [
+        "p_m_thomas_gwenlan_1872",
+        "p_m_sarah_beynon"
+      ],
+      "artifactId": "art_m_1916_ypres_eddie_gwenlan",
+      "side": "megan"
+    },
+    {
+      "year": "1917",
+      "era": "Generation 5 · Wartime Bridlington",
+      "place": "Bridlington Police Court & 2 Rothbone Row, Bridlington",
+      "title": "'The Bride-Elect Left the Court Smiling': Benedetta Cialone in Wartime Bridlington",
+      "body": "After separating from Antonio Canale around 1912–1913 (captured in ink by the priest crossing Antonio's name off baby Philomana's baptism at St Patrick's, Hull), illiterate Isola del Liri migrant Benedetta Cialone faced Bridlington Police Court under the WWI Aliens Order on 30 November 1917. Testifying she had never married Canale and had left him due to ill-treatment, she was discharged under the First Offenders' Act while bridegroom Alfred Sunley awaited Registrar-General consent — leaving the courtroom smiling before marrying Sunley and carving out an independent life as a Bridlington organ grinder!",
+      "personIds": [
+        "p_m_benedetta_cialone",
+        "p_m_antonio_canale",
+        "p_m_ralph_canale"
+      ],
+      "artifactId": "art_m_1917_1919_benedetta_court_press",
+      "side": "megan"
+    },
+    {
+      "year": "1917",
+      "era": "Generation 4 · East Riding Italian Community",
+      "place": "Hull, Beverley & Bridlington, East Riding of Yorkshire",
+      "title": "Before Ralph Reached Bridlington: The East Yorkshire Chalone Kinship Web",
+      "body": "Why did Hull-born Raffaele ('Ralph') Canale settle in Bridlington by 1937? Civil registration indexes across all of England & Wales reveal a hidden family clue: the rare phonetic surname 'Chalone' (Italian Cialone — his mother's maiden name) appears in only TWO marriages nationwide between 1885 and 1940, and BOTH were right in East Yorkshire — Angelina Chalone marrying Frank Railton in Hull (1916, raising five children in Beverley and dying in Holderness 1945, the exact same districts where Ralph's sister Filomena Canale raised twelve Spivey children!) and Benedetta Chalone marrying Alfred Sunley in Bridlington in late 1917, planting a Chalone anchor on the Bridlington coast twenty years before Ralph arrived.",
+      "personIds": [
+        "p_m_ralph_canale"
+      ],
+      "artifactId": "art_m_1916_1946_east_riding_chalone_canale",
+      "side": "megan"
+    },
+    {
+      "year": "1917",
+      "era": "Generations 4–5 · The Great War & Renewal",
+      "place": "Drypool, Hull & Flanders, Belgium",
+      "title": "Loss in Flanders, New Life in Drypool: Ethel Hildreth & John Foster",
+      "body": "Twelve days before the Battle of Passchendaele opened, Hull mother Ethel May Johnson (née Hildreth) learned that her husband George Johnson had been killed in action in Flanders on 19 July 1917, leaving her with two young sons. A year later, in 1918, Ethel rebuilt her life by marrying East Sculcoates native John George Foster at St Philip's, Bilton Grange — welcoming Dorothy Lillian Rose Foster in Drypool in early 1919 as the first of six children.",
+      "personIds": [
+        "p_m_ethel_hildreth",
+        "p_m_john_g_foster",
+        "p_m_dorothy_foster"
+      ],
+      "artifactId": "art_m_canale_1911_1919_wwi_foster",
+      "side": "megan"
+    },
+    {
+      "year": "1918",
+      "era": "Generation 4 · The Great War",
+      "place": "14 Windsor Crescent, Bridlington & Kassel, Germany",
+      "title": "'Greater Love Hath No Man': Three Brothers from Windsor Crescent",
+      "body": "During the First World War, Bridlington decorator John Thomas Siddall and Leonora Wilson watched three sons march away from 14 Windsor Crescent: William Henry (clerk for four years in the Bridlington Town Clerk's office, 4th Bn Yorkshire Regt), Oscar (Yorkshire Regt), and Ernest (Royal Engineers). Oscar and Ernest returned home — Oscar later living right next door to sister Lenora Jarvis at 25 Wellington Road — but eldest brother William Henry was captured and died as a prisoner of war in Germany on 13 October 1918, aged 27, just twenty-nine days before the Armistice. He lies in Niederzwehren Cemetery, Kassel beneath the words his parents chose: 'GREATER LOVE HATH NO MAN.'",
+      "personIds": [
+        "p_m_william_henry_siddall",
+        "p_m_oscar_siddall",
+        "p_m_ernest_siddall",
+        "p_m_john_thomas_siddall",
+        "p_m_leonora_wilson",
+        "p_m_lenora_siddall"
+      ],
+      "artifactId": "art_m_1918_william_henry_siddall_pow",
+      "side": "megan"
+    },
+    {
+      "year": "1918",
+      "era": "Generation 5 · World War I at Sea",
+      "place": "Off Spurn Point, North Sea (Tower Hill Memorial)",
+      "title": "Like Father, Like Son — Third Hand Alfred Welburn Mears & HMT 'Egret'",
+      "body": "Thirteen years after losing his father off Iceland, 22-year-old Alfred Welburn Mears (younger brother of Alice M Mears) served in the Mercantile Marine as Third Hand aboard the Hull steam trawler 'Egret' (H.21). On 1 June 1918, two miles east-by-north of Spurn Lightvessel, 'Egret' was torpedoed and sunk without warning with 11 crew lost. His grieving mother Maria Mears of 3 Fern Grove, Harrow Street, Hull had now lost both husband and son to the North Sea; Alfred is commemorated forever on London's Tower Hill Memorial.",
+      "personIds": [
+        "p_alfred_welburn_mears",
+        "p_maria_welburn",
+        "p_alice_mears"
+      ],
+      "artifactId": "art_1918_egret_ww1",
       "side": "nathan"
     },
     {
-      "year": "1902",
-      "era": "Generation 6–7 · Victorian Bridlington",
-      "place": "11 & 80 High Street, Bridlington",
-      "title": "The £4,008 Master Butcher of Bridlington High Street",
-      "body": "From a modest cottage at 3 Garden Place in 1861, Bridlington butcher Joseph Fletcher built a thriving family enterprise — listed as 'Fletcher Joseph & Sons, 11 High street' in Bulmer's 1892 East Yorkshire Directory. When bachelor cordwainer William Fletcher died at 72 High Street on 1 April 1896 leaving £1,225, Joseph negotiated with his trustees that August to acquire the property. Six years to the exact day later, on 1 April 1902, Joseph passed away at 80 High Street leaving an astonishing estate of £4,008 19s. 4d. — over half a million pounds in modern value — to his widow Rachel (née Sawden).",
+      "year": "1920",
+      "era": "Generation 4 · Post-War Bridlington",
+      "place": "Bridlington & Sculcoates, Yorkshire",
+      "title": "The Interwar Generation Takes Root Along the Coast",
+      "body": "After World War I, Beverley-born Thomas Matthew Brigham married Bridlington-born Nora Moore Fletcher (1919), welcoming Jean Brookes Brigham on 5 April 1920; George Stellings Allison Jr married Eliza Margaret Woodhead in Bridlington (1923); Thomas Webb married Driffield-born Mary Amelia Turner in Bridlington (1933); and Henry Thomas married Hull-born Eveline Turner in Sculcoates (1936) before settling in Bridlington.",
       "personIds": [
-        "p_joseph_fletcher",
-        "p_rachel_sawden",
-        "p_fred_fletcher"
+        "p_jean_brigham",
+        "p_george_allison_jr",
+        "p_eliza_woodhead",
+        "p_henry_thomas",
+        "p_eveline_turner",
+        "p_thomas_webb",
+        "p_mary_amelia_turner"
       ],
-      "artifactId": "art_1902_joseph_fletcher_probate",
+      "artifactId": "art_photo_bridlington_priory",
       "side": "nathan"
+    },
+    {
+      "year": "1923",
+      "era": "Generation 5 · Interwar Wales",
+      "place": "10 Gadlys Terrace, Glyncorrwg, Glamorgan",
+      "title": "Signing for a Warless World: The 1923 Welsh Women's Peace Petition",
+      "body": "In 1923–1924, 390,296 women across Wales signed a seven-mile-long appeal to the women of the United States calling for global disarmament and a 'warless world'. From 10 Gadlys Terrace in the mining valley of Glyncorrwg, Megan's 2× great-grandmother Sarah Ann Gwenlan and her eldest daughter Mary Margaret added their ink signatures — preserved today in Box 33, Petition 192, Page 2 at the National Library of Wales.",
+      "personIds": [
+        "p_m_sarah_beynon",
+        "p_m_thomas_gwenlan_1872",
+        "p_m_dorothy_gwenlan"
+      ],
+      "artifactId": "art_m_1923_welsh_peace_petition",
+      "side": "megan"
+    },
+    {
+      "year": "1923",
+      "era": "Transatlantic Cervaro–Detroit Chain Migration",
+      "place": "Cervaro (Italy) -> Felling-on-Tyne (England) -> Detroit, Michigan",
+      "title": "The SS Carmania Clue: Pasqua Di Ponio & the Interwoven Canale–Di Ponio Clans of Cervaro",
+      "body": "When fifty-year-old confectioner Antonio Canale stepped off the Cunard liner SS Carmania in New York on 6 August 1923 — leaving behind his ice-cream shop on High Street, Felling-on-Tyne, and his estranged Hull family — two pencilled entries on his US arrival manifest broke open a century-old wall in southern Italy. As his nearest relative he named his mother, Pasqua Di Ponio; as his American sponsor he named his cousin, Cervaro-born Pasquale Di Ponio (whose own wife in Detroit was Tommasina Canale). Turning immediately to Italy's Portale Antenati, a sweeping 35-year audit of Cervaro's civil registers (1831–1865) revealed why those two surnames travelled together across the Atlantic: for generations in Cervaro, Di Ponios and Canales lived side by side and repeatedly intermarried — from Francesco Di Ponio & Maria Giuseppa Canale and Gaetano Di Ponio & Cristina Canale in the 1830s to Giovanni Canale & Giovanna Di Ponio in the 1840s. Proving that Pasqua's own marriage to Antonio's Canale father occurred after Cervaro's 1861 digitized marriage cutoff (c. 1862–1873), the audit also spotted an archival golden key: Caserta clerks inscribed post-1865 marriage annotations directly onto Cervaro's 1840s birth acts, meaning Pasqua's birth page in Cervaro's unindexed 1841/1844–1845 registers (or neighbouring Sant'Elia Fiumerapido) could still bypass the WWII Battle of Monte Cassino record gap and name Antonio's father.",
+      "personIds": [
+        "p_m_antonio_canale",
+        "p_m_pasqua_di_ponio"
+      ],
+      "artifactId": "art_m_1923_antonio_canale_carmania_manifest",
+      "side": "megan"
+    },
+    {
+      "year": "1927",
+      "era": "Generations 3–4 · Interwar North Yorkshire",
+      "place": "Thirsk & York, North Yorkshire",
+      "title": "The Dropped 'e' — Solving the Mystery of Peter Canal",
+      "body": "When Hull-born Raffaele ('Ralph') Canale and his sister Rose moved inland to the market town of Thirsk in the mid-1920s, North Riding registrars clipped the final vowel off their Italian surname: Rose wed Antonico Valento as 'Rose Canal' (1926), and Ralph wed May V Wilkinson as 'Ralph Canal' (1927). All four children of that first marriage — Andrew, Jean, Peter (born 1931), and Anne — grew up as 'Canal', yet when Peter married at St Barnabas, York in 1953, the GRO cross-indexed him under BOTH Canale and Canal, sealing his link to younger Bridlington half-brother Ralph Malcolm Canale.",
+      "personIds": [
+        "p_m_ralph_canale",
+        "p_m_peter_canal",
+        "p_m_ralph_m_canale"
+      ],
+      "artifactId": "art_m_canale_1927_1953_peter_canal",
+      "side": "megan"
     },
     {
       "year": "1933",
@@ -26502,180 +34532,134 @@ window.FAMILY_DATA = {
       "side": "nathan"
     },
     {
-      "year": "1680",
-      "era": "Generation 14 · Reign of King Charles II",
-      "place": "East Dereham, Norfolk",
-      "title": "Five Generations Under One Flint Tower: Charles Lock & Ann Burrell (1680)",
-      "body": "Three hundred and seventeen years before Nathan was born — while King Charles II still sat on the English throne — single man Charles Lock and single woman Ann Burrell stood at the altar of St Nicholas Church in East Dereham on 13 April 1680. Over the next 105 years, five unbroken verified generations of Nathan's ancestors would be baptised and married inside that exact same Norfolk church: daughter Judith Lock (1684), granddaughter Ann Hastings (1715), great-grandson John Secker (1735) and his brother Charles Secker (1740, carrying Charles Lock's name forward), Basket Maker John Secker (1758), and Samuel Secker (1785).",
+      "year": "1942",
+      "era": "Generations 3–5 · A Bridlington Dynasty",
+      "place": "Bridlington, East Riding of Yorkshire",
+      "title": "Three Generations of Lenoras — And a Surprising Wilson Ancestor",
+      "body": "When Megan Rose Garfield married Nathan Mark Wilson, few realised that Megan's own maternal 2× great-grandmother had already borne the surname Wilson! Born Leonora Wilson in Patrington in 1865, she settled in Bridlington, married decorator John Thomas Siddall, and passed her rare melodious name straight down through three consecutive generations of Bridlington women: Leonora Wilson (1865–1948) -> daughter Lenora Siddall Jarvis (1902–1971, of 23 Wellington Road) -> granddaughter Lenora 'Leo' Jarvis Canale Bruce (1942–2025).",
       "personIds": [
-        "p_charles_lock_1680",
-        "p_ann_burrell_1680",
-        "p_judith_lock_1684",
-        "p_john_hastings_1707",
-        "p_ann_hastings",
-        "p_john_secker_1712"
+        "p_m_leonora_wilson",
+        "p_m_lenora_siddall",
+        "p_m_george_christopher_jarvis",
+        "p_m_lenora_jarvis"
       ],
-      "artifactId": "art_1680_lock_burrell_dereham",
+      "artifactId": "art_m_1948_leonora_siddall_probate",
+      "side": "megan"
+    },
+    {
+      "year": "1945",
+      "era": "Generations 3–4 · Wartime Bridlington",
+      "place": "Bridlington & Buckrose, East Riding of Yorkshire",
+      "title": "A Seaside Home & Restored Name: Ralph Canale & Dorothy Foster",
+      "body": "By early 1937 Ralph Canale had settled on the Yorkshire coast in Bridlington, where his path crossed with fellow Hull native Dorothy Lillian Rose Foster. Welcoming son Ralph Malcolm ('Malcolm') in early 1942 and younger brother David in 1947, Ralph and Dorothy wed in Buckrose in spring 1945 under the restored Italian spelling 'Canale'. Nearly half a century later they were laid to rest side by side in Bridlington Cemetery beneath the inscription: 'God is good, the Lord will provide.'",
+      "personIds": [
+        "p_m_ralph_canale",
+        "p_m_dorothy_foster",
+        "p_m_ralph_m_canale"
+      ],
+      "artifactId": "art_m_canale_1985_gravestone",
+      "side": "megan"
+    },
+    {
+      "year": "1945",
+      "era": "Generation 4 · Postwar Uxbridge",
+      "place": "288 Windsor Avenue, Hillingdon, Uxbridge, Middlesex",
+      "title": "RAF Leading Aircraftman 571383 & Dorothy Gwenlan's 1945 Courtroom Defence",
+      "body": "Living at 288 Windsor Avenue, Hillingdon in September 1939 as Royal Air Force Leading Aircraftman #571383 (DOB 5 July 1911, beside widowed Mary A Clarke), Megan's paternal great-grandfather James George Clarke made front-page Middlesex news on 28 December 1945 when summoned at Uxbridge for bigamy over a prior 1933 Portsmouth marriage to Margaret Ada Bowden. Standing steadfastly beside him, Welsh-born Dorothy Annie Gwenlan told the magistrates: 'He has been an excellent husband and an excellent father: It is my wish to go through a proper ceremony of marriage with him.'",
+      "personIds": [
+        "p_m_james_clarke",
+        "p_m_dorothy_gwenlan",
+        "p_m_sonia_clarke"
+      ],
+      "artifactId": "art_m_1939_1945_james_clarke_raf_bigamy",
+      "side": "megan"
+    },
+    {
+      "year": "1959",
+      "era": "Generation 3 · Postwar Sussex & Hampshire",
+      "place": "Chichester, Eastleigh & Gosport",
+      "title": "Loz & Sonia: Sixty Years of Marriage & Solent Traditional Jazz",
+      "body": "Born weeks apart in spring 1937 — Laurence ('Loz') Garfield in Chichester and Sonia Burl Gwenlan Clarke in Uxbridge — the two met in Chichester and wed in autumn 1959. While raising sons Jason and Leon in West Sussex and Hampshire, Loz built a celebrated reputation as a traditional New Orleans jazz clarinetist and tenor saxophonist with Cuff Billett's New Europa Jazz Band ('At Last!', Upbeat URCD329), touring Switzerland and playing Eastleigh's Concorde Club and Gosport Jazz Club into his eighties.",
+      "personIds": [
+        "p_m_laurance_garfield",
+        "p_m_sonia_clarke",
+        "p_m_jason_garfield",
+        "p_m_leon_garfield"
+      ],
+      "artifactId": "art_m_1959_2009_loz_sonia_jazz",
+      "side": "megan"
+    },
+    {
+      "year": "1965",
+      "era": "Generation 2–3 · The Buckrose Convergence",
+      "place": "Buckrose (Yorkshire) → Wiltshire → Yorkshire",
+      "title": "Four Grandparents, One District — And a Wiltshire Detour",
+      "body": "Remarkably, both sets of Nathan's grandparents married in Buckrose, East Riding of Yorkshire: Allan C Thomas & Joyce Webb in Q1 1960, and Allan J Wilson & Doreen Allison in Q2 1965. Allan and Doreen spent the late 1960s and early 1970s south in Wiltshire — where Matthew (Marlborough, 1967) and Mark (Swindon, 1971) were born — before returning north to Yorkshire, where Mark met Buckrose-born Samantha Jane Thomas.",
+      "personIds": [
+        "p_allan_j_wilson",
+        "p_doreen_allison",
+        "p_allan_c_thomas",
+        "p_joyce_webb",
+        "p_mark_wilson",
+        "p_matthew_wilson",
+        "p_samantha_thomas"
+      ],
+      "artifactId": "art_1965_buckrose_convergence",
       "side": "nathan"
     },
     {
-      "year": "1758",
-      "era": "Generation 11 · Georgian Craftsmanship",
-      "place": "East Dereham, Norfolk",
-      "title": "The Clockmaker Whose Clocks Still Sell at Sotheby's: John Wenham of East Dereham",
-      "body": "When Basket Maker John Secker married Mary Wenham by licence at St Nicholas, East Dereham on 5 July 1782, the bride's father signed the register as Witness #1: John Wenham (c.1732–1823), explicitly inscribed as 'Clockmaker' upon his burial aged 91 (Entry #544, 6 May 1823) and 'Watchmaker' upon his widow Martha's burial in 1825. Celebrated by horologists as one of Georgian Norfolk's master clockmakers, 'Jno. Wenham, Dereham' crafted eight-foot inlaid mahogany and oak longcase clocks and gold-and-silver verge fusee pocket watches that still command international auctions at Sotheby's and Bonhams today — while his wife Elizabeth Andrews (1734–1778) anchors a second seventeenth-century East Dereham line back to George Andrews & Mary Sturmy's 9 December 1695 marriage!",
+      "year": "1995",
+      "era": "Generations 1–2 · Hampshire to East Yorkshire",
+      "place": "Gosport, Hampshire to Bridlington, Yorkshire",
+      "title": "From the Solent to Bridlington Bay: Garfield Meets Canale",
+      "body": "Born in Gosport in late 1967, Leon Jonathan Garfield journeyed north to East Yorkshire and married Maria Teresa Canale in Bridlington in 1995 — bringing together Hampshire jazz, Sussex downland farms, Chiltern chair-makers, and 350 years of Welsh valley and Monmouthshire heritage with Bridlington's Italian-Yorkshire Canale and Jarvis lines to welcome Megan and Jack.",
       "personIds": [
-        "p_john_wenham_1732",
-        "p_elizabeth_andrews_1734",
-        "p_mary_wenham",
-        "p_john_secker_1758",
-        "p_henry_andrews_1700",
-        "p_george_andrews_1695"
+        "p_m_leon_garfield",
+        "p_m_megan",
+        "p_m_jack_garfield"
       ],
-      "artifactId": "art_1758_1823_wenham_clockmaker",
+      "artifactId": "art_m_1967_1995_leon_bridlington",
+      "side": "megan"
+    },
+    {
+      "year": "1995",
+      "era": "Generations 1–3 · Modern Bridlington",
+      "place": "Bridlington, East Riding of Yorkshire",
+      "title": "Three Generations in Bridlington: Canale, Jarvis & Garfield",
+      "body": "In September 1963 Ralph Malcolm ('Malcolm') Canale married Bridlington's Lenora Jarvis in Buckrose, welcoming daughter Maria Teresa Canale in early 1966. Twenty-nine years later, in 1995, Maria Teresa married Leon Jonathan Garfield in Bridlington — uniting her Italian-Hull, East Riding, and Georgian Lincolnshire ancestors with Leon's Hampshire, Chiltern, and Welsh heritage to form the family of Jack and Megan Rose Wilson (née Garfield).",
+      "personIds": [
+        "p_m_ralph_m_canale",
+        "p_m_maria_canale"
+      ],
+      "artifactId": "art_m_canale_1963_1995_anchors",
+      "side": "megan"
+    },
+    {
+      "year": "1997",
+      "era": "Generation 1 · The Archive Center",
+      "place": "Yorkshire, England",
+      "title": "Nathan Mark Wilson — Fourteen Generations Converge",
+      "body": "Born on 3 July 1997 — only months after his Bridlington great-grandmother Jean Brookes Brigham passed away at 76 — Nathan Mark Wilson unites four centuries of English regional history: Yorkshire Wolds labourers and fellmongers, Bridlington master butchers and joiners, a Victorian Hull horn shavings manufacturer, a Georgian Norfolk clockmaker, and fourteen verified generations reaching back to Charles Lock & Ann Burrell in 1680 East Dereham.",
+      "personIds": [
+        "p_nathan",
+        "p_sophie_wilson",
+        "p_mark_wilson",
+        "p_samantha_thomas"
+      ],
+      "artifactId": "art_photo_bridlington",
       "side": "nathan"
     },
     {
-      "year": "1726",
-      "era": "Generation 11 · Georgian Norfolk",
-      "place": "East Tuddenham, Norfolk",
-      "title": "Mary Lemmon & the East Tuddenham Mears Patriarch",
-      "body": "Fourteen years before Stephen Mears's 1740 baptism, East Tuddenham Archdeacon's Transcripts preserve the marriage of single parishioners James Meares and Mary Lemmon on 15 July 1726 at All Saints Church. Together they raised Charles (1726/27), Timothy (1727/28), James (1735), Stephen (1740), and Mary (1743) in East Tuddenham, where Mary was laid to rest forty years after her wedding on 3 November 1766.",
+      "year": "2025",
+      "era": "Generation 3 · Living Memory",
+      "place": "Bridlington & Driffield, East Riding of Yorkshire",
+      "title": "Remembering 'Leo': Gardener, Volunteer & Naturalist (1942–2025)",
+      "body": "Known fondly as 'Leo' during her first marriage to Ralph Malcolm Canale (with whom she welcomed daughter Maria Teresa in 1966) and later married to Paul M Bruce (1982), Lenora Bruce spent her life rooted in Bridlington. Celebrated in her July 2025 obituary as a dedicated local volunteer, keen gardener, birdwatcher, and mothing enthusiast, she passed away peacefully at Riverhead Hall in Driffield on 11 July 2025 aged 83 — honoured with charitable tributes to the RSPB and the Alzheimer's Society.",
       "personIds": [
-        "p_james_mears",
-        "p_mary_mears_sr",
-        "p_stephen_mears"
+        "p_m_lenora_jarvis",
+        "p_m_paul_bruce"
       ],
-      "artifactId": "art_1726_meares_lemmon_tuddenham",
-      "side": "nathan"
-    },
-    {
-      "year": "1748",
-      "era": "Generation 10 · Trentside North Lincolnshire",
-      "place": "Burton-upon-Stather & Nettleton, Lincolnshire",
-      "title": "The Weaver's Daughter Who Became a Midwife: Margaret Drake (1748–1861)",
-      "body": "Widowed at 35 when George Ashley died in South Kelsey in February 1837, Margaret vanished from standard Ashley indexes — until the 1841 Nettleton census revealed she had remarried labourer William Anyan in Q1 1840, keeping her four young Ashley children together under one roof. Her Nettleton marriage register explicitly named her father 'Francis Drake', and her 1851/1861 censuses (working as a village Maternity Nurse!) revealed her birthplace: Burton-upon-Stather. There St Andrew's registers unlocked three full generations — weaver Francis Drake & Jane Twidale (m. 1783), parents Thomas & Mary Twidle (1754–63), and grandparents John Drake & Ann Drinkal, married 10 November 1748!",
-      "personIds": [
-        "p_m_john_drake_1748",
-        "p_m_ann_drinkal_1748",
-        "p_m_francis_drake_1762",
-        "p_m_jane_twidale_1763",
-        "p_m_margaret_drakes"
-      ],
-      "artifactId": "art_m_1748_1840_drake_twidale_nettleton",
-      "side": "megan"
-    },
-    {
-      "year": "1878",
-      "era": "Generation 7 · Victorian Kingston upon Hull",
-      "place": "Williamson Cottage, Wellington Mews, Hull",
-      "title": "From Louth Ship's Carpenter to Hull 'Gentleman': The Wills of John & Jane Whorter",
-      "body": "When John Whorter married base-born Little Cawthorpe native Jane Locking in Louth in 1829, the parish clerk wrote 'ship's carpenter'. Nearly half a century later — after raising six children in Hull and reaching the rank of 'Shipwright & Marine Architect' — John died on 11 July 1878 at Williamson Cottage, Wellington Mews, Hull, described in his York probate as 'Gentleman' (estate under £200, left wholly to Jane). Jane remained in their little cottage for fifteen more years until her own death on 26 February 1893, leaving a Will of her own (£21 6s. 8d.).",
-      "personIds": [
-        "p_m_john_whorter",
-        "p_m_jane_locking",
-        "p_m_thomas_whorter_1829"
-      ],
-      "artifactId": "art_m_1878_1893_whorter_probates",
-      "side": "megan"
-    },
-    {
-      "year": "1917",
-      "era": "Generation 4 · East Riding Italian Community",
-      "place": "Hull, Beverley & Bridlington, East Riding of Yorkshire",
-      "title": "Before Ralph Reached Bridlington: The East Yorkshire Chalone Kinship Web",
-      "body": "Why did Hull-born Raffaele ('Ralph') Canale settle in Bridlington by 1937? Civil registration indexes across all of England & Wales reveal a hidden family clue: the rare phonetic surname 'Chalone' (Italian Cialone — his mother's maiden name) appears in only TWO marriages nationwide between 1885 and 1940, and BOTH were right in East Yorkshire — Angelina Chalone marrying Frank Railton in Hull (1916, raising five children in Beverley and dying in Holderness 1945, the exact same districts where Ralph's sister Filomena Canale raised twelve Spivey children!) and Benedetta Chalone marrying Alfred Sunley in Bridlington in late 1917, planting a Chalone anchor on the Bridlington coast twenty years before Ralph arrived.",
-      "personIds": [
-        "p_m_ralph_canale"
-      ],
-      "artifactId": "art_m_1916_1946_east_riding_chalone_canale",
-      "side": "megan"
-    },
-    {
-      "year": "1661",
-      "era": "Generation 12 · Restoration Hampshire",
-      "place": "All Saints, East Meon, Hampshire",
-      "title": "Beneath the Norman Tower: William Silvester & the East Meon Glaziers",
-      "body": "Less than a year after King Charles II returned to the English throne, on 31 March 1661, William Silvester carried his infant daughter Margery to the twelfth-century Tournai marble font of All Saints, East Meon. That single parchment line ('PR1 2 of 2, Entry #1') pushes Megan's verified ancestry to Generation 12. When Margery married William Norman in January 1682, tragedy followed swiftly — William died in May 1686 leaving a baby son — yet their Norman descendants stayed rooted in East Meon for over a century, rising into a skilled village craft as glaziers across two generations (John Norman, buried as 'Eastmeon, Glazier' in 1804, and his son Joseph).",
-      "personIds": [
-        "p_m_william_silvester_em",
-        "p_m_margery_silvester",
-        "p_m_william_norman_1665",
-        "p_m_john_norman",
-        "p_m_elizabeth_norman"
-      ],
-      "artifactId": "art_m_1661_east_meon_silvester_norman",
-      "side": "megan"
-    },
-    {
-      "year": "1751",
-      "era": "Generations 8–9 · Georgian South Downs",
-      "place": "Oxenbourne & Frogmore, East Meon, Hampshire",
-      "title": "Oxenbourne to Frogmore: Three Generations of Norgates Before Henry",
-      "body": "Long before Henry Norgate married Lucy Norman in 1832 — and witnessed his new brother-in-law Robert Norman's wedding to Elizabeth Chace forty-eight hours later — two earlier generations of Norgates had already worked the chalk hills of East Meon. Henry's grandparents Henry Norgate and Mary Sharps wed at All Saints on 7 November 1751; though Henry died a parish pauper in 1787, Mary lived on at Oxenbourne to the astonishing age of ninety-one (buried 1818). Their son William (1766–1840) married Mary Rogers (daughter of James Rodgers & Hannah Chace, wed 1762) in 1795; after losing infant twin daughters in January 1796, they raised four sons around Frogmore, including Henry (baptised 18 November 1804).",
-      "personIds": [
-        "p_m_henry_norgate_1725",
-        "p_m_mary_sharps",
-        "p_m_james_rodgers",
-        "p_m_hannah_chace",
-        "p_m_william_norgate_1766",
-        "p_m_mary_rogers",
-        "p_m_henry_norgate"
-      ],
-      "artifactId": "art_m_1751_1804_east_meon_norgate_rogers",
-      "side": "megan"
-    },
-    {
-      "year": "1840",
-      "era": "Generations 6–8 · Early Victorian Hampshire",
-      "place": "East Meon & West Meon, Hampshire",
-      "title": "A Double Sibling Wedding & the Under-Keeper of Westbury House",
-      "body": "On 12 December 1840, All Saints, East Meon hosted a remarkable double family wedding: Entries #35 and #36 record Riplington labourer Jonas Nash Jr. (son of gamekeeper and later estate bailiff Jonas Nash Sr.) marrying Harriett Hasted (daughter of Privett woodman Henry Hasted), immediately followed at the same altar by Harriett's brother Henry Hasted Jr. marrying Jonas's sister Ann Nash. Moving two miles west to West Meon — where daughter Jane Nash was born on 28 October 1843 — Jonas served as 'Under keeper to the Hon T.W. Gage' of Westbury House before returning to East Meon by 1861, bringing Jane directly into the parish of her future husband George Norgate.",
-      "personIds": [
-        "p_m_jonas_nash_sr",
-        "p_m_elizabeth_nash_1789",
-        "p_m_henry_hasted",
-        "p_m_jonas_nash_jr",
-        "p_m_harriett_hasted",
-        "p_m_jane_nash",
-        "p_m_george_norgate"
-      ],
-      "artifactId": "art_m_1840_east_meon_double_wedding",
-      "side": "megan"
-    },
-    {
-      "year": "1861",
-      "era": "Generations 6–7 · Victorian Chilterns",
-      "place": "Lane End & Little Missenden, Buckinghamshire",
-      "title": "Beechwood Chairmakers & Widowed Laundresses: Lane End and Windsor Lane",
-      "body": "Across the beechwoods of Buckinghamshire, newly verified census and civil records reveal parallel lives of craft and quiet grit. At Lane End in West Wycombe in 1861, chair maker Robert Rolfe and his three teenage sons shaped chair parts while Oxfordshire-born wife Harriet (née Dell) worked pillow lace beside ten-year-old Rosa Anne Rolfe. A few miles north on Windsor Lane in Little Missenden thirty years later, newly widowed Lucy Ann Hatt (née Dixon) — her husband Joseph having died in spring 1890 aged 52 — had traded her lace pillow for a washboard, earning her living as a laundress and charwoman while caring for her disabled daughter Margaret and twelve-year-old shepherd grandson Alfred.",
-      "personIds": [
-        "p_m_robert_rolfe",
-        "p_m_harriet_dell",
-        "p_m_rosa_rolfe",
-        "p_m_joseph_hatt",
-        "p_m_lucy_dixon",
-        "p_m_charles_hatt",
-        "p_m_hannah_hatt"
-      ],
-      "artifactId": "art_m_1861_lane_end_rolfe_chairmakers",
-      "side": "megan"
-    },
-    {
-      "year": "1882",
-      "era": "Generations 5–8 · Industrial Wales & the First World War",
-      "place": "Abergavenny, Crickhowell & Penrhiwfer, South Wales",
-      "title": "From Abergavenny Poor House to 38 Pit Horses: New Voices from the Welsh Press",
-      "body": "Parish transcripts and National Library of Wales digitized newspapers add unforgettable texture to Megan's Welsh ancestors. In Monmouthshire, elderly Thomas Gwenlan ended his days as a pauper in Abergavenny Poor House in February 1838; thirty-four years later in Crickhowell, his grandson John buried three-year-old Llewelyn just twelve days after future miner Thomas Gwenlan was born. Yet in the Usk Valley the Gwenlans earned deep civic affection — James celebrated for forty years as carter for Crickhowell's seedsmen (1918), postman W. T. Gwenlan praised as 'a most courteous and efficient official' (1914), and grieving parents William ('Pte. W.') and Jennet commemorating fallen son Eddie Gwenlan again on the third anniversary of Ypres (10 May 1918). Meanwhile, down in the Rhondda, the 1882 Weekly Mail reveals the 38-horse underground stables of Penrhiwfer Colliery where Pembrokeshire migrant William Beynon worked as colliery horse keeper.",
-      "personIds": [
-        "p_m_thomas_gwenlan_1760",
-        "p_m_william_gwenlan",
-        "p_m_john_gwenlan",
-        "p_m_thomas_gwenlan_1872",
-        "p_m_william_beynon",
-        "p_m_mary_davies"
-      ],
-      "artifactId": "art_m_1913_1918_crickhowell_gwenlan_press",
+      "artifactId": "art_m_2025_lenora_bruce_obituary",
       "side": "megan"
     }
   ],
@@ -26688,7 +34672,7 @@ window.FAMILY_DATA = {
       "era": "1815 – Present",
       "lat": 54.0831,
       "lon": -0.1922,
-      "recordCount": 67,
+      "recordCount": 78,
       "image": "images/bridlington_priory.jpg",
       "description": "Shared coastal heartland of BOTH the Wilson–Thomas and Garfield–Canale–Jarvis families. Home to Nathan's Fletcher, Moore, Brigham, Allison, Woodhead & Webb generations AND Megan's Siddall coble-builders, Jarvis tradesmen, Canale & Foster grandparents, and parents Leon & Maria Garfield — including the astonishing 1871 Ings Lane census convergence where both families lived on adjacent pages of the exact same street.",
       "personIds": [
@@ -26738,7 +34722,13 @@ window.FAMILY_DATA = {
         "p_m_elizabeth_jane_russell",
         "p_m_thomas_siddall_1792",
         "p_m_elizabeth_jackson",
-        "p_henry_bewell"
+        "p_henry_bewell",
+        "p_m_benedetta_cialone",
+        "p_peter_fletcher",
+        "p_dorothy_preston",
+        "p_william_preston",
+        "p_edward_bewell",
+        "p_charlotte_greenley"
       ],
       "artifactIds": [
         "art_1871_bridlington_neighbours",
@@ -26760,7 +34750,12 @@ window.FAMILY_DATA = {
         "art_m_2025_lenora_bruce_obituary",
         "art_1902_joseph_fletcher_probate",
         "art_1933_1965_brigham_marshall_ave_probates",
-        "art_m_1916_1946_east_riding_chalone_canale"
+        "art_m_1916_1946_east_riding_chalone_canale",
+        "art_m_1917_1919_benedetta_court_press",
+        "art_m_1944_canale_york_assizes_divorce",
+        "art_1902_joseph_fletcher_obituary_press",
+        "art_m_1986_three_brothers_brickwork_press",
+        "art_1921_1939_brigham_marshall_ave_reserve"
       ],
       "side": "both"
     },
@@ -26772,7 +34767,7 @@ window.FAMILY_DATA = {
       "era": "1829 – 1967",
       "lat": 53.7444,
       "lon": -0.3325,
-      "recordCount": 55,
+      "recordCount": 77,
       "image": "images/hull_minster.jpg",
       "description": "Great Humber port uniting Nathan's Thomas, Mears, Welburn & Turner fishing/maritime lines with Megan's Italian Canale–Chalone roots (Humber, 1904–1912), Foster & Hildreth dockers, and the Victorian Sculcoates master tradesmen of the Jarvis, Christopher & Whorter branches.",
       "personIds": [
@@ -26814,7 +34809,22 @@ window.FAMILY_DATA = {
         "p_m_charles_john_christopher",
         "p_m_jane_christopher",
         "p_m_jackson_siddall",
-        "p_m_ann_maria_ashbridge"
+        "p_m_ann_maria_ashbridge",
+        "p_m_antonio_canale",
+        "p_m_benedetta_cialone",
+        "p_herbert_charles_thomas",
+        "p_alice_clipson",
+        "p_paul_clipson",
+        "p_eliza_clipson",
+        "p_george_william_turner",
+        "p_eliza_jane_wilson",
+        "p_william_turner_sweep",
+        "p_william_edward_wilson",
+        "p_jane_e_wilson",
+        "p_william_welburn",
+        "p_john_jackson_hull",
+        "p_m_robert_jarvis_1780",
+        "p_m_ann_richardson"
       ],
       "artifactIds": [
         "art_1871_hull_horn",
@@ -26832,7 +34842,14 @@ window.FAMILY_DATA = {
         "art_m_1871_myton_jarvis",
         "art_1850_1862_welburn_holy_trinity",
         "art_m_1878_1893_whorter_probates",
-        "art_m_1871_1885_hull_christopher_whorter"
+        "art_m_1871_1885_hull_christopher_whorter",
+        "art_m_1901_1911_1921_canale_censuses",
+        "art_m_1901_1912_st_patricks_hull_rc_baptisms",
+        "art_m_1909_1916_john_foster_rn_j5724",
+        "art_1905_1918_mears_bna_orphan_homes",
+        "art_1858_1939_thomas_clipson_turner_hull",
+        "art_1833_1862_filey_willis_hotham_welburn",
+        "art_m_1802_1874_megan_victorian_marriages"
       ],
       "side": "both"
     },
@@ -26844,7 +34861,7 @@ window.FAMILY_DATA = {
       "era": "1854 – 1961",
       "lat": 53.8392,
       "lon": -0.4247,
-      "recordCount": 9,
+      "recordCount": 11,
       "image": "images/beverley_minster.jpg",
       "description": "Historic East Riding minster town linking Nathan's Deighton & Woodhead branches, the Beverley shipyard that launched S.T. 'Brough' (1900), and Megan's Holderness/Beverley Foster & Hildreth kin.",
       "personIds": [
@@ -26852,7 +34869,9 @@ window.FAMILY_DATA = {
         "p_robert_biggins",
         "p_william_biggins",
         "p_emma_biggins",
-        "p_m_ralph_canale"
+        "p_m_ralph_canale",
+        "p_peter_fletcher",
+        "p_john_fletcher_beverley"
       ],
       "artifactIds": [
         "art_photo_beverley",
@@ -26896,11 +34915,14 @@ window.FAMILY_DATA = {
       "era": "c. 1836",
       "lat": 54.101,
       "lon": -0.159,
-      "recordCount": 2,
+      "recordCount": 5,
       "image": "images/sewerby.jpg",
       "description": "Clifftop village east of Bridlington overlooking the North Sea — birthplace of Rachel Sawden (~1836).",
       "personIds": [
-        "p_rachel_sawden"
+        "p_rachel_sawden",
+        "p_george_sawden_1807",
+        "p_george_sawden_1763",
+        "p_rachel_sawden_1761"
       ],
       "artifactIds": [
         "art_photo_sewerby"
@@ -26940,7 +34962,7 @@ window.FAMILY_DATA = {
       "era": "1835 – 1866",
       "lat": 54.2097,
       "lon": -0.2889,
-      "recordCount": 8,
+      "recordCount": 15,
       "image": "images/filey.jpg",
       "description": "Site of Robert Allison & Maria Stellings's November 1863 wedding at St Oswald's Parish Church, and birthplace of Sarah Moore (~1835) and Nancy Hotham Moore (~1866).",
       "personIds": [
@@ -26948,12 +34970,19 @@ window.FAMILY_DATA = {
         "p_maria_stellings",
         "p_nancy_moore",
         "p_sarah_moore",
-        "p_john_willis"
+        "p_john_willis",
+        "p_john_moore_sr",
+        "p_nancy_hotham",
+        "p_william_willis",
+        "p_jane_willis",
+        "p_william_hotham",
+        "p_mary_hotham"
       ],
       "artifactIds": [
         "art_1863_filey_wedding",
         "art_photo_filey",
-        "art_1861_filey_willis"
+        "art_1861_filey_willis",
+        "art_1833_1862_filey_willis_hotham_welburn"
       ],
       "side": "nathan"
     },
@@ -27267,24 +35296,30 @@ window.FAMILY_DATA = {
       "era": "1781 – 1901",
       "lat": 53.9136,
       "lon": -0.716,
-      "recordCount": 14,
+      "recordCount": 18,
       "image": "images/nunburnholme.jpg",
-      "description": "Idyllic Wolds valley village where three paternal ancestral lines converged across four generations: labourer Francis & Isabella Frear (1841), 76-acre farmer Matthew Brigham & Dorothy Pape at Potterdown Hill Farm (1861–1892), and William Brigham & Mary Brooks sheltering 86-year-old retired schoolmaster Thomas Brooks (1901).",
+      "description": "Idyllic Yorkshire Wolds valley village where Nathan's paternal grandfather lines thrived across five generations: Thomas & Hannah Frear (1841), Thomas Brigham (d. 1831, PCY Will 1833) & widow Elizabeth Brigham farming 347 acres (1851), Dorothy Pape's 560-acre Pipes family farm (1851), 76-acre Potterdown Hill farmer Matthew Brigham, and retired schoolmaster Thomas Brooks.",
       "personIds": [
-        "p_francis_frear",
-        "p_isabella_frear",
+        "p_thomas_frear",
+        "p_hannah_frear",
         "p_ann_frear",
         "p_matthew_brigham",
         "p_dorothy_pape",
         "p_william_brigham",
         "p_mary_brooks",
         "p_thomas_brigham",
-        "p_thomas_brooks"
+        "p_thomas_brooks",
+        "p_thomas_brigham_1782",
+        "p_elizabeth_revis",
+        "p_thomas_pape",
+        "p_anne_pipes",
+        "p_elizabeth_pipes"
       ],
       "artifactIds": [
         "art_1841_nunburnholme_frear",
         "art_1861_nunburnholme_brigham",
-        "art_photo_nunburnholme"
+        "art_photo_nunburnholme",
+        "art_1808_1853_nunburnholme_farms_frear_correction"
       ],
       "side": "nathan"
     },
@@ -27627,7 +35662,8 @@ window.FAMILY_DATA = {
         "p_m_joseph_hatt",
         "p_m_lucy_dixon",
         "p_m_charles_hatt",
-        "p_m_hannah_hatt"
+        "p_m_hannah_hatt",
+        "p_m_william_dixon"
       ],
       "artifactIds": [
         "art_m_1861_hughenden_hatts",
@@ -27635,7 +35671,7 @@ window.FAMILY_DATA = {
         "art_m_1891_windsor_lane_lucy_hatt"
       ],
       "image": "images/m_hughenden.jpg",
-      "recordCount": 8
+      "recordCount": 9
     },
     {
       "id": "pl_m_great_marlow",
@@ -27654,7 +35690,9 @@ window.FAMILY_DATA = {
         "p_m_emily_steele",
         "p_m_walter_hatt",
         "p_m_robert_rolfe",
-        "p_m_harriet_dell"
+        "p_m_harriet_dell",
+        "p_m_joseph_steele",
+        "p_m_mary_steele"
       ],
       "artifactIds": [
         "art_m_1891_marlow_steele",
@@ -27662,7 +35700,7 @@ window.FAMILY_DATA = {
         "art_m_1861_lane_end_rolfe_chairmakers"
       ],
       "image": "images/m_great_marlow.jpg",
-      "recordCount": 9
+      "recordCount": 11
     },
     {
       "id": "pl_m_compton",
@@ -27676,13 +35714,15 @@ window.FAMILY_DATA = {
       "side": "megan",
       "description": "Berkshire Downs village recorded in the 1861 Census as the birthplace (c.1803) of farm labourer Charles Hatt — the deepest ancestral origin yet discovered on the Hatt line.",
       "personIds": [
-        "p_m_charles_hatt"
+        "p_m_charles_hatt",
+        "p_m_thomas_hatt",
+        "p_m_honour_hatt"
       ],
       "artifactIds": [
         "art_m_1861_hughenden_hatts"
       ],
       "image": "images/m_compton_berks.jpg",
-      "recordCount": 2
+      "recordCount": 4
     },
     {
       "id": "pl_m_uxbridge",
@@ -27701,10 +35741,11 @@ window.FAMILY_DATA = {
         "p_m_dorothy_gwenlan"
       ],
       "artifactIds": [
-        "art_m_1936_1937_dual_marriages"
+        "art_m_1936_1937_dual_marriages",
+        "art_m_1939_1945_james_clarke_raf_bigamy"
       ],
       "image": "images/m_uxbridge.jpg",
-      "recordCount": 4
+      "recordCount": 5
     },
     {
       "id": "pl_m_petworth",
@@ -27789,15 +35830,19 @@ window.FAMILY_DATA = {
       "description": "County town of Pembrokeshire in English-speaking 'Little England beyond Wales', birthplace of William Beynon (c.1839) and Mary Jane Davies (c.1851) who wed here in late 1874 before migrating east to the Rhondda coalfields.",
       "personIds": [
         "p_m_william_beynon",
-        "p_m_mary_davies"
+        "p_m_mary_davies",
+        "p_m_john_beynon",
+        "p_m_martha_phillips",
+        "p_m_john_davies"
       ],
       "artifactIds": [
         "art_m_1891_penrhiwfer_beynon",
         "art_m_photo_haverfordwest",
-        "art_m_1874_haverfordwest_beynon_davies"
+        "art_m_1874_haverfordwest_beynon_davies",
+        "art_m_1802_1874_megan_victorian_marriages"
       ],
       "image": "images/m_haverfordwest.jpg",
-      "recordCount": 5
+      "recordCount": 9
     },
     {
       "id": "pl_m_crickhowell_llanbedr",
@@ -27815,7 +35860,9 @@ window.FAMILY_DATA = {
         "p_m_john_gwenlan",
         "p_m_margaret_powell",
         "p_m_william_gwenlan",
-        "p_m_margaret_leonard"
+        "p_m_margaret_leonard",
+        "p_m_john_powell",
+        "p_m_ann_powell"
       ],
       "artifactIds": [
         "art_m_1851_cwm_bwch_census",
@@ -27827,7 +35874,7 @@ window.FAMILY_DATA = {
         "art_m_1918_eddie_gwenlan_memoriam"
       ],
       "image": "images/m_crickhowell.jpg",
-      "recordCount": 12
+      "recordCount": 14
     },
     {
       "id": "pl_m_llantilio_pertholey",
@@ -28075,28 +36122,6 @@ window.FAMILY_DATA = {
       "recordCount": 11
     },
     {
-      "id": "pl_m_italy_origin",
-      "name": "Italy (Canale & Cialone Ancestral Origin)",
-      "county": "Italy (Exact Commune Pending)",
-      "region": "Italy",
-      "country": "Italy",
-      "era": "Pre-1904",
-      "lat": 41.64,
-      "lon": 13.78,
-      "wikipediaTitle": "Apennine Mountains",
-      "side": "megan",
-      "description": "Regional diaspora marker representing the Italian homeland of Raffaele Canale's parents (surnames Canale and Chalone/Cialone), who arrived in Kingston upon Hull before April 1904. The combination of Cialone, Canale, and Thirsk's allied Valento/Valente surname strongly echoes southern Lazio / central-southern Italian migration to Britain; pin is regional pending exact commune verification via the 1911 Hull Census or 1904 birth certificate.",
-      "personIds": [
-        "p_m_ralph_canale"
-      ],
-      "artifactIds": [
-        "art_m_canale_1904_1912_humber",
-        "art_m_photo_apennine_italy"
-      ],
-      "image": "images/m_apennine_italy.jpg",
-      "recordCount": 3
-    },
-    {
       "id": "pl_m_flanders",
       "name": "Flanders (Ypres Salient), Belgium",
       "county": "West Flanders",
@@ -28130,13 +36155,15 @@ window.FAMILY_DATA = {
       "side": "megan",
       "description": "Humber-bank parish five miles west of Hull, birthplace of Ann Maria Ashbridge (c.1837–1898), who married Bridlington ship's carpenter Jackson Siddall at Holy Trinity, Hull in 1858.",
       "personIds": [
-        "p_m_ann_maria_ashbridge"
+        "p_m_ann_maria_ashbridge",
+        "p_m_john_ashbridge",
+        "p_m_elizabeth_ashbridge"
       ],
       "artifactIds": [
         "art_m_1861_bridlington_siddall_brothers"
       ],
       "image": "images/m_hessle.jpg",
-      "recordCount": 2
+      "recordCount": 4
     },
     {
       "id": "pl_m_withernsea",
@@ -28357,7 +36384,8 @@ window.FAMILY_DATA = {
       "description": "Historic South Holland Fenland market town on the River Welland, birthplace of Elizabeth Jane Russell (c.1839–1918) and site of her December 1861 marriage to Long Sutton blacksmith William Wilson.",
       "personIds": [
         "p_m_elizabeth_jane_russell",
-        "p_m_william_wilson_1838"
+        "p_m_william_wilson_1838",
+        "p_m_rebecca_russell"
       ],
       "artifactIds": [
         "art_m_1861_weston_wilson_russell",
@@ -28365,7 +36393,7 @@ window.FAMILY_DATA = {
         "art_m_1819_1839_bradley_russell_anchors"
       ],
       "image": "images/m_spalding.jpg",
-      "recordCount": 5
+      "recordCount": 6
     },
     {
       "id": "pl_m_gainsborough",
@@ -28468,7 +36496,7 @@ window.FAMILY_DATA = {
       "lon": 9.4979,
       "wikipediaTitle": "Kassel",
       "side": "megan",
-      "description": "Commonwealth War Graves Commission cemetery in central Germany (Plot VIII.D.2) — final resting place of Megan's 2× great-uncle Private William Henry Siddall (4th Bn Yorkshire Regt), who died as a prisoner of war on 13 October 1918, aged 27, just 29 days before the Armistice.",
+      "description": "Commonwealth War Graves Commission cemetery in central Germany (Plot VIII.D.2) — final resting place of Megan's 2× great-uncle Private William Henry Siddall (#235021, 4th Bn Yorkshire Regt), who died in captivity at Quedlinburg German POW camp on 12 October 1918 (buried 16 October; CWGC date 13 October), aged 27, just 29 days before the Armistice, before reinterment at Niederzwehren.",
       "personIds": [
         "p_m_william_henry_siddall"
       ],
@@ -28748,6 +36776,447 @@ window.FAMILY_DATA = {
       ],
       "recordCount": 1,
       "image": "images/m_thame.jpg"
+    },
+    {
+      "id": "pl_m_isola_del_liri",
+      "name": "Isola del Liri (Contrada Selva & San Lorenzo Martire)",
+      "county": "Province of Frosinone (hist. Terra di Lavoro / Caserta)",
+      "region": "Lazio, Italy",
+      "country": "Italy",
+      "era": "c. 1735 – 1940",
+      "lat": 41.6794,
+      "lon": 13.5728,
+      "wikipediaTitle": "Isola del Liri",
+      "side": "megan",
+      "description": "Dramatic river-island town in the Liri Valley (historically 'Isola' or 'Isola presso Sora' in the Terra di Lavoro of the Kingdom of Naples), world-famous for the 27-metre Cascata Grande waterfall plunging straight through the historic town centre beside Castello Boncompagni-Viscogliosi. Harnessed from the Napoleonic era onward by French and Belgian industrialists (Lefebvre, Courrier, Houget) to power southern Italy's foremost paper and wool mills, Isola del Liri was a striking world of factory cartari (paper-makers) alongside rural contadini like the Cialone and Altobelli families of contrada Selva — ancestral homeland of Benedetta Cialone (b. 27 May 1875) across four verified generations back to Giovan Battista Cialone (c. 1740).",
+      "personIds": [
+        "p_m_benedetta_cialone",
+        "p_m_angelantonio_cialone",
+        "p_m_eleonora_caringi",
+        "p_m_antonio_cialone",
+        "p_m_antonia_altobelli",
+        "p_m_giovanbattista_cialone",
+        "p_m_dorotea_cialone",
+        "p_m_giuseppe_altobelli",
+        "p_m_vittoria_urbini",
+        "p_m_giuseppe_antonio_caringi",
+        "p_m_vittoria_galante",
+        "p_m_sisto_caringi"
+      ],
+      "artifactIds": [
+        "art_m_1875_benedetta_cialone_birth",
+        "art_m_1872_cialone_caringi_marriage",
+        "art_m_1809_angelantonio_cialone_birth",
+        "art_m_1833_cialone_galante_marriage",
+        "art_m_1836_antonia_altobelli_death",
+        "art_m_1849_antonio_cialone_death",
+        "art_m_1849_sisto_caringi_death",
+        "art_m_1877_maria_rosa_cialone_and_cervaro_1865",
+        "art_m_photo_isola_del_liri_cascata",
+        "art_m_photo_isola_del_liri_1862"
+      ],
+      "recordCount": 22,
+      "image": "images/m_isola_del_liri_cascata.jpg"
+    },
+    {
+      "id": "pl_m_castelliri",
+      "name": "Castelliri (formerly Castelluccio)",
+      "county": "Province of Frosinone (hist. Terra di Lavoro / Caserta)",
+      "region": "Lazio, Italy",
+      "country": "Italy",
+      "era": "c. 1725 – 1851",
+      "lat": 41.6833,
+      "lon": 13.55,
+      "wikipediaTitle": "Castelliri",
+      "side": "megan",
+      "description": "Hilltop village perched just 2 km northwest of Isola del Liri above the Liri Valley (known in 18th- and 19th-century civil registers as 'Castelluccio', District of Sora, Terra di Lavoro, and centred on the parish church of Santa Croce). Deep ancestral cradle of Megan's maternal Caringi, Persia, Porretta, Galante, Martino, and Pantanella lines — unlocked back to Evangelista Galante (b. c. 1725–1750, Generation 10) through Castelluccio's 1824, 1828, and 1851 marriage registers and intact processetti bundles.",
+      "personIds": [
+        "p_m_giuseppe_antonio_caringi",
+        "p_m_vittoria_galante",
+        "p_m_sisto_caringi",
+        "p_m_eleonora_persia",
+        "p_m_francesco_antonio_galante",
+        "p_m_caterina_viscogliosi",
+        "p_m_donato_caringi",
+        "p_m_domenica_martino",
+        "p_m_domenico_persia",
+        "p_m_anna_maria_porretta",
+        "p_m_loreto_galante",
+        "p_m_rosaria_porretta",
+        "p_m_carlo_antonio_viscogliosi",
+        "p_m_lucia_pantanella",
+        "p_m_evangelista_galante"
+      ],
+      "artifactIds": [
+        "art_m_1851_caringi_galante_marriage_processetti",
+        "art_m_1828_galante_viscogliosi_christmas_marriage",
+        "art_m_photo_castelliri"
+      ],
+      "recordCount": 18,
+      "image": "images/m_castelliri.jpg"
+    },
+    {
+      "id": "pl_m_cervaro",
+      "name": "Cervaro (Cassinate Valley)",
+      "county": "Province of Frosinone (hist. Terra di Lavoro / Caserta)",
+      "region": "Lazio, Italy",
+      "country": "Italy",
+      "era": "c. 1865 – 1923",
+      "lat": 41.4833,
+      "lon": 13.9,
+      "wikipediaTitle": "Cervaro",
+      "side": "megan",
+      "description": "Ancient Cassinate hilltop town 7 km east of Cassino and Monte Cassino (historically in Terra di Lavoro / Circondario di Cassino, transferred to the Province of Frosinone in 1927), devastated during the 1944 Battle of Monte Cassino. Confirmed birthplace of Antonio Canale (b. c. 1871–1874; 'Cervaro in Italy' 1911 Hull Census; 'Gervaro, Italy' 1921 Gateshead Census) and a historic hub of chain migration to England and Scotland — with Cervaro's 1865 civil birth register documenting numerous Canale, Coletta, and Valente households, the exact surnames that reunited in Hull and Thirsk in 1906–1926. Antonio Canale's 6 August 1923 SS Carmania arrival sheet unlocked his Cervaro mother Pasqua Di Ponio and Cervaro-born Detroit cousin Pasquale Di Ponio (husband of Tommasina Canale), while an exhaustive Portale Antenati sweep (1831–1865) mapped the intermarrying Cervaro Di Ponio–Canale clan.",
+      "personIds": [
+        "p_m_antonio_canale",
+        "p_m_pasqua_di_ponio"
+      ],
+      "artifactIds": [
+        "art_m_1877_maria_rosa_cialone_and_cervaro_1865",
+        "art_m_photo_cervaro",
+        "art_m_1923_antonio_canale_carmania_manifest",
+        "art_m_1831_1865_cervaro_di_ponio_canale_audit"
+      ],
+      "recordCount": 6,
+      "image": "images/m_cervaro_santuario.jpg"
+    },
+    {
+      "id": "pl_m_arpino",
+      "name": "Arpino",
+      "county": "Province of Frosinone (hist. Terra di Lavoro / Caserta)",
+      "region": "Lazio, Italy",
+      "country": "Italy",
+      "era": "c. 1775 – 1828",
+      "lat": 41.6471,
+      "lon": 13.6116,
+      "wikipediaTitle": "Arpino",
+      "side": "megan",
+      "description": "Storied Volscian and Roman hilltop citadel overlooking the Liri Valley 5 km southeast of Isola del Liri — famed birthplace of Cicero and Gaius Marius. Confirmed birthplace of Caterina Viscogliosi (b. c. 1805, daughter of Carlo Antonio Viscogliosi and Lucia Pantanella), who married Francesco Antonio Galante in neighbouring Castelluccio on Christmas Day 1828.",
+      "personIds": [
+        "p_m_caterina_viscogliosi",
+        "p_m_carlo_antonio_viscogliosi",
+        "p_m_lucia_pantanella"
+      ],
+      "artifactIds": [
+        "art_m_1828_galante_viscogliosi_christmas_marriage",
+        "art_m_photo_arpino"
+      ],
+      "recordCount": 5,
+      "image": "images/m_arpino.jpg"
+    },
+    {
+      "id": "pl_m_quedlinburg",
+      "name": "Quedlinburg (WWI POW Camp)",
+      "county": "Saxony-Anhalt",
+      "region": "Germany",
+      "country": "Germany",
+      "era": "1918",
+      "lat": 51.7894,
+      "lon": 11.1475,
+      "wikipediaTitle": "Quedlinburg",
+      "side": "megan",
+      "image": "images/m_quedlinburg.jpg",
+      "description": "Historic Harz-foothill town in Saxony-Anhalt, Germany — site of the World War I prisoner-of-war camp where Megan's 2× great-uncle Private William Henry Siddall (#235021, 4th Bn Yorkshire Regt, captured 20 May 1918) died on 12 October 1918 (buried 16 October, later reinterred in CWGC Niederzwehren Cemetery, Kassel), as detailed in the 3 January 1919 Bridlington Free Press.",
+      "personIds": [
+        "p_m_william_henry_siddall"
+      ],
+      "artifactIds": [
+        "art_m_1918_william_henry_siddall_pow",
+        "art_m_photo_quedlinburg"
+      ],
+      "recordCount": 3
+    },
+    {
+      "id": "pl_m_new_york_detroit",
+      "name": "New York Harbor & Detroit, MI (SS Carmania 1923)",
+      "county": "New York & Wayne County, Michigan",
+      "region": "United States",
+      "country": "USA",
+      "era": "1922 – 1940",
+      "lat": 40.6995,
+      "lon": -74.0396,
+      "wikipediaTitle": "Ellis Island",
+      "side": "megan",
+      "image": "images/m_new_york_ellis_island.jpg",
+      "description": "Transatlantic destination of Antonio Canale (age 49, confectioner of Felling-on-Tyne), who sailed from Liverpool on 28 July 1923 aboard Cunard RMS Carmania and landed at New York on 6 August 1923 (NARA M237/T715) — naming his Cervaro mother Pasqua Di Ponio and travelling to join his Cervaro-born cousin Pasquale ('Pasquolo') Di Ponio (husband of Tommasina Canale) in Detroit, Michigan.",
+      "personIds": [
+        "p_m_antonio_canale",
+        "p_m_pasqua_di_ponio"
+      ],
+      "artifactIds": [
+        "art_m_1923_antonio_canale_carmania_manifest",
+        "art_m_photo_carmania_postcard"
+      ],
+      "recordCount": 3
+    },
+    {
+      "id": "pl_m_felling",
+      "name": "Felling-on-Tyne (Heworth, Gateshead)",
+      "county": "County Durham / Tyne & Wear",
+      "region": "North East England",
+      "country": "UK",
+      "era": "1921 – 1923",
+      "lat": 54.9542,
+      "lon": -1.5698,
+      "wikipediaTitle": "Felling, Tyne and Wear",
+      "side": "megan",
+      "image": "images/m_felling_gateshead.jpg",
+      "description": "Tyneside town where Cervaro-born Antonio Canale relocated after separating from Benedetta Cialone, running a solo confectionery and ice-cream shop at 18 High Street West on the 1921 Census (RG15/25114 Sch 279) right up until his 28 July 1923 departure for New York aboard SS Carmania.",
+      "personIds": [
+        "p_m_antonio_canale"
+      ],
+      "artifactIds": [
+        "art_m_1901_1911_1921_canale_censuses",
+        "art_m_1923_antonio_canale_carmania_manifest"
+      ],
+      "recordCount": 3
+    },
+    {
+      "id": "pl_m_liverpool",
+      "name": "Liverpool (Pier Head & Port of Embarkation)",
+      "county": "Lancashire / Merseyside",
+      "region": "North West England",
+      "country": "UK",
+      "era": "1886 & 1923",
+      "lat": 53.4055,
+      "lon": -2.9963,
+      "wikipediaTitle": "Pier Head",
+      "side": "megan",
+      "image": "images/m_liverpool_pier_head.jpg",
+      "description": "Great Mersey port linking two distinct chapters of Megan's archive: George Garfield joined the Royal Artillery at Liverpool on 12 October 1886 (beginning 21 years of service including 7 years in India), and thirty-seven years later Antonio Canale embarked from Liverpool Pier Head aboard Cunard SS Carmania on 28 July 1923 bound for New York.",
+      "personIds": [
+        "p_m_antonio_canale",
+        "p_m_george_garfield"
+      ],
+      "artifactIds": [
+        "art_m_1923_antonio_canale_carmania_manifest",
+        "art_m_1886_1914_george_garfield_wo363"
+      ],
+      "recordCount": 3
+    },
+    {
+      "id": "pl_m_bromsgrove",
+      "name": "Bromsgrove & Bournheath (Catshill)",
+      "county": "Worcestershire",
+      "region": "West Midlands",
+      "country": "UK",
+      "era": "c. 1734 – 1886",
+      "lat": 52.3574,
+      "lon": -2.0748,
+      "wikipediaTitle": "Bromsgrove",
+      "side": "megan",
+      "image": "images/m_bromsgrove_bournheath.jpg",
+      "description": "Historic Worcestershire heartland of England's hand-forged nail-making trade — ancestral homeland of Megan's Garfield surname across four verified generations from Ralph Garfield (c.1734–1814) & Mary Brewer, through nailers Samuel Garfield & Mary Ann Spilsbury (Bournheath Flats) and David Garfield & Eliza Roberts (Claypit Lane), to 14-year-old nailer George Garfield (b. Q4 1866) before his 1886 army enlistment.",
+      "personIds": [
+        "p_m_george_garfield",
+        "p_m_david_garfield",
+        "p_m_eliza_roberts",
+        "p_m_samuel_garfield",
+        "p_m_mary_ann_spilsbury",
+        "p_m_ralph_garfield_1734",
+        "p_m_mary_brewer",
+        "p_m_joseph_roberts"
+      ],
+      "artifactIds": [
+        "art_m_1780_1921_garfield_bromsgrove_lineage",
+        "art_m_1886_1914_george_garfield_wo363",
+        "art_m_photo_bromsgrove"
+      ],
+      "recordCount": 11
+    },
+    {
+      "id": "pl_m_bedhampton_southwick",
+      "name": "Bedhampton & Fort Southwick (Portsdown)",
+      "county": "Hampshire",
+      "region": "Hampshire & Solent",
+      "country": "UK",
+      "era": "1901",
+      "lat": 50.8583,
+      "lon": -1.0746,
+      "wikipediaTitle": "Fort Southwick",
+      "side": "megan",
+      "image": "images/m_southwick_fort.jpg",
+      "description": "Palmerston fortress crowning Portsdown Hill above Portsmouth Harbour and neighbouring St Thomas's Church, Bedhampton — where Bombardier George Garfield (Royal Garrison Artillery, veteran of 7 years in India) married 20-year-old Mary Mabel Norgate on 26 January 1901 and stood on garrison duty on the 1901 Census (RG13/1015 f.91 p.5).",
+      "personIds": [
+        "p_m_george_garfield",
+        "p_m_mary_norgate"
+      ],
+      "artifactIds": [
+        "art_m_1886_1914_george_garfield_wo363",
+        "art_m_1780_1921_garfield_bromsgrove_lineage",
+        "art_m_photo_southwick_fort"
+      ],
+      "recordCount": 5
+    },
+    {
+      "id": "pl_elvington",
+      "name": "Elvington & Acomb (York)",
+      "county": "North Yorkshire",
+      "region": "North Yorkshire",
+      "country": "UK",
+      "era": "c. 1833 – 1881",
+      "lat": 53.9221,
+      "lon": -0.9462,
+      "wikipediaTitle": "Elvington, North Yorkshire",
+      "side": "nathan",
+      "image": "images/elvington_york.jpg",
+      "description": "Vale of York villages unlocking Nathan's maternal Thomas surname line: Acomb-born house waggoner William Thomas (c.1833) and Elvington dressmaker Elizabeth Brown married at St Margaret Walmgate, York in 1858 and raised six children on Town Street, Elvington — including Herbert Charles Thomas (1870/71), father of Henry Thomas.",
+      "personIds": [
+        "p_herbert_charles_thomas",
+        "p_william_thomas_1833",
+        "p_elizabeth_brown",
+        "p_william_thomas_sr",
+        "p_anthony_brown"
+      ],
+      "artifactIds": [
+        "art_1858_1939_thomas_clipson_turner_hull",
+        "art_photo_elvington"
+      ],
+      "recordCount": 7
+    },
+    {
+      "id": "pl_fridaythorpe",
+      "name": "Fridaythorpe",
+      "county": "East Riding of Yorkshire",
+      "region": "East Riding of Yorkshire",
+      "country": "UK",
+      "era": "1863 – 1881",
+      "lat": 54.0172,
+      "lon": -0.6634,
+      "wikipediaTitle": "Fridaythorpe",
+      "side": "nathan",
+      "image": "images/fridaythorpe.jpg",
+      "description": "Highest village on the Yorkshire Wolds — where Epping, Essex-born labourer William Turner married local villager Mary Lakes on 13 July 1863 (PE 49/7 p.33) and baptised son Charles Turner on 18 November 1868 (PE 49/3 p.81) while living on Sellers Row.",
+      "personIds": [
+        "p_charles_turner",
+        "p_william_turner_hutton",
+        "p_mary_lakes",
+        "p_robert_lakes"
+      ],
+      "artifactIds": [
+        "art_1831_1939_webb_turner_epping_kilham",
+        "art_photo_fridaythorpe"
+      ],
+      "recordCount": 6
+    },
+    {
+      "id": "pl_kilham",
+      "name": "Kilham",
+      "county": "East Riding of Yorkshire",
+      "region": "East Riding of Yorkshire",
+      "country": "UK",
+      "era": "1831 – 1921",
+      "lat": 54.0655,
+      "lon": -0.3771,
+      "wikipediaTitle": "Kilham, East Riding of Yorkshire",
+      "side": "nathan",
+      "image": "images/kilham_yorks.jpg",
+      "description": "Historic Yorkshire Wolds village bridging ninety years of Nathan's Webb–Turner line: William Davison and Mary Leadley married at All Saints Church on 21 December 1831 and baptised Elizabeth Davison on 5 February 1837 (living on Middle Street in 1841); eighty years later, orphaned fourteen-year-old Mary Amelia Turner worked in Kilham as a Domestic Day Girl for farmer T. Hornby on the 1921 Census.",
+      "personIds": [
+        "p_william_davison",
+        "p_mary_leadley",
+        "p_elizabeth_davison",
+        "p_mary_amelia_turner"
+      ],
+      "artifactIds": [
+        "art_1831_1939_webb_turner_epping_kilham",
+        "art_photo_kilham"
+      ],
+      "recordCount": 6
+    },
+    {
+      "id": "pl_barmby_moor",
+      "name": "Barmby on the Moor",
+      "county": "East Riding of Yorkshire",
+      "region": "East Riding of Yorkshire",
+      "country": "UK",
+      "era": "1853",
+      "lat": 53.9306,
+      "lon": -0.819,
+      "wikipediaTitle": "Barmby Moor",
+      "side": "nathan",
+      "image": "images/barmby_on_the_moor.jpg",
+      "description": "East Riding village west of Pocklington where Hull schoolmaster Thomas Brooks married Nunburnholme-born Ann Frear on 28 April 1853 (PR B M/7 p.31) — the original church register that definitively proved Ann's father was Thomas Frear.",
+      "personIds": [
+        "p_thomas_brooks",
+        "p_ann_frear",
+        "p_thomas_frear",
+        "p_thomas_brooks_sr"
+      ],
+      "artifactIds": [
+        "art_1808_1853_nunburnholme_farms_frear_correction"
+      ],
+      "recordCount": 5
+    },
+    {
+      "id": "pl_epping_loughton",
+      "name": "Epping & Loughton",
+      "county": "Essex",
+      "region": "Essex",
+      "country": "UK",
+      "era": "c. 1837 – 1851",
+      "lat": 51.675,
+      "lon": 0.088,
+      "wikipediaTitle": "Epping, Essex",
+      "side": "nathan",
+      "image": "images/epping_loughton.jpg",
+      "description": "Surprising Essex origin on Nathan's Yorkshire Wolds tree! On the 1851 Census of Loughton near Epping Forest, widower Charles Turner lived with his 13-year-old Epping-born son William Turner — who migrated nearly 200 miles north to Fridaythorpe in East Yorkshire to marry Mary Lakes in 1863.",
+      "personIds": [
+        "p_charles_turner_epping",
+        "p_william_turner_hutton"
+      ],
+      "artifactIds": [
+        "art_1831_1939_webb_turner_epping_kilham",
+        "art_photo_epping_loughton"
+      ],
+      "recordCount": 4
+    },
+    {
+      "id": "pl_market_rasen",
+      "name": "Market Rasen & Barton-upon-Humber",
+      "county": "Lincolnshire",
+      "region": "Lincolnshire",
+      "country": "UK",
+      "era": "1851 – 1881",
+      "lat": 53.3867,
+      "lon": -0.3361,
+      "wikipediaTitle": "Market Rasen",
+      "side": "nathan",
+      "image": "images/market_rasen.jpg",
+      "description": "Lincolnshire homeland of Nathan's newly unlocked Clipson line: Robert and Brigg-born Jane Clipsam raised son Paul Clipson (b. c.1845) in Market Rasen (1851), before iron driller Paul and Eliza welcomed daughter Alice Clipson at Lower Ings, Barton-upon-Humber (1881).",
+      "personIds": [
+        "p_robert_clipsam",
+        "p_jane_clipsam",
+        "p_paul_clipson",
+        "p_eliza_clipson",
+        "p_alice_clipson"
+      ],
+      "artifactIds": [
+        "art_1858_1939_thomas_clipson_turner_hull"
+      ],
+      "recordCount": 6
+    },
+    {
+      "id": "pl_beeford",
+      "name": "Beeford",
+      "county": "East Riding of Yorkshire",
+      "region": "East Riding of Yorkshire",
+      "country": "UK",
+      "era": "1831",
+      "lat": 53.9722,
+      "lon": -0.275,
+      "wikipediaTitle": "Beeford",
+      "side": "nathan",
+      "image": "images/beeford_yorks.jpg",
+      "description": "Holderness village midway between Bridlington and Beverley where Edward Bewell and Charlotte Greenley married at St Leonard's Church on 26 May 1831 before moving to St John Street, Bridlington.",
+      "personIds": [
+        "p_edward_bewell",
+        "p_charlotte_greenley"
+      ],
+      "artifactIds": [
+        "art_1831_1939_webb_turner_epping_kilham"
+      ],
+      "recordCount": 3
     }
   ],
   "migrations": [
@@ -28885,14 +37354,14 @@ window.FAMILY_DATA = {
     },
     {
       "id": "mig_m_italy_hull",
-      "fromPlaceId": "pl_m_italy_origin",
+      "fromPlaceId": "pl_m_isola_del_liri",
       "toPlaceId": "pl_hull",
-      "label": "Italy to the Port of Hull (Canale & Chalone)",
-      "years": "Pre-1904",
+      "label": "Isola del Liri (Lazio) to Hull's North Street — Benedetta Cialone",
+      "years": "1875 – 1901",
       "color": "#5E7D9A",
       "bend": -0.18,
       "side": "megan",
-      "detail": "Italian immigrant parents bearing the surnames Canale and Chalone (Cialone) travelled from Italy to the Humber port of Kingston upon Hull before April 1904, where Raffaele ('Ralph') Canale and four siblings were born between 1904 and 1912."
+      "detail": "Born 27 May 1875 in contrada Selva, Isola del Liri (daughter of Napoleonic-born Angelantonio Cialone & Eleonora Caringi), Benedetta Cialone migrated to Hull's North Street Italian enclave before 1901 while her younger sister Maria Rosa remained in Isola del Liri."
     },
     {
       "id": "mig_m_hull_thirsk",
@@ -29069,6 +37538,116 @@ window.FAMILY_DATA = {
       "bend": 0.14,
       "detail": "From John Gray & Ann Lambert's 1796 Sturton-le-Steeple marriage through Farmer's Bailiff Joseph Gray in Beckingham & Misterton to daughter Ann Gray's 1858 Sculcoates wedding to marble mason George Christopher.",
       "side": "megan"
+    },
+    {
+      "id": "mig_m_cervaro_hull",
+      "fromPlaceId": "pl_m_cervaro",
+      "toPlaceId": "pl_hull",
+      "label": "Cervaro (Cassinate Valley) to Hull's North Street — Antonio Canale",
+      "years": "c. 1895 – 1901",
+      "color": "#5E7D9A",
+      "bend": -0.22,
+      "side": "megan",
+      "detail": "Born c.1871–1874 in Cervaro (son of Pasqua Di Ponio), Antonio Canale migrated to Hull's Italian enclave off North Street — working first as a street musician (1901) and then boot repairer (1905–1911) alongside allied Cervaro Coletta and Valente kin."
+    },
+    {
+      "id": "mig_m_hull_felling",
+      "fromPlaceId": "pl_hull",
+      "toPlaceId": "pl_m_felling",
+      "label": "Hull to Felling-on-Tyne — Antonio Canale's Ice-Cream Shop",
+      "years": "c. 1913 – 1921",
+      "color": "#5E7D9A",
+      "bend": 0.16,
+      "side": "megan",
+      "detail": "After separating from Benedetta Cialone around 1912–1913, Antonio Canale moved north to 18 High Street West, Felling-on-Tyne, Gateshead, running an independent confectionery and ice-cream shop on the 1921 Census."
+    },
+    {
+      "id": "mig_m_felling_liverpool",
+      "fromPlaceId": "pl_m_felling",
+      "toPlaceId": "pl_m_liverpool",
+      "label": "Felling-on-Tyne to Liverpool Pier Head",
+      "years": "July 1923",
+      "color": "#4F6B88",
+      "bend": 0.14,
+      "side": "megan",
+      "detail": "In July 1923 Antonio Canale closed his Tyneside confectionery shop at 18 High Street West, Felling and crossed northern England to embark at Liverpool aboard Cunard's RMS Carmania."
+    },
+    {
+      "id": "mig_m_liverpool_ny_carmania",
+      "fromPlaceId": "pl_m_liverpool",
+      "toPlaceId": "pl_m_new_york_detroit",
+      "label": "Cunard RMS Carmania — Liverpool to New York & Detroit",
+      "years": "28 Jul – 6 Aug 1923",
+      "color": "#2E5B88",
+      "bend": 0.24,
+      "side": "megan",
+      "detail": "Contract Ticket 8831 (3rd class): Antonio Canale (age 49) sailed from Liverpool on 28 July 1923 and arrived New York 6 August 1923, naming his mother Pasqua Di Ponio and joining Cervaro cousin Pasquale Di Ponio in Detroit, Michigan."
+    },
+    {
+      "id": "mig_m_bromsgrove_southwick",
+      "fromPlaceId": "pl_m_bromsgrove",
+      "toPlaceId": "pl_m_bedhampton_southwick",
+      "label": "Bromsgrove Nailers to Royal Garrison Artillery & Southwick Fort",
+      "years": "1886 – 1901",
+      "color": "#B59268",
+      "bend": 0.16,
+      "side": "megan",
+      "detail": "Leaving four generations of Worcestershire nail-making in Bournheath, George Garfield enlisted in the Royal Garrison Artillery in 1886 (serving 7 years in India) before marrying Mary Mabel Norgate at Bedhampton and manning Fort Southwick in 1901."
+    },
+    {
+      "id": "mig_m_southwick_kidderminster",
+      "fromPlaceId": "pl_m_bedhampton_southwick",
+      "toPlaceId": "pl_m_kidderminster",
+      "label": "Portsmouth Discharge Back to Worcestershire — George Garfield",
+      "years": "1907 – 1911",
+      "color": "#B59268",
+      "bend": -0.18,
+      "side": "megan",
+      "detail": "Discharged from the RGA at Portsmouth in October 1907 with an Exemplary character, Long Service Medal, and 13d/day pension, George brought his young family back to Outwood Cottage, Chaddesley Corbett near Kidderminster (where son John Garfield was born in 1912) before returning south to Bosham."
+    },
+    {
+      "id": "mig_m_quedlinburg_kassel",
+      "fromPlaceId": "pl_m_quedlinburg",
+      "toPlaceId": "pl_m_kassel",
+      "label": "Quedlinburg POW Camp to CWGC Niederzwehren Cemetery, Kassel",
+      "years": "1918",
+      "color": "#A66E76",
+      "bend": 0.18,
+      "side": "megan",
+      "detail": "Private William Henry Siddall (#235021, 4th Yorks) died in captivity at Quedlinburg German POW camp on 12 October 1918 (interred 16 October) and was later reinterred in CWGC Niederzwehren Cemetery, Kassel (Plot VIII.D.2)."
+    },
+    {
+      "id": "mig_epping_fridaythorpe",
+      "fromPlaceId": "pl_epping_loughton",
+      "toPlaceId": "pl_fridaythorpe",
+      "label": "Epping, Essex North to Fridaythorpe on the Yorkshire Wolds",
+      "years": "1851 – 1863",
+      "color": "#A66E76",
+      "bend": -0.18,
+      "side": "nathan",
+      "detail": "Epping-born agricultural labourer William Turner (son of Loughton widower Charles Turner) travelled nearly 200 miles north from Essex to Fridaythorpe on the Yorkshire Wolds, marrying Mary Lakes on 13 July 1863."
+    },
+    {
+      "id": "mig_elvington_hull",
+      "fromPlaceId": "pl_elvington",
+      "toPlaceId": "pl_hull",
+      "label": "Acomb & Elvington via Garforth to Earles Shipyard, Hull (Thomas)",
+      "years": "1833 – 1921",
+      "color": "#5E7D9A",
+      "bend": 0.16,
+      "side": "nathan",
+      "detail": "Three generations of Nathan's maternal Thomas line moved from Acomb and Town Street, Elvington through West Leeds and the Garforth collieries to 82 Victor Street, Hull (Earles Ship Building & Engineering Co.)."
+    },
+    {
+      "id": "mig_market_rasen_hull",
+      "fromPlaceId": "pl_market_rasen",
+      "toPlaceId": "pl_hull",
+      "label": "Market Rasen & Barton-upon-Humber Across the Humber (Clipson)",
+      "years": "1851 – 1891",
+      "color": "#5E7D9A",
+      "bend": -0.15,
+      "side": "nathan",
+      "detail": "Market Rasen-born iron driller Paul Clipson (son of Robert & Jane Clipsam) worked both banks of the Humber — from Barton-upon-Humber (where daughter Alice Clipson was born c.1880) to Drypool, Hull."
     }
   ],
   "chapters": [
@@ -29105,21 +37684,21 @@ window.FAMILY_DATA = {
         {
           "type": "prose",
           "dropcap": true,
-          "text": "Digging behind great-grandmother [[p_jean_brigham|Jean Brookes Brigham]] (1920–1997) unlocked an extraordinary cluster of proud Yorkshire livelihoods reaching back to 1781. Her father [[p_thomas_brigham|Thomas Matthew Brigham]] carried the names of both his grandfathers: on one side, yeoman farmer [[p_matthew_brigham|Matthew Brigham]] and wife [[p_dorothy_pape|Dorothy Pape]], who worked 76 acres on the chalk hills of Potterdown Hill Farm above Nunburnholme (Matthew died in early 1892, the exact quarter Thomas was born!); on the other, East Ness-born [[p_thomas_brooks|Thomas Brooks]], a Hosier's Clerk and Retired Schoolmaster on Liddell Street in Hull."
+          "text": "Digging behind great-grandmother [[p_jean_brigham|Jean Brookes Brigham]] (1920–1997) unlocked an extraordinary cluster of Yorkshire Wolds estates and proud trades reaching back to 1761. Her father [[p_thomas_brigham|Thomas Matthew Brigham]] — Bridlington joinery contractor on Manor Street and, as the 1939 Register reveals, Lieutenant #46532 in the Regular Army Reserve of Officers — carried the names of both his grandfathers: on one side, 76-acre Potterdown Hill farmer [[p_matthew_brigham|Matthew Brigham]] (son of yeoman [[p_thomas_brigham_1782|Thomas Brigham]], PCY Will 1833, and Menethorpe-born widow [[p_elizabeth_revis|Elizabeth Revis]], who farmed 347 acres employing five labourers in 1851!) and [[p_dorothy_pape|Dorothy Pape]] (niece of 560-acre Nunburnholme farmer John Pipes and granddaughter of [[p_elizabeth_pipes|Elizabeth Pipes]]); on the other, Stonegrave-baptised [[p_thomas_brooks|Thomas Brooks]] (born 10 November 1812 to [[p_thomas_brooks_sr|Thomas]] and [[p_amelia_brooks|Amelia Brooks]]), Hosier's Clerk and Retired Schoolmaster on Liddell Street, Hull."
         },
         {
           "type": "figure",
           "image": "images/nunburnholme.jpg",
-          "caption": "Nunburnholme in the Yorkshire Wolds — ancestral home of Francis & Isabella Frear (1781), 76-acre farmer Matthew Brigham, and retired schoolmaster Thomas Brooks.",
+          "caption": "Nunburnholme in the Yorkshire Wolds — ancestral home of Thomas & Hannah Frear (1841), 347-acre widowed farmer Elizabeth Brigham, 560-acre farmer John Pipes, and 76-acre farmer Matthew Brigham.",
           "artifactId": "art_photo_nunburnholme"
         },
         {
           "type": "prose",
-          "text": "Thomas Brooks had married Nunburnholme labourer's daughter [[p_ann_frear|Ann Frear]] (daughter of [[p_francis_frear|Francis Frear]], born c.1781, and [[p_isabella_frear|Isabella]]) in 1853. Their Hull-born daughter [[p_mary_brooks|Mary Brooks]] married [[p_william_brigham|William Brigham]] in 1885 — passing her surname down as Jean Brookes Brigham's middle name — and the devoted couple died just six months apart in Bridlington in 1933, both aged 76."
+          "text": "Original parish records at Barmby on the Moor (28 April 1853) delivered a decisive archive correction: Thomas Brooks married Nunburnholme labourer's daughter [[p_ann_frear|Ann Frear]], whose father was explicitly named as [[p_thomas_frear|Thomas Frear]] (recorded aged 60 with wife [[p_hannah_frear|Hannah Frear]], 45, in 1841 Nunburnholme). Their Hull-born daughter [[p_mary_brooks|Mary Brooks]] married [[p_william_brigham|William Brigham]] in 1885 — passing her surname down as Jean Brookes Brigham's middle name — and the devoted couple died just six months apart at 5 Marshall Avenue, Bridlington in 1933, both aged 76."
         },
         {
           "type": "prose",
-          "text": "Meanwhile, on the other half of Jean's ancestry, 1861 census & shipping ledgers solved the maiden name of [[p_sarah_moore|Sarah Willis]] of Filey: her father [[p_john_willis|John Willis]] of Maseys Yard was not only a North Sea fisherman who minded his two-year-old grandson John Moore in 1861, but a co-owner of the Filey fishing vessel 'Thomas & Thomas' (SH.35) until February 1866! Sarah married brick maker [[p_john_moore|John Moore]], whose daughter [[p_nancy_moore|Nancy Hotham Moore]] grew up in Bridlington literally nine doors away from butcher's son [[p_fred_fletcher|Fred Fletcher]]."
+          "text": "Meanwhile, Filey and Bridlington church registers cracked the other half of Jean's ancestry: North Sea fisherman and coble co-owner [[p_john_willis|John Willis]] (bap. 1806 to [[p_william_willis|William]] & [[p_jane_willis|Jane Willis]]) had married [[p_nancy_hotham|Nancy Hotham]] (bap. 1806 to [[p_william_hotham|William]] & [[p_mary_hotham|Mary Hotham]]) in 1833 — solving why granddaughter [[p_nancy_moore|Nancy Hotham Moore]] carried that exact name! Across town, master butcher [[p_joseph_fletcher|Joseph Fletcher]] — apprenticed at just age eight, son of Beverley-born druggist [[p_peter_fletcher|Peter Fletcher]] and Bridlington hair cutter [[p_dorothy_preston|Dorothy Preston]] — married [[p_rachel_sawden|Rachel Sawden]] (whose Sewerby household reached back to [[p_rachel_sawden_1761|Rachel Sawden]], born c.1761)."
         }
       ],
       "side": "nathan"
@@ -29198,7 +37777,7 @@ window.FAMILY_DATA = {
         },
         {
           "type": "prose",
-          "text": "On 2 February 1905, 'Brough' steamed out of Hull toward Iceland's winter cod banks. On the night of 11–12 February, navigating toward Faxa Bay, she grounded near Cape Portland / Sandvik Bay. Standing the weather watch, 38-year-old [[p_fergus_mears|Fergus Mears]] and spare hand Arthur Mingay perished — prompting a formal Board of Trade marine inquiry in Hull the following month that suspended the skipper's certificate."
+          "text": "On 2 February 1905, 'Brough' steamed out of Hull toward Iceland's winter cod banks. On the morning of 12 February, as survivor cook Charles Carmichael told the 20 February 1905 Hull Daily Mail, she struck at 7 a.m. in a blinding snow squall near Cape Portland. Standing watch, 38-year-old [[p_fergus_mears|Fergus Mears]] was lost with five crewmates; the Mail recorded heartbreakingly that 'Mears, the mate, has left nine children... There were some pathetic scenes when the sad news was broken to the wives and children.'"
         },
         {
           "type": "quote",
@@ -29213,7 +37792,7 @@ window.FAMILY_DATA = {
         },
         {
           "type": "prose",
-          "text": "Thirteen years after losing his father off Iceland, young [[p_alfred_welburn_mears|Alfred Welburn Mears]] — younger brother of [[p_alice_mears|Alice M Mears]] — followed Fergus to sea as Third Hand aboard Hull steam trawler 'Egret' (H.21). Just five months before the World War I Armistice, on 1 June 1918, 'Egret' was torpedoed and sunk without warning two nautical miles off Spurn Lightvessel, killing 11 crewmen including 22-year-old Alfred. His bronze-engraved name stands today on London's Tower Hill Memorial."
+          "text": "Thirteen years after losing his father off Iceland, young [[p_alfred_welburn_mears|Alfred Welburn Mears]] — younger brother of [[p_alice_mears|Alice Maud Mears]] (who herself died tragically aged 26 in late 1913) — was revealed by the 15 June 1918 Hull & East Yorkshire Times to have grown up at Hull's Newland Orphan Homes before going to sea for four years. Serving as Third Hand aboard HMT 'Egret' (H.21), Alfred was killed aged 22 on 1 June 1918 when a German U-boat torpedoed his vessel off Spurn Point — leaving his widowed mother [[p_maria_welburn|Maria Welburn]] (daughter of mariner turned horn shavings manufacturer [[p_john_welburn|John Welburn]] & [[p_mary_ann_jackson|Mary Ann Jackson]]) to grieve both husband and son."
         }
       ],
       "side": "nathan"
@@ -29281,7 +37860,7 @@ window.FAMILY_DATA = {
         {
           "type": "prose",
           "dropcap": true,
-          "text": "For months, maternal grandmother [[p_joyce_webb|Joyce Webb]]’s maternal quadrant stopped cold at a single 1906 civil birth entry for [[p_mary_amelia_turner|Mary Amelia Turner]]. Primary transcripts of St Peter’s Church, Hutton Cranswick broke the entire branch wide open in one stroke — revealing Mary Amelia’s exact birth on 29 June 1906 in Hutton to labourer [[p_charles_turner|Charles Turner]] (son of [[p_william_turner_hutton|William Turner]]) and Cranswick native [[p_elizabeth_ann_bewell|Elizabeth Ann Bewell]] (married at St Peter’s on 16 October 1898), granddaughter of Bridlington-born farm labourer [[p_henry_bewell|Henry Bewell]] (c. 1835–1904) and Tibthorpe-born [[p_elizabeth_davison|Elizabeth Davison]] (c. 1837–1914) of Main Street, Cranswick. Behind those dates lay deep childhood sorrow: Charles died in October 1911 aged 44, Elizabeth Ann followed in August 1913 aged 41, and grandmother Elizabeth died in April 1914 — leaving seven-year-old Mary Amelia orphaned before growing up to raise seven Webb children in Bridlington."
+          "text": "Phase 2 shattered Nathan's remaining 20th-century Yorkshire and Hull brick walls in a single sweep. Behind orphaned [[p_mary_amelia_turner|Mary Amelia Turner]] — now spotted aged 14 on the 1921 Kilham Census working as a 'Domestic Day Girl' for farmer T. Hornby before marrying [[p_thomas_webb|Thomas Webb]] (DOB 10 June 1904) — Fridaythorpe, Beeford, and Kilham parish registers carried her line back to 1831 [[p_edward_bewell|Edward Bewell]] & [[p_charlotte_greenley|Charlotte Greenley]], 1831 [[p_william_davison|William Davison]] & [[p_mary_leadley|Mary Leadley]], and a stunning 200-mile migration north from Epping & Loughton, Essex by [[p_william_turner_hutton|William Turner]] (son of [[p_charles_turner_epping|Charles Turner]])!"
         },
         {
           "type": "figure",
@@ -29291,7 +37870,7 @@ window.FAMILY_DATA = {
         },
         {
           "type": "prose",
-          "text": "Across the East Riding in Bridlington and Beverley, verbatim HMCTS National Probate Calendars illuminated the remarkable thrift and craftsmanship of Nathan’s Victorian and Edwardian forebears. Master butcher [[p_joseph_fletcher|Joseph Fletcher]] (‘Joseph Fletcher & Sons, 11 High street’ in Bulmer’s 1892 Directory) died at 80 High Street on 1 April 1902 leaving £4,008 19s. 4d. (over £500,000 today) to widow [[p_rachel_sawden|Rachel Sawden]]. Four consecutive probate grants trace two generations inside 5 Marshall Avenue, Bridlington across thirty-two years — retired farmer’s son [[p_william_brigham|William Brigham]] and Hull-born [[p_mary_brooks|Mary Brooks]] (1933), followed by their joiner son [[p_thomas_brigham|Thomas Matthew Brigham]] (1958, £4,017) and [[p_nora_fletcher|Nora Moore Brigham]] (1965, £7,055) — while Beverley gentleman’s servant [[p_william_biggins|William Tillard Biggins]] left £330 12s. from 4 Well Lane in 1886."
+          "text": "Simultaneously, both maternal Hull lines behind [[p_henry_thomas|Henry Thomas]] (born 8 March 1910, Garforth) and [[p_fred_turner|Fred Turner]] fell wide open: Henry's parents proved to be Earles Ship Building & Engineering Co. worker [[p_herbert_charles_thomas|Herbert Charles Thomas]] (son of Acomb/Elvington waggoner [[p_william_thomas_1833|William Thomas]] & dressmaker [[p_elizabeth_brown|Elizabeth Brown]]) and Barton-born [[p_alice_clipson|Alice Clipson]] (daughter of Market Rasen iron driller [[p_paul_clipson|Paul Clipson]]); while Fred Turner proved to be the son of fisherman [[p_george_william_turner|George William ('Harry') Turner]] (son of Hull chimney sweep [[p_william_turner_sweep|William Turner]]) and resilient matriarch [[p_eliza_jane_wilson|Eliza Jane Wilson]]! And in Bridlington, the 4 April 1902 obituary of master butcher [[p_joseph_fletcher|Joseph Fletcher]] revealed he began his butchery apprenticeship at age eight before building a £4,008 estate."
         },
         {
           "type": "quote",
@@ -29312,7 +37891,7 @@ window.FAMILY_DATA = {
         },
         {
           "type": "prose",
-          "text": "Sonia's mother [[p_m_dorothy_gwenlan|Dorothy Annie Gwenlan]] (1908–1957) had grown up in the Glamorgan mining village of Glyncorrwg before marrying [[p_m_james_clarke|James G Clarke]] and moving south to West Sussex — following the earlier trail of her widowed grandmother [[p_m_margaret_powell|Margaret Gwenlan (née Powell)]], who died at Petworth in 1902. In Glyncorrwg, Dorothy's parents — coal hewer [[p_m_thomas_gwenlan_1872|Thomas Gwenlan]] (1872–1961) and [[p_m_sarah_beynon|Sarah Ann Beynon]] (1877–1935), daughter of Pembrokeshire colliery horse keeper [[p_m_william_beynon|William Beynon]] — lived at 10 Gadlys Terrace. Eight years after losing their twenty-year-old nephew Private Eddie Gwenlan (eldest son of Thomas’s elder brother William ‘Pte. W.’ and Jennet Gwenlan) at the Second Battle of Ypres — commemorated in the Abergavenny Chronicle in both 1916 and 1918 —, Sarah Ann put pen to paper on one of Wales's greatest civic documents."
+          "text": "Sonia's mother [[p_m_dorothy_gwenlan|Dorothy Annie Gwenlan]] (1908–1957) grew up at 10 Pleasant View, Glyncorrwg (1921 Census) before marrying [[p_m_james_clarke|James George Clarke]] (DOB 5 July 1911, Royal Air Force Leading Aircraftman #571383 at 288 Windsor Avenue, Hillingdon in 1939). In December 1945, when James was summoned at Uxbridge for bigamy over a prior 1933 Portsmouth marriage, the Uxbridge Gazette quoted Dorothy's steadfast courtroom pledge: 'He has been an excellent husband and an excellent father: It is my wish to go through a proper ceremony of marriage with him.' Behind Dorothy's mother [[p_m_sarah_beynon|Sarah Ann Beynon]], Pembrokeshire registers unlocked St Martin's, Haverfordwest tin man [[p_m_john_beynon|John Beynon]] and innkeeper [[p_m_martha_phillips|Martha Phillips]] (married 1823), Haverfordwest builder [[p_m_john_davies|John Davies]], and 20-acre Llanbedr farmer [[p_m_john_powell|John Powell]] & [[p_m_ann_powell|Ann Powell]]!"
         },
         {
           "type": "quote",
@@ -29345,13 +37924,14 @@ window.FAMILY_DATA = {
         {
           "type": "prose",
           "dropcap": true,
-          "text": "On the paternal Garfield line, music and craftsmanship run side by side across twelve verified generations. Megan's paternal grandfather [[p_m_laurance_garfield|Laurence J ('Loz') Garfield]] (born Chichester, early 1937, and wed to [[p_m_sonia_clarke|Sonia Clarke]] in Chichester in late 1959) became a beloved fixture of southern England's traditional jazz scene — playing clarinet and tenor saxophone at Hampshire's Concorde Club and Gosport Jazz Club and recording the 1993 Upbeat album 'At Last!' with Cuff Billett's New Europa Jazz Band. In October 2009, the Hampshire Chronicle celebrated Loz and Sonia's golden wedding anniversary in Horton Heath."
+          "text": "Megan's paternal Garfield branch now unites half a century of Hampshire jazz — from a 13 April 1960 Portsmouth Evening News band photo of [[p_m_laurance_garfield|Laurence ('Loz') Garfield]] with the Solent City Jazzmen to his 1993 Concorde Club recordings — with a dramatic 21-year military dossier and four generations of Worcestershire hand-forged nail-makers! Eleven surviving WO 363 Army pages revealed that Loz's grandfather [[p_m_george_garfield|George Garfield]] (born Q4 1866 in Bournheath, Bromsgrove to nailers [[p_m_david_garfield|David Garfield]] & [[p_m_eliza_roberts|Eliza Roberts]]) served 21 full years in the Royal Garrison Artillery (1886–1907) — including 7 years and 44 days in British India — married [[p_m_mary_norgate|Mary Mabel Norgate]] at Bedhampton (1901) while stationed at Fort Southwick, earned the Long Service & Good Conduct Medal, and re-enlisted for WWI at age 48 in October 1914! Behind David stood Bromsgrove nailers [[p_m_samuel_garfield|Samuel Garfield]] (bap. 1783) & [[p_m_mary_ann_spilsbury|Mary Ann Spilsbury]], and patriarch [[p_m_ralph_garfield_1734|Ralph Garfield]] (c.1734–1814) & [[p_m_mary_brewer|Mary Brewer]]."
         },
         {
           "type": "figure",
           "image": "images/m_concorde_club_eastleigh.jpg",
           "caption": "The Concorde Club, Stoneham Lane, Eastleigh — famed Hampshire jazz venue where clarinetist and saxophonist Loz Garfield performed for decades.",
-          "artifactId": "art_m_photo_concorde_club"
+          "artifactId": "art_m_photo_concorde_club",
+          "text": "Across the Buckinghamshire Chilterns and Berkshire Downs, Phase 2 also cracked every remaining Hatt, Dixon, and Steele wall: [[p_m_charles_hatt|Charles Hatt]] was baptised in Compton, Berkshire in 1803 to [[p_m_thomas_hatt|Thomas]] & [[p_m_honour_hatt|Honour Hatt]]; lace-maker [[p_m_lucy_dixon|Lucy Ann Dixon]] proved the daughter of [[p_m_william_dixon|William Dixon]]; and chair polisher [[p_m_william_steele|William George Steele]] proved the son of [[p_m_joseph_steele|Joseph]] & [[p_m_mary_steele|Mary Steele]] of Great Marlow."
         },
         {
           "type": "prose",
@@ -29375,8 +37955,45 @@ window.FAMILY_DATA = {
       ]
     },
     {
-      "kicker": "Megan's Archive · Chapter III · Italy to Bridlington & 1748 Trentside",
-      "title": "Raffaele Canale, Half-Brother Peter Canal & Humber Brickmakers",
+      "kicker": "Megan's Archive · Chapter III · Italian State Archives Breakthrough (1725–1923)",
+      "title": "From the Waterfalls of Isola del Liri & Cervaro Hills to Hull and Detroit",
+      "side": "megan",
+      "blocks": [
+        {
+          "type": "prose",
+          "dropcap": true,
+          "text": "The crown jewel of Phase 2 research transformed a single 'Italy (Commune Pending)' question mark into twenty-six primary-source verified Italian ancestors spanning six generations back to c.1725! Matching [[p_m_benedetta_cialone|Benedetta Cialone]]'s exact 1939 Hull Register birthday — 27 May 1875 — straight into Italy's Portale Antenati unlocked Act 98 of Isola del Liri's 1875 civil birth register to the exact day: born at 2:20 PM in an unnumbered cottage in contrada Selva to 67-year-old peasant [[p_m_angelantonio_cialone|Angelantonio Cialone]] and his 22-year-old second wife [[p_m_eleonora_caringi|Eleonora Caringi]]."
+        },
+        {
+          "type": "figure",
+          "image": "images/m_isola_del_liri_cascata.jpg",
+          "caption": "The 27-metre Cascata Grande waterfall plunging through the centre of Isola del Liri beside Castello Boncompagni-Viscogliosi — birthplace of Benedetta Cialone (27 May 1875) and four generations of Cialone & Altobelli forebears.",
+          "artifactId": "art_m_photo_isola_del_liri_cascata"
+        },
+        {
+          "type": "prose",
+          "text": "Because Angelantonio Cialone had been born on 1 June 1809 in the very first year of Napoleonic civil registration under King Joachim Murat — and an 11 February 1878 Caserta clerk inscribed Angelantonio's 1872 marriage directly in the margin of his 1809 birth page! — his massive 43-year age gap vaulted the family tree instantaneously into 18th-century Naples: unlocking [[p_m_antonio_cialone|Antonio Cialone]] (c.1769–1849), [[p_m_antonia_altobelli|Antonia Altobelli]], [[p_m_giovanbattista_cialone|Giovan Battista Cialone]], and [[p_m_vittoria_urbini|Vittoria Urbini]]. Meanwhile, Eleonora Caringi's parents [[p_m_giuseppe_antonio_caringi|Giuseppe Antonio Caringi]] (b. 1821) and [[p_m_vittoria_galante|Vittoria Galante]] (b. 1829) led up the hill to Castelluccio (Castelliri) and Arpino — culminating in the Christmas Day 1828 sibling-swap wedding of [[p_m_francesco_antonio_galante|Francesco Antonio Galante]] & [[p_m_caterina_viscogliosi|Caterina Viscogliosi]], which filed the death certificate of Generation 10 patriarch [[p_m_evangelista_galante|Evangelista Galante]] (b. c.1725–1750)!"
+        },
+        {
+          "type": "quote",
+          "text": "A 18 Agosto 1872 l'Uff. dello Stato Civile d'Isola sposò Angelantonio Cialone con Eleonora Caringi. Caserta 11 Febbraio 1878.",
+          "cite": "Archivio di Stato di Caserta · Isola 1809 Napoleonic Nati Num. 13 (an_ua20367899/Lz1vdqE) — 69-year marginal ink bridge"
+        },
+        {
+          "type": "figure",
+          "image": "images/m_cervaro_santuario.jpg",
+          "caption": "Santuario della Madonna de' Piternis overlooking Cervaro in the Cassinate Valley — homeland of Antonio Canale, his mother Pasqua Di Ponio, and the Coletta & Valente families who reunited in Yorkshire.",
+          "artifactId": "art_m_photo_cervaro"
+        },
+        {
+          "type": "prose",
+          "text": "Thirty-five kilometres southeast in Cervaro was born [[p_m_antonio_canale|Antonio Canale]] (c.1871–1874), who settled with Benedetta off Hull's North Street as a street musician and boot repairer (baptising their children in Latin at St Patrick's RC Church with Cervaro-surnamed Coletta godparents) before the couple parted in winter 1912. While illiterate Benedetta smiled her way out of Bridlington Police Court in November 1917 to marry fellow organ grinder Alfred Sunley (and later street musician Giuseppe Bianco), Antonio ran an ice-cream shop at 18 High Street West, Felling-on-Tyne before sailing from Liverpool on 28 July 1923 aboard Cunard RMS Carmania — where his 6 August New York arrival sheet unlocked his Cervaro mother [[p_m_pasqua_di_ponio|Pasqua Di Ponio]] and his Cervaro-born Detroit cousin Pasquale Di Ponio!"
+        }
+      ]
+    },
+    {
+      "kicker": "Megan's Archive · Chapter IV · Yorkshire Canales, Royal Navy J.5724 & Trentside",
+      "title": "Raffaele Canale, Royal Navy Boy Seaman J.5724 & 1748 Trentside",
       "side": "megan",
       "blocks": [
         {
@@ -29401,7 +38018,7 @@ window.FAMILY_DATA = {
         },
         {
           "type": "prose",
-          "text": "Through [[p_m_dorothy_foster|Dorothy Foster]] (1919–1993) — daughter of East Sculcoates [[p_m_john_g_foster|John George Foster]] (1893–1967) and wartime widow [[p_m_ethel_hildreth|Ethel May Hildreth]] (1889–1961) — the maternal-paternal trail spans ten verified generations across the Humber clay pits and Lincolnshire Wolds. On census night in April 1871 at South Ferriby, Yorkshire brickmakers [[p_m_francis_hildreth|Francis Hildreth]] (born Norton-juxta-Malton c.1814, son of [[p_m_richard_hildreth|Richard]] and [[p_m_susannah_hildreth|Susannah Hildreth]]) and his son [[p_m_henry_hildreth|Henry Hildreth]] lived in the very same brickyard parish as former South Kelsey marine store dealer [[p_m_joseph_ashley|Joseph Ashley]] — nine months before Henry wed Joseph's daughter [[p_m_ann_ashley|Ann Ashley]] at St Nicholas, South Ferriby. Through Ann's mother [[p_m_elizabeth_alcock|Elizabeth Alcock]] (bap. 1835), four straight generations stand in the registers of St Peter & St Paul, Caistor — [[p_m_robert_alcock|Robert Alcock]] (fifty years on South Street, 1841–1891), [[p_m_edward_alcock|Edward Alcock]] (1780–buried Christmas Day 1860 aged 80) with [[p_m_ann_parkinson|Ann Parkinson]], and Georgian patriarch [[p_m_thomas_alcock|Thomas Alcock]] (c. 1739/40 – 1817) and [[p_m_mary_alcock|Mary]]. Even more remarkably, tracking widowed [[p_m_margaret_drakes|Margaret Ashley (née Drake)]] via her Q1 1840 Nettleton remarriage to William Anyan (and 1851/1861 census work as a village Maternity Nurse) unlocked six new Trentside ancestors at St Andrew, Burton-upon-Stather — weaver [[p_m_francis_drake_1762|Francis Drake]] & [[p_m_jane_twidale_1763|Jane Twidale]] (wed 1783), [[p_m_thomas_twidle_1754|Thomas & Mary Twidle]], and Generation 10 ancestors [[p_m_john_drake_1748|John Drake]] & [[p_m_ann_drinkal_1748|Ann Drinkal]], married 10 November 1748!"
+          "text": "Through [[p_m_dorothy_foster|Dorothy Lillian Rose Foster]] (1919–1993, who wed [[p_m_ralph_canale|Ralph Canale]] in 1945 after his 15 July 1944 York Assizes divorce), Royal Navy continuous-service record ADM 188/658/5724 brought her father [[p_m_john_g_foster|John George Foster]] (born 18 October 1893, MMN Scott) vividly to life: joining HMS Ganges as Boy Seaman J.5724 at age fifteen, sailing aboard HMS Berwick at Gibraltar (1911), sporting a left-forearm tattoo of a sailor and a girl's head, surviving a 1915 wartime court-martial and Hull Prison before returning to Holderness Road's engineering foundries and wedding war widow [[p_m_ethel_hildreth|Ethel May Hildreth]] — whose maternal ancestry stretches across South Ferriby brickyards to 1739 Caistor and 1748 Burton-upon-Stather weavers!"
         },
         {
           "type": "figure",
@@ -29412,7 +38029,7 @@ window.FAMILY_DATA = {
       ]
     },
     {
-      "kicker": "Megan's Archive · Chapter IV · Three Lenoras & Boxing Day 1751",
+      "kicker": "Megan's Archive · Chapter V · Three Lenoras, Bow Street Brickwork & 1751 Lincs",
       "title": "Bridlington Coble-Builders, Hull Master Craftsmen & Fenland Smiths",
       "side": "megan",
       "blocks": [
@@ -29423,11 +38040,11 @@ window.FAMILY_DATA = {
         },
         {
           "type": "prose",
-          "text": "Through Lenora Siddall's father [[p_m_john_thomas_siddall|John Thomas Siddall]] (1860–1936, painter and decorator of 14 Windsor Crescent) and grandfather [[p_m_jackson_siddall|Jackson Siddall]] (ship's carpenter turned Oxford Street grocer), Megan belongs to Bridlington's famous Siddall boatbuilding dynasty. Patriarch [[p_m_thomas_siddall_1792|Thomas Siddall]] (c.1792–1874, married to ninety-six-year-old Bridlington matriarch [[p_m_elizabeth_jackson|Elizabeth Jackson]] at Bridlington Priory in 1815) was still listed as an active ship carpenter at age seventy-nine on Rope Walk in 1871. His sons [[p_m_william_siddall_1820|William]] and [[p_m_francis_siddall_1828|Francis]] built fishing vessels on North Street, and grandson [[p_m_baker_siddall|Baker Siddall]] built the celebrated 1912 Yorkshire sailing coble 'Three Brothers' (National Historic Vessel #2463), which still sails out of Bridlington Harbour more than a century later."
+          "text": "Through Lenora Siddall's father [[p_m_john_thomas_siddall|John Thomas Siddall]] (1860–1936, painter of 14 Windsor Crescent) and grandfather [[p_m_jackson_siddall|Jackson Siddall]] (married 27 October 1858 at Hull Minster to Hessle labourer's daughter [[p_m_ann_maria_ashbridge|Ann Maria Ashbridge]], daughter of [[p_m_john_ashbridge|John]] & [[p_m_elizabeth_ashbridge|Elizabeth Ashbridge]]), the line leads directly to Scarborough-born shipwright [[p_m_thomas_siddall_1792|Thomas Siddall]] (married 1815) and cousin [[p_m_baker_siddall|Baker Siddall]] — whose 1912 coble 'Three Brothers' was so large that, as the 10 April 1986 Bridlington Free Press recalled, the Bow Street workshop doors and part of the brickwork had to be removed to launch her (costing £75 for the hull plus £5 for sails and irons)!"
         },
         {
           "type": "prose",
-          "text": "Meanwhile, [[p_m_george_christopher_jarvis|George Christopher Jarvis]] (1904–1993) brought a showcase of Victorian Hull master tradesmen up the coast to Bridlington. On census night in April 1861, two of Megan's ancestral families lived just two streets apart in St Paul's, West Sculcoates: Waterloo Street master paper hanging merchant [[p_m_robert_jarvis_1814|Robert Jarvis Sr.]] (with paper-hanger son [[p_m_robert_jarvis_1839|Robert Jarvis Jr.]], husband of milliner [[p_m_mary_ann_whorter|Mary Ann Whorter]]) and London-born H.M. Customs outdoor officer [[p_m_charles_john_christopher|Charles John Christopher]] (with marble mason son [[p_m_george_christopher|George Christopher]] and Nottinghamshire-born [[p_m_ann_gray|Ann Gray]], granddaughter of Beckingham cheesemonger [[p_m_george_bradley|George Bradley]]). Behind Mary Ann Whorter stood Drypool shipwright and marine architect [[p_m_john_whorter|John Whorter]] and [[p_m_jane_locking|Jane Locking]] (wed at St James, Louth in 1829), whose Lincolnshire line runs through [[p_m_hannah_locking|Hannah Locking]] and [[p_m_william_locking_1768|William & Jemima Locking]] all the way to [[p_m_john_locking_1751|John Locking]] and [[p_m_elizabeth_andrew|Elizabeth Andrew]], married on Boxing Day, 26 December 1751 at St Margaret's, Keddington. Verbatim HMCTS Wills now illuminate both [[p_m_john_whorter|John Whorter]]’s retirement as a ‘Gentleman’ at Williamson Cottage, Wellington Mews, Hull (d. 11 July 1878, estate under £200) and [[p_m_jane_locking|Jane]]’s fifteen years there until her 1893 Will — while Nottinghamshire registers unlocked Farmer’s Bailiff [[p_m_joseph_gray|Joseph Gray]]’s 1807 Sturton-le-Steeple baptism to [[p_m_john_gray_1796|John Gray]] & [[p_m_ann_lambert_1796|Ann Lambert]] (wed 1796), and Long Sutton registers revealed [[p_m_elizabeth_howard|Elizabeth Howard]] as a twin daughter of Fenland grazier [[p_m_john_howard_1794|John Howard]] & [[p_m_ann_howard_1794|Ann]] (1798) beside [[p_m_ramford_wilson|Ramford Wilson]]’s 1832 Gosberton burial."
+          "text": "Meanwhile, [[p_m_george_christopher_jarvis|George Christopher Jarvis]] (1904–1993) brought a gallery of newly unlocked Victorian Hull ancestors north to Bridlington: Master Paper Hanger [[p_m_robert_jarvis_1814|Robert Jarvis]] (born 16 March 1814 to [[p_m_robert_jarvis_1780|Robert Jarvis]] & [[p_m_ann_richardson|Ann Richardson]], married 1802 Sculcoates) wed [[p_m_harriett_jarvis|Harriett Kirk Thompson]] at Hull Minster in 1835; Southwark-baptised H.M. Customs officer [[p_m_charles_john_christopher|Charles John Christopher]] married [[p_m_jane_christopher|Jane Middleton]] at St Mary's, Hull in 1831; and in Spalding, Lincolnshire, unmarried young mother [[p_m_rebecca_russell|Rebecca Russell]] baptised [[p_m_elizabeth_jane_russell|Elizabeth Jane Russell]] on 3 November 1839."
         },
         {
           "type": "quote",
@@ -29475,7 +38092,7 @@ window.FAMILY_DATA = {
         },
         {
           "type": "prose",
-          "text": "Forty-four years later, the First World War cut an equally poignant parallel across both trees. On Nathan's side, twenty-two-year-old Third Hand [[p_alfred_welburn_mears|Alfred Welburn Mears]] went down aboard Hull steam trawler 'Egret' on 1 June 1918 off Spurn Point and is commemorated on London's Tower Hill Memorial. On Megan's side, three separate branches carried the cost of the same war: in Flanders, nineteen-year-old nephew Private Eddie Gwenlan fell at Second Ypres on 8 May 1915 (inspiring [[p_m_sarah_beynon|Sarah Ann Gwenlan]]'s 1923 Peace Petition signature), and [[p_m_ethel_hildreth|Ethel May Hildreth]]'s first husband George Johnson was killed in action on 19 July 1917 before Ethel rebuilt her life with [[p_m_john_g_foster|John George Foster]]. And from 14 Windsor Crescent in Bridlington, three sons of [[p_m_john_thomas_siddall|John Thomas]] and [[p_m_leonora_wilson|Leonora Siddall]] marched to war — [[p_m_oscar_siddall|Oscar]] and [[p_m_ernest_siddall|Ernest]] came home, but twenty-seven-year-old Town Clerk's clerk [[p_m_william_henry_siddall|Private William Henry Siddall]] (4th Bn Yorkshire Regiment) died as a prisoner of war in Germany on 13 October 1918, just twenty-nine days before the Armistice."
+          "text": "Forty-four years later, the First World War cut an equally poignant parallel across both trees. On Nathan's side, twenty-two-year-old Third Hand [[p_alfred_welburn_mears|Alfred Welburn Mears]] — raised at Newland Orphan Homes after his father drowned off Iceland in 1905 — went down aboard torpedoed HMT 'Egret' on 1 June 1918. On Megan's side, Bridlington's [[p_m_william_henry_siddall|Private William Henry Siddall]] (#235021, 4th Yorks) fought in France from April 1915, was twice wounded, was captured on 20 May 1918, and died in captivity at Quedlinburg German POW camp on 12 October 1918 (interred 16 October, later reinterred in CWGC Niederzwehren Cemetery, Kassel) — just 29 days before peace!"
         },
         {
           "type": "quote",
@@ -29534,6 +38151,288 @@ window.FAMILY_DATA = {
       ]
     },
     {
+      "id": "hl_m_1875_isola_del_liri_waterfall_birth",
+      "featured": false,
+      "side": "megan",
+      "theme": "courage",
+      "year": "1725 → 1875",
+      "kicker": "Italian State Archives Breakthrough · 10 Generations Deep",
+      "title": "Napoleonic Italy to Yorkshire — Benedetta Cialone (1875), Her 1809 Father & 25 Italian Ancestors Back to 1725",
+      "summary": "Benedetta Cialone’s exact 1939 Register birthday in Hull — 27 May 1875 — matched Act 98 in Isola del Liri’s civil birth register to the very day! Because her peasant father Angelantonio Cialone was born under Napoleonic rule on 1 June 1809 (a 43-year age gap with young second wife Eleonora Caringi, sealed by an 1878 Caserta ink annotation directly on his 1809 birth page!), Italy’s Portale Antenati unlocked 26 verified Italian ancestors across Isola del Liri, Castelluccio (Castelliri), Arpino, and Cervaro — reaching Generation 10 patriarch Evangelista Galante (c.1725–1750).",
+      "callout": "Isola del Liri 1875 Atto 98 + 1809 Napoleonic Nati Num. 13 (with 1878 Caserta margin note) · 26 Verified Italian Ancestors across Gen 5–10!",
+      "citation": "Portale Antenati · Archivio di Stato di Frosinone (an_ua36010729/wl416oE) & Caserta (an_ua20367899/Lz1vdqE, an_ua20363857/Lyr3OyK)",
+      "image": "images/m_isola_del_liri_cascata.jpg",
+      "imageAlt": "Cascata Grande waterfall and Castello Boncompagni-Viscogliosi in Isola del Liri, Italy",
+      "personIds": [
+        "p_m_benedetta_cialone",
+        "p_m_angelantonio_cialone",
+        "p_m_eleonora_caringi",
+        "p_m_evangelista_galante"
+      ],
+      "artifactId": "art_m_1875_benedetta_cialone_birth",
+      "placeId": "pl_m_isola_del_liri",
+      "placeLabel": "Isola del Liri & Castelliri, Lazio, Italy",
+      "keywords": [
+        "isola del liri",
+        "cascata grande",
+        "benedetta cialone",
+        "angelantonio cialone",
+        "1809",
+        "napoleonic",
+        "evangelista galante",
+        "antenati",
+        "italy",
+        "27 may 1875"
+      ]
+    },
+    {
+      "id": "hl_m_1917_canale_court_carmania",
+      "featured": false,
+      "side": "megan",
+      "theme": "sea",
+      "year": "1917 & 1923",
+      "kicker": "Wartime Courtroom & Transatlantic Cunard Manifest · Cervaro Mother Unlocked",
+      "title": "The 1917 Aliens Order Courtroom & 1923 Cunard ‘Carmania’ Voyage — Antonio Canale, Pasqua Di Ponio & Benedetta Cialone",
+      "summary": "From Cervaro’s Cassinate hills to Hull’s North Street, Felling-on-Tyne, and New York Harbor: after parting from Cervaro boot repairer Antonio Canale around 1912, illiterate Benedetta Cialone faced Bridlington Police Court under the WWI Aliens Order in November 1917 — leaving the courtroom smiling to wed organ grinder Alfred Sunley (and winning a famous 1919 ‘fair fight’!). Meanwhile, Antonio ran an ice-cream shop in Felling-on-Tyne before sailing on Cunard’s RMS Carmania on 28 July 1923 — where his 6 August New York arrival sheet unlocked his Cervaro mother Pasqua Di Ponio and his Detroit cousin Pasquale Di Ponio!",
+      "callout": "Bridlington Free Press (30 Nov 1917): “The bride-elect left the court smiling.” · NARA T715 SS Carmania (6 Aug 1923): Mother Pasqua Di Ponio · Joining Cousin Pasquale Di Ponio (Detroit, MI).",
+      "citation": "Bridlington Free Press (30 Nov 1917 p.2); TNA BT 27/1010/00/0005/P/0015F & NARA M237/T715 (SS Carmania 1923); Portale Antenati Cervaro (1831–1865)",
+      "image": "images/m_cervaro_santuario.jpg",
+      "imageAlt": "Santuario della Madonna de' Piternis overlooking Cervaro in the Cassinate Valley, Lazio, Italy",
+      "personIds": [
+        "p_m_antonio_canale",
+        "p_m_pasqua_di_ponio",
+        "p_m_benedetta_cialone",
+        "p_m_ralph_canale"
+      ],
+      "artifactId": "art_m_1923_antonio_canale_carmania_manifest",
+      "placeId": "pl_m_cervaro",
+      "placeLabel": "Cervaro (Italy) -> Hull -> Felling -> New York",
+      "keywords": [
+        "antonio canale",
+        "pasqua di ponio",
+        "cervaro",
+        "ss carmania",
+        "1923",
+        "detroit",
+        "aliens order",
+        "1917",
+        "felling",
+        "bridlington"
+      ]
+    },
+    {
+      "id": "hl_m_1828_christmas_wedding_gen10",
+      "featured": false,
+      "side": "megan",
+      "theme": "coincidence",
+      "year": "1809 & 1828",
+      "kicker": "Generation 10 Italian Frontier · Sibling-Swap & 69-Year Margin Note",
+      "title": "Christmas Day 1828 at Santa Croce & an 1878 Ink Note on an 1809 Birth Page",
+      "summary": "Two extraordinary Italian archival gems seal Megan’s ten-generation Liri Valley pedigree. First, an 11 February 1878 Caserta clerk wrote Angelantonio Cialone’s 1872 marriage directly onto his 1 June 1809 Napoleonic birth page — bridging sixty-nine years in one stroke. Second, on Christmas Day 1828 in Castelluccio (four years after their siblings wed each other!), Francesco Antonio Galante and Arpino-born Caterina Viscogliosi filed the death certificate of Francesco’s paternal grandfather Evangelista Galante (b. c.1725–1750) — Megan’s earliest verified Italian ancestor!",
+      "callout": "Document 4 of Castelluccio 1828 Matrimoni Act 5: “Atto di Morte di Evangelista Galante, Avolo Paterno dello Sposo” — reaching c.1725–1750!",
+      "citation": "Portale Antenati · Archivio di Stato di Caserta · Castelluccio 1828 Matrimoni Num. 5 (an_ua20363857/Lyr3OyK) & Isola 1809 Nati Num. 13 (an_ua20367899/Lz1vdqE)",
+      "image": "images/m_isola_del_liri_1862_engraving.jpg",
+      "imageAlt": "1862 L'Illustration engraving of the Cascata Grande waterfall at Isola del Liri",
+      "personIds": [
+        "p_m_evangelista_galante",
+        "p_m_francesco_antonio_galante",
+        "p_m_caterina_viscogliosi",
+        "p_m_angelantonio_cialone"
+      ],
+      "artifactId": "art_m_1828_galante_viscogliosi_christmas_marriage",
+      "placeId": "pl_m_castelliri",
+      "placeLabel": "Castelliri, Arpino & Isola del Liri, Lazio",
+      "keywords": [
+        "christmas",
+        "1828",
+        "santa croce",
+        "evangelista galante",
+        "castelliri",
+        "arpino",
+        "1809",
+        "margin note",
+        "sibling swap",
+        "generation 10"
+      ]
+    },
+    {
+      "id": "hl_m_george_garfield_rga_india",
+      "featured": false,
+      "side": "megan",
+      "theme": "war",
+      "year": "1734 → 1914",
+      "kicker": "21 Years Regular Army · 7 Years in India · Garfield Surname Unlocked",
+      "title": "21 Years in the Royal Garrison Artillery (7 Years in India) & Worcestershire Nailers Back to 1734 — George Garfield",
+      "summary": "Megan’s direct Garfield surname wall shattered across four verified generations! Eleven surviving TNA WO 363 military pages reveal that Bournheath-born nailer George Garfield (b. Q4 1866, son of nailers David Garfield & Eliza Roberts) served 21 full years in the Royal Garrison Artillery (RA/57312, 1886–1907) — spending 7 years and 44 days in British India, earning 4 Good Conduct badges, the Long Service & Good Conduct Medal, and an Exemplary discharge at Portsmouth before re-enlisting at age 48 in October 1914! Behind him, Bromsgrove parish registers trace the Garfield nailers straight back to Ralph Garfield (c.1734–1814) and Mary Brewer.",
+      "callout": "WO 363 (RA/57312): 21 Years Exact · 7 Years 44 Days in India · Exemplary Character · LSGC Medal · Re-enlisted WWI 16 Oct 1914 age 48 · Bromsgrove Garfields back to c.1734!",
+      "citation": "TNA WO 363 GBOR/WO363/4/G023648; 1901 Southwick Fort RG13/1015; Bromsgrove PRs (1780, 1783, 1814, 1829, 1855) & Clent (1825)",
+      "image": "images/m_southwick_fort.jpg",
+      "imageAlt": "Fort Southwick on Portsdown Hill, 1901 garrison of Bombardier George Garfield, Royal Garrison Artillery",
+      "personIds": [
+        "p_m_george_garfield",
+        "p_m_david_garfield",
+        "p_m_samuel_garfield",
+        "p_m_ralph_garfield_1734"
+      ],
+      "artifactId": "art_m_1886_1914_george_garfield_wo363",
+      "placeId": "pl_m_bedhampton_southwick",
+      "placeLabel": "Bromsgrove, India & Fort Southwick, Hampshire",
+      "keywords": [
+        "george garfield",
+        "royal garrison artillery",
+        "wo 363",
+        "india",
+        "bromsgrove",
+        "bournheath",
+        "nailer",
+        "ralph garfield",
+        "1734",
+        "southwick fort"
+      ]
+    },
+    {
+      "id": "hl_m_john_foster_rn_j5724",
+      "featured": false,
+      "side": "megan",
+      "theme": "sea",
+      "year": "1909 – 1916",
+      "kicker": "Royal Navy Continuous Service · ADM 188/658/5724",
+      "title": "Royal Navy Boy Seaman J.5724, Forearm Tattoo & 1915 Court-Martial — John George Foster",
+      "summary": "Enlisting in the Royal Navy at age fifteen on 6 October 1909 (HMS Ganges), Hull-born John George Foster (DOB 18 October 1893, MMN Scott) served aboard armoured cruisers and dreadnoughts including HMS Berwick (stationed at Gibraltar on the 1911 Census), New Zealand, Carnarvon, Europa, Monmouth, and Marlborough — wearing a left-forearm tattoo of a sailor and a girl’s head! Following a dramatic wartime court-martial on 12 August 1915 and a year in Hull Prison, he was invalided in 1916, worked at W. Boyd’s engineering foundry on Holderness Road, and married war widow Ethel May Hildreth.",
+      "callout": "ADM 188/658/5724 (Official No. J.5724): Tattoo ‘Sailor + Girl’s head on L. f’arm’ · HMS Berwick (Gibraltar 1911) · Court-martialed 12 Aug 1915.",
+      "citation": "TNA ADM 188/658/5724; 1911 Census RG14/34972 (HMS Berwick, Gibraltar); 1921 Census RG15/23683 Sch 347; 1939 Register RG101/3145C",
+      "image": "images/m_hms_berwick_rn.jpg",
+      "imageAlt": "Royal Navy armoured cruiser HMS Berwick, John George Foster's 1911 ship at Gibraltar",
+      "personIds": [
+        "p_m_john_g_foster",
+        "p_m_ethel_hildreth",
+        "p_m_dorothy_foster"
+      ],
+      "artifactId": "art_m_1909_1916_john_foster_rn_j5724",
+      "placeId": "pl_hull",
+      "placeLabel": "Kingston upon Hull & Gibraltar (HMS Berwick)",
+      "keywords": [
+        "john george foster",
+        "j.5724",
+        "royal navy",
+        "hms berwick",
+        "tattoo",
+        "court martial",
+        "1915",
+        "adm 188",
+        "hull prison",
+        "scott"
+      ]
+    },
+    {
+      "id": "hl_m_james_clarke_raf_1945",
+      "featured": false,
+      "side": "megan",
+      "theme": "coincidence",
+      "year": "1939 & 1945",
+      "kicker": "RAF Service & Postwar Courtroom Drama · Uxbridge, Middlesex",
+      "title": "RAF Leading Aircraftman 571383 & the 1945 Uxbridge Bigamy Summons — James George Clarke & Dorothy Gwenlan",
+      "summary": "The 1939 Register at 288 Windsor Avenue, Hillingdon unmasked Megan’s elusive great-grandfather as James George Clarke (born 5 July 1911, Royal Air Force Leading Aircraftman #571383, living beside widowed Mary A Clarke, b. 23 May 1875). Then the 28 December 1945 Buckinghamshire Advertiser and Uxbridge Gazette revealed an astonishing wartime secret: James had previously wed Margaret Ada Bowden in Portsmouth (Q4 1933) before marrying Dorothy Annie Gwenlan in Uxbridge (Q1 1937) — prompting Dorothy’s unforgettable courtroom defence!",
+      "callout": "Uxbridge Gazette (28 Dec 1945, p.5): Dorothy A. Gwenlan declared — “He has been an excellent husband and an excellent father: It is my wish to go through a proper ceremony of marriage with him.”",
+      "citation": "1939 Register RG101/0939A/021/21–22; Buckinghamshire Advertiser & Uxbridge & W. Drayton Gazette (28 Dec 1945, p.5); GRO Q4 1933 Portsmouth 2b/1396",
+      "image": "images/m_uxbridge.jpg",
+      "imageAlt": "Uxbridge, Middlesex — 1939 RAF home and 1945 courtroom of James George Clarke and Dorothy Annie Gwenlan",
+      "personIds": [
+        "p_m_james_clarke",
+        "p_m_dorothy_gwenlan",
+        "p_m_sonia_clarke"
+      ],
+      "artifactId": "art_m_1939_1945_james_clarke_raf_bigamy",
+      "placeId": "pl_m_uxbridge",
+      "placeLabel": "Hillingdon, Uxbridge, Middlesex",
+      "keywords": [
+        "james george clarke",
+        "raf",
+        "571383",
+        "bigamy",
+        "1945",
+        "uxbridge",
+        "dorothy gwenlan",
+        "hillingdon",
+        "portsmouth"
+      ]
+    },
+    {
+      "id": "hl_nathan_560_acres_epping",
+      "featured": false,
+      "side": "nathan",
+      "theme": "trades",
+      "year": "1808 – 1863",
+      "kicker": "Yorkshire Wolds Farming Dynasties · Correction & Essex Surprise",
+      "title": "560-Acre & 347-Acre Nunburnholme Farms, Ann Frear’s True Father & Epping Essex Roots",
+      "summary": "Original parish registers transformed Nathan’s Yorkshire Wolds archive in three dramatic strokes: (1) widow Elizabeth Brigham (née Revis, after Thomas Brigham’s 1831 death & 1833 PCY Will) farmed 347 acres in 1851 Nunburnholme while Dorothy Pape’s uncle John Pipes farmed an immense 560 acres; (2) the 28 April 1853 Barmby Moor church register proved Ann Frear’s true parents were Thomas & Hannah Frear (1841 Nunburnholme); and (3) Fridaythorpe labourer William Turner (1863) turned out to have journeyed nearly 200 miles north from Epping & Loughton, Essex!",
+      "callout": "1851 Nunburnholme: Elizabeth Brigham (347 acres, 5 labourers) & John Pipes (560 acres) · 1853 Barmby Moor: Ann Frear -> Thomas Frear · 1851 Loughton: William Turner of Epping, Essex!",
+      "citation": "TNA HO107/2357 ff.403 & 407; PCY Will Vol. 187 f.3 (1833); Barmby Moor PR B M/7 p.31 (1853); Fridaythorpe PE 49/7 p.33 (1863) & 1851 Loughton Census",
+      "image": "images/nunburnholme.jpg",
+      "imageAlt": "Nunburnholme in the Yorkshire Wolds — home of 347-acre Elizabeth Brigham, 560-acre John Pipes, and Thomas & Hannah Frear",
+      "personIds": [
+        "p_elizabeth_revis",
+        "p_thomas_brigham_1782",
+        "p_elizabeth_pipes",
+        "p_ann_frear",
+        "p_thomas_frear",
+        "p_william_turner_hutton",
+        "p_charles_turner_epping"
+      ],
+      "artifactId": "art_1808_1853_nunburnholme_farms_frear_correction",
+      "placeId": "pl_nunburnholme",
+      "placeLabel": "Nunburnholme (Yorks) & Epping (Essex)",
+      "keywords": [
+        "nunburnholme",
+        "347 acres",
+        "560 acres",
+        "elizabeth brigham",
+        "john pipes",
+        "thomas frear",
+        "ann frear",
+        "epping",
+        "essex",
+        "william turner"
+      ]
+    },
+    {
+      "id": "hl_nathan_thomas_turner_hull_unlocked",
+      "featured": false,
+      "side": "nathan",
+      "theme": "trades",
+      "year": "1833 – 1939",
+      "kicker": "Two Maternal Hull Walls Shattered · 15 New Ancestors",
+      "title": "Elvington Waggoners, Earles Shipyard & a Hull Chimney Sweep — Cracking Henry Thomas & Fred Turner",
+      "summary": "Nathan’s two toughest 20th-century maternal brick walls fell in tandem! Henry Thomas (born 8 March 1910 in Garforth, MMN Clipson) led back through Earles Ship Building & Engineering Co. worker Herbert Charles Thomas and Barton-born Alice Clipson (82 Victor Street, 1921) to Acomb/Elvington waggoner William Thomas (c.1833) and Market Rasen iron drillers Paul & Robert Clipsam. Beside them, Hull Minster marriages (1910 & 1883) revealed that coal clerk Fred Turner (widowed aged 26 by Alice Maud Mears’s 1913 death) was son of fisherman George William (‘Harry’) Turner and grandson of Hull chimney sweep William Turner!",
+      "callout": "1921 82 Victor St Hull: Herbert Charles Thomas (Earles Ship Building Co.) & Alice Clipson · 1883 Hull Minster: George William Turner (son of William Turner, Chimney Sweep)!",
+      "citation": "TNA RG15/23667 Sch 131 & RG15/23683 Sch 297; RG101/3161G; St Margaret Walmgate (5 Jan 1858); Holy Trinity Hull PE158/65 p.191 (1883) & PE158/71 p.143 (1910)",
+      "image": "images/elvington_york.jpg",
+      "imageAlt": "Elvington near York — ancestral village of Nathan's maternal Thomas line",
+      "personIds": [
+        "p_henry_thomas",
+        "p_herbert_charles_thomas",
+        "p_alice_clipson",
+        "p_william_thomas_1833",
+        "p_fred_turner",
+        "p_george_william_turner",
+        "p_william_turner_sweep"
+      ],
+      "artifactId": "art_1858_1939_thomas_clipson_turner_hull",
+      "placeId": "pl_elvington",
+      "placeLabel": "Elvington (York), Market Rasen & Hull",
+      "keywords": [
+        "henry thomas",
+        "herbert charles thomas",
+        "alice clipson",
+        "elvington",
+        "earles",
+        "fred turner",
+        "chimney sweep",
+        "william turner",
+        "market rasen"
+      ]
+    },
+    {
       "id": "hl_brough_iceland_1905",
       "featured": false,
       "side": "nathan",
@@ -29541,9 +38440,9 @@ window.FAMILY_DATA = {
       "year": "1905",
       "kicker": "North Atlantic Casualty · Official No. 110774",
       "title": "1905 Shipwreck off Iceland — Second Hand Fergus Mears & Steam Trawler ‘Brough’",
-      "summary": "Norfolk-born Fergus Mears rose from an agricultural labourer’s family to become Second Hand (second-in-command) of the Beverley-built Hull iron steam trawler Brough (Official No. 110774). Sailing from Hull on 2 February 1905 for the Icelandic cod grounds, the vessel stranded in blinding winter weather off Iceland’s southern coast near Cape Portland (Dyrhólaey) on 11–12 February 1905 — claiming 38-year-old Fergus Mears and deckhand Arthur Mingay on weather watch.",
-      "callout": "Board of Trade Marine Casualty Inquiry (Hull, March 1905): S.T. ‘Brough’ (110774) stranded off south coast of Iceland 11–12 Feb 1905; Second Hand Fargus (Fergus) Mears lost on watch.",
-      "citation": "Board of Trade Marine Casualty Inquiry (Hull, Mar 1905) · Southampton Maritime Archives · S.T. ‘Brough’ (110774)",
+      "summary": "On 2 February 1905, Hull steam trawler Brough steamed toward Iceland’s winter cod banks with Nathan’s 38-year-old ancestor Fergus Mears aboard as Second Hand. Survivor cook Charles Carmichael told the 20 February 1905 Hull Daily Mail how Brough struck at 7 a.m. in a blinding snow squall near Cape Portland; the newspaper recorded heartbreakingly: ‘Mears, the mate, has left nine children... There were some pathetic scenes when the sad news was broken to the wives and children.’",
+      "callout": "Hull Daily Mail (20 Feb 1905, p.3): “Mears, the mate, has left nine children... There were some pathetic scenes when the sad news was broken to the wives and children.”",
+      "citation": "Board of Trade Wreck Inquiry #6787 (1905) & BNA Hull Daily Mail, 20 Feb 1905, p.3 ('Hull Trawler Lost With Six Hands')",
       "image": "images/dyrholaey_iceland.jpg",
       "imageAlt": "Dyrhólaey (Cape Portland) sea cliffs on Iceland's southern coast",
       "personIds": [
@@ -29568,6 +38467,9 @@ window.FAMILY_DATA = {
         "north sea",
         "maritime",
         "sea"
+      ],
+      "secondaryArtifactIds": [
+        "art_1905_1918_mears_bna_orphan_homes"
       ]
     },
     {
@@ -29577,10 +38479,10 @@ window.FAMILY_DATA = {
       "theme": "war",
       "year": "1918",
       "kicker": "Mercantile Marine · WWI North Sea",
-      "title": "Torpedoed Off Spurn Point (1 Jun 1918) — Third Hand Alfred Welburn Mears & HMT ‘Egret’",
-      "summary": "Thirteen years after his father Fergus Mears was lost off Iceland, 22-year-old Alfred Welburn Mears (younger brother of Alice Mears) went to sea as Third Hand aboard Hull steam trawler Egret (H.21), serving on wartime Admiralty patrol and minesweeping duties. On 1 June 1918, Egret was torpedoed and sunk without warning off Spurn Point at the mouth of the Humber. With no known grave but the sea, Alfred is commemorated in bronze on London’s Tower Hill Memorial.",
-      "callout": "Third Hand Alfred Welburn Mears, Mercantile Marine · S.T. ‘Egret’ (Hull, H.21) · Killed 1 June 1918, aged 22 — commemorated on Tower Hill Memorial, London.",
-      "citation": "Commonwealth War Graves Commission (CWGC) · Tower Hill Memorial, London · S.T. ‘Egret’ (H.21)",
+      "title": "From Newland Orphan Homes to HMT ‘Egret’ (1905–1918) — Third Hand Alfred Welburn Mears",
+      "summary": "The complete, heart-wrenching 1905–1918 Mears family arc: newly uncovered press reports from the 15 June 1918 Hull & East Yorkshire Times (with Alfred’s portrait!) and 21 January 1919 Leeds Mercury reveal that after father Fergus Mears drowned off Iceland in 1905, young Alfred grew up at Hull’s Newland Orphan Homes before going to sea for four years — only to perish aged 22 on 1 June 1918 when HMT Egret was torpedoed by a German U-boat!",
+      "callout": "Hull & East Yorkshire Times (15 Jun 1918, p.5): Raised at Newland Orphan Homes after 1905; killed aged 22 aboard torpedoed HMT ‘Egret’ (1 Jun 1918) · Tower Hill Memorial, London.",
+      "citation": "CWGC Tower Hill Memorial; BNA Hull & East Yorkshire Times (15 Jun 1918, p.5, with portrait) & Leeds Mercury (21 Jan 1919, p.5)",
       "image": "images/tower_hill_memorial.jpg",
       "imageAlt": "Tower Hill Memorial in London commemorating the Merchant Navy and Fishing Fleets",
       "personIds": [
@@ -29589,7 +38491,7 @@ window.FAMILY_DATA = {
         "p_maria_welburn",
         "p_alice_mears"
       ],
-      "artifactId": "art_1918_egret_ww1",
+      "artifactId": "art_1905_1918_mears_bna_orphan_homes",
       "placeId": "pl_tower_hill",
       "placeLabel": "Tower Hill Memorial, London",
       "keywords": [
@@ -29615,10 +38517,10 @@ window.FAMILY_DATA = {
       "theme": "war",
       "year": "1918",
       "kicker": "4th Bn Yorkshire Regiment · Prisoner of War",
-      "title": "29 Days Before the Armistice — Pte. William Henry Siddall, POW in Kassel",
-      "summary": "Three brothers marched to the First World War from 14 Windsor Crescent in Bridlington — William Henry, Oscar, and Ernest Siddall. Formerly a clerk in Bridlington’s Town Clerk’s office, Private William Henry Siddall (#235021, 4th Battalion Yorkshire Regiment) was captured and died in captivity in Kassel, Germany on 13 October 1918, aged 27 — just twenty-nine days before peace was declared. His parents chose a poignant epitaph for his headstone at Niederzwehren Cemetery.",
-      "callout": "“GREATER LOVE HATH NO MAN” — CWGC Plot VIII.D.2, Niederzwehren Cemetery, Kassel · Son of John Thomas & Leonora Siddall of 14 Windsor Crescent, Bridlington.",
-      "citation": "Commonwealth War Graves Commission (Niederzwehren Cemetery, Kassel, VIII.D.2) & Bridlington Free Press Roll of Honour",
+      "title": "Twice Wounded, Captured & Lost at Quedlinburg POW Camp — Pte. William Henry Siddall (1918)",
+      "summary": "Three brothers marched to war from 14 Windsor Crescent, Bridlington. The 3 January 1919 Bridlington Free Press reveals that Private William Henry Siddall (#235021, 4th Yorks — who had managed his father’s painting business) served in France from April 1915, was twice wounded and twice invalided home, was captured on 20 May 1918, and died at Quedlinburg German POW camp on 12 October 1918 aged 27 (buried 16 Oct, reinterred at Kassel CWGC) — just 29 days before the Armistice.",
+      "callout": "Bridlington Free Press (3 Jan 1919): France since Apr 1915, twice wounded, captured 20 May 1918, died Quedlinburg POW camp 12 Oct 1918 -> CWGC Kassel Plot VIII.D.2.",
+      "citation": "CWGC Niederzwehren Cemetery, Kassel (Plot VIII.D.2) & BNA Bridlington Free Press, 3 Jan 1919, p.5",
       "image": "images/m_kassel.jpg",
       "imageAlt": "Kassel, Germany — resting place of Pte. William Henry Siddall at Niederzwehren Cemetery",
       "personIds": [
@@ -29692,9 +38594,9 @@ window.FAMILY_DATA = {
       "year": "1959–2019",
       "kicker": "Solent Traditional Jazz · Upbeat URCD329",
       "title": "Traditional Jazz Clarinetist & Tenor Saxophonist — Laurence (‘Loz’) Garfield",
-      "summary": "For decades across Hampshire’s celebrated jazz venues — including Eastleigh’s legendary Concorde Club and Gosport Jazz Club — Megan’s grandfather Laurence (‘Loz’) Garfield performed on clarinet and tenor saxophone with Cuff Billett’s New Europa Jazz Band, recording the April 1993 album At Last! (Upbeat Recordings URCD329). Offstage, Loz and Sonia Clarke celebrated sixty years of marriage after their autumn 1959 wedding in Chichester.",
-      "callout": "Upbeat Recordings URCD329 — Cuff Billett’s New Europa Jazz Band, ‘At Last!’ (recorded April 1993), featuring Loz Garfield on clarinet & tenor sax.",
-      "citation": "Upbeat Recordings URCD329 (1993) · Concorde & Gosport Jazz Club Archives · Hampshire Chronicle (28 Oct 2009)",
+      "summary": "From a 13 April 1960 Portsmouth Evening News band feature praising the Solent City Jazzmen’s ‘authentic New Orleans jazz’ at the Summa Cum Laude Jazz Club and a 1974 Reading Evening Post Basingstoke trad-jazz profile, to his April 1993 album At Last! (URCD329) with Cuff Billett’s New Europa Jazz Band at Eastleigh’s Concorde Club, Megan’s grandfather Laurence (‘Loz’) Garfield swung clarinet and tenor sax across Hampshire for over half a century!",
+      "callout": "Portsmouth Evening News (13 Apr 1960, p.12): Solent City Jazzmen (‘authentic New Orleans jazz’) · Upbeat URCD329 (1993): Cuff Billett’s New Europa Jazz Band.",
+      "citation": "BNA Portsmouth Evening News (13 Apr 1960 p.12) & Reading Evening Post (1 Feb 1974 p.9); Upbeat Recordings URCD329 (1993)",
       "image": "images/m_concorde_club_eastleigh.jpg",
       "imageAlt": "The Concorde Club in Eastleigh, Hampshire — a celebrated stage for Solent traditional jazz",
       "personIds": [
@@ -29768,7 +38670,7 @@ window.FAMILY_DATA = {
       "year": "1904–1985",
       "kicker": "Bridlington Headstone #5016 · Italian Roots Solved",
       "title": "Solving ‘Raphael (~Malcolm?)’ & ‘Peter Canal’ — Plus the Bridlington Headstone",
-      "summary": "Family memory held two intriguing puzzles: a great-grandfather remembered as ‘Raphael’ and a half-brother called ‘Peter Canal’. Five Humber dockland births (1904–1912) revealed Italian-rooted Raffaele (‘Ralph’) Canale and mother’s maiden name Chalone (Cialone), while GRO registers proved Ralph’s 1927 Thirsk marriage dropped the trailing ‘e’ — until Peter’s 1953 York marriage was officially dual-indexed under BOTH Canale and Canal! Ralph and Dorothy Foster rest beneath Headstone #5016 in Bridlington Cemetery.",
+      "summary": "First solved through Bridlington Cemetery Headstone #5016 and Peter Canal’s dual-indexed 1953 York marriage, Ralph Canale’s full arc is now complete: born in Hull to Cervaro’s Antonio Canale & Isola del Liri’s Benedetta Cialone, fishmonger at 2 Rothbone Row (1921), Bridlington lorry driver at 3 Grange Road (1939, officially amended CANALE in 1968), and divorced from May Valentine at York Assizes (15 Jul 1944) before forty devoted years with Dorothy Foster.",
       "callout": "Bridlington Cemetery Photo #5016: “IN LOVING MEMORY OF RALPH CANALE 1904–1985 AND HIS DEAR WIFE DOROTHY 1918–1993 · God is good, the Lord will provide.”",
       "citation": "GENUKI Bridlington Cemetery (#5016) · GRO Humber (1904–12), Thirsk (1927–31) & York dual-index Sep 1953 2d/1879",
       "image": "images/canale_headstone_5016.jpg",
@@ -29939,10 +38841,10 @@ window.FAMILY_DATA = {
       "theme": "sea",
       "year": "1815–1912",
       "kicker": "East Coast Boatbuilders & Fishing Fleets",
-      "title": "North Sea Boatbuilders & Coble Owners — Bridlington’s ‘Three Brothers’ & Filey’s ‘Thomas & Thomas’",
-      "summary": "Both families built their lives around Yorkshire’s rugged North Sea cobles. In Bridlington, Megan’s shipwright ancestor Thomas Siddall was still working as a Ship Carpenter at age 79 in 1871 (with wife Elizabeth Jackson, who lived to 96!), while cousin Master Boatbuilder Baker Siddall launched the 40-foot sailing coble Three Brothers in 1912 — still sailing today! Just up the coast in Filey, Nathan’s fisherman ancestor John Willis co-owned shares in fishing boat Thomas & Thomas (SH.35).",
-      "callout": "National Historic Ships UK (#2463): Baker Siddall’s 1912 coble ‘Three Brothers’ (Bridlington) · Scarborough Shipping Register (1866): John Willis, co-owner of Filey vessel ‘Thomas & Thomas’ (SH.35).",
-      "citation": "National Historic Ships UK (#2463) · 1871 Census RG10/4812 · Scarborough Shipping Register SH.35 (22 Feb 1866)",
+      "title": "Knocking Down Brickwork for ‘Three Brothers’ & Filey’s ‘Thomas & Thomas’ — North Sea Cobles",
+      "summary": "Both families built their lives around Yorkshire’s rugged North Sea cobles. In Bridlington, the 10 April 1986 Bridlington Free Press recalled that when Megan’s cousin Baker Siddall finished the 40-foot sailing coble Three Brothers inside his Bow Street shed in 1912 (hull £75 + £5 sails & irons), workers had to remove the workshop doors and part of the brickwork just to launch her! Up the coast in Filey, Nathan’s ancestor John Willis (m. Nancy Hotham, 1833) co-owned fishing vessel Thomas & Thomas (SH.35).",
+      "callout": "Bridlington Free Press (10 Apr 1986, p.22): Doors & brickwork removed from Bow Street workshop to launch ‘Three Brothers’ (£75 hull + £5 sails & irons) · Still sailing today (#2463)!",
+      "citation": "National Historic Ships UK (#2463), BNA Bridlington Free Press (10 Apr 1986, p.22) & Filey PRs (1833)",
       "image": "images/filey.jpg",
       "imageAlt": "Filey Bay and traditional North Sea Yorkshire coastline",
       "personIds": [
@@ -29954,7 +38856,8 @@ window.FAMILY_DATA = {
       "artifactId": "art_m_1912_three_brothers_coble",
       "secondaryArtifactIds": [
         "art_m_1815_thomas_siddall",
-        "art_1861_filey_willis"
+        "art_1861_filey_willis",
+        "art_m_1986_three_brothers_brickwork_press"
       ],
       "placeId": "pl_filey",
       "placeLabel": "Filey & Bridlington Harbour",
@@ -30242,8 +39145,8 @@ window.FAMILY_DATA = {
       "year": "1906",
       "kicker": "Webb/Turner Brick Wall Broken · St Peter, Hutton Cranswick",
       "title": "Orphaned at Seven — Cracking Joyce Webb's Maternal Lineage Back to 1835 Bridlington & Tibthorpe",
-      "summary": "St Peter's Hutton Cranswick parish registers unlocked Mary Amelia Turner's exact birth (29 June 1906), parents Charles Turner & Elizabeth Ann Bewell (m. 16 Oct 1898), and grandparents William Turner, Henry Bewell (c.1835–1904, b. Bridlington), and Elizabeth Davison (c.1837–1914, b. Tibthorpe) — revealing that Mary Amelia lost both parents and her grandmother before turning eight.",
-      "callout": "5 new verified ancestors added to Joyce Webb's formerly 3-person quadrant!",
+      "summary": "Orphaned by age seven when both parents died in Hutton Cranswick, Mary Amelia Turner was just found on the 1921 Census in Kilham aged 14 working as a ‘Domestic Day Girl’ for farmer T. Hornby — in the very Wolds village where her grandmother Elizabeth Davison had been baptised in 1837! Behind her, parish registers now trace her Turner grandfather all the way back to Epping & Loughton, Essex (1837) and her Bewell grandparents to 1831 Beeford.",
+      "callout": "1921 Kilham (RG15/23860): Orphaned Mary Turner (14y 3m, Domestic Day Girl) · Behind her: Epping Essex (1837), Beeford (1831) & Kilham (1831)!",
       "citation": "FreeREG · St Peter, Hutton Cranswick · Baptisms (File line 2898), Marriages (File line 828), Burials (File lines 625, 740, 766, 775); 1861–1891 FreeCEN",
       "image": "images/hutton_cranswick.jpg",
       "imageAlt": "Hutton Cranswick, East Riding of Yorkshire — ancestral home of Charles Turner, Elizabeth Ann Bewell & Mary Amelia Turner",
@@ -30306,10 +39209,10 @@ window.FAMILY_DATA = {
       "theme": "trades",
       "year": "1902",
       "kicker": "Master Tradesman Probate · £4,008 19s. 4d.",
-      "title": "Joseph Fletcher & Sons of Bridlington High Street — A Half-Million-Pound Butcher's Estate",
-      "summary": "Bulmer's 1892 Directory ('Fletcher Joseph & Sons, 11 High street') and the 1902 National Probate Calendar (80 High Street, died 1 April 1902, Effects £4,008 19s. 4d. to widow Rachel) reveal Joseph Fletcher as one of Victorian Bridlington's most prosperous master tradesmen — while William Fletcher's 1896 probate (£1,225) solves the 72 High Street property deed.",
-      "callout": "£4,008 19s. 4d. in 1902 — equivalent to £500,000+ today!",
-      "citation": "HMCTS National Probate Calendar 1902 p. 114 & 1896 p. 96; Bulmer's 1892 Bridlington Directory",
+      "title": "Apprenticed at Age 8 to a £4,008 Estate — Joseph Fletcher & Sons of Bridlington High Street",
+      "summary": "The 4 April 1902 Bridlington Free Press obituary reveals the astonishing grit behind Joseph Fletcher’s £4,008 19s. 4d. estate (over £500,000 today!): son of Beverley-born druggist Peter Fletcher and Bridlington hair cutter Dorothy Preston (married 1815), Joseph was apprenticed to butcher Robert Taylor at just EIGHT years old, worked 45 years for J. Hobson of Hilderthorpe, opened 11 High Street with sons George & Robert, co-founded the Bridlington Butchers’ Association, and left widow Rachel and twelve surviving children!",
+      "callout": "Bridlington Free Press (4 Apr 1902, p.5): Apprenticed at age 8 · 45 years with J. Hobson · Co-founder Bridlington Butchers’ Association · Estate £4,008 19s. 4d.",
+      "citation": "HMCTS Probate Calendar (1902), BNA Bridlington Free Press (4 Apr 1902, p.5) & Bridlington Priory (1815 & 1857)",
       "image": "images/bridlington_high_street.jpg",
       "imageAlt": "High Street, Bridlington Old Town — home of Master Butcher Joseph Fletcher & Sons",
       "personIds": [
@@ -30326,6 +39229,9 @@ window.FAMILY_DATA = {
         "Butcher",
         "Probate",
         "High Street"
+      ],
+      "secondaryArtifactIds": [
+        "art_1902_joseph_fletcher_obituary_press"
       ]
     },
     {
@@ -30336,8 +39242,8 @@ window.FAMILY_DATA = {
       "year": "1933",
       "kicker": "Four Consecutive Probate Grants · 1933–1965",
       "title": "5 Marshall Avenue, Bridlington — Two Generations of Brighams Under One Roof",
-      "summary": "National Probate Calendar entries for 1933, 1958, and 1965 trace William & Mary Brigham and their joiner son Thomas Matthew & Nora Moore Brigham at 5 Marshall Avenue, Bridlington across 32 continuous years — revealing exact death dates, Thomas Matthew's skilled trade as a joiner, and estates growing from £395 to £7,055.",
-      "callout": "Four family probate grants (1933–1965) all at 5 Marshall Avenue, Bridlington!",
+      "summary": "Two generations of Brighams lived under one roof at 5 Marshall Avenue, Bridlington: 1921 & 1939 records show retired Nunburnholme yeoman William Brigham (£772 probate, 1933) alongside son Thomas Matthew Brigham — Manor Street joinery contractor and, as the 1939 Register margin astonishingly reveals, ‘Lieutenant Reg. Army Reserve of Officers No. 46532’!",
+      "callout": "1939 Register (5 Marshall Avenue): Thomas Matthew Brigham — General Joinery Contractor · “Lieutenant Reg. Army Reserve of Officers No. 46532”!",
       "citation": "HMCTS National Probate Calendars: 1933 p. 452, 1958 p. 741, 1965 p. 764",
       "image": "images/bridlington_old_town.jpg",
       "imageAlt": "The Bayle Gate Museum, Bridlington Old Town — historic Bridlington of the Brigham joiner family",
