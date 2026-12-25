@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
-  <link rel="stylesheet" href="css/styles.css?v=13" />
+  <link rel="stylesheet" href="css/styles.css?v=14" />
 </head>
 <body>
   <!-- Persistent Top-Left Brand Dropdown Pill -->
@@ -46,6 +46,10 @@
       <button class="brand-menu-item" data-action="fit-tree">
         <span>Fit full fan chart</span>
         <span class="brand-menu-badge">0</span>
+      </button>
+      <button class="brand-menu-item" data-action="open-research">
+        <span>Research Desk &amp; Requests</span>
+        <span class="brand-menu-badge">Desk</span>
       </button>
       <button class="brand-menu-item" data-action="export-gedcom">
         <span>Download GEDCOM (.ged)</span>
@@ -181,6 +185,17 @@
       <nav id="summary-ruler" class="summary-progress-ruler" aria-label="Chapter progress"></nav>
       <article id="book-content" class="book-shell"></article>
     </section>
+
+    <!-- TAB 7: RESEARCH DESK -->
+    <section id="view-research" class="view-panel" aria-label="Research Requests &amp; Open Frontiers">
+      <div class="view-header-bar">
+        <div class="segmented-pill" role="tablist" aria-label="Research Desk views">
+          <button type="button" class="seg-btn active" data-research-mode="requests">Requests</button>
+          <button type="button" class="seg-btn" data-research-mode="frontiers">Open Frontiers</button>
+        </div>
+      </div>
+      <div id="research-root" class="research-shell"></div>
+    </section>
   </main>
 
   <!-- Floating Right-Hand Person & Place Detail Drawers (top-level stacking context) -->
@@ -226,6 +241,9 @@
     <div class="editor-box" id="editor-box"></div>
   </div>
 
+  <!-- Research Request / Clue Modal -->
+  <div id="research-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Research Request"></div>
+
   <!-- Persistent Bottom Floating Navigation Pill -->
   <nav class="chrome-bottom-nav" role="tablist" aria-label="Main views">
     <button class="nav-tab active" data-view="tree" role="tab" aria-selected="true">Tree</button>
@@ -234,16 +252,19 @@
     <button class="nav-tab" data-view="places" role="tab" aria-selected="false">Places</button>
     <button class="nav-tab" data-view="highlights" role="tab" aria-selected="false">Highlights</button>
     <button class="nav-tab" data-view="summary" role="tab" aria-selected="false">Summary</button>
+    <button class="nav-tab" data-view="research" role="tab" aria-selected="false">Research</button>
   </nav>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-  <script src="data/family-tree.js?v=13"></script>
-  <script src="js/fanChart.js?v=13"></script>
-  <script src="js/artifacts.js?v=13"></script>
-  <script src="js/timeline.js?v=13"></script>
-  <script src="js/places.js?v=13"></script>
-  <script src="js/highlights.js?v=13"></script>
-  <script src="js/summary.js?v=13"></script>
-  <script src="js/app.js?v=13"></script>
+  <script src="data/family-tree.js?v=14"></script>
+  <script src="data/research-requests.js?v=14"></script>
+  <script src="js/fanChart.js?v=14"></script>
+  <script src="js/artifacts.js?v=14"></script>
+  <script src="js/timeline.js?v=14"></script>
+  <script src="js/places.js?v=14"></script>
+  <script src="js/highlights.js?v=14"></script>
+  <script src="js/summary.js?v=14"></script>
+  <script src="js/research.js?v=14"></script>
+  <script src="js/app.js?v=14"></script>
 </body>
 </html>

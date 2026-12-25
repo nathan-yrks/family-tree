@@ -428,6 +428,7 @@ window.FamilyApp = (function () {
     window.PlacesView?.refresh(state.data, state.peopleById);
     window.HighlightsView?.refresh(state.data, state.peopleById, state.artifactsById, state.placesById);
     window.SummaryView?.refresh(state.data, state.peopleById);
+    window.ResearchView?.refresh(state.data, state.peopleById, state.artifactsById, state.placesById);
     renderPedigreeList();
     updateArchiveBranding();
     if (state.selectedPersonId && state.peopleById[state.selectedPersonId]) {
@@ -448,6 +449,9 @@ window.FamilyApp = (function () {
       const active = b.getAttribute("data-view") === viewName;
       b.classList.toggle("active", active);
       b.setAttribute("aria-selected", active ? "true" : "false");
+      if (active) {
+        b.scrollIntoView({ behavior: "smooth", inline: "nearest", block: "nearest" });
+      }
     });
 
     if (viewName !== "places") {
@@ -455,6 +459,9 @@ window.FamilyApp = (function () {
     }
     if (viewName === "places") {
       window.PlacesView?.invalidate();
+    }
+    if (viewName === "research") {
+      window.ResearchView?.onViewActivated?.();
     }
     if (viewName === "tree" && state.treeMode === "fan") {
       setTimeout(() => window.FanChart?.refresh(state.data, state.peopleById, getActiveTree()), 30);
@@ -865,6 +872,8 @@ window.FamilyApp = (function () {
         : "";
 
       const rns = p.researchNextStep;
+      const rfVotes = rns ? window.ResearchView?.getFrontierVoteCount?.(p.id) || 0 : 0;
+      const rfVoted = rns ? Boolean(window.ResearchView?.hasVotedFrontier?.(p.id)) : false;
       const frontierHtml = rns
         ? `
           <section class="research-frontier-card" aria-label="Research Frontier: Next Record Needed">
@@ -875,6 +884,14 @@ window.FamilyApp = (function () {
             <h3 class="rf-headline">${esc(rns.headline)}</h3>
             ${rns.citation ? `<div class="rf-citation">${esc(rns.citation)}</div>` : ""}
             ${rns.unlocks ? `<p class="rf-unlocks">${esc(rns.unlocks)}</p>` : ""}
+            <div class="rf-actions">
+              <button type="button" class="rd-vote-btn rf-vote-btn ${rfVoted ? "voted" : ""}" id="btn-rf-vote" aria-pressed="${rfVoted ? "true" : "false"}">
+                <span class="rd-vote-arrow">▲</span>
+                <span>${rfVoted ? "Voted Next" : "Vote Next"}</span>
+                <span class="rd-vote-count">${rfVotes}</span>
+              </button>
+              <button type="button" class="rd-action-pill" id="btn-rf-clue">+ I Have a Clue</button>
+            </div>
           </section>
         `
         : "";
@@ -1013,6 +1030,7 @@ window.FamilyApp = (function () {
         </div>
         <div class="drawer-actions">
           <button class="btn-dark-pill" id="btn-show-in-tree">${esc(showInTreeLabel)}</button>
+          <button class="btn-light-pill" id="btn-request-research-person" title="Ask Nathan to research this ancestor">Request Research</button>
           <button class="btn-light-pill" id="btn-edit-person">Edit</button>
           <button class="btn-light-pill" id="btn-add-photo-person">+ Photo</button>
         </div>
@@ -1028,6 +1046,21 @@ window.FamilyApp = (function () {
 
     drawer.querySelector("#drawer-close-btn")?.addEventListener("click", closePersonDrawer);
     drawer.querySelector("#btn-show-in-tree")?.addEventListener("click", () => openPerson(p.id, true));
+    drawer.querySelector("#btn-request-research-person")?.addEventListener("click", () => {
+      window.ResearchView?.openRequestModal({
+        category: "person",
+        targetType: "person",
+        targetId: p.id,
+        targetLabel: `${p.name}${p.lifespan ? ` (${p.lifespan})` : ""}`,
+        familySide: getPersonSide(p),
+      });
+    });
+    drawer.querySelector("#btn-rf-vote")?.addEventListener("click", () => {
+      window.ResearchView?.voteFrontier(p.id);
+    });
+    drawer.querySelector("#btn-rf-clue")?.addEventListener("click", () => {
+      window.ResearchView?.openClueModal("frontier", p.id, p.name);
+    });
     drawer.querySelector("#btn-edit-person")?.addEventListener("click", () => openEditorModal("edit", p.id));
     drawer.querySelector("#btn-add-photo-person")?.addEventListener("click", () => openEditorModal("photo", p.id));
 
@@ -1176,27 +1209,15 @@ window.FamilyApp = (function () {
           });
         }
       });
-      hlMatches.slice(0, 6).forEach((m) => items.push(m));
+      hlMatches.slice(0, 4).forEach((m) => items.push(m));
 
-      (state.data.people || []).forEach((p) => {
-        const rnsText = p.researchNextStep
-          ? `${p.researchNextStep.headline || ""} ${p.researchNextStep.citation || ""} ${p.researchNextStep.badge || ""} ${p.researchNextStep.unlocks || ""}`
-          : "";
-        const hay = `${p.name} ${p.lifespan || ""} ${p.primaryPlace || ""} ${p.occupation || ""} ${p.likelyTrade || ""} ${(p.residences || []).join(" ")} ${p.bio || ""} ${p.relationToRoot || ""} ${p.relationToMegan || ""} ${p.branch || ""} ${p.side || ""} ${rnsText}`.toLowerCase();
-        if (hay.includes(q)) {
-          items.push({
-            kind: `Gen ${p.generation || "?"}`,
-            title: p.name,
-            sub: `${p.lifespan || ""} · ${p.primaryPlace || p.occupation || getPersonRelation(p)}`,
-            action: () => openPerson(p.id, true),
-          });
-        }
-      });
-
+      const placeMatches = [];
       (state.data.places || []).forEach((pl) => {
-        const hay = `${pl.name} ${pl.county || ""} ${pl.region || ""} ${pl.country || ""} ${pl.description || ""}`.toLowerCase();
+        const nameLow = String(pl.name || "").toLowerCase();
+        const hay = `${nameLow} ${pl.county || ""} ${pl.region || ""} ${pl.country || ""} ${pl.description || ""}`.toLowerCase();
         if (hay.includes(q)) {
-          items.push({
+          placeMatches.push({
+            rank: nameLow.includes(q) ? 0 : 1,
             kind: "Place",
             title: pl.name,
             sub: `${pl.county || pl.region || pl.country || ""} · ${pl.era || ""}`,
@@ -1207,11 +1228,34 @@ window.FamilyApp = (function () {
           });
         }
       });
+      placeMatches.sort((a, b) => a.rank - b.rank);
+      placeMatches.slice(0, 4).forEach((m) => items.push(m));
 
+      const peopleMatches = [];
+      (state.data.people || []).forEach((p) => {
+        const rnsText = p.researchNextStep
+          ? `${p.researchNextStep.headline || ""} ${p.researchNextStep.citation || ""} ${p.researchNextStep.badge || ""} ${p.researchNextStep.unlocks || ""}`
+          : "";
+        const nameLow = String(p.name || "").toLowerCase();
+        const hay = `${nameLow} ${p.lifespan || ""} ${p.primaryPlace || ""} ${p.occupation || ""} ${p.likelyTrade || ""} ${(p.residences || []).join(" ")} ${p.bio || ""} ${p.relationToRoot || ""} ${p.relationToMegan || ""} ${p.branch || ""} ${p.side || ""} ${rnsText}`.toLowerCase();
+        if (hay.includes(q)) {
+          peopleMatches.push({
+            rank: nameLow.includes(q) ? 0 : 1,
+            kind: `Gen ${p.generation || "?"}`,
+            title: p.name,
+            sub: `${p.lifespan || ""} · ${p.primaryPlace || p.occupation || getPersonRelation(p)}`,
+            action: () => openPerson(p.id, true),
+          });
+        }
+      });
+      peopleMatches.sort((a, b) => a.rank - b.rank);
+      peopleMatches.slice(0, 8).forEach((m) => items.push(m));
+
+      const artMatches = [];
       (state.data.artifacts || []).forEach((a) => {
         const hay = `${a.title} ${a.date || ""} ${a.place || ""} ${a.citation || ""} ${a.summary || ""}`.toLowerCase();
         if (hay.includes(q)) {
-          items.push({
+          artMatches.push({
             kind: a.recordType || "Record",
             title: a.title,
             sub: `${a.date || ""} · ${a.place || ""}`,
@@ -1219,6 +1263,23 @@ window.FamilyApp = (function () {
           });
         }
       });
+      artMatches.slice(0, 4).forEach((m) => items.push(m));
+
+      const reqMatches = [];
+      (window.ResearchView?.getSearchableItems?.() || []).forEach((r) => {
+        if (r.haystack.includes(q)) {
+          reqMatches.push({
+            kind: `Request · ${r.status}`,
+            title: r.title,
+            sub: r.sub,
+            action: () => {
+              switchView("research");
+              setTimeout(() => window.ResearchView?.focusRequest(r.id), 40);
+            },
+          });
+        }
+      });
+      reqMatches.slice(0, 4).forEach((m) => items.push(m));
     }
 
     state.cmdkItems = items.slice(0, 18);
@@ -1296,6 +1357,7 @@ window.FamilyApp = (function () {
     if (mode === "edit" && p) {
       box.innerHTML = `
         <h2 class="editor-title">Edit ${esc(p.name)}</h2>
+        <p class="editor-local-notice">Saved privately on this device only — to suggest an official archive update, use <strong>Request Research</strong>.</p>
         <form id="editor-form">
           <div class="form-grid">
             <div class="form-field full"><label>Full Name</label><input name="name" value="${esc(p.name)}" required /></div>
@@ -1306,13 +1368,14 @@ window.FamilyApp = (function () {
           </div>
           <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:10px;">
             <button type="button" class="btn-light-pill" id="editor-cancel">Cancel</button>
-            <button type="submit" class="btn-dark-pill">Save changes</button>
+            <button type="submit" class="btn-dark-pill">Save on this device</button>
           </div>
         </form>
       `;
     } else if (mode === "photo") {
       box.innerHTML = `
-        <h2 class="editor-title">Add Family Photograph or Document</h2>
+        <h2 class="editor-title">Add Personal Photo (This Device)</h2>
+        <p class="editor-local-notice">Stored locally in this browser only. Have a family photo you want added to the shared archive? <button type="button" class="rd-inline-link" id="open-req-from-editor">Tell Nathan via Research Request →</button></p>
         <form id="editor-form">
           <div class="form-field"><label>Title</label><input name="title" required placeholder="e.g. Family Wedding Day, 1965" /></div>
           <div class="form-grid">
@@ -1324,16 +1387,47 @@ window.FamilyApp = (function () {
           <div class="form-field"><label>Caption / Story</label><textarea name="summary" rows="3" placeholder="Describe who is in the photograph or what the document shows…"></textarea></div>
           <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:10px;">
             <button type="button" class="btn-light-pill" id="editor-cancel">Cancel</button>
-            <button type="submit" class="btn-dark-pill">Add to Archive</button>
+            <button type="submit" class="btn-dark-pill">Save on this device</button>
           </div>
         </form>
       `;
+    } else if (mode === "chooser") {
+      box.innerHTML = `
+        <div class="rd-modal-head">
+          <div>
+            <div class="rd-modal-eyebrow">Contribute or Take Notes</div>
+            <h2 class="editor-title" style="margin:2px 0 0;">How would you like to add to the tree?</h2>
+          </div>
+          <button type="button" class="drawer-close" id="editor-cancel" style="position:static;" title="Close">✕</button>
+        </div>
+
+        <div class="add-chooser-grid">
+          <button type="button" class="add-chooser-card primary" id="choose-research-request">
+            <div class="add-chooser-badge">Shared · Goes to Nathan</div>
+            <div class="add-chooser-title">Submit a Research Request or Clue</div>
+            <p class="add-chooser-desc">Ask Nathan to investigate an ancestor, village, or family mystery — or share a clue/correction. Tracked live on the Research Desk.</p>
+          </button>
+
+          <button type="button" class="add-chooser-card" id="choose-local-person">
+            <div class="add-chooser-badge local">Private · This Device Only</div>
+            <div class="add-chooser-title">Add a Personal Draft Relative</div>
+            <p class="add-chooser-desc">Try adding a draft relative locally in your own browser sandbox (never uploaded or sent to Nathan).</p>
+          </button>
+
+          <button type="button" class="add-chooser-card" id="choose-local-photo">
+            <div class="add-chooser-badge local">Private · This Device Only</div>
+            <div class="add-chooser-title">Attach a Local Photo Preview</div>
+            <p class="add-chooser-desc">Preview a personal photo inside your own browser without publishing it online.</p>
+          </button>
+        </div>
+      `;
     } else {
       box.innerHTML = `
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
-          <h2 class="editor-title" style="margin:0;">Add to the Archive</h2>
-          <button type="button" class="btn-light-pill" id="switch-to-photo-mode">+ Upload Photo instead</button>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:8px;flex-wrap:wrap;">
+          <h2 class="editor-title" style="margin:0;">Personal Draft Relative</h2>
+          <button type="button" class="btn-light-pill" id="switch-to-photo-mode">+ Local Photo instead</button>
         </div>
+        <p class="editor-local-notice">Saved privately in this browser only (not sent to Nathan). Want Nathan to verify &amp; add someone? <button type="button" class="rd-inline-link" id="open-req-from-editor">Submit a Research Request →</button></p>
         <form id="editor-form">
           <div class="form-grid">
             <div class="form-field full"><label>Full Name</label><input name="name" required placeholder="e.g. Arthur Wilson" /></div>
@@ -1353,7 +1447,7 @@ window.FamilyApp = (function () {
           </div>
           <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:10px;">
             <button type="button" class="btn-light-pill" id="editor-cancel">Cancel</button>
-            <button type="submit" class="btn-dark-pill">Add Relative</button>
+            <button type="submit" class="btn-dark-pill">Save on this device</button>
           </div>
         </form>
       `;
@@ -1362,6 +1456,16 @@ window.FamilyApp = (function () {
     modal.classList.add("open");
     box.querySelector("#editor-cancel")?.addEventListener("click", closeEditorModal);
     box.querySelector("#switch-to-photo-mode")?.addEventListener("click", () => openEditorModal("photo", state.selectedPersonId));
+    box.querySelector("#choose-research-request")?.addEventListener("click", () => {
+      closeEditorModal();
+      window.ResearchView?.openRequestModal();
+    });
+    box.querySelector("#choose-local-person")?.addEventListener("click", () => openEditorModal("add", state.selectedPersonId));
+    box.querySelector("#choose-local-photo")?.addEventListener("click", () => openEditorModal("photo", state.selectedPersonId));
+    box.querySelector("#open-req-from-editor")?.addEventListener("click", () => {
+      closeEditorModal();
+      window.ResearchView?.openRequestModal({ category: mode === "photo" ? "clue_photo" : "person" });
+    });
 
     box.querySelector("#editor-form")?.addEventListener("submit", (e) => {
       e.preventDefault();
@@ -1591,6 +1695,9 @@ window.FamilyApp = (function () {
           if (state.treeMode !== "fan") toggleTreeMode();
           window.FanChart?.fitToScreen();
         }
+        if (act === "open-research") {
+          switchView("research");
+        }
         if (act === "export-gedcom") downloadFile(`${baseName}.ged`, buildGedcom(), "text/plain;charset=utf-8");
         if (act === "export-json") downloadFile(`${baseName}.json`, JSON.stringify(state.data, null, 2), "application/json");
         if (act === "reset-edits") {
@@ -1603,7 +1710,7 @@ window.FamilyApp = (function () {
     });
 
     document.getElementById("open-search-btn")?.addEventListener("click", openCmdK);
-    document.getElementById("open-add-btn")?.addEventListener("click", () => openEditorModal("add"));
+    document.getElementById("open-add-btn")?.addEventListener("click", () => openEditorModal("chooser"));
 
     const cmdkModal = document.getElementById("cmdk-modal");
     const cmdkInput = document.getElementById("cmdk-input");
@@ -1645,6 +1752,7 @@ window.FamilyApp = (function () {
         else openCmdK();
       } else if (e.key === "Escape") {
         if (cmdkModal.classList.contains("open")) closeCmdK();
+        else if (document.getElementById("research-modal")?.classList.contains("open")) window.ResearchView?.closeModal();
         else if (edModal.classList.contains("open")) closeEditorModal();
         else if (document.getElementById("person-drawer")?.classList.contains("open") && !document.getElementById("artifact-lightbox")?.classList.contains("open")) {
           closePersonDrawer();
@@ -1703,9 +1811,70 @@ window.FamilyApp = (function () {
       (pid) => openPerson(pid),
       (aid) => window.ArtifactsView?.openLightboxById(aid)
     );
+    window.ResearchView?.init(
+      state.data,
+      state.peopleById,
+      state.artifactsById,
+      state.placesById,
+      {
+        openPerson: (pid, focus) => openPerson(pid, Boolean(focus)),
+        openArtifact: (aid) => window.ArtifactsView?.openLightboxById(aid),
+        focusPlace: (plid) => {
+          switchView("places");
+          setTimeout(() => window.PlacesView?.focusPlace(plid), 160);
+        },
+        focusHighlight: (hlid) => {
+          switchView("highlights");
+          setTimeout(() => window.HighlightsView?.focusHighlight(hlid), 50);
+        },
+        switchView: (v) => switchView(v),
+        getBranchColor: (p) => getBranchColorHex(p),
+        onDataUpdated: () => {
+          if (state.selectedPersonId && state.peopleById[state.selectedPersonId]) {
+            renderPersonDrawer();
+          }
+        },
+      }
+    );
 
     renderPedigreeList();
     updateArchiveBranding();
+    handleHashRoute();
+    window.addEventListener("hashchange", handleHashRoute);
+  }
+
+  function handleHashRoute() {
+    const raw = (window.location.hash || "").replace(/^#/, "").trim();
+    if (!raw) return;
+    closeCmdK();
+    closeEditorModal();
+    if (raw === "request") {
+      switchView("research");
+      setTimeout(() => window.ResearchView?.openRequestModal(), 40);
+      return;
+    }
+    window.ResearchView?.closeModal();
+    if (raw === "research") {
+      switchView("research");
+      window.ResearchView?.setSubView("requests");
+      return;
+    }
+    if (raw.startsWith("research=")) {
+      const reqId = decodeURIComponent(raw.slice("research=".length));
+      switchView("research");
+      setTimeout(() => window.ResearchView?.focusRequest(reqId), 80);
+      return;
+    }
+    if (raw === "frontiers") {
+      switchView("research");
+      window.ResearchView?.setSubView("frontiers");
+      return;
+    }
+    if (raw.startsWith("frontiers=")) {
+      const pid = decodeURIComponent(raw.slice("frontiers=".length));
+      switchView("research");
+      setTimeout(() => window.ResearchView?.focusFrontier(pid), 80);
+    }
   }
 
   document.addEventListener("DOMContentLoaded", start);

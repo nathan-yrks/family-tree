@@ -704,6 +704,11 @@ window.PlacesView = (function () {
         </div>
         <h2 class="drawer-name" style="margin-bottom:10px;">${esc(place.name)}</h2>
         <p class="drawer-bio">${esc(place.description)}</p>
+        <div class="place-drawer-actions">
+          <button type="button" class="btn-light-pill" id="btn-request-research-place">
+            <span>Request research on ${esc(place.name)}</span>
+          </button>
+        </div>
 
         ${
           people.length
@@ -748,6 +753,17 @@ window.PlacesView = (function () {
     drawer.classList.add("open");
 
     drawer.querySelector("#place-drawer-close")?.addEventListener("click", closeDrawer);
+    drawer.querySelector("#btn-request-research-place")?.addEventListener("click", () => {
+      const sides = new Set(people.map((x) => x.side || "nathan"));
+      const inferredSide = sides.size > 1 ? "both" : sides.size === 1 ? Array.from(sides)[0] : "unsure";
+      window.ResearchView?.openRequestModal({
+        category: "place",
+        targetType: "place",
+        targetId: place.id,
+        targetLabel: place.name,
+        familySide: inferredSide,
+      });
+    });
     drawer.querySelectorAll("[data-open-person]").forEach((btn) => {
       btn.addEventListener("click", () => state.onSelectPerson?.(btn.getAttribute("data-open-person")));
     });
@@ -793,6 +809,17 @@ window.PlacesView = (function () {
     `;
     drawer.classList.add("open");
     drawer.querySelector("#place-drawer-close")?.addEventListener("click", closeDrawer);
+    drawer.querySelector("#btn-request-research-place")?.addEventListener("click", () => {
+      const sides = new Set(people.map((x) => x.side || "nathan"));
+      const inferredSide = sides.size > 1 ? "both" : sides.size === 1 ? Array.from(sides)[0] : "unsure";
+      window.ResearchView?.openRequestModal({
+        category: "place",
+        targetType: "place",
+        targetId: place.id,
+        targetLabel: place.name,
+        familySide: inferredSide,
+      });
+    });
     drawer.querySelectorAll("[data-mig-to]").forEach((card) => {
       card.addEventListener("click", () => focusPlace(card.getAttribute("data-mig-to")));
     });
