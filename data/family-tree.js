@@ -1,4 +1,4 @@
-// Auto-generated dual-tree Wilson & Garfield family archive (Phase 2)
+// Auto-generated dual-tree Wilson & Garfield family archive
 window.FAMILY_DATA = {
   "meta": {
     "title": "The Wilson & Garfield Family Archive",
@@ -16,18 +16,18 @@ window.FAMILY_DATA = {
     "nathanTimelineSubtitle": "Primary-source parish registers, probate calendars, Victorian censuses, and civil indexes across Nathan’s East Yorkshire, North Sea, and 1680 Norfolk lines.",
     "meganTimelineSubtitle": "Primary-source Hampshire, Welsh, Lincolnshire, and Yorkshire parish registers, probate wills, and newspapers tracing Megan’s Garfield, Clarke, Canale & Jarvis lines (1661 – Present).",
     "migrationsIntro": "Tracing ancestral journeys across Britain, Europe, and the North Atlantic — from Isola del Liri & Cervaro (Italy) via Hull and Felling-on-Tyne to New York & Detroit (1923), Bromsgrove nailers via India & Fort Southwick to Bosham, Epping Forest north to Fridaythorpe, Monmouthshire's Black Mountains, Hampshire's Meon Valley, and rural Norfolk to Bridlington Bay.",
-    "colophon": "Compiled from Italy’s Portale Antenati (Archivi di Stato di Frosinone & Caserta, 1809–1877), UK Censuses (1841–1921) & 1939 Register, TNA WO 363 British Army & ADM 188 Royal Navy Service Records, TNA BT 27 & NARA T715 SS Carmania Passenger Manifests, St Patrick’s RC Hull Latin Baptisms, British Newspaper Archive (1882–1986), Yorkshire, Pembrokeshire, Worcestershire, Hampshire & Norfolk Parish Registers, PCY & HMCTS National Probate Calendars, National Library of Wales Peace Petition, and Commonwealth War Graves Commission Records.",
+    "colophon": "Compiled from Italy’s Portale Antenati (Archivi di Stato di Frosinone & Caserta, 1809–1877), UK Censuses (1841–1921) & 1939 Register, TNA WO 363 British Army & ADM 188 Royal Navy Service Records, TNA BT 27 & NARA T715 SS Carmania Passenger Manifests, St Patrick’s RC Hull Latin Baptisms, British Newspaper Archive (1882–1995), Yorkshire, Pembrokeshire, Worcestershire, Hampshire & Norfolk Parish Registers, PCY & HMCTS National Probate Calendars, National Library of Wales Peace Petition, and Commonwealth War Graves Commission Records.",
     "generations": 14,
-    "generatedDate": "2026-12-24",
+    "generatedDate": "2026-12-25",
     "stats": {
-      "totalPeople": 350,
-      "nathanPeople": 154,
+      "totalPeople": 351,
+      "nathanPeople": 155,
       "meganPeople": 196,
       "maxGenerations": 14,
       "nathanGenerations": 14,
       "meganGenerations": 12,
-      "totalArtifacts": 218,
-      "nathanArtifacts": 80,
+      "totalArtifacts": 219,
+      "nathanArtifacts": 81,
       "meganArtifacts": 138,
       "totalStories": 76,
       "totalPlaces": 98,
@@ -259,8 +259,8 @@ window.FAMILY_DATA = {
       "marriages": [
         {
           "spouseId": "p_samantha_thomas",
-          "date": "Yorkshire",
-          "place": "Yorkshire"
+          "date": "Aug 1995",
+          "place": "All Saints Church, Driffield, East Riding of Yorkshire"
         }
       ],
       "bio": "Born in the Swindon registration district of Wiltshire in 1971 (registered Mark Antony Wilson, mother's maiden name Allison) during his parents Allan and Doreen's few years living in Wiltshire alongside his older brother Matthew (born Marlborough, 1967), before the family returned home to Yorkshire.",
@@ -271,6 +271,13 @@ window.FAMILY_DATA = {
           "type": "Birth",
           "place": "Swindon, Wiltshire",
           "detail": "Registered as Mark Antony Wilson (mother's maiden name ALLISON)."
+        },
+        {
+          "year": "1995",
+          "date": "Aug 1995",
+          "type": "Marriage",
+          "place": "All Saints Church, Driffield, East Riding of Yorkshire",
+          "detail": "Married Samantha Jane Thomas."
         }
       ],
       "sources": [
@@ -278,6 +285,11 @@ window.FAMILY_DATA = {
           "title": "England & Wales Birth Index",
           "status": "Verified",
           "citation": "GRO Births Sep 1971 · WILSON Mark Antony (MMN: ALLISON) · Swindon · Vol 7c, p.2530"
+        },
+        {
+          "title": "Driffield & Bridlington Wedding Notices (Aug 1995)",
+          "status": "Verified",
+          "citation": "Bridlington Free Press (3 Aug 1995, p.18) & Driffield Times (16 Aug 1995, p.10) — All Saints Church, Driffield wedding of Mark Antony Wilson & Samantha Jane Thomas"
         }
       ],
       "researchNotes": "Civil registration spelled the middle name 'Antony' while the family uses 'Anthony'. His brother Matthew Allan Wilson was born four years earlier in neighboring Marlborough, Wiltshire (Sep 1967), confirming Allan J Wilson and Doreen Allison lived in Wiltshire between 1967 and 1971.",
@@ -326,22 +338,18 @@ window.FAMILY_DATA = {
       "branch": "thomas",
       "relationToRoot": "Mother",
       "lifespan": "b. 1971",
-      "primaryPlace": "Buckrose, East Riding of Yorkshire",
+      "primaryPlace": "Buckrose & Driffield, East Riding of Yorkshire",
       "fatherId": "p_allan_c_thomas",
       "motherId": "p_joyce_webb",
       "marriages": [
         {
           "spouseId": "p_mark_wilson",
-          "date": "Yorkshire",
-          "place": "Yorkshire"
+          "date": "Aug 1995",
+          "place": "All Saints Church, Driffield, East Riding of Yorkshire"
         }
       ],
-      "bio": "Youngest of five daughters born in Buckrose, East Riding of Yorkshire to Allan C Thomas and Joyce Webb. Her civil birth registration in late 1971 unlocked the Webb maternal maiden name and bridged the Thomas line from Hull back into twelve generations of Norfolk parish registers.",
+      "bio": "Youngest of four daughters (and fourth of five children) born to Allan Charles Thomas and Joyce Webb, raised in Driffield, East Riding of Yorkshire. Her late-1971 Buckrose civil birth registration unlocked the Webb maternal maiden name and bridged the Thomas line from Hull back into fourteen generations of Yorkshire and Norfolk parish registers. Married Mark Anthony Wilson at All Saints Church, Driffield in August 1995 (given away by uncle Colin Thomas, with brother Nigel as usher).",
       "siblingNotes": [
-        {
-          "name": "Karen Thomas",
-          "detail": "b. Q4 1959, Buckrose (Vol 2a, p.26 · MMN Webb)"
-        },
         {
           "name": "Susan A Thomas",
           "detail": "b. Q3 1960, Buckrose (Vol 2a, p.31 · MMN Webb)"
@@ -351,8 +359,8 @@ window.FAMILY_DATA = {
           "detail": "b. Q1 1964, Buckrose (Vol 2a, p.40 · MMN Webb)"
         },
         {
-          "name": "Christine G Thomas",
-          "detail": "b. Q2 1965, Buckrose (Vol 2a, p.50 · MMN Webb)"
+          "name": "Christine Gillian Thomas",
+          "detail": "b. Q2 1965, Buckrose (Vol 2a, p.50 · MMN Webb); m. Jan 1991, Driffield Parish Church"
         }
       ],
       "events": [
@@ -362,6 +370,13 @@ window.FAMILY_DATA = {
           "type": "Birth",
           "place": "Buckrose, East Riding of Yorkshire",
           "detail": "Born late September / registered early October 1971 (MMN: WEBB)."
+        },
+        {
+          "year": "1995",
+          "date": "Aug 1995",
+          "type": "Marriage",
+          "place": "All Saints Church, Driffield, East Riding of Yorkshire",
+          "detail": "Married Mark Anthony Wilson (given away by uncle Colin Thomas; brother Nigel Thomas as usher)."
         }
       ],
       "sources": [
@@ -369,9 +384,51 @@ window.FAMILY_DATA = {
           "title": "England & Wales Birth Index",
           "status": "Verified",
           "citation": "GRO Births Dec 1971 · THOMAS Samantha Jane (MMN: WEBB) · Buckrose · Vol 2a, p.58"
+        },
+        {
+          "title": "Driffield & Bridlington Wedding Notices (Aug 1995)",
+          "status": "Verified",
+          "citation": "Bridlington Free Press (3 Aug 1995, p.18) & Driffield Times (16 Aug 1995, p.10) — All Saints Church, Driffield wedding of Samantha Jane Thomas & Mark Antony Wilson"
         }
       ],
-      "side": "nathan"
+      "side": "nathan",
+      "researchNotes": "Verified Archive Correction (Dec 2026): An earlier GRO Buckrose index entry for 'Karen Thomas' (Q4 1959, Buckrose Vol 2a p.26, MMN Webb) was removed from confirmed siblings. Although visually verified on the original GRO index scan, Karen is completely absent from grandmother Eveline Thomas's Jan 1986 obituary (which explicitly lists all five grandchildren: Susan, Dawn, Christine, Samantha, and Nigel), father Allan Charles Thomas's Sep 1990 obituaries, the Sep 1992 memorial, and all 2002–2025 Electoral Registers, with zero matching England & Wales deaths (1959–2024). Only the £12.50 GRO birth certificate (Q4 1959 Buckrose 2a/26) can determine whether she belonged to an unrelated Thomas & Webb couple temporarily in Buckrose/Driffield or was an adopted pre-marital birth."
+    },
+    {
+      "id": "p_nigel_thomas",
+      "name": "Nigel Christopher A C Thomas",
+      "shortName": "Nigel Thomas",
+      "sex": "M",
+      "generation": 2,
+      "branch": "thomas",
+      "side": "nathan",
+      "relationToRoot": "Maternal Uncle",
+      "lifespan": "b. 1979",
+      "primaryPlace": "Beverley & Driffield, East Riding of Yorkshire",
+      "fatherId": "p_allan_c_thomas",
+      "motherId": "p_joyce_webb",
+      "bio": "Youngest child and only son of Allan Charles Thomas and Joyce Webb, registered in late 1979 in the Beverley registration district (East Riding of Yorkshire) — five years after the historic Buckrose district closed in 1974. Confirmed across his original GRO birth index scan (with initials 'A C.' echoing his father Allan Charles), grandmother Eveline Thomas's January 1986 obituary, father Allan's September 1990 notices ('only son Nigel'), and as usher at sister Samantha's August 1995 wedding at All Saints Church, Driffield.",
+      "events": [
+        {
+          "year": "1979",
+          "date": "Q4 (Oct–Dec) 1979",
+          "type": "Birth",
+          "place": "Beverley, East Riding of Yorkshire",
+          "detail": "Registered as Nigel Christopher A C Thomas (MMN: WEBB) in Beverley district following the 1974 closure of Buckrose."
+        }
+      ],
+      "sources": [
+        {
+          "title": "England & Wales Birth Index (Original Scan Verified)",
+          "status": "Verified",
+          "citation": "GRO Births Dec 1979 · THOMAS Nigel Christopher A C (MMN: WEBB) · Beverley · Vol 7, p.7"
+        },
+        {
+          "title": "East Riding Newspaper Family Notices (1986–1995)",
+          "status": "Verified",
+          "citation": "Hull Daily Mail (21 Jan 1986, p.2; 12 Sep 1990, p.33), Driffield Times (13 Sep 1990, p.12; 10 Sep 1992, p.14; 16 Aug 1995, p.10) & Bridlington Free Press (3 Aug 1995, p.18)"
+        }
+      ]
     },
     {
       "id": "p_allan_j_wilson",
@@ -506,13 +563,13 @@ window.FAMILY_DATA = {
     },
     {
       "id": "p_allan_c_thomas",
-      "name": "Allan C Thomas",
+      "name": "Allan Charles Thomas",
       "sex": "M",
       "generation": 3,
       "branch": "thomas",
       "relationToRoot": "Maternal Grandfather",
-      "lifespan": "b. 1936",
-      "primaryPlace": "Sculcoates (Hull) & Buckrose, Yorkshire",
+      "lifespan": "25 Jun 1936 – 10 Sep 1990",
+      "primaryPlace": "Sculcoates (Hull) & Driffield (Buckrose), Yorkshire",
       "fatherId": "p_henry_thomas",
       "motherId": "p_eveline_turner",
       "marriages": [
@@ -522,20 +579,20 @@ window.FAMILY_DATA = {
           "place": "Buckrose, East Riding of Yorkshire"
         }
       ],
-      "bio": "Born in Sculcoates (Kingston upon Hull) in the summer of 1936 — the sole Allan/Alan C Thomas born anywhere in Yorkshire across a 24-year window — to Henry Thomas and Eveline Turner. His parents moved north up the coast to Bridlington, and in early 1960 Allan married Joyce Webb in Buckrose, founding a five-daughter family.",
+      "bio": "Born on 25 June 1936 in Sculcoates (Kingston upon Hull) — the sole Allan/Alan C Thomas born anywhere in Yorkshire across a 24-year window — to Henry ('Harry') Thomas and Eveline Turner. In early 1960 he married Joyce Webb in Buckrose and made his family home in Driffield, where they raised four daughters (Susan, Dawn, Christine, and Samantha) and one son (Nigel). He died on 10 September 1990 aged 54, commemorated by moving tributes from Joyce and all five children in the Hull Daily Mail, Driffield Times, and Beverley Guardian, with his funeral at Scarborough Crematorium on 14 September 1990.",
       "siblingNotes": [
         {
           "name": "Colin Thomas",
-          "detail": "b. Q3 1939, Hull (Vol 9d, p.480 · MMN Turner — Sculcoates merged into Hull district in 1937)"
+          "detail": "b. Q3 1939, Hull (Vol 9d, p.480 · MMN Turner — Sculcoates merged into Hull district in 1937); married Irene; gave niece Samantha away at her Aug 1995 Driffield wedding"
         }
       ],
       "events": [
         {
           "year": "1936",
-          "date": "Q3 (Jul–Sep) 1936",
+          "date": "25 Jun 1936",
           "type": "Birth",
           "place": "Sculcoates, Kingston upon Hull",
-          "detail": "Born to Henry Thomas and Eveline Turner."
+          "detail": "Born to Henry Thomas and Eveline Turner (exact DOB preserved in Sep 1990 GRO death register; registered Q3 1936 Southcoates)."
         },
         {
           "year": "1960",
@@ -543,6 +600,13 @@ window.FAMILY_DATA = {
           "type": "Marriage",
           "place": "Buckrose, East Riding of Yorkshire",
           "detail": "Married Joyce Webb."
+        },
+        {
+          "year": "1990",
+          "date": "10 Sep 1990",
+          "type": "Death",
+          "place": "Driffield / Bridlington district, East Riding of Yorkshire",
+          "detail": "Died aged 54 ('Peace after much suffering'); funeral 14 Sep 1990 at Scarborough Crematorium (GRO Deaths Sep 1990 · Bridlington · Vol 7, p.290)."
         }
       ],
       "sources": [
@@ -560,10 +624,25 @@ window.FAMILY_DATA = {
           "title": "YorkshireBMD Hull Birth Index",
           "status": "Verified",
           "citation": "YorkshireBMD Hull · 1936 · THOMAS Allan C · Southcoates sub-district · Ref SOC/48/206"
+        },
+        {
+          "title": "England & Wales Death Index",
+          "status": "Verified",
+          "citation": "GRO Deaths Sep 1990 (reg. 990) · THOMAS Allan Charles (DOB 25 Jun 1936) · Bridlington · Vol 7, p.290"
+        },
+        {
+          "title": "Hull Daily Mail, Driffield Times & Beverley Guardian Death Notices (Sep 1990)",
+          "status": "Verified",
+          "citation": "Hull Daily Mail (12 Sep 1990, p.33), Driffield Times (13 Sep 1990, p.12) & Beverley Guardian (13 Sep 1990, p.12) — names wife Joyce, daughters Sue, Dawn, Christine, Samantha, only son Nigel, and brother Colin & Irene"
         }
       ],
       "likelyTrade": "Moved up the coast from Hull to the Bridlington / Buckrose area (1950s–1960s), where local men predominantly worked in coastal trades, building, engineering, haulage, tourism, and agriculture.",
-      "side": "nathan"
+      "side": "nathan",
+      "residences": [
+        "Sculcoates, Kingston upon Hull (1936)",
+        "Driffield, East Riding of Yorkshire (d. 1990)"
+      ],
+      "researchNotes": "Five confirmed children (Susan A, Dawn E, Christine Gillian, Samantha Jane, and Nigel Christopher A C) are verified across Eveline Thomas's Jan 1986 obituary and Allan's Sep 1990 / Sep 1992 newspaper notices. An earlier unverified Buckrose birth index entry for Karen Thomas (Q4 1959, Vol 2a p.26, MMN Webb) was removed pending any future £12.50 GRO birth certificate check."
     },
     {
       "id": "p_joyce_webb",
@@ -572,8 +651,8 @@ window.FAMILY_DATA = {
       "generation": 3,
       "branch": "webb",
       "relationToRoot": "Maternal Grandmother",
-      "lifespan": "b. 1939",
-      "primaryPlace": "Buckrose, East Riding of Yorkshire",
+      "lifespan": "9 Jul 1939 – 26 Dec 2009",
+      "primaryPlace": "Driffield & Buckrose, East Riding of Yorkshire",
       "fatherId": "p_thomas_webb",
       "motherId": "p_mary_amelia_turner",
       "marriages": [
@@ -583,7 +662,7 @@ window.FAMILY_DATA = {
           "place": "Buckrose, East Riding of Yorkshire"
         }
       ],
-      "bio": "Discovery highlight: Nathan began without knowing his maternal grandmother's maiden name — GRO civil records revealed she was Joyce Webb, born in Buckrose in the summer of 1939 on the eve of World War II, fourth of seven children of Thomas Webb and Mary Amelia Turner. Remarkably, both Joyce's mother and her husband Allan's mother were born Turners in East Yorkshire!",
+      "bio": "Discovery highlight: Nathan began without knowing his maternal grandmother's maiden name — GRO civil records revealed she was Joyce Webb, born on 9 July 1939 in Buckrose on the eve of World War II, fourth of seven children of Thomas Webb and Mary Amelia Turner. Remarkably, both Joyce's mother and her husband Allan Charles Thomas's mother were born Turners in East Yorkshire! Following their early-1960 Buckrose wedding, Joyce and Allan settled in Driffield, raising four daughters (Susan, Dawn, Christine, and Samantha) and one son (Nigel). Joyce lived to age 70, passing away in Driffield on Boxing Day, 26 December 2009.",
       "siblingNotes": [
         {
           "name": "David Webb",
@@ -613,17 +692,24 @@ window.FAMILY_DATA = {
       "events": [
         {
           "year": "1939",
-          "date": "Q3 (Jul–Sep) 1939",
+          "date": "9 Jul 1939",
           "type": "Birth",
           "place": "Buckrose, East Riding of Yorkshire",
-          "detail": "Born to Thomas Webb and Mary Amelia Turner."
+          "detail": "Born to Thomas Webb and Mary Amelia Turner (exact DOB 9 Jul 1939 preserved in 2009 death index; registered Q3 1939 Buckrose)."
         },
         {
           "year": "1960",
           "date": "Q1 (Jan–Mar) 1960",
           "type": "Marriage",
           "place": "Buckrose, East Riding of Yorkshire",
-          "detail": "Married Allan C Thomas."
+          "detail": "Married Allan Charles Thomas."
+        },
+        {
+          "year": "2009",
+          "date": "26 Dec 2009",
+          "type": "Death",
+          "place": "Driffield, East Riding of Yorkshire",
+          "detail": "Died aged 70 (England & Wales Deaths 2007–2024, Driffield)."
         }
       ],
       "sources": [
@@ -636,9 +722,23 @@ window.FAMILY_DATA = {
           "title": "England & Wales Marriage Index",
           "status": "Verified",
           "citation": "GRO Marriages Mar 1960 · WEBB Joyce & THOMAS Allan C · Buckrose · Vol 2a, p.63"
+        },
+        {
+          "title": "England & Wales Deaths Index (2007–2024)",
+          "status": "Verified",
+          "citation": "England & Wales Deaths 2007–2024 · Ms Joyce Thomas (DOB 9 Jul 1939), d. 26 Dec 2009 aged 70, Driffield (YO25 5)"
+        },
+        {
+          "title": "East Riding Newspaper Family Notices (1990–1995)",
+          "status": "Verified",
+          "citation": "Hull Daily Mail (12 Sep 1990, p.33), Driffield Times (13 Sep 1990, p.12; 16 Aug 1995, p.10) & Beverley Guardian (10 Jan 1991, p.9)"
         }
       ],
-      "side": "nathan"
+      "side": "nathan",
+      "residences": [
+        "54a High Street, Bridlington (infant, 1939)",
+        "Driffield, East Riding of Yorkshire (1960–2009)"
+      ]
     },
     {
       "id": "p_stanley_l_wilson",
@@ -937,7 +1037,7 @@ window.FAMILY_DATA = {
       "generation": 4,
       "branch": "thomas",
       "relationToRoot": "Maternal Great-Grandfather",
-      "lifespan": "8 Mar 1910 – 1983",
+      "lifespan": "8 Mar 1910 – 18 Aug 1983",
       "primaryPlace": "Garforth (Tadcaster), 82 Victor St & Barnsley St, Hull",
       "marriages": [
         {
@@ -946,35 +1046,14 @@ window.FAMILY_DATA = {
           "place": "Sculcoates, Kingston upon Hull"
         }
       ],
-      "bio": "Born on 8 March 1910 (exact date preserved in his Bridlington death entry). He married Hull-born Eveline Turner in Sculcoates in early 1936, where their sons Allan (1936) and Colin (1939) were born before the couple settled in Bridlington, where both passed away in the 1980s. Phase 2 research cracked Henry Thomas's entire paternal and maternal ancestry! Born 8 March 1910 in Garforth (GRO Q2 1910 Tadcaster 9c/1019, MMN Clipson) to Elvington-born shipyard worker Herbert Charles Thomas and Barton-upon-Humber-born Alice Clipson, he grew up at 82 Victor Street, Hull (1921 Census) and lived at Alaska Villas, Barnsley Street, Hull on the 1939 Register (RG101/3161G/005/3) as a Heavy Motor Driver alongside wife Eveline and brother-in-law Frederick D Turner.",
+      "bio": "Born on 8 March 1910 in Garforth (GRO Q2 1910 Tadcaster 9c/1019, MMN Clipson) to Elvington-born shipyard worker Herbert Charles Thomas and Barton-upon-Humber-born Alice Clipson, and known to family as 'Harry'. He grew up at 82 Victor Street, Hull (1921 Census), married Hull-born Eveline Turner in Sculcoates in early 1936, and lived at Alaska Villas, Barnsley Street, Hull on the 1939 Register (RG101/3161G/005/3) as a Heavy Motor Driver alongside Eveline and brother-in-law Frederick D Turner. After welcoming sons Allan Charles (1936) and Colin (1939), the couple settled in East Yorkshire, where Harry passed away at East Riding General Hospital, Driffield on 18 August 1983 aged 73.",
       "events": [
         {
           "year": "1910",
           "date": "8 Mar 1910",
           "type": "Birth",
-          "place": "Yorkshire, England",
-          "detail": "Exact date of birth recorded in 1983 Bridlington GRO death register."
-        },
-        {
-          "year": "1936",
-          "date": "Q1 (Jan–Mar) 1936",
-          "type": "Marriage",
-          "place": "Sculcoates, Kingston upon Hull",
-          "detail": "Married Eveline Turner."
-        },
-        {
-          "year": "1983",
-          "date": "Q3 (Jul–Sep) 1983",
-          "type": "Death",
-          "place": "Bridlington, Yorkshire",
-          "detail": "Died aged 73 (DOB 8 Mar 1910)."
-        },
-        {
-          "year": "1910",
-          "date": "8 Mar 1910",
-          "type": "Birth",
           "place": "Garforth, Tadcaster, West Riding of Yorkshire",
-          "detail": "GRO Q2 1910 Tadcaster 9c/1019 (MMN Clipson); exact DOB from 1939 Register."
+          "detail": "GRO Q2 1910 Tadcaster 9c/1019 (MMN Clipson); exact DOB confirmed in 1939 Register and 1983 GRO death register."
         },
         {
           "year": "1921",
@@ -984,11 +1063,25 @@ window.FAMILY_DATA = {
           "detail": "Age 11y 3m, b. Garforth, with parents Herbert Charles & Alice Thomas (RG15/23667 Sch 131)."
         },
         {
+          "year": "1936",
+          "date": "Q1 (Jan–Mar) 1936",
+          "type": "Marriage",
+          "place": "Sculcoates, Kingston upon Hull",
+          "detail": "Married Eveline Turner."
+        },
+        {
           "year": "1939",
           "date": "29 Sep 1939",
           "type": "Register",
           "place": "Alaska Villas, Barnsley Street, Hull",
           "detail": "DOB 08 Mar 1910, Motor Driver Heavy Worker, with Eveline & brother-in-law Frederick D Turner (RG101/3161G/005/3)."
+        },
+        {
+          "year": "1983",
+          "date": "18 Aug 1983",
+          "type": "Death",
+          "place": "East Riding General Hospital, Driffield (Bridlington district)",
+          "detail": "Known as Harry; died aged 73 after a short illness; cremated 24 Aug 1983 at Scarborough Crematorium (Hull Daily Mail, 20 Aug 1983 p.2; GRO Deaths Sep 1983 Bridlington Vol 7 p.273)."
         }
       ],
       "sources": [
@@ -1016,6 +1109,11 @@ window.FAMILY_DATA = {
           "title": "GRO Birth (1910), 1921 Hull Census & 1939 Register",
           "status": "Verified",
           "citation": "GRO Q2 1910 Tadcaster 9c/1019 (MMN Clipson); TNA RG15/23667 Sch 131 & RG101/3161G/005/3"
+        },
+        {
+          "title": "Hull Daily Mail Death Notice (20 Aug 1983)",
+          "status": "Verified",
+          "citation": "Hull Daily Mail, 20 Aug 1983, p.2 — Harry Thomas (73), d. 18 Aug 1983 East Riding General Hospital; names wife Eveline, sons Colin & Allan, in-law Joyce, and brother Stan & Win"
         }
       ],
       "researchNotes": "Only one plain 'Henry Thomas' birth was registered in all of Yorkshire in Q1–Q2 1910: Tadcaster Vol 9c, p.1019 (Q2 1910, fitting an 8 March birth registered in April). Obtaining his 1936 Sculcoates marriage certificate (Vol 9d, p.300) will confirm his father's name and occupation.",
@@ -1028,6 +1126,12 @@ window.FAMILY_DATA = {
         "Garforth, Tadcaster (1910–1911)",
         "82 Victor Street, Sculcoates, Hull (1921 Census)",
         "Alaska Villas, Barnsley Street, Hull (1939 Register)"
+      ],
+      "siblingNotes": [
+        {
+          "name": "Stanley ('Stan') Thomas",
+          "detail": "Named as brother Stan (with wife Win and children Ken, Sylvia, Tricia, Joe, Paul & Hazel) in Henry & Eveline's 1983 & 1986 Hull Daily Mail death notices"
+        }
       ]
     },
     {
@@ -1037,7 +1141,7 @@ window.FAMILY_DATA = {
       "generation": 4,
       "branch": "thomas",
       "relationToRoot": "Maternal Great-Grandmother",
-      "lifespan": "1912–1986",
+      "lifespan": "22 Jul 1912 – 18 Jan 1986",
       "primaryPlace": "Kingston upon Hull & Bridlington, Yorkshire",
       "fatherId": "p_fred_turner",
       "motherId": "p_alice_mears",
@@ -1064,20 +1168,6 @@ window.FAMILY_DATA = {
           "detail": "Registered Q3 1912 (mother's maiden name MEARS)."
         },
         {
-          "year": "1936",
-          "date": "Q1 1936",
-          "type": "Marriage",
-          "place": "Sculcoates, Kingston upon Hull",
-          "detail": "Married Henry Thomas."
-        },
-        {
-          "year": "1986",
-          "date": "Q1 (Jan–Mar) 1986",
-          "type": "Death",
-          "place": "Bridlington, Yorkshire",
-          "detail": "Died aged 73 (exact DOB 22 Jul 1912 recorded in GRO death register)."
-        },
-        {
           "year": "1921",
           "date": "19 Jun 1921",
           "type": "Census",
@@ -1085,11 +1175,25 @@ window.FAMILY_DATA = {
           "detail": "Aged 8y 11m ('Mother Dead') with widowed father Fred Turner & grandparents Henry & Eliza Atkinson (RG15/23683 Sch 297)."
         },
         {
+          "year": "1936",
+          "date": "Q1 1936",
+          "type": "Marriage",
+          "place": "Sculcoates, Kingston upon Hull",
+          "detail": "Married Henry Thomas."
+        },
+        {
           "year": "1939",
           "date": "29 Sep 1939",
           "type": "Register",
           "place": "Alaska Villas, Barnsley Street, Hull",
           "detail": "DOB 22 Jul 1912, with husband Henry Thomas & brother Frederick D Turner (RG101/3161G/005/3)."
+        },
+        {
+          "year": "1986",
+          "date": "18 Jan 1986",
+          "type": "Death",
+          "place": "Driffield / Bridlington district, East Riding of Yorkshire",
+          "detail": "Died suddenly in hospital aged 73; cremated 23 Jan 1986 at Scarborough Crematorium; death notice names all five grandchildren Susan, Dawn, Christine, Samantha & Nigel (Hull Daily Mail 21 Jan 1986 p.2; GRO Deaths Mar 1986 Bridlington Vol 7 p.304)."
         }
       ],
       "sources": [
@@ -1112,6 +1216,11 @@ window.FAMILY_DATA = {
           "title": "YorkshireBMD Hull Marriage Index",
           "status": "Verified",
           "citation": "YorkshireBMD Hull · 1936 · TURNER Eveline & THOMAS Henry · Sculcoates Register Office / Registrar Attended · Ref SRO/154/148"
+        },
+        {
+          "title": "Hull Daily Mail & Driffield Times Death Notice (Jan 1986)",
+          "status": "Verified",
+          "citation": "Hull Daily Mail (21 Jan 1986, p.2) & Driffield Times (23 Jan 1986, p.2) — Eveline Thomas (73), d. 18 Jan 1986; names late husband Henry (Harry), sons Colin & Allan, in-law Joyce, and grandchildren Susan, Dawn, Christine, Samantha & Nigel"
         }
       ],
       "side": "nathan"
@@ -25404,17 +25513,17 @@ window.FAMILY_DATA = {
     },
     {
       "id": "art_1965_buckrose_convergence",
-      "title": "GRO Civil Indexes (1960–1971): Maiden Names Allison & Webb Unlocked",
-      "date": "1960–1971",
+      "title": "GRO Civil Indexes (1960–1979): Maiden Names Allison & Webb Unlocked",
+      "date": "1960–1979",
       "recordType": "GRO Civil Registration",
       "category": "bmd",
       "branch": "wilson",
       "place": "Buckrose (Yorkshire) & Swindon/Marlborough (Wiltshire)",
       "plateHeading": "The Buckrose Convergence — GRO Civil Indexes",
-      "plateExcerpt": "Q1 1960 Buckrose: Allan C Thomas & Joyce WEBB · Q2 1965 Buckrose: Allan J Wilson & Doreen ALLISON · 1967–1971 Wiltshire & Buckrose births.",
+      "plateExcerpt": "Q1 1960 Buckrose: Allan Charles Thomas & Joyce WEBB · Q2 1965 Buckrose: Allan J Wilson & Doreen ALLISON · 1967–1979 Wiltshire, Buckrose & Beverley births.",
       "summary": "The breakthrough civil registration records that unlocked both unknown grandmothers' maiden names — revealing Doreen ALLISON and Joyce WEBB — and showing the remarkable coincidence that all four of Nathan's grandparents married in the exact same Yorkshire registration district: Buckrose!",
-      "citation": "England & Wales GRO Civil Indexes (FreeBMD) · Buckrose Vol 2a (1960, 1965, 1971) & Marlborough/Swindon Vol 7c (1967, 1971)",
-      "parsedOriginal": "ENGLAND & WALES GRO CIVIL INDEXES\n\n• Marriages Mar 1960 · Buckrose Vol 2a p.63: Allan C THOMAS & Joyce WEBB\n• Marriages Jun 1965 · Buckrose Vol 2a p.12: Allan J WILSON & Doreen ALLISON\n• Births Sep 1967 · Marlbro' Vol 7c p.855: Matthew Allan WILSON (MMN: ALLISON)\n• Births Sep 1971 · Swindon Vol 7c p.2530: Mark Antony WILSON (MMN: ALLISON)\n• Births Dec 1971 · Buckrose Vol 2a p.58: Samantha Jane THOMAS (MMN: WEBB)",
+      "citation": "England & Wales GRO Civil Indexes (FreeBMD & Findmypast Original Scans) · Buckrose Vol 2a (1960, 1965, 1971), Beverley Vol 7 (1979) & Marlborough/Swindon Vol 7c (1967, 1971)",
+      "parsedOriginal": "ENGLAND & WALES GRO CIVIL INDEXES\n\n• Marriages Mar 1960 · Buckrose Vol 2a p.63: Allan C THOMAS & Joyce WEBB\n• Marriages Jun 1965 · Buckrose Vol 2a p.12: Allan J WILSON & Doreen ALLISON\n• Births Sep 1967 · Marlbro' Vol 7c p.855: Matthew Allan WILSON (MMN: ALLISON)\n• Births Sep 1971 · Swindon Vol 7c p.2530: Mark Antony WILSON (MMN: ALLISON)\n• Births Dec 1971 · Buckrose Vol 2a p.58: Samantha Jane THOMAS (MMN: WEBB)\n• Births Dec 1979 · Beverley Vol 7 p.7: Nigel Christopher A C THOMAS (MMN: WEBB)",
       "parsedModern": "Starting from just six family names without either grandmother's maiden name, cross-referencing GRO mother's maiden name indexes proved that Nathan's paternal grandmother was born Doreen Allison and his maternal grandmother was born Joyce Webb — and uncovered Mark and Matthew Wilson's surprise Wiltshire birthplaces!",
       "personIds": [
         "p_allan_j_wilson",
@@ -25423,7 +25532,8 @@ window.FAMILY_DATA = {
         "p_joyce_webb",
         "p_mark_wilson",
         "p_matthew_wilson",
-        "p_samantha_thomas"
+        "p_samantha_thomas",
+        "p_nigel_thomas"
       ],
       "topics": [
         {
@@ -33501,6 +33611,49 @@ window.FAMILY_DATA = {
       "compareIds": [
         "art_1831_1939_webb_turner_epping_kilham"
       ]
+    },
+    {
+      "id": "art_1983_1995_thomas_driffield_notices",
+      "title": "East Riding Family Notices (1983–1995): Three Generations of the Thomas Family",
+      "date": "1983–1995",
+      "recordType": "Historic Newspaper",
+      "category": "newspaper",
+      "branch": "thomas",
+      "side": "nathan",
+      "place": "Driffield, Bridlington & Kingston upon Hull, East Riding of Yorkshire",
+      "plateHeading": "Hull Daily Mail, Driffield Times & Bridlington Free Press (1983–1995)",
+      "plateExcerpt": "Verbatim family notices spanning Henry ('Harry') Thomas (1983), Eveline Thomas (1986), Allan Charles Thomas (1990), and Samantha & Mark's Driffield wedding (1995).",
+      "summary": "Four sets of verified East Yorkshire newspaper notices across twelve years — unlocking exact death dates for Henry ('Harry') Thomas (18 Aug 1983), Eveline Thomas (18 Jan 1986), and Allan Charles Thomas (10 Sep 1990), confirming Mark & Samantha's August 1995 All Saints Church Driffield wedding, and proving all five children of Allan and Joyce (Susan, Dawn, Christine, Samantha, and only son Nigel).",
+      "citation": "British Newspaper Archive (Findmypast): Hull Daily Mail (20 Aug 1983 p.2; 21 Jan 1986 p.2; 12 Sep 1990 p.33), Driffield Times (13 Sep 1990 p.12; 10 Sep 1992 p.14; 16 Aug 1995 p.10), Beverley Guardian (13 Sep 1990 p.12) & Bridlington Free Press (3 Aug 1995 p.18)",
+      "parsedOriginal": "HULL DAILY MAIL — 20 AUGUST 1983, PAGE 2\nTHOMAS.— After a short illness, on Thursday, August 18, in the East Riding General Hospital, Harry, aged 73, beloved husband of Eveline, father of Colin, Allan, in-law Joyce and grandchildren. Service at Scarborough Crematorium, 2.30 p.m., Wednesday, 24th. [Accompanied by tribute from brother Stan, in-law Win & family.]\n\nHULL DAILY MAIL — 21 JANUARY 1986, PAGE 2 (ALSO DRIFFIELD TIMES, 23 JAN 1986)\nTHOMAS.— Eveline, wife of the late Henry (Harry), suddenly, in hospital, on Saturday, January 18, aged 73, loving mother of Colin, Allan, in-law Joyce and grandmother of Susan, Dawn, Christine, Samantha and Nigel, in-law Paul and great-grandson Mark. Service and cremation at Scarborough Crematorium, Thursday, January 23.\n\nHULL DAILY MAIL — 12 SEPTEMBER 1990, PAGE 33 (ALSO DRIFFIELD TIMES & BEVERLEY GUARDIAN, 13 SEP 1990, P.12)\nTHOMAS.— Allan Charles, aged 54. Died 10th September 1990. Peace after much suffering.— Loving wife Joyce, daughters Sue, Dawn, Christine, Samantha and only son Nigel. Funeral at Scarborough Crematorium Friday 14th September at 1.00pm. [Followed by separate tributes from Joyce, the four daughters & partners, 'Your son Nigel', and brother Colin & Irene.]\n\nBRIDLINGTON FREE PRESS (3 AUG 1995, P.18) & DRIFFIELD TIMES (16 AUG 1995, P.10)\nWedding at All Saints Church, Driffield of Samantha Jane Thomas (youngest daughter of the late Mr Allan Thomas and Mrs Joyce Thomas of Driffield), given away by her uncle Colin Thomas, to Mark Antony Wilson (ushers incl. Nigel Thomas).",
+      "parsedModern": "Together these four East Yorkshire press notices anchor three generations of the Driffield Thomas family in primary print — establishing exact death dates, resolving the five-child household (four daughters plus only son Nigel, born Beverley Q4 1979 after Buckrose district closed in 1974), and ruling out an unrelated late-1959 Buckrose index entry for Karen Thomas.",
+      "personIds": [
+        "p_henry_thomas",
+        "p_eveline_turner",
+        "p_allan_c_thomas",
+        "p_joyce_webb",
+        "p_samantha_thomas",
+        "p_mark_wilson",
+        "p_nigel_thomas"
+      ],
+      "topics": [
+        {
+          "label": "Five-Child Verification",
+          "detail": "Both Eveline's 1986 obituary and Allan's 1990/1992 notices name all five children: Susan, Dawn, Christine, Samantha, and only son Nigel."
+        },
+        {
+          "label": "Driffield Family Anchor",
+          "detail": "Establishes Great Driffield (including All Saints Church & East Riding General Hospital) as the Thomas family's late-20th-century home."
+        },
+        {
+          "label": "Exact Vital Dates",
+          "detail": "Locks exact death dates for Henry ('Harry') Thomas (18 Aug 1983), Eveline Thomas (18 Jan 1986), and Allan Charles Thomas (10 Sep 1990)."
+        }
+      ],
+      "compareIds": [
+        "art_1965_buckrose_convergence",
+        "art_photo_driffield"
+      ]
     }
   ],
   "stories": [
@@ -34594,7 +34747,7 @@ window.FAMILY_DATA = {
       "era": "Generation 2–3 · The Buckrose Convergence",
       "place": "Buckrose (Yorkshire) → Wiltshire → Yorkshire",
       "title": "Four Grandparents, One District — And a Wiltshire Detour",
-      "body": "Remarkably, both sets of Nathan's grandparents married in Buckrose, East Riding of Yorkshire: Allan C Thomas & Joyce Webb in Q1 1960, and Allan J Wilson & Doreen Allison in Q2 1965. Allan and Doreen spent the late 1960s and early 1970s south in Wiltshire — where Matthew (Marlborough, 1967) and Mark (Swindon, 1971) were born — before returning north to Yorkshire, where Mark met Buckrose-born Samantha Jane Thomas.",
+      "body": "Remarkably, both sets of Nathan's grandparents married in Buckrose, East Riding of Yorkshire: Allan Charles Thomas & Joyce Webb in Q1 1960 (settling in Driffield, where they raised four daughters and son Nigel), and Allan J Wilson & Doreen Allison in Q2 1965. Allan and Doreen spent the late 1960s and early 1970s south in Wiltshire — where Matthew (Marlborough, 1967) and Mark (Swindon, 1971) were born — before returning north to Yorkshire, where Mark married Samantha Jane Thomas at All Saints Church, Driffield in August 1995.",
       "personIds": [
         "p_allan_j_wilson",
         "p_doreen_allison",
@@ -34602,7 +34755,8 @@ window.FAMILY_DATA = {
         "p_joyce_webb",
         "p_mark_wilson",
         "p_matthew_wilson",
-        "p_samantha_thomas"
+        "p_samantha_thomas",
+        "p_nigel_thomas"
       ],
       "artifactId": "art_1965_buckrose_convergence",
       "side": "nathan"
@@ -34858,10 +35012,10 @@ window.FAMILY_DATA = {
       "name": "Beverley",
       "county": "East Riding of Yorkshire",
       "region": "East Riding of Yorkshire",
-      "era": "1854 – 1961",
+      "era": "1854 – 1979",
       "lat": 53.8392,
       "lon": -0.4247,
-      "recordCount": 11,
+      "recordCount": 12,
       "image": "images/beverley_minster.jpg",
       "description": "Historic East Riding minster town linking Nathan's Deighton & Woodhead branches, the Beverley shipyard that launched S.T. 'Brough' (1900), and Megan's Holderness/Beverley Foster & Hildreth kin.",
       "personIds": [
@@ -34871,7 +35025,8 @@ window.FAMILY_DATA = {
         "p_emma_biggins",
         "p_m_ralph_canale",
         "p_peter_fletcher",
-        "p_john_fletcher_beverley"
+        "p_john_fletcher_beverley",
+        "p_nigel_thomas"
       ],
       "artifactIds": [
         "art_photo_beverley",
@@ -34889,21 +35044,29 @@ window.FAMILY_DATA = {
       "era": "1877 – 2025",
       "lat": 54.005,
       "lon": -0.4381,
-      "recordCount": 9,
+      "recordCount": 15,
       "image": "images/driffield.jpg",
-      "description": "East Riding Wolds market town shared by Nathan's Woodhead & Turner ancestors and Megan's Canale–Foster and Jarvis lines — resting place of Dorothy Lillian Rose Canale (1993) and Lenora 'Leo' Bruce née Jarvis (2025).",
+      "description": "East Riding Wolds market town shared by Nathan's Woodhead, Turner & Thomas families (longtime home of Allan Charles & Joyce Thomas and site of Mark & Samantha's August 1995 wedding at All Saints Church) and Megan's Canale–Foster and Jarvis lines — resting place of Dorothy Lillian Rose Canale (1993) and Lenora 'Leo' Bruce née Jarvis (2025).",
       "personIds": [
         "p_mary_amelia_turner",
         "p_james_deighton",
         "p_william_deighton",
         "p_mary_deighton",
         "p_m_dorothy_foster",
-        "p_m_lenora_jarvis"
+        "p_m_lenora_jarvis",
+        "p_henry_thomas",
+        "p_eveline_turner",
+        "p_allan_c_thomas",
+        "p_joyce_webb",
+        "p_samantha_thomas",
+        "p_mark_wilson",
+        "p_nigel_thomas"
       ],
       "artifactIds": [
         "art_photo_driffield",
         "art_m_canale_1993_probate",
-        "art_m_2025_lenora_bruce_obituary"
+        "art_m_2025_lenora_bruce_obituary",
+        "art_1983_1995_thomas_driffield_notices"
       ],
       "side": "both"
     },
@@ -37239,7 +37402,7 @@ window.FAMILY_DATA = {
       "years": "1936 – 1960",
       "color": "#5E7D9A",
       "bend": 0.22,
-      "detail": "Henry Thomas and Hull-born Eveline Turner (mother of Allan C Thomas) moved up the East Riding coast from Sculcoates/Hull to Bridlington and Buckrose, where Allan wed Joyce Webb in 1960.",
+      "detail": "Henry Thomas and Hull-born Eveline Turner (mother of Allan Charles Thomas) moved up the East Riding coast from Sculcoates/Hull to Bridlington and Buckrose, where Allan wed Joyce Webb in 1960.",
       "side": "nathan"
     },
     {
@@ -37662,7 +37825,7 @@ window.FAMILY_DATA = {
         },
         {
           "type": "prose",
-          "text": "On the maternal side, [[p_allan_c_thomas|Allan C Thomas]] (born in Sculcoates, Hull in 1936) married [[p_joyce_webb|Joyce Webb]] in Buckrose in early 1960, welcoming five daughters culminating in [[p_samantha_thomas|Samantha Jane Thomas]] in late 1971. Five years after Allan and Joyce's wedding, [[p_allan_j_wilson|Allan J Wilson]] married [[p_doreen_allison|Doreen Allison]] in Buckrose in the spring of 1965 — before taking a surprising southern detour to Wiltshire, where uncle [[p_matthew_wilson|Matthew Alan Wilson]] (Marlborough, 1967) and father [[p_mark_wilson|Mark Anthony Wilson]] (Swindon, 1971) were born prior to the family's return north to Yorkshire."
+          "text": "On the maternal side, [[p_allan_c_thomas|Allan Charles Thomas]] (born in Sculcoates, Hull in 1936) married [[p_joyce_webb|Joyce Webb]] in Buckrose in early 1960, settling in Driffield and welcoming four daughters and one son — including [[p_samantha_thomas|Samantha Jane Thomas]] in late 1971 and [[p_nigel_thomas|Nigel Christopher A C Thomas]] in late 1979. Five years after Allan and Joyce's wedding, [[p_allan_j_wilson|Allan J Wilson]] married [[p_doreen_allison|Doreen Allison]] in Buckrose in the spring of 1965 — before taking a surprising southern detour to Wiltshire, where uncle [[p_matthew_wilson|Matthew Alan Wilson]] (Marlborough, 1967) and father [[p_mark_wilson|Mark Anthony Wilson]] (Swindon, 1971) were born prior to the family's return north to Yorkshire."
         },
         {
           "type": "figure",

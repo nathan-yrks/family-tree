@@ -44,7 +44,7 @@
 2 PLAC Buckrose, East Riding of Yorkshire
 1 FAMC @F3@
 1 FAMS @F1@
-1 NOTE Youngest of five daughters born in Buckrose, East Riding of Yorkshire to Allan C Thomas and Joyce Webb. Her civil birth registration in late 1971 unlocked the Webb maternal maiden name and bridged the Thomas line from Hull back into twelve generations of Norfolk parish registers.
+1 NOTE Youngest of four daughters (and fourth of five children) born to Allan Charles Thomas and Joyce Webb, raised in Driffield, East Riding of Yorkshire. Her late-1971 Buckrose civil birth registration unlocked the Webb maternal maiden name and bridged the Thomas line from Hull back into fourteen generations of Yorkshire and Norfolk parish registers. Married Mark Anthony Wilson at All Saints Church, Driffield in August 1995 (given away by uncle Colin Thomas, with brother Nigel as usher).
 0 @I6@ INDI
 1 NAME Allan J /Wilson/
 1 SEX M
@@ -64,23 +64,29 @@
 1 FAMS @F2@
 1 NOTE Discovery highlight: Nathan began without knowing his paternal grandmother's maiden name — GRO civil records revealed she was born Doreen Allison in Buckrose in early 1945, youngest daughter of George Stellings Allison and Eliza Margaret Woodhead. Her family connects straight into Victorian coastal Yorkshire across Flixton, Reighton, Hunmanby, Speeton, and Beverley.
 0 @I8@ INDI
-1 NAME Allan C /Thomas/
+1 NAME Allan Charles /Thomas/
 1 SEX M
 1 BIRT
-2 DATE Q3 (JUL–SEP) 1936
+2 DATE 25 JUN 1936
 2 PLAC Sculcoates, Kingston upon Hull
+1 DEAT
+2 DATE 10 SEP 1990
+2 PLAC Driffield / Bridlington district, East Riding of Yorkshire
 1 FAMC @F6@
 1 FAMS @F3@
-1 NOTE Born in Sculcoates (Kingston upon Hull) in the summer of 1936 — the sole Allan/Alan C Thomas born anywhere in Yorkshire across a 24-year window — to Henry Thomas and Eveline Turner. His parents moved north up the coast to Bridlington, and in early 1960 Allan married Joyce Webb in Buckrose, founding a five-daughter family.
+1 NOTE Born on 25 June 1936 in Sculcoates (Kingston upon Hull) — the sole Allan/Alan C Thomas born anywhere in Yorkshire across a 24-year window — to Henry ('Harry') Thomas and Eveline Turner. In early 1960 he married Joyce Webb in Buckrose and made his family home in Driffield, where they raised four daughters (Susan, Dawn, Christine, and Samantha) and one son (Nigel). He died on 10 September 1990 aged 54, commemorated by moving tributes from Joyce and all five children in the Hull Daily Mail, Driffield Times, and Beverley Guardian, with his funeral at Scarborough Crematorium on 14 September 1990.
 0 @I9@ INDI
 1 NAME Joyce /Webb/
 1 SEX F
 1 BIRT
-2 DATE Q3 (JUL–SEP) 1939
+2 DATE 9 JUL 1939
 2 PLAC Buckrose, East Riding of Yorkshire
+1 DEAT
+2 DATE 26 DEC 2009
+2 PLAC Driffield, East Riding of Yorkshire
 1 FAMC @F7@
 1 FAMS @F3@
-1 NOTE Discovery highlight: Nathan began without knowing his maternal grandmother's maiden name — GRO civil records revealed she was Joyce Webb, born in Buckrose in the summer of 1939 on the eve of World War II, fourth of seven children of Thomas Webb and Mary Amelia Turner. Remarkably, both Joyce's mother and her husband Allan's mother were born Turners in East Yorkshire!
+1 NOTE Discovery highlight: Nathan began without knowing his maternal grandmother's maiden name — GRO civil records revealed she was Joyce Webb, born on 9 July 1939 in Buckrose on the eve of World War II, fourth of seven children of Thomas Webb and Mary Amelia Turner. Remarkably, both Joyce's mother and her husband Allan Charles Thomas's mother were born Turners in East Yorkshire! Following their early-1960 Buckrose wedding, Joyce and Allan settled in Driffield, raising four daughters (Susan, Dawn, Christine, and Samantha) and one son (Nigel). Joyce lived to age 70, passing away in Driffield on Boxing Day, 26 December 2009.
 0 @I10@ INDI
 1 NAME Stanley L /Wilson/
 1 SEX M
@@ -132,16 +138,13 @@
 1 OCCU Motor Driver (Heavy Worker, 1939 Register)
 1 BIRT
 2 DATE 8 MAR 1910
-2 PLAC Yorkshire, England
-1 DEAT
-2 DATE Q3 (JUL–SEP) 1983
-2 PLAC Bridlington, Yorkshire
-1 BIRT
-2 DATE 8 MAR 1910
 2 PLAC Garforth, Tadcaster, West Riding of Yorkshire
+1 DEAT
+2 DATE 18 AUG 1983
+2 PLAC East Riding General Hospital, Driffield (Bridlington district)
 1 FAMC @F11@
 1 FAMS @F6@
-1 NOTE Born on 8 March 1910 (exact date preserved in his Bridlington death entry). He married Hull-born Eveline Turner in Sculcoates in early 1936, where their sons Allan (1936) and Colin (1939) were born before the couple settled in Bridlington, where both passed away in the 1980s. Phase 2 research cracked Henry Thomas's entire paternal and maternal ancestry! Born 8 March 1910 in Garforth (GRO Q2 1910 Tadcaster 9c/1019, MMN Clipson) to Elvington-born shipyard worker Herbert Charles Thomas and Barton-upon-Humber-born Alice Clipson, he grew up at 82 Victor Street, Hull (1921 Census) and lived at Alaska Villas, Barnsley Street, Hull on the 1939 Register (RG101/3161G/005/3) as a Heavy Motor Driver alongside wife Eveline and brother-in-law Frederick D Turner.
+1 NOTE Born on 8 March 1910 in Garforth (GRO Q2 1910 Tadcaster 9c/1019, MMN Clipson) to Elvington-born shipyard worker Herbert Charles Thomas and Barton-upon-Humber-born Alice Clipson, and known to family as 'Harry'. He grew up at 82 Victor Street, Hull (1921 Census), married Hull-born Eveline Turner in Sculcoates in early 1936, and lived at Alaska Villas, Barnsley Street, Hull on the 1939 Register (RG101/3161G/005/3) as a Heavy Motor Driver alongside Eveline and brother-in-law Frederick D Turner. After welcoming sons Allan Charles (1936) and Colin (1939), the couple settled in East Yorkshire, where Harry passed away at East Riding General Hospital, Driffield on 18 August 1983 aged 73.
 0 @I15@ INDI
 1 NAME Eveline /Turner/
 1 SEX F
@@ -149,8 +152,8 @@
 2 DATE 22 JUL 1912
 2 PLAC Kingston upon Hull, East Riding of Yorkshire
 1 DEAT
-2 DATE Q1 (JAN–MAR) 1986
-2 PLAC Bridlington, Yorkshire
+2 DATE 18 JAN 1986
+2 PLAC Driffield / Bridlington district, East Riding of Yorkshire
 1 FAMC @F12@
 1 FAMS @F6@
 1 NOTE Born on 22 July 1912 in Kingston upon Hull, daughter of Fred Turner and Alice M Mears. Eveline is the golden key to the deepest branch in the entire family tree: through her mother Alice Mears, Nathan's lineage stretches unbroken out of Victorian Hull and back across twelve documented generations into 1730s rural Norfolk. The 1921 Census at 10 Emily Street, Sculcoates (RG15/23683 Sch 297) captures eight-year-old Evelyn Turner marked 'Mother Dead' — raised by widowed father Fred Turner alongside grandparents Henry & Eliza Atkinson after Alice Maud Mears's early death aged 26 in 1913.
@@ -3488,12 +3491,20 @@
 2 PLAC Lincolnshire
 1 FAMS @F126@
 1 NOTE Young unmarried Lincolnshire mother who baptised daughter Elizabeth Jane Russell at St Mary & St Nicholas, Spalding on 3 November 1839 (p.232). On the 1841 Census at Holbeach Road, Spalding (HO107/610/9 f.6 p.5), twenty-year-old Rebecca Russell lived with elderly Joshua Dawse (75) and daughters Margaret (5) and one-year-old Elizabeth.
+0 @I351@ INDI
+1 NAME Nigel Christopher A C /Thomas/
+1 SEX M
+1 BIRT
+2 DATE Q4 (OCT–DEC) 1979
+2 PLAC Beverley, East Riding of Yorkshire
+1 FAMC @F3@
+1 NOTE Youngest child and only son of Allan Charles Thomas and Joyce Webb, registered in late 1979 in the Beverley registration district (East Riding of Yorkshire) — five years after the historic Buckrose district closed in 1974. Confirmed across his original GRO birth index scan (with initials 'A C.' echoing his father Allan Charles), grandmother Eveline Thomas's January 1986 obituary, father Allan's September 1990 notices ('only son Nigel'), and as usher at sister Samantha's August 1995 wedding at All Saints Church, Driffield.
 0 @F1@ FAM
 1 HUSB @I3@
 1 WIFE @I5@
 1 MARR
-2 DATE YORKSHIRE
-2 PLAC Yorkshire
+2 DATE AUG 1995
+2 PLAC All Saints Church, Driffield, East Riding of Yorkshire
 1 CHIL @I1@
 1 CHIL @I2@
 0 @F2@ FAM
@@ -3511,6 +3522,7 @@
 2 DATE Q1 1960
 2 PLAC Buckrose, East Riding of Yorkshire
 1 CHIL @I5@
+1 CHIL @I351@
 0 @F4@ FAM
 1 HUSB @I10@
 1 WIFE @I11@
