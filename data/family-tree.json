@@ -17,7 +17,7 @@
     "migrationsIntro": "Tracing ancestral journeys across Britain, Europe, and the North Atlantic — from Isola del Liri & Cervaro (Italy) via Hull and Felling-on-Tyne to New York & Detroit (1923), Bromsgrove nailers via India & Fort Southwick to Bosham, Epping Forest north to Fridaythorpe, Monmouthshire's Black Mountains, Hampshire's Meon Valley, and rural Norfolk to Bridlington Bay.",
     "colophon": "Compiled from Italy’s Portale Antenati (Archivi di Stato di Frosinone & Caserta, 1809–1877), UK Censuses (1841–1921) & 1939 Register, TNA WO 363 British Army & ADM 188 Royal Navy Service Records, TNA BT 27 & NARA T715 SS Carmania Passenger Manifests, St Patrick’s RC Hull Latin Baptisms, British Newspaper Archive (1882–2002), Yorkshire, Pembrokeshire, Worcestershire, Hampshire & Norfolk Parish Registers, PCY & HMCTS National Probate Calendars, National Library of Wales Peace Petition, and Commonwealth War Graves Commission Records.",
     "generations": 14,
-    "generatedDate": "2026-12-25",
+    "generatedDate": "2026-12-26",
     "stats": {
       "totalPeople": 352,
       "nathanPeople": 156,
@@ -33,7 +33,7 @@
       "totalMigrations": 39,
       "totalHighlights": 37,
       "totalChapters": 14,
-      "researchFrontierCount": 18
+      "researchFrontierCount": 19
     }
   },
   "rootPersonId": "p_nathan",
@@ -5281,8 +5281,8 @@
       "generation": 10,
       "branch": "thomas",
       "relationToRoot": "Maternal 7× Great-Grandmother",
-      "lifespan": "b. c.1747",
-      "primaryPlace": "Besthorpe & Wymondham, Norfolk",
+      "lifespan": "m. 1767 – aft. 1781",
+      "primaryPlace": "Wymondham, Norfolk",
       "marriages": [
         {
           "spouseId": "p_robert_bush_1740",
@@ -5290,21 +5290,33 @@
           "place": "Wymondham Abbey, Norfolk"
         }
       ],
-      "bio": "Born around 1747 in the Besthorpe / Wymondham area of Norfolk; married Robert Bush at Wymondham Abbey on 23 November 1767.",
+      "bio": "Spinster who married Robert Bush at Wymondham Abbey on 23 November 1767 (witnesses Elizabeth Bush and Jeremiah Forster; AT spelling 'Hellen Dubbleday'). Recorded interchangeably in Wymondham Abbey baptisms as 'Alice', 'Hellen', and 'Nelly' across five children: Edward (10 July 1768), Robert (9 April 1770 — later of Besthorpe at his 1798 Wymondham marriage, witnessed by brother Edward), Thomas (31 October 1771), Hellen (5 May 1773), and Benjamin (9 December 1781). (Audit correction: Alice Dubbleday, baptised 16 November 1747 at Besthorpe to John & Susanna Doubleday, died six days later and was buried 22 November 1747 as an infant — permanently ruled out as Hellen, though John & Susanna's dual Besthorpe/Wymondham ties remain a close kin lead.)",
       "events": [
         {
           "year": "1767",
           "date": "23 Nov 1767",
           "type": "Marriage",
           "place": "Wymondham Abbey, Norfolk",
-          "detail": "Married Robert Bush (witnesses Elizabeth Bush & Jeremiah Forster)."
+          "detail": "Married Robert Bush (Bachelor) as Hellen Doubleday (Spinster); witnesses Elizabeth Bush & Jeremiah Forster (PR line 287 & AT)."
+        },
+        {
+          "year": "1768",
+          "date": "10 Jul 1768 – 9 Dec 1781",
+          "type": "Residence",
+          "place": "Wymondham Abbey, Norfolk",
+          "detail": "Mother of five Wymondham Abbey children proving Hellen = Alice = Nelly: Edward (1768, 'Alice'), Robert (1770, 'Alice'), Thomas (1771, 'Alice'), Hellen (1773, 'Hellen'), and Benjamin (1781, 'Nelly')."
         }
       ],
       "sources": [
         {
           "title": "Wymondham Abbey Marriage Register",
           "status": "Verified",
-          "citation": "FreeREG · Virgin Mary & St Thomas à Becket, Wymondham · 23 Nov 1767"
+          "citation": "FreeREG · Virgin Mary & St Thomas à Becket, Wymondham · 23 Nov 1767 (PR line 287 & AT 'Hellen Dubbleday')"
+        },
+        {
+          "title": "Wymondham Abbey Baptism Register (FreeREG)",
+          "status": "Verified",
+          "citation": "Wymondham PR lines 202 (Edward 10 Jul 1768), 435 (Robert 9 Apr 1770), 654 (Thomas 31 Oct 1771), 873 (Hellen 5 May 1773), 348 (Benjamin 9 Dec 1781); Besthorpe infant burial disproof PR line 138 (Alice Dubbleday bur. 22 Nov 1747)"
         }
       ],
       "side": "nathan"
@@ -5591,7 +5603,7 @@
       "generation": 11,
       "branch": "thomas",
       "relationToRoot": "Maternal 8× Great-Grandfather",
-      "lifespan": "m. 1739",
+      "lifespan": "m. 1739 – aft. 1748",
       "primaryPlace": "East Bilney & Bintree, Norfolk",
       "marriages": [
         {
@@ -5600,21 +5612,35 @@
           "place": "St Swithin, Bintree, Norfolk"
         }
       ],
-      "bio": "Bachelor of East Bilney who married Rachel Beal of Bintree by Banns at St Swithin, Bintree on 28 April 1739 — during the early reign of King George II.",
+      "bio": "Bachelor of East Bilney who married Rachel Beal of Bintree by Banns at St Swithin, Bintree on 28 April 1739 — during the early reign of King George II. Together they baptised Ann (15 April 1743), Mary (23 January 1743/44), and Thomas (29 October 1745) at Bintree before Rachel's burial there on 16 April 1748. (Note: a possible later burial appears at nearby Foulsham on 6 June 1793 for Thos. Hewitt, aged 80, born c. 1713.)",
       "events": [
         {
           "year": "1739",
           "date": "28 Apr 1739",
           "type": "Marriage",
           "place": "St Swithin, Bintree, Norfolk",
-          "detail": "Bachelor of East Bilney; married Rachel Beal of Bintree by Banns."
+          "detail": "Bachelor of East Bilney; married Rachel Beal of Bintree by Banns (PR line 341)."
+        },
+        {
+          "year": "1743",
+          "date": "15 Apr 1743 – 29 Oct 1745",
+          "type": "Residence",
+          "place": "St Swithin, Bintree, Norfolk",
+          "detail": "Baptised children Ann (1743), Mary (1743/44), and Thomas (1745) with wife Rachel at Bintree."
+        },
+        {
+          "year": "1748",
+          "date": "16 Apr 1748",
+          "type": "Bereavement",
+          "place": "St Swithin, Bintree, Norfolk",
+          "detail": "Wife Rachael Hewit buried at St Swithin, Bintree (PR line 875)."
         }
       ],
       "sources": [
         {
-          "title": "Bintree Parish Marriage Register",
+          "title": "Bintree Parish Registers (FreeREG)",
           "status": "Verified",
-          "citation": "FreeREG · St Swithin, Bintree, Norfolk · 28 Apr 1739 (By Banns)"
+          "citation": "St Swithin, Bintree · Marriage 28 Apr 1739 (PR line 341); Baptisms of Ann (1743), Mary (1743/44), Thomas (1745); Wife's burial 16 Apr 1748 (PR line 875)"
         }
       ],
       "side": "nathan"
@@ -5626,7 +5652,7 @@
       "generation": 11,
       "branch": "thomas",
       "relationToRoot": "Maternal 8× Great-Grandmother",
-      "lifespan": "m. 1739",
+      "lifespan": "m. 1739 – 1748",
       "primaryPlace": "Bintree, Norfolk",
       "marriages": [
         {
@@ -5635,21 +5661,35 @@
           "place": "St Swithin, Bintree, Norfolk"
         }
       ],
-      "bio": "Spinster of Bintree who married Thomas Hewit at St Swithin, Bintree on 28 April 1739 and bore daughter Ann Hewit in April 1743.",
+      "bio": "Spinster of Bintree who married East Bilney bachelor Thomas Hewit by banns at St Swithin, Bintree on 28 April 1739. Mother of Ann (baptised 15 April 1743), Mary (23 January 1743/44), and Thomas (29 October 1745) at Bintree, she died young and was buried at St Swithin, Bintree on 16 April 1748.",
       "events": [
         {
           "year": "1739",
           "date": "28 Apr 1739",
           "type": "Marriage",
           "place": "St Swithin, Bintree, Norfolk",
-          "detail": "Married Thomas Hewit by Banns."
+          "detail": "Married Thomas Hewit (Bachelor, of East Bilney) by Banns (PR line 341)."
+        },
+        {
+          "year": "1743",
+          "date": "15 Apr 1743 – 29 Oct 1745",
+          "type": "Residence",
+          "place": "St Swithin, Bintree, Norfolk",
+          "detail": "Baptised children Ann (15 Apr 1743, PR line 66), Mary (23 Jan 1743/44, PR line 74), and Thomas (29 Oct 1745, PR line 86)."
+        },
+        {
+          "year": "1748",
+          "date": "16 Apr 1748",
+          "type": "Burial",
+          "place": "St Swithin, Bintree, Norfolk",
+          "detail": "Buried Rachael Hewit at St Swithin, Bintree (PR line 875)."
         }
       ],
       "sources": [
         {
-          "title": "Bintree Parish Marriage Register",
+          "title": "Bintree Parish Registers (FreeREG)",
           "status": "Verified",
-          "citation": "FreeREG · St Swithin, Bintree, Norfolk · 28 Apr 1739"
+          "citation": "St Swithin, Bintree · Marriage 28 Apr 1739 (PR line 341); Baptisms of Ann (1743), Mary (1743/44), Thomas (1745); Burial 16 Apr 1748 (PR line 875)"
         }
       ],
       "side": "nathan"
@@ -5661,7 +5701,7 @@
       "generation": 11,
       "branch": "thomas",
       "relationToRoot": "Maternal 8× Great-Grandfather",
-      "lifespan": "fl. 1740",
+      "lifespan": "fl. 1740 – 1750",
       "primaryPlace": "Wymondham, Norfolk",
       "marriages": [
         {
@@ -5670,21 +5710,28 @@
           "place": "Norfolk"
         }
       ],
-      "bio": "Named in Latin ('filius Roberti & Mariae, abode Wymondham') in the August 1740 baptism of his son Robertus Bush at St Mary, Attleborough.",
+      "bio": "Parishioner of Wymondham, Norfolk, recorded in Latin ('Roberti & Mariae, abode Wymondham') when he and wife Mary baptised two sons together — Johanes and Robertus Bush — at St Mary, Attleborough on 19 August 1740, followed by son Edward Bush at Wymondham Abbey on 20 November 1750 (explaining why son Robert Jr. named his own firstborn Edward in 1768). (Audit note: the 20 Aug 1727 East Bradenham marriage of Robert Bush & Mary Sancroft is disproved, as that Mary died in Jan 1740/41 and her widower remarried Sarah Doubleday in Oct 1741; a strong burial lead exists at Wicklewood Forehoe House on 6 Dec 1782 for Robert Bush, aged 92, 'Late of Wymondham'.)",
       "events": [
         {
           "year": "1740",
           "date": "19 Aug 1740",
           "type": "Child Baptised",
           "place": "St Mary, Attleborough, Norfolk",
-          "detail": "Son Robertus Bush baptised (abode Wymondham)."
+          "detail": "Sons Johanes Bush (PR line 1405) and Robertus Bush (PR line 1406) baptised together in Latin ('abode Wymondham')."
+        },
+        {
+          "year": "1750",
+          "date": "20 Nov 1750",
+          "type": "Child Baptised",
+          "place": "Wymondham Abbey, Norfolk",
+          "detail": "Son Edward Bush baptised to Robert & Mary Bush at Wymondham Abbey (PR line 1022 & AT)."
         }
       ],
       "sources": [
         {
-          "title": "Attleborough Latin Baptism Register",
+          "title": "Attleborough & Wymondham Parish Registers (FreeREG)",
           "status": "Verified",
-          "citation": "FreeREG · St Mary, Attleborough · 19 Aug 1740"
+          "citation": "St Mary, Attleborough PR lines 1405–1406 (19 Aug 1740, Johanes & Robertus Bush, abode Wymondham) & Wymondham Abbey PR line 1022 (20 Nov 1750, Edward Bush)"
         }
       ],
       "researchNotes": "Two strong nearby FreeREG baptism candidates exist in neighbouring parishes just 3–6 miles from Wymondham: Robt Bush bap. 14 Jan 1695/96 at All Saints, Wicklewood, and Robert Bush bap. 8 Nov 1702 at St Andrew, Hingham. Marriages of Robert Bush & Mary appear in Shimpling (1720) and East Bradenham (1727). Kept unattached until Wymondham parish probate/marriage evidence distinguishes them.",
@@ -5697,7 +5744,7 @@
       "generation": 11,
       "branch": "thomas",
       "relationToRoot": "Maternal 8× Great-Grandmother",
-      "lifespan": "fl. 1740",
+      "lifespan": "fl. 1740 – 1750",
       "primaryPlace": "Wymondham, Norfolk",
       "marriages": [
         {
@@ -5706,21 +5753,28 @@
           "place": "Norfolk"
         }
       ],
-      "bio": "Named in Latin ('Mariae') alongside her husband Robert Bush of Wymondham in the 1740 Attleborough baptism of their son Robertus.",
+      "bio": "Named in Latin ('Mariae') alongside her husband Robert Bush of Wymondham at the joint Attleborough baptism of sons Johanes and Robertus Bush on 19 August 1740, and still living in Wymondham when they baptised son Edward Bush at Wymondham Abbey on 20 November 1750 (disproving the 1727 East Bradenham Mary Sancroft marriage, who was buried in January 1740/41).",
       "events": [
         {
           "year": "1740",
           "date": "19 Aug 1740",
           "type": "Child Baptised",
           "place": "St Mary, Attleborough, Norfolk",
-          "detail": "Named mother of Robertus Bush."
+          "detail": "Named mother ('Mariae') of Johanes and Robertus Bush, baptised together (abode Wymondham)."
+        },
+        {
+          "year": "1750",
+          "date": "20 Nov 1750",
+          "type": "Child Baptised",
+          "place": "Wymondham Abbey, Norfolk",
+          "detail": "Named mother of Edward Bush, baptised at Wymondham Abbey (PR line 1022 & AT)."
         }
       ],
       "sources": [
         {
-          "title": "Attleborough Latin Baptism Register",
+          "title": "Attleborough & Wymondham Parish Registers (FreeREG)",
           "status": "Verified",
-          "citation": "FreeREG · St Mary, Attleborough · 19 Aug 1740"
+          "citation": "St Mary, Attleborough PR lines 1405–1406 (19 Aug 1740) & Wymondham Abbey PR line 1022 (20 Nov 1750)"
         }
       ],
       "side": "nathan"
@@ -5783,12 +5837,7 @@
         {
           "title": "East Dereham Parish Marriage Register",
           "status": "Verified",
-          "citation": "FreeREG · St Nicholas, East Dereham, Norfolk · 28 May 1734 · John Secker & Ann Hastings"
-        },
-        {
-          "title": "Adjacent Parish Baptism Lead (Scarning)",
-          "status": "Candidate",
-          "citation": "FreeREG · St Peter & St Paul, Scarning (2 mi west of Dereham) · 31 Jan 1712/13 · John Secker"
+          "citation": "FreeREG / NRO PD 86/9 img 00400 · St Nicholas, East Dereham, Norfolk · 28 May 1734 · John Secker & Ann Hastings"
         },
         {
           "title": "Norfolk Parish Registers (FreeREG)",
@@ -5796,9 +5845,9 @@
           "citation": "St Nicholas, East Dereham · Baptisms of John (12 Apr 1735), James (31 Jul 1737), Charles (3 Apr 1740), William (31 Oct 1742) & Burial of Elizabeth (1 Nov 1747) to John & Ann SECKER"
         },
         {
-          "title": "Norfolk Parish Registers (FreeREG)",
+          "title": "Norfolk Parish Registers & Archdeaconry Marriage Bond",
           "status": "Verified",
-          "citation": "St Nicholas, East Dereham · Marriage 28 Oct 1755 (Entry #36, Licence) · John SECKER (Widower) & Elizabeth CHURCH (Spinster)"
+          "citation": "St Nicholas, East Dereham · Marriage 28 Oct 1755 (Entry #36, Licence) & ANF Marriage Licence Bond ANF 12/17/2 (GBPRS/LICENCE/MAR/0098297/1) · John SECKER (Widower) & Elizabeth CHURCH (Spinster)"
         },
         {
           "title": "Norfolk Parish Registers (FreeREG)",
@@ -5806,19 +5855,19 @@
           "citation": "St Nicholas, East Dereham · Burial 31 Oct 1779 · John SECKER, Widower"
         },
         {
-          "title": "Unproven Candidate Lead (Very High)",
+          "title": "Unproven Candidate Lead (High — Solvable via 1737 Thatcher Will)",
           "status": "Candidate",
-          "citation": "FreeREG East Dereham 1695–1720 has ZERO John Secker baptisms. FreeREG Scarning records John & Mary Secker baptising Martha (1700/1, 1704), Mary (1707), Elizabeth (1709), Susan (1711), John (31 Jan 1712/13), James (25 Sep 1715), Susanna (1718) — mirroring John",
-          "detail": "Hypothesis (not attached to tree): John Secker (m. Ann Hastings 28 May 1734 East Dereham, bur. 31 Oct 1779 Widower) = John Secker bap. 31 Jan 1712/13, St Peter & St Paul, Scarning (2 miles west of Dereham), son of John Secker (bur. 26 Dec 1737 Scarning) & Mary (reported as Mary Staines in Slatter family history), descending from the historic Scarning Seckers documented back to 1547/1558 (including William Seckar's 1604 Free School endowment). How to prove: Inspect Norfolk Record Office (NROCAT) Archdeaconry of Norfolk / Norwich Consistory Court wills for John Secker of Scarning (c.1737) and John Secker of East Dereham (1779) to establish direct documentary proof linking the Scarning and East Dereham families."
+          "citation": "NRO Will NCC Claxton 152 (1737): John Secker, thatcher, of East Dereham (matching Scarning's Thomas Secker, thatcher, Will ANW 1709) + FreeREG Scarning (PD 306/1) Baptism 31 Jan 1712/13 (John & Mary Secker) — continuous Scarning Secker line back to 2 Dec 1558 & wills to 1509!",
+          "detail": "Held strictly pending inspection of NCC Claxton 152 (1737 will) and ANF 12/17/2 (1755 bond text) to resolve three active traps: (1) 15 Feb 1714/15 Scarning burial of a John Secker (no age/parentage), (2) earlier 9 Oct 1697 Scarning namesake to John & Mary Secker, and (3) competing 30 Nov 1712 West Bradenham baptism (Robert Secker & Deborah Hall, zero infant burial). No 1779 East Dereham John Secker will survives in NRO."
         }
       ],
       "researchNotes": "Remarkable 17th-century lead: Just two miles west of East Dereham in Scarning (St Peter & St Paul), FreeREG records a continuous multi-generation John Secker dynasty: bap. 31 Jan 1712/13 (age 21 at the 1734 Dereham marriage!), 9 Oct 1697, 14 Jan 1676/7, 4 Jan 1669/70, and 20 Apr 1656 (during Oliver Cromwell's Commonwealth!). Kept transparently as a research lead until Norfolk Record Office wills or Dereham/Scarning burial entries confirm the bridge.",
       "side": "nathan",
       "researchNextStep": {
         "badge": "Parish / Archive Record",
-        "headline": "Prove the 1712/13 Scarning Secker Link (Reaching Back to 1558!)",
-        "citation": "Norfolk Record Office (NROCAT) · Pre-1858 Wills: John Secker of Scarning (c. 1737) & East Dereham (1779)",
-        "unlocks": "Establishes documentary proof linking East Dereham’s John Secker to Scarning (2 miles west, bap. 31 Jan 1712/13) — opening four documented Elizabethan & Stuart generations back to 1558."
+        "headline": "Read the 1737 Thatcher Will (Unlocking Scarning Back to 1558 & Wills to 1509!)",
+        "citation": "Norfolk Record Office (NRO) · Norwich Consistory Court Will NCC Claxton 152 (1737, John Secker, thatcher, of East Dereham) & ANF 12/17/2 (28 Oct 1755 Marriage Bond)",
+        "unlocks": "Matches East Dereham’s 1737 thatcher will against Scarning’s 1709 thatcher will (ANW) and resolves the 15 Feb 1714/15 Scarning burial & 1712 West Bradenham competitor — opening four Tudor/Stuart generations back to 2 Dec 1558 (PD 306/1) and NRO wills to 1509!"
       }
     },
     {
@@ -17796,7 +17845,7 @@
       "branch": "thomas",
       "side": "nathan",
       "relationToRoot": "11× Great-Grandfather",
-      "lifespan": "m. 1680 – aft. 1684",
+      "lifespan": "m. 1680 – 1740",
       "primaryPlace": "East Dereham, Norfolk",
       "fatherId": null,
       "motherId": null,
@@ -17807,40 +17856,59 @@
           "place": "St Nicholas, East Dereham, Norfolk"
         }
       ],
-      "bio": "The new earliest verified direct ancestor on Nathan's side of the tree — fourteen generations above Nathan (11× great-grandfather), 317 years before Nathan's birth! During the reign of King Charles II, 'Single man' Charles Lock married 'Single woman' Ann Burrell at St Nicholas, East Dereham on 13 April 1680 (the sole Charles Lock marriage recorded in Norfolk between 1665 and 1684). Almost four years later they baptised daughter Judith Lock at the same font (30 January 1683/84), launching five consecutive verified generations inside St Nicholas Church — with Charles's rare Stuart forename echoing two generations later in great-grandson Charles Secker (baptised 3 April 1740).",
+      "bio": "The earliest verified direct ancestor on Nathan's side of the tree — fourteen generations above Nathan (11× great-grandfather), 317 years before Nathan's birth! During the reign of King Charles II, original St Nicholas, East Dereham parish register PD 86/32 (image 16) records verbatim: 'Charles Lock singleman & Ann Burrell singlewoman Mari Aprill 13 1680' (Easter Tuesday, certified by Churchwardens John Mallett gent and Lionell Barber — fixing Findmypast's mis-indexed 1679 date). They baptised daughter Judith Lock on 30 January 1683/84 and son Charles Locke on 28 November 1686 at St Nicholas, launching five consecutive verified generations inside that church (with Charles's rare Stuart forename echoing in great-grandson Charles Secker, baptised 3 April 1740). Widowed when Ann was buried on 18 April 1726, Charles lived to a great age and was buried at St Nicholas on 26 May 1740 — entered verbatim as 'Old Charles LOCK From Ye Workhouse' (exhaustive 1680–1760 Dereham sweep confirms zero other Charles Lock burials or rival Charles & Ann couples).",
       "events": [
         {
           "year": "1680",
           "date": "13 Apr 1680",
           "type": "Marriage",
           "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Charles Lock ('Single man') married Ann Burrell ('Single woman') during the reign of King Charles II."
+          "detail": "Visually verified on NRO PD 86/32 img 16: 'Charles Lock singleman & Ann Burrell singlewoman Mari Aprill 13 1680' (Easter Tuesday, certified by Churchwardens John Mallett gent & Lionell Barber)."
         },
         {
           "year": "1684",
           "date": "30 Jan 1683/84",
           "type": "Residence",
           "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Baptised daughter Judith Lock with wife Ann at St Nicholas, East Dereham."
+          "detail": "Baptised daughter Judith Lock (30 Jan 1683/84, PD 86/2 img 00105) and son Charles Locke (28 Nov 1686, PD 86/2 img 00107) with wife Ann."
+        },
+        {
+          "year": "1726",
+          "date": "18 Apr 1726",
+          "type": "Bereavement",
+          "place": "St Nicholas, East Dereham, Norfolk",
+          "detail": "Wife Ann ('Ann, wife of Charles LOCK') buried at St Nicholas, East Dereham (PD 86/21 img 00101; FreeREG PR line 314 & AT line 42)."
+        },
+        {
+          "year": "1740",
+          "date": "26 May 1740",
+          "type": "Burial",
+          "place": "St Nicholas, East Dereham, Norfolk",
+          "detail": "Buried as 'Old Charles LOCK From Ye Workhouse' (PD 86/21 img 00111; FreeREG PR line 1232 & AT line 444 'Described As old')."
         }
       ],
       "sources": [
         {
-          "title": "Norfolk Parish Registers (FreeREG)",
+          "title": "Norfolk Parish Registers (Original Image PD 86/32 & FreeREG)",
           "status": "Verified",
-          "citation": "St Nicholas, East Dereham · Marriage 13 Apr 1680 · Charles LOCK (Single man) & Ann BURRELL (Single woman)"
+          "citation": "NRO PD 86/32 img 16 (St Nicholas, East Dereham) · Marriage 13 Apr 1680 · 'Charles Lock singleman & Ann Burrell singlewoman Mari Aprill 13 1680' (correcting FMP's mis-indexed 1679)"
         },
         {
-          "title": "Norfolk Parish Registers (FreeREG)",
+          "title": "Norfolk Parish Registers (NRO PD 86/2 & FreeREG)",
           "status": "Verified",
-          "citation": "St Nicholas, East Dereham · Baptism 30 Jan 1683/4 · Judith, daughter of Charles & Ann LOCK"
+          "citation": "St Nicholas, East Dereham · Baptisms of Judith (30 Jan 1683/4, PD 86/2 img 00105) & Charles (28 Nov 1686, PD 86/2 img 00107), children of Charles & Ann LOCK(E)"
+        },
+        {
+          "title": "Norfolk Parish Registers (NRO PD 86/21, FreeREG PR & AT)",
+          "status": "Verified",
+          "citation": "St Nicholas, East Dereham · Burial 18 Apr 1726 · 'Ann, wife of Charles LOCK' (PR line 314, AT line 42) & Burial 26 May 1740 · 'Old Charles LOCK From Ye Workhouse' (PR line 1232, AT line 444)"
         }
       ],
       "researchNextStep": {
         "badge": "Parish / Archive Record",
-        "headline": "Push Nathan’s Earliest Line (Gen 14) Deeper Into 1600s Norfolk",
-        "citation": "Norfolk Record Office (NROCAT) · Pre-1700 East Dereham Wills & Baptisms · Charles Lock & Ann Burrell (m. 13 Apr 1680)",
-        "unlocks": "Checks Archdeaconry of Norfolk wills and original Restoration-era East Dereham/Mid-Norfolk registers for Charles Lock and Ann Burrell’s pre-1660 baptisms."
+        "headline": "Bridge East Dereham’s Missing 1641–1678 Register Gap (Gen 14 Frontier)",
+        "citation": "Norfolk Record Office (NRO) · East Dereham Surviving Archdeacon’s Transcripts (1660–1678) & Manor Court Rolls · Native Dereham Locks (John Lock bur. 5 Feb 1679/80; Daniel Locke b. c.1653)",
+        "unlocks": "St Nicholas, East Dereham’s registers are missing 1641–1678 (and PD 86/1 1549–1596 was WWII-damaged), blocking Charles Lock & Ann Burrell’s baptisms. Native Dereham Locks run back to 25 Jan 1609/10 (William → John, PD 86/41); the 31 Mar 1647 Norwich St James Charles Locke baptism was independently audited and rejected."
       }
     },
     {
@@ -17852,7 +17920,7 @@
       "branch": "thomas",
       "side": "nathan",
       "relationToRoot": "11× Great-Grandmother",
-      "lifespan": "m. 1680 – aft. 1684",
+      "lifespan": "m. 1680 – 1726",
       "primaryPlace": "East Dereham, Norfolk",
       "fatherId": null,
       "motherId": null,
@@ -17863,33 +17931,45 @@
           "place": "St Nicholas, East Dereham, Norfolk"
         }
       ],
-      "bio": "Co-holder with her husband Charles Lock of the deepest verified generation on Nathan's side (Generation 14 — Reign of King Charles II). Recorded as 'Single woman' when she married Charles Lock at St Nicholas, East Dereham on 13 April 1680, she gave birth to daughter Judith Lock (baptised 30 January 1683/84) and passed her own name Ann down to her granddaughter Ann Hastings (1714/15).",
+      "bio": "Co-holder with her husband Charles Lock of the deepest verified generation on Nathan's side (Generation 14 — Reign of King Charles II). Visually verified in original St Nicholas, East Dereham register PD 86/32 (image 16) as 'Ann Burrell singlewoman' when marrying 'Charles Lock singleman' on 13 April 1680 (likely sister of Mary Burrell who married Thomas Capps in East Dereham on 2 November 1682). Mother of Judith Lock (baptised 30 January 1683/84) and Charles Locke (baptised 28 November 1686), she passed her name Ann down to granddaughter Ann Hastings (1714/15) before her burial at St Nicholas on 18 April 1726 as 'Ann, wife of Charles LOCK' (exhaustive 1680–1760 sweep confirms no rival Charles & Ann couple in East Dereham).",
       "events": [
         {
           "year": "1680",
           "date": "13 Apr 1680",
           "type": "Marriage",
           "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Ann Burrell ('Single woman') married Charles Lock ('Single man')."
+          "detail": "Visually verified on NRO PD 86/32 img 16: 'Ann Burrell singlewoman' married 'Charles Lock singleman' on 13 April 1680 (Easter Tuesday)."
         },
         {
           "year": "1684",
           "date": "30 Jan 1683/84",
           "type": "Residence",
           "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Mother of Judith Lock (baptised 30 Jan 1683/84 at St Nicholas, East Dereham)."
+          "detail": "Mother of Judith Lock (bap. 30 Jan 1683/84) and Charles Locke (bap. 28 Nov 1686) at St Nicholas, East Dereham."
+        },
+        {
+          "year": "1726",
+          "date": "18 Apr 1726",
+          "type": "Burial",
+          "place": "St Nicholas, East Dereham, Norfolk",
+          "detail": "Buried as 'Ann, wife of Charles LOCK' at St Nicholas, East Dereham (NRO PD 86/21 img 00101; FreeREG PR line 314 & AT line 42)."
         }
       ],
       "sources": [
         {
-          "title": "Norfolk Parish Registers (FreeREG)",
+          "title": "Norfolk Parish Registers (Original Image PD 86/32 & FreeREG)",
           "status": "Verified",
-          "citation": "St Nicholas, East Dereham · Marriage 13 Apr 1680 · Charles LOCK & Ann BURRELL"
+          "citation": "NRO PD 86/32 img 16 (St Nicholas, East Dereham) · Marriage 13 Apr 1680 · Charles LOCK & Ann BURRELL"
         },
         {
-          "title": "Norfolk Parish Registers (FreeREG)",
+          "title": "Norfolk Parish Registers (NRO PD 86/2 & FreeREG)",
           "status": "Verified",
-          "citation": "St Nicholas, East Dereham · Baptism 30 Jan 1683/4 · Judith, daughter of Charles & Ann LOCK"
+          "citation": "St Nicholas, East Dereham · Baptisms of Judith (30 Jan 1683/4) & Charles (28 Nov 1686), children of Charles & Ann LOCK(E)"
+        },
+        {
+          "title": "Norfolk Parish Registers (NRO PD 86/21, FreeREG PR & AT)",
+          "status": "Verified",
+          "citation": "St Nicholas, East Dereham · Burial 18 Apr 1726 · 'Ann, wife of Charles LOCK' (PR line 314, AT line 42)"
         }
       ]
     },
@@ -18032,14 +18112,14 @@
           "place": "St Nicholas, East Dereham, Norfolk"
         }
       ],
-      "bio": "Celebrated 18th-century Norfolk clockmaker and watchmaker of East Dereham whose signed mahogany and oak longcase (grandfather) clocks ('Jno. Wenham, Dereham' / 'J. Wenham, Dereham') and Georgian verge fusee pocket watches still sell at Sotheby's and Bonhams today! Born around 1731–32, John Wenham married East Dereham native Elizabeth Andrews by banns at St Nicholas, East Dereham on 31 October 1758 — both signing their own names alongside Elizabeth's brother George Andrews as Witness #1. As the sole Wenham family in Georgian East Dereham, John and Elizabeth baptised ten children at St Nicholas between 1761 and 1782, beginning with Nathan's direct ancestor Mary Wenham (8 January 1761), at whose 5 July 1782 licence wedding to East Dereham basket maker John Secker John Wenham stood as Witness #1. Following Elizabeth's burial in April 1778, he remarried Martha Dowdy and lived to the extraordinary age of 91 — buried at St Nicholas, East Dereham on 6 May 1823 (Entry #544), explicitly inscribed in the parish register as 'Clockmaker' (and his widow Martha buried 3 December 1825 aged 78 as 'widow of John Wenham, Watchmaker').",
+      "bio": "Celebrated 18th-century Norfolk clockmaker and watchmaker of East Dereham whose signed mahogany and oak longcase (grandfather) clocks ('Jno. Wenham, Dereham' / 'J. Wenham, Dereham') and Georgian verge fusee pocket watches still sell at Sotheby's and Bonhams today! Born around 1731–32 (zero Norfolk Wenham baptisms exist 1722–1742, proving he migrated into Norfolk), John Wenham married East Dereham native Elizabeth Andrews by banns at St Nicholas, East Dereham on 31 October 1758 — both signing their own names alongside Elizabeth's brother George Andrews as Witness #1. As the sole Wenham household in Georgian East Dereham, John and Elizabeth baptised nine children at St Nicholas between 1761 and 1773, beginning with Nathan's direct ancestor Mary Wenham (8 January 1761). Widowed when Elizabeth was buried on 11 April 1778 (six days after daughter Elizabeth, 5 April 1778), John took on an apprentice as an East Dereham master watchmaker in 1781 (Inland Revenue Country Apprentices) and remarried Martha Dawdy by licence at nearby All Saints, Swanton Morley on 14 November 1781 — baptising David (born 6 January 1782, mother Martha), Martha Sophia (1789), and Mary (1791), and standing as Witness #1 at daughter Mary's 5 July 1782 licence wedding to basket maker John Secker. He lived to the extraordinary age of 91 — buried at St Nicholas on 6 May 1823 (Entry #544), explicitly inscribed as 'Clockmaker' (and his widow Martha buried 3 December 1825 aged 78 as 'widow of John Wenham, Watchmaker').",
       "events": [
         {
           "year": "1732",
           "date": "c. 1731–1732",
           "type": "Birth",
-          "place": "Norfolk (East Dereham area)",
-          "detail": "Born c. 1731–32 (buried 6 May 1823 aged 91)."
+          "place": "England (migrant to East Dereham, Norfolk)",
+          "detail": "Born c. 1731–32 (buried 6 May 1823 aged 91; zero Norfolk Wenham baptisms survive 1722–1742)."
         },
         {
           "year": "1758",
@@ -18053,7 +18133,21 @@
           "date": "8 Jan 1761",
           "type": "Residence",
           "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Baptised eldest child Mary Winham (Wenham), followed by Elizabeth (1762), Sarah (1764), John (1765, d. 1766), Jane (1766), John (1767), Henry (1770), George (1771, d. 1796 age 23), James (1773), and David/Daniel (1782)."
+          "detail": "With first wife Elizabeth Andrews, baptised nine children: Mary (8 Jan 1761, 'Winham'), Elizabeth (1762, bur. 5 Apr 1778), Sarah (1764), John (1765, d. 1766), Jane (1766), John (1767), Henry (1770), George (1771, d. 1796 age 23), and James (1773)."
+        },
+        {
+          "year": "1778",
+          "date": "11 Apr 1778",
+          "type": "Bereavement",
+          "place": "St Nicholas, East Dereham, Norfolk",
+          "detail": "First wife Elizabeth ('wife of John WENHAM', PR line 1741) buried six days after daughter Elizabeth (5 Apr 1778, PR line 1739)."
+        },
+        {
+          "year": "1781",
+          "date": "14 Nov 1781",
+          "type": "Second Marriage",
+          "place": "All Saints, Swanton Morley, Norfolk",
+          "detail": "John Wenham ('Widower', of East Dereham) married Martha Dawdy ('Spinster') by Licence (GBPRS/LICENCE/MAR/0067622/1; Swanton Morley PR line 107 & AT line 170; witnesses Chas Dobson & John Walker); also recorded taking an apprentice as Master Watchmaker in Dereham in 1781 (GBOR/APPRENTICES/415708/2). Children with Martha: David (b. 6 Jan 1782, bap. 11 Jan 1782), Martha Sophia (1789), and Mary (1791)."
         },
         {
           "year": "1782",
@@ -18067,7 +18161,7 @@
           "date": "6 May 1823",
           "type": "Burial",
           "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Buried aged 91, abode Dereham (Entry #544), explicitly recorded in the parish register Notes as 'Clockmaker'. His second wife Martha was buried 3 Dec 1825 aged 78 as 'widow of John Wenham, Watchmaker' (Entry #692)."
+          "detail": "Buried aged 91, abode Dereham (Entry #544), explicitly recorded in the parish register Notes as 'Clockmaker'. Second wife Martha was buried 3 Dec 1825 aged 78 as 'widow of John Wenham, Watchmaker' (Entry #692)."
         }
       ],
       "sources": [
@@ -18077,19 +18171,24 @@
           "citation": "St Nicholas, East Dereham · Marriage 31 Oct 1758 (Entry #102) · John WENHAM & Elizabeth ANDREWS (Witness1: George ANDREWS)"
         },
         {
-          "title": "Norfolk Parish Registers (FreeREG)",
+          "title": "Norfolk Parish Registers (FreeREG PR & AT)",
           "status": "Verified",
-          "citation": "St Nicholas, East Dereham · Baptisms of Mary (8 Jan 1761, 'Winham'), Elizabeth (1762), Sarah (1764), John (1765 & 1767), Jane (1766), Henry (1770), George (1771), James (1773), David/Daniel (1782)"
+          "citation": "St Nicholas, East Dereham · 9 children with Elizabeth (1761–1773); burials of dau. Elizabeth (5 Apr 1778, PR 1739) & wife Elizabeth (11 Apr 1778, PR 1741); son David (b. 6 Jan, bap. 11 Jan 1782, mother Martha, PR 2414 / AT 739 misreads 'Daniel')"
+        },
+        {
+          "title": "Norfolk Marriage Licences & Swanton Morley Parish Register",
+          "status": "Verified",
+          "citation": "All Saints, Swanton Morley PR line 107 & AT line 170 (14 Nov 1781) + Licence GBPRS/LICENCE/MAR/0067622/1 · John WENHAM (Widower, East Dereham) & Martha DAWDY (Spinster)"
+        },
+        {
+          "title": "Britain, Country Apprentices 1710–1808 (TNA IR 1 / FMP)",
+          "status": "Verified",
+          "citation": "GBOR/APPRENTICES/415708/2 (1781, East Dereham watchmaker — Master John Wenham Sr.; later 1794 workshop entry 464931/2 could be John Sr. or Jr.)"
         },
         {
           "title": "Norfolk Parish Registers (FreeREG)",
           "status": "Verified",
-          "citation": "St Nicholas, East Dereham · Marriage 5 Jul 1782 (Entry #54) · John SECKER & Mary WENHAM (Witness1: John WENHAM)"
-        },
-        {
-          "title": "Norfolk Parish Registers (FreeREG)",
-          "status": "Verified",
-          "citation": "St Nicholas, East Dereham · Burial 6 May 1823 (Entry #544) · John WENHAM, age 91, Dereham, 'Clockmaker' & Burial 3 Dec 1825 (Entry #692) · Martha, widow of John WENHAM, age 78, 'Watchmaker'"
+          "citation": "St Nicholas, East Dereham · Marriage 5 Jul 1782 (Entry #54) · John SECKER & Mary WENHAM (Witness1: John WENHAM) & Burials 6 May 1823 (#544, age 91, 'Clockmaker') & 3 Dec 1825 (#692, widow Martha, age 78, 'Watchmaker')"
         },
         {
           "title": "Horological & Auction Archive",
@@ -18099,9 +18198,9 @@
       ],
       "researchNextStep": {
         "badge": "Parish / Archive Record",
-        "headline": "Uncover Clockmaker John Wenham’s Will, Workshop & Origins",
-        "citation": "PCC / Norwich Consistory Court Wills (1823) & Norfolk Apprenticeships · John Wenham of East Dereham (d. May 1823 age 91)",
-        "unlocks": "Reveals the estate, horological tools, family bequests, and birthplace of celebrated Georgian clockmaker 'Jno. Wenham, Dereham'."
+        "headline": "Trace Clockmaker John Wenham’s Out-of-County Origins (Migrant to Norfolk)",
+        "citation": "Clockmakers’ Company / Guildhall Bindings & Out-of-County Parish Registers · Top baptism leads: Sheering, Essex (7 Aug 1729) & Sedlescombe, Sussex (10 Feb 1733/34)",
+        "unlocks": "NRO probate, Death Duty Registers, and Norfolk Baptisms (1722–1742) confirm zero 1823 will and zero Norfolk Wenham baptisms — tracing his pre-1758 apprenticeship or Sussex/Essex origin unlocks the horologist’s birthplace and parents."
       }
     },
     {
@@ -18124,7 +18223,7 @@
           "place": "St Nicholas, East Dereham, Norfolk"
         }
       ],
-      "bio": "Baptised at St Nicholas, East Dereham on 8 December 1734, daughter of Henry Andrews and Elizabeth Philo. Literate — signing her own name in the parish register — she married East Dereham clockmaker John Wenham at St Nicholas on 31 October 1758 with her older brother George Andrews (baptised 13 February 1729/30) standing as Witness #1. Elizabeth honoured her own family throughout her children's names — naming sons Henry (1770), George (1771), and James (1773) after her father and brothers — before her burial at St Nicholas in April 1778, aged 43.",
+      "bio": "Baptised at St Nicholas, East Dereham on 8 December 1734, daughter of Henry Andrews and Elizabeth Philo. Literate — signing her own name in the parish register — she married East Dereham clockmaker John Wenham at St Nicholas on 31 October 1758 with her older brother George Andrews (baptised 13 February 1729/30) standing as Witness #1. Mother of nine children baptised at St Nicholas between 1761 and 1773 (including Mary, Henry, George, and James — honouring her father and brothers), she died aged 43 and was buried at St Nicholas on 11 April 1778 ('wife of John WENHAM'), just six days after the burial of her 15-year-old daughter Elizabeth (5 April 1778, 'dau of John & Elizabeth WENHAM').",
       "events": [
         {
           "year": "1734",
@@ -18142,10 +18241,10 @@
         },
         {
           "year": "1778",
-          "date": "5 Apr 1778",
+          "date": "11 Apr 1778",
           "type": "Burial",
           "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Buried Elizabeth Wenham at St Nicholas, East Dereham (entries recorded 5 Apr & 11 Apr 1778 in PR/AT)."
+          "detail": "Buried Elizabeth Wenham ('wife of John WENHAM', PR line 1741 & AT line 250), six days after daughter Elizabeth ('dau of John & Elizabeth WENHAM', 5 Apr 1778, PR line 1739 & AT line 248)."
         }
       ],
       "sources": [
@@ -18160,9 +18259,9 @@
           "citation": "St Nicholas, East Dereham · Marriage 31 Oct 1758 (Entry #102) · John WENHAM & Elizabeth ANDREWS (Witness1: George ANDREWS)"
         },
         {
-          "title": "Norfolk Parish Registers (FreeREG)",
+          "title": "Norfolk Parish Registers (FreeREG PR & AT)",
           "status": "Verified",
-          "citation": "St Nicholas, East Dereham · Burial 5 Apr / 11 Apr 1778 · Elizabeth WENHAM"
+          "citation": "St Nicholas, East Dereham · Burial 11 Apr 1778 · 'Elizabeth WENHAM, wife of John WENHAM' (PR line 1741 & AT line 250; distinct from daughter Elizabeth bur. 5 Apr 1778, PR line 1739 & AT line 248)"
         }
       ]
     },
@@ -18186,21 +18285,28 @@
           "place": "St Nicholas, East Dereham, Norfolk"
         }
       ],
-      "bio": "Born at the turn of the eighteenth century and baptised at St Nicholas, East Dereham on 5 February 1699/1700, son of George Andrews and Mary Sturmy. He married fellow Dereham parishioner Elizabeth Philo at St Nicholas on 9 April 1724 and raised a large family there: John (1724/5), Mary (1726), James (1727), George (1729/30 — named for Henry's own father and later wedding witness for his sister), Charles (1733), Elizabeth (8 December 1734 — wife of Clockmaker John Wenham), and Charles (1736).",
+      "bio": "Born at the turn of the eighteenth century and baptised at St Nicholas, East Dereham on 5 February 1699/1700, son of George Andrews and Mary Sturmy. On 28 December 1723 he entered a Norwich Consistory Court Marriage Bond (No. 228, signing with 'The mark of Henry Andrews' alongside bondsman William Dayden/Hayden and Vicar William Leach) to wed fellow Dereham parishioner Elizabeth Philo, marrying at St Nicholas on 9 April 1724 (PD 86/9 img 00397). They raised seven children at St Nicholas: John (1724/5), Mary (1726, bur. 1 Nov 1726), James (1727), George (1729/30 — named for Henry's own father and later wedding witness for his sister), Charles (1733), Elizabeth (8 December 1734 — wife of Clockmaker John Wenham), and Charles (1736).",
       "events": [
         {
           "year": "1700",
           "date": "5 Feb 1699/1700",
           "type": "Baptism",
           "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Baptised Henry, son of George & Mary Andrews."
+          "detail": "Baptised Henry, son of George & Mary Andrews (PD 86/32 img 27 & PD 86/2 img 121)."
+        },
+        {
+          "year": "1723",
+          "date": "28 Dec 1723",
+          "type": "Marriage Bond",
+          "place": "East Dereham, Norfolk",
+          "detail": "Norwich Consistory Court Marriage Bond (1723 No. 228) for Henry Andrews & Elizabeth Philo, both of East Dereham; signed by 'The mark of Henry Andrews' and William Dayden/Hayden before Vicar William Leach."
         },
         {
           "year": "1724",
           "date": "9 Apr 1724",
           "type": "Marriage",
           "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Henry Andrews of Dereham married Elizabeth Philo of Dereham."
+          "detail": "Visually verified on PD 86/9 img 00397: '9. Henry Andrews & Elizabeth Philo both of Dereham'."
         },
         {
           "year": "1734",
@@ -18212,14 +18318,19 @@
       ],
       "sources": [
         {
-          "title": "Norfolk Parish Registers (FreeREG)",
+          "title": "Norfolk Parish Registers (NRO PD 86/32 & FreeREG)",
           "status": "Verified",
           "citation": "St Nicholas, East Dereham · Baptism 5 Feb 1699/1700 · Henry, son of George & Mary ANDREWS"
         },
         {
-          "title": "Norfolk Parish Registers (FreeREG)",
+          "title": "Diocese of Norwich Consistory Court Marriage Bonds (Original Image)",
           "status": "Verified",
-          "citation": "St Nicholas, East Dereham · Marriage 9 Apr 1724 · Henry ANDREWS & Elizabeth PHILO"
+          "citation": "NRO / FMP GBPRS/LICENCE/MAR/0021676/1–2 (1723 No. 228, dated 28 Dec 1723) · Henry Andrews (mark) & Elizabeth Philo, both of East Dereham"
+        },
+        {
+          "title": "Norfolk Parish Registers (Original Image PD 86/9 & FreeREG)",
+          "status": "Verified",
+          "citation": "NRO PD 86/9 img 00397 (St Nicholas, East Dereham) · Marriage 9 Apr 1724 · 'Henry Andrews & Elizabeth Philo both of Dereham'"
         },
         {
           "title": "Norfolk Parish Registers (FreeREG)",
@@ -18248,14 +18359,21 @@
           "place": "St Nicholas, East Dereham, Norfolk"
         }
       ],
-      "bio": "Of East Dereham, Norfolk, where she married Henry Andrews at St Nicholas Church on 9 April 1724 (during the reign of King George I). Mother of seven children baptised at St Nicholas between 1725 and 1736, including George (1729/30) and Elizabeth Andrews (8 December 1734, who married East Dereham clockmaker John Wenham). The Philo surname remained intertwined with the Wenhams into the next century when her grandson David Wenham married Charlotte Phils (Philo).",
+      "bio": "Of East Dereham, Norfolk, where a Norwich Consistory Court Marriage Bond (No. 228, 28 December 1723) was issued before she married Henry Andrews at St Nicholas Church on 9 April 1724 during the reign of King George I (PD 86/9 img 00397: 'both of Dereham'). Mother of seven children baptised at St Nicholas between 1725 and 1736, including firstborn John (1724/5), James (1727), George (1729/30), and Elizabeth Andrews (8 December 1734, who married East Dereham clockmaker John Wenham). (High-confidence 95%+ parental lead held pending NRO Will NCC Suckling 120 [1735]: Elizabeth Phyloe, baptised 19 July 1700 at St Nicholas — the sole Elizabeth Philo baptism in all Norfolk with zero infant burials and zero competing Norfolk marriages 1715–1740 — daughter of East Dereham's beloved parish clerk & cordwainer John Phyloe ['My Beloved Clark', bur. 16 Jun 1735] and Frances Symmonds [m. 20 Oct 1695].)",
       "events": [
+        {
+          "year": "1723",
+          "date": "28 Dec 1723",
+          "type": "Marriage Bond",
+          "place": "East Dereham, Norfolk",
+          "detail": "Norwich Consistory Court Marriage Bond (1723 No. 228) for Henry Andrews & Elizabeth Philo, both of East Dereham, witnessed by Vicar William Leach."
+        },
         {
           "year": "1724",
           "date": "9 Apr 1724",
           "type": "Marriage",
           "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Elizabeth Philo of Dereham married Henry Andrews of Dereham."
+          "detail": "Visually verified on PD 86/9 img 00397: '9. Henry Andrews & Elizabeth Philo both of Dereham'."
         },
         {
           "year": "1734",
@@ -18267,16 +18385,33 @@
       ],
       "sources": [
         {
-          "title": "Norfolk Parish Registers (FreeREG)",
+          "title": "Diocese of Norwich Consistory Court Marriage Bonds (Original Image)",
           "status": "Verified",
-          "citation": "St Nicholas, East Dereham · Marriage 9 Apr 1724 · Henry ANDREWS & Elizabeth PHILO"
+          "citation": "NRO / FMP GBPRS/LICENCE/MAR/0021676/1–2 (1723 No. 228, dated 28 Dec 1723) · Henry Andrews & Elizabeth Philo, both of East Dereham"
+        },
+        {
+          "title": "Norfolk Parish Registers (Original Image PD 86/9 & FreeREG)",
+          "status": "Verified",
+          "citation": "NRO PD 86/9 img 00397 (St Nicholas, East Dereham) · Marriage 9 Apr 1724 · 'Henry Andrews & Elizabeth Philo both of Dereham'"
         },
         {
           "title": "Norfolk Parish Registers (FreeREG)",
           "status": "Verified",
           "citation": "St Nicholas, East Dereham · Baptism 8 Dec 1734 · Elizabeth, daughter of Henry & Elizabeth ANDREWS"
+        },
+        {
+          "title": "Unproven Candidate Lead (95%+ — Pending 1735 Parental Will)",
+          "status": "Candidate",
+          "citation": "NRO PD 86/32 img 29 & PD 86/2 img 121 (East Dereham) · Baptism 19 Jul 1700 · Elizabeth, dau. of John Phyloe ('My Beloved Clark', cordwainer & parish clerk, bur. 16 Jun 1735, Will NCC Suckling 120) & Frances Symmonds (m. 20 Oct 1695, PD 86/32 img 22; bur. 14 Aug 1746).",
+          "detail": "Sole Elizabeth Philo* baptism in all Norfolk 1680–1715, zero infant burial, zero competing Norfolk Elizabeth Philo marriages 1715–1740, sole Philo household in East Dereham 1695–1724, and exact naming echo in firstborn son John (1724/5) & James (1727). Held strictly pending reading NRO Will NCC Suckling 120 (1735) and inventory DN/INV 79E/16 to confirm 'daughter Elizabeth Andrews' verbatim."
         }
-      ]
+      ],
+      "researchNextStep": {
+        "badge": "Parish / Archive Record",
+        "headline": "Read the 1735 Will of East Dereham’s ‘Beloved Clark’ John Philo (95%+ Gen 13 Link)",
+        "citation": "Norfolk Record Office (NRO) · Norwich Consistory Court Will NCC Suckling 120 (1735) & Probate Inventory DN/INV 79E/16 · John Philo, Senior, Cordwainer & Parish Clerk of East Dereham",
+        "unlocks": "Clinches whether Elizabeth Phyloe (bap. 19 Jul 1700, sole Elizabeth Philo baptism in Norfolk, zero competing marriages) is named as 'my daughter Elizabeth Andrews' — locking in East Dereham’s famous Philo parish clerk dynasty back to 20 Oct 1695."
+      }
     },
     {
       "id": "p_george_andrews_1695",
@@ -18287,7 +18422,7 @@
       "branch": "thomas",
       "side": "nathan",
       "relationToRoot": "10× Great-Grandfather",
-      "lifespan": "m. 1695 – aft. 1700",
+      "lifespan": "m. 1695 – aft. 1727",
       "primaryPlace": "East Dereham, Norfolk",
       "fatherId": null,
       "motherId": null,
@@ -18298,33 +18433,45 @@
           "place": "St Nicholas, East Dereham, Norfolk"
         }
       ],
-      "bio": "Nathan's second verified seventeenth-century ancestor inside St Nicholas, East Dereham — ten generations above Nathan! During the reign of King William III, George Andrews married Mary Sturmy at St Nicholas, East Dereham on 9 December 1695. Four years later they baptised son Henry Andrews (5 February 1699/1700), passing the name George Andrews down to his grandson (1729/30) and great-grandson George Wenham (1771).",
+      "bio": "Nathan's second verified seventeenth-century ancestor inside St Nicholas, East Dereham — ten generations above Nathan! During the reign of King William III, original register PD 86/32 (image 22) records verbatim: 'December the 9th George Andrewes & Mary Sturmi [or Starmi] were Married' (1695). They baptised son Henry Andrews (5 February 1699/1700) and daughter Mary Andrews (21 September 1702) at St Nicholas, passing the name George Andrews down to his grandson (1729/30) and great-grandson George Wenham (1771). Still living when wife Mary was buried on 19 August 1727 ('wife of Geo: ANDREWS'). (Audit note: East Dereham's 1641–1678 register gap obscures his baptism, though native Dereham Andrews appear in PD 86/41 [George m. 1593–1640, Edward bap. 1637]; the 10 Dec 1671 Necton George Andrewes baptism was independently audited and rejected due to an unresolved 21 Mar 1678/79 Necton burial.)",
       "events": [
         {
           "year": "1695",
           "date": "9 Dec 1695",
           "type": "Marriage",
           "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "George Andrews married Mary Sturmy at St Nicholas, East Dereham during the reign of William III."
+          "detail": "Visually verified on NRO PD 86/32 img 22: 'December the 9th George Andrewes & Mary Sturmi [or Starmi] were Married' (1695, reign of William III)."
         },
         {
           "year": "1700",
           "date": "5 Feb 1699/1700",
           "type": "Residence",
           "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Baptised son Henry Andrews with wife Mary at St Nicholas, East Dereham."
+          "detail": "Baptised son Henry Andrews (5 Feb 1699/1700, PD 86/32 img 27) and daughter Mary Andrews (21 Sep 1702, PD 86/32 img 37) with wife Mary."
+        },
+        {
+          "year": "1727",
+          "date": "19 Aug 1727",
+          "type": "Bereavement",
+          "place": "St Nicholas, East Dereham, Norfolk",
+          "detail": "Wife Mary ('Mary ANDREWS, wife of Geo: ANDREWS') buried at St Nicholas, East Dereham (PD 86/21 img 00102; FreeREG PR line 383 & AT)."
         }
       ],
       "sources": [
         {
-          "title": "Norfolk Parish Registers (FreeREG)",
+          "title": "Norfolk Parish Registers (Original Image PD 86/32 & FreeREG)",
           "status": "Verified",
-          "citation": "St Nicholas, East Dereham · Marriage 9 Dec 1695 · George ANDREWS & Mary STURMY"
+          "citation": "NRO PD 86/32 img 22 (St Nicholas, East Dereham) · Marriage 9 Dec 1695 · 'George Andrewes & Mary Sturmi [or Starmi]' (resolving FMP's misreading 'Mary Harny' on fair-copy PD 86/9)"
         },
         {
-          "title": "Norfolk Parish Registers (FreeREG)",
+          "title": "Norfolk Parish Registers (NRO PD 86/32, PD 86/2 & FreeREG)",
           "status": "Verified",
-          "citation": "St Nicholas, East Dereham · Baptism 5 Feb 1699/1700 · Henry, son of George & Mary ANDREWS"
+          "citation": "St Nicholas, East Dereham · Baptisms of Henry (5 Feb 1699/1700) & Mary (21 Sep 1702), children of George & Mary ANDREWS"
+        },
+        {
+          "title": "Norfolk Parish Registers (NRO PD 86/21, FreeREG PR & AT)",
+          "status": "Verified",
+          "citation": "St Nicholas, East Dereham · Burial 19 Aug 1727 · 'Mary ANDREWS, wife of Geo: ANDREWS' (PR line 383 & AT; exhaustive 1695–1770 sweep confirms zero rival George & Mary couple)"
         }
       ]
     },
@@ -18337,7 +18484,7 @@
       "branch": "thomas",
       "side": "nathan",
       "relationToRoot": "10× Great-Grandmother",
-      "lifespan": "m. 1695 – aft. 1700",
+      "lifespan": "m. 1695 – 1727",
       "primaryPlace": "East Dereham, Norfolk",
       "fatherId": null,
       "motherId": null,
@@ -18348,33 +18495,45 @@
           "place": "St Nicholas, East Dereham, Norfolk"
         }
       ],
-      "bio": "Married George Andrews at St Nicholas, East Dereham on 9 December 1695 (reign of King William III) and gave birth to Henry Andrews (baptised 5 February 1699/1700), anchoring the second seventeenth-century East Dereham line in Nathan's tree.",
+      "bio": "Married George Andrews at St Nicholas, East Dereham on 9 December 1695 during the reign of King William III — visually verified in original register PD 86/32 (image 22) as 'Mary Sturmi [or Starmi]' (resolving Findmypast's misreading 'Mary Harny' from fair-copy register PD 86/9). Mother of Henry Andrews (baptised 5 February 1699/1700) and Mary Andrews (baptised 21 September 1702), anchoring the second seventeenth-century East Dereham line in Nathan's tree, she was buried at St Nicholas on 19 August 1727 as 'Mary ANDREWS, wife of Geo: ANDREWS' (distinct from infant granddaughter Mary, daughter of Henry Andrews, buried 1 November 1726).",
       "events": [
         {
           "year": "1695",
           "date": "9 Dec 1695",
           "type": "Marriage",
           "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Mary Sturmy married George Andrews at St Nicholas, East Dereham."
+          "detail": "Visually verified on NRO PD 86/32 img 22: 'George Andrewes & Mary Sturmi [or Starmi] were Married' (9 Dec 1695)."
         },
         {
           "year": "1700",
           "date": "5 Feb 1699/1700",
           "type": "Residence",
           "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Mother of Henry Andrews, baptised at St Nicholas, East Dereham."
+          "detail": "Mother of Henry Andrews (bap. 5 Feb 1699/1700) and Mary Andrews (bap. 21 Sep 1702) at St Nicholas, East Dereham."
+        },
+        {
+          "year": "1727",
+          "date": "19 Aug 1727",
+          "type": "Burial",
+          "place": "St Nicholas, East Dereham, Norfolk",
+          "detail": "Buried as 'Mary ANDREWS, wife of Geo: ANDREWS' at St Nicholas, East Dereham (PD 86/21 img 00102; FreeREG PR line 383 & AT)."
         }
       ],
       "sources": [
         {
-          "title": "Norfolk Parish Registers (FreeREG)",
+          "title": "Norfolk Parish Registers (Original Image PD 86/32 & FreeREG)",
           "status": "Verified",
-          "citation": "St Nicholas, East Dereham · Marriage 9 Dec 1695 · George ANDREWS & Mary STURMY"
+          "citation": "NRO PD 86/32 img 22 (St Nicholas, East Dereham) · Marriage 9 Dec 1695 · 'George Andrewes & Mary Sturmi [or Starmi]'"
         },
         {
-          "title": "Norfolk Parish Registers (FreeREG)",
+          "title": "Norfolk Parish Registers (NRO PD 86/32, PD 86/2 & FreeREG)",
           "status": "Verified",
-          "citation": "St Nicholas, East Dereham · Baptism 5 Feb 1699/1700 · Henry, son of George & Mary ANDREWS"
+          "citation": "St Nicholas, East Dereham · Baptisms of Henry (5 Feb 1699/1700) & Mary (21 Sep 1702), children of George & Mary ANDREWS"
+        },
+        {
+          "title": "Norfolk Parish Registers (NRO PD 86/21, FreeREG PR & AT)",
+          "status": "Verified",
+          "citation": "St Nicholas, East Dereham · Burial 19 Aug 1727 · 'Mary ANDREWS, wife of Geo: ANDREWS' (PR line 383 & AT)"
         }
       ]
     },
@@ -31558,7 +31717,7 @@
     },
     {
       "id": "art_1680_lock_burrell_dereham",
-      "title": "1680–1715 East Dereham Chain: Charles Lock & Ann Burrell → John Hastings & Judith Lock",
+      "title": "1680–1740 East Dereham Chain: Charles Lock & Ann Burrell → John Hastings & Judith Lock",
       "date": "13 Apr 1680",
       "recordType": "Parish Register",
       "category": "parish",
@@ -31568,8 +31727,8 @@
       "plateHeading": "Earliest Verified Marriage on Nathan's Tree (1680)",
       "plateExcerpt": "13 Apr 1680 — Charles LOCK (Single man) & Ann BURRELL (Single woman) · St Nicholas, East Dereham (Reign of King Charles II).",
       "summary": "A breathtaking 54-year deep-time leap on Nathan's maternal Norfolk tree! Inside the single medieval church of St Nicholas, East Dereham, three newly verified parish register entries — Charles Lock & Ann Burrell's marriage (13 Apr 1680), Judith Lock's baptism (30 Jan 1683/84), John Hasteing & Judith Lock's marriage (16 Feb 1707/08), and Ann Hastons's baptism (14 Jan 1714/15) — push Nathan's verified tree from 1734 all the way back to Generation 14 (11× great-grandparents) during the reign of King Charles II.",
-      "citation": "Norfolk Parish Registers (FreeREG) · St Nicholas, East Dereham · 13 Apr 1680, 30 Jan 1683/4, 16 Feb 1707/8 & 14 Jan 1714/5",
-      "parsedOriginal": "PARISH OF EAST DEREHAM — ST NICHOLAS\nMarriages, Anno Domini 1680:\n  13 Apr 1680: Charles LOCK (Single man) & Ann BURRELL (Single woman).\nBaptisms, Anno Domini 1683/4:\n  30 Jan 1683/4: Judith, daughter of Charles & Ann LOCK.\nMarriages, Anno Domini 1707/8:\n  16 Feb 1707/8: John HASTEING (single man) & Judith LOCK (single woman).\nBaptisms, Anno Domini 1714/5:\n  14 Jan 1714/5: Ann, daughter of Jno & Judith HASTONS.",
+      "citation": "Norfolk Record Office (PD 86/32 img 16, PD 86/2, PD 86/21) & FreeREG · St Nicholas, East Dereham · 13 Apr 1680, 30 Jan 1683/4, 28 Nov 1686, 16 Feb 1707/8, 14 Jan 1714/5, 18 Apr 1726 & 26 May 1740",
+      "parsedOriginal": "PARISH OF EAST DEREHAM — ST NICHOLAS (NRO PD 86/32, PD 86/2 & PD 86/21)\nMarriages, Anno Domini 1680 (PD 86/32 img 16, right page):\n  13 Apr 1680: 'Charles Lock singleman & Ann Burrell singlewoman Mari Aprill 13 1680'\n  (Certified by John Mallett gent & Lionell Barber, Churchwardens)\nBaptisms:\n  30 Jan 1683/4: Judith, daughter of Charles & Ann LOCK (PD 86/2 img 00105).\n  28 Nov 1686: Charles, son of Charles & Ann LOCKE (PD 86/2 img 00107).\nMarriages & Baptisms (Next Generation):\n  16 Feb 1707/8: John HASTEING (single man) & Judith LOCK (single woman).\n  14 Jan 1714/5: Ann, daughter of Jno & Judith HASTONS.\nBurials (PD 86/21 & AT):\n  18 Apr 1726: Ann, wife of Charles LOCK (PR line 314, AT line 42).\n  26 May 1740: 'Old Charles LOCK From Ye Workhouse' (PR line 1232, AT line 444).",
       "parsedModern": "On 13 April 1680 — five years before the death of King Charles II and 317 years before Nathan was born — Charles Lock and Ann Burrell married at St Nicholas, East Dereham. Their daughter Judith Lock (1684) wed John Hastings there in 1708, baptising Ann Hastings in 1715, who married John Secker at the same altar in 1734 and named their third son Charles Secker (1740) in honour of her grandfather Charles Lock.",
       "personIds": [
         "p_charles_lock_1680",
@@ -31603,8 +31762,8 @@
       "plateHeading": "Clockmaker John Wenham (d. 1823 age 91) & Basket Maker John Secker (d. 1837 age 79)",
       "plateExcerpt": "Entry #544 (6 May 1823): John WENHAM, age 91, Dereham — Notes: Clockmaker · Entry #1519 (13 Dec 1837): John SECKER, age 79, Dereham — Notes: Basket Maker.",
       "summary": "Four interlocking St Nicholas, East Dereham parish entries reveal an extraordinary Georgian craft dynasty in Nathan's direct ancestry: celebrated East Dereham clockmaker John Wenham (c.1732–1823, whose signed longcase clocks still trade at Sotheby's and Bonhams) marrying literate Elizabeth Andrews (1734–1778) in 1758 with her brother George Andrews as witness, standing as Witness #1 when daughter Mary Wenham (1761–1787) married Basket Maker John Secker by Licence in 1782, and both craftsmen's trades inscribed verbatim in their St Nicholas burial entries!",
-      "citation": "Norfolk Parish Registers (FreeREG) · St Nicholas, East Dereham · 31 Oct 1758 (#102), 8 Jan 1761, 5 Jul 1782 (#54), 14 Jun 1787, 6 May 1823 (#544), 3 Dec 1825 (#692), 13 Dec 1837 (#1519)",
-      "parsedOriginal": "ST NICHOLAS, EAST DEREHAM\n31 Oct 1758 (Entry #102): John WENHAM (Bachelor) & Elizabeth ANDREWS (Spinster), both signed. Witnesses: George ANDREWS, Martha WEBSTER.\n8 Jan 1761: Baptism — Mary, dau of John & Elizabeth WINHAM.\n5 Jul 1782 (Entry #54, Licence): John SECKER & Mary WENHAM, both signed. Witness1: John WENHAM; Witness2: Charles BRIGHTLY.\n14 Jun 1787: Burial — Mary SECKER, age 26.\n6 May 1823 (Entry #544): Burial — John WENHAM, age 91, Dereham. Notes: Clockmaker.\n3 Dec 1825 (Entry #692): Burial — Martha, widow of John WENHAM, age 78, Dereham. Notes: Watchmaker.\n13 Dec 1837 (Entry #1519): Burial — John SECKER, age 79, Dereham. Notes: Basket Maker.",
+      "citation": "Norfolk Parish Registers (FreeREG PR & AT), Swanton Morley PR, Norwich Marriage Licence & TNA IR 1 Country Apprentices · 31 Oct 1758 (#102), 5 & 11 Apr 1778, 1781 Master Watchmaker, 14 Nov 1781, 5 Jul 1782 (#54), 6 May 1823 (#544), 3 Dec 1825 (#692), 13 Dec 1837 (#1519)",
+      "parsedOriginal": "ST NICHOLAS, EAST DEREHAM & ALL SAINTS, SWANTON MORLEY\n31 Oct 1758 (Entry #102): John WENHAM (Bachelor) & Elizabeth ANDREWS (Spinster), both signed. Witnesses: George ANDREWS, Martha WEBSTER.\n8 Jan 1761: Baptism — Mary, dau of John & Elizabeth WINHAM (first of 9 children with Elizabeth, 1761–1773).\n5 Apr 1778 (PR line 1739 / AT 248): Burial — Elizabeth WENHAM, dau of John & Elizabeth WENHAM.\n11 Apr 1778 (PR line 1741 / AT 250): Burial — Elizabeth WENHAM, wife of John WENHAM.\n1781 (TNA IR 1 / GBOR/APPRENTICES/415708/2): John Wenham, East Dereham watchmaker, binding an apprentice.\n14 Nov 1781 (Swanton Morley PR line 107 / Licence GBPRS/LICENCE/MAR/0067622/1): John WENHAM (Widower, East Dereham) & Martha DAWDY (Spinster).\n5 Jul 1782 (Entry #54, Licence): John SECKER & Mary WENHAM, both signed. Witness1: John WENHAM; Witness2: Charles BRIGHTLY.\n14 Jun 1787: Burial — Mary SECKER, age 26.\n6 May 1823 (Entry #544): Burial — John WENHAM, age 91, Dereham. Notes: Clockmaker.\n3 Dec 1825 (Entry #692): Burial — Martha, widow of John WENHAM, age 78, Dereham. Notes: Watchmaker.\n13 Dec 1837 (Entry #1519): Burial — John SECKER, age 79, Dereham. Notes: Basket Maker.",
       "parsedModern": "Nathan's 8× great-grandfather John Wenham (c.1732–1823) was the renowned East Dereham clockmaker and watchmaker ('Jno. Wenham, Dereham'). His daughter Mary Wenham (1761–1787) married East Dereham basket maker John Secker (c.1758–1837) by licence in 1782 with her clockmaker father witnessing the register.",
       "personIds": [
         "p_john_wenham_1732",
@@ -31638,8 +31797,8 @@
       "plateHeading": "Second Seventeenth-Century East Dereham Lineage (1695)",
       "plateExcerpt": "9 Dec 1695: George ANDREWS & Mary STURMY · 5 Feb 1699/1700: Henry son of George & Mary · 9 Apr 1724: Henry ANDREWS & Elizabeth PHILO.",
       "summary": "Unlocking Elizabeth Andrews (wife of Clockmaker John Wenham) pushes a second independent East Dereham line straight back into the seventeenth century: George Andrews & Mary Sturmy married at St Nicholas on 9 December 1695 (reign of King William III), baptised Henry Andrews on 5 February 1699/1700, who married Elizabeth Philo on 9 April 1724 and baptised both wedding-witness George Andrews (1729/30) and Elizabeth Andrews (8 December 1734).",
-      "citation": "Norfolk Parish Registers (FreeREG) · St Nicholas, East Dereham · 9 Dec 1695, 5 Feb 1699/1700, 9 Apr 1724, 13 Feb 1729/30 & 8 Dec 1734",
-      "parsedOriginal": "ST NICHOLAS, EAST DEREHAM\n9 Dec 1695: Marriage — George ANDREWS & Mary STURMY.\n5 Feb 1699/1700: Baptism — Henry, son of George & Mary ANDREWS.\n9 Apr 1724: Marriage — Henry ANDREWS (Dereham) & Elizabeth PHILO (Dereham).\n13 Feb 1729/30: Baptism — George, son of Henry & Elizabeth ANDREWS.\n8 Dec 1734: Baptism — Elizabeth, dau of Henry & Elizabeth ANDREWS.",
+      "citation": "Norfolk Record Office (PD 86/32 img 22 & 37, PD 86/9 img 00397, PD 86/21 img 00102), Norwich Consistory Court Marriage Bond 1723 No. 228 & FreeREG · St Nicholas, East Dereham · 1695–1734",
+      "parsedOriginal": "ST NICHOLAS, EAST DEREHAM (NRO PD 86/32, PD 86/9, PD 86/21 & CONSISTORY BOND)\n9 Dec 1695 (PD 86/32 img 22): 'December the 9th George Andrewes & Mary Sturmi [or Starmi] were Married.'\n5 Feb 1699/1700 (PD 86/32 img 27): Baptism — Henry, son of George & Mary ANDREWS.\n21 Sep 1702 (PD 86/32 img 37): Baptism — Mary, dau of George & Mary ANDREWS.\n28 Dec 1723 (Norwich Consistory Bond No. 228): Henry Andrews ('The mark of Henry Andrews') & Elizabeth Philo, both of East Dereham.\n9 Apr 1724 (PD 86/9 img 00397): '9. Henry Andrews & Elizabeth Philo both of Dereham.'\n19 Aug 1727 (PD 86/21 img 00102): Burial — 'Mary ANDREWS, wife of Geo: ANDREWS'.\n13 Feb 1729/30: Baptism — George, son of Henry & Elizabeth ANDREWS.\n8 Dec 1734: Baptism — Elizabeth, dau of Henry & Elizabeth ANDREWS.",
       "parsedModern": "Three consecutive verified generations of the Andrews family at St Nicholas, East Dereham connect Clockmaker John Wenham's wife Elizabeth Andrews back to William III's reign in 1695.",
       "personIds": [
         "p_george_andrews_1695",
