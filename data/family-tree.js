@@ -20,21 +20,21 @@ window.FAMILY_DATA = {
     "generations": 14,
     "generatedDate": "2026-12-26",
     "stats": {
-      "totalPeople": 352,
+      "totalPeople": 354,
       "nathanPeople": 156,
-      "meganPeople": 196,
+      "meganPeople": 198,
       "maxGenerations": 14,
       "nathanGenerations": 14,
       "meganGenerations": 12,
-      "totalArtifacts": 225,
+      "totalArtifacts": 226,
       "nathanArtifacts": 83,
-      "meganArtifacts": 142,
+      "meganArtifacts": 143,
       "totalStories": 76,
       "totalPlaces": 98,
       "totalMigrations": 39,
       "totalHighlights": 37,
       "totalChapters": 14,
-      "researchFrontierCount": 19
+      "researchFrontierCount": 21
     }
   },
   "rootPersonId": "p_nathan",
@@ -10576,23 +10576,24 @@ window.FAMILY_DATA = {
       ],
       "sources": [
         {
-          "title": "East Meon Parish Registers (1652–1731)",
+          "title": "All Saints, East Meon Parish Registers (1560–1997)",
           "status": "Verified",
-          "citation": "East Meon Parish Marriages 1652–1731 · 10 Oct 1708 · William Norman & Ann Woolfe (WikiTree Wolfe-352)"
+          "citation": "All Saints, East Meon PR2 2 of 5 (MAR #817, 10 Oct 1708: William Norman & Ann Woolfe) & PR2 3 of 5 (BUR #2460, 14 Sep 1720: Anne Norman)"
         },
         {
-          "title": "All Saints, East Meon Burial Register",
-          "status": "Verified",
-          "citation": "All Saints, East Meon Burial Register (PR2 3 of 5 #12, 14 Sep 1720)"
-        },
-        {
-          "title": "Candidate Lead — Arthur Woolfe of East Meon & Buriton (Candidate Father of Ann Woolfe)",
+          "title": "Candidate Lead (High) — Ann Woollfe (bap. 10 Nov 1687) → Churchwarden Arthur Woolfe & Anne Joy → Michael Jay (1682P/22)",
           "status": "Candidate",
-          "citation": "All Saints, East Meon registers: Arthur Woolfe baptised John (11 Jun 1681) and Elizabeth (5 Feb 1692); wife Ann Woolfe buried 30 Nov 1692; 'Arthur Woolf of Buryton' buried 16 Nov 1730 at East Meon. Only Woolfe family active in East Meon in the 1680s–1690s, though Ann's own baptism is absent from surviving East Meon & Buriton transcripts.",
-          "detail": "Next verification: Check Hampshire Record Office probate index for Arthur Woolfe (c. 1730) and neighbouring Petersfield/Froxfield baptisms (c. 1683–1689)."
+          "citation": "All Saints, East Meon PR2 1 of 5: BAP #3098 (10 Nov 1687, Ann dau. of Arthor Woollfe — sole Ann Woolfe/Woollfe in East Meon 1560–1729; siblings John 11 Jun 1689, Arthur 28 Oct 1690, Elizebeth 5 Feb 1691/2) to Arthur Woollf (East Meon Churchwarden 16 Jan 1698, HRO Q25/2/9/136; bur. 16 Nov 1730 'Buryton') & Anne Joy (m. 16 Nov 1686, MAR #680) → Michael Jay of Oxenbourne (HRO 1682P/22, verbatim 'Surname endorsed Joy').",
+          "detail": "Fixes prior outdated transcript typo ('John 11 Jun 1681' → 11 Jun 1689) and locates Ann's previously missed double-L baptism ('Woollfe'). Held strictly pending two checks: (1) inspecting original PR2 2 of 5 / BT image for unlabelled BUR #2004 (30 Nov 1692, Ann Woolfe — mother Anne vs widow Ann Birrill m. 1669 vs 5-year-old Ann) + Buriton burials 1692–1735, and (2) reading HRO 1682P/22 (Michael Jay/Joy of Oxenbourne, 1682 — Available on Ancestry). Note: deeper 1580 Thomas Jaye link was audited and rejected due to two 1616/1618 Thomas Jay burials & Rothercombe gentry collision."
         }
       ],
-      "researchNotes": "Unsourced GEDCOM parents ('Arthur Wilfe & Ann Joy', Barron Family 2011 GED) on WikiTree lack primary register citations and are intentionally excluded from this verified archive. Arthur Woolfe of East Meon/Buriton (who baptised John 11 Jun 1681 & Elizabeth 5 Feb 1692 at East Meon; wife Ann buried 30 Nov 1692; Arthur Woolf of Buryton buried 16 Nov 1730 East Meon) is a strong candidate father; kept under candidate_leads as Ann's own baptism is absent from East Meon & Buriton transcripts."
+      "researchNotes": "Updated Dec 2026: Complete East Meon register sweep located the previously missed double-L baptism Ann Woollfe (10 Nov 1687, BAP #3098, age 20y 11m at Oct 1708 wedding) and corrected an earlier transcript typo on brother John (11 Jun 1689, not 1681). Father Arthur Woolfe served as East Meon Churchwarden (16 Jan 1698, HRO Q25/2/9/136) and wed Anne Joy (16 Nov 1686), whose father Michael Jay of Oxenbourne left Will HRO 1682P/22 ('Surname endorsed Joy'). Held pending original image check of BUR #2004 (30 Nov 1692, Ann Woolfe), Buriton burials (1692–1735), and reading HRO 1682P/22.",
+      "researchNextStep": {
+        "badge": "Parish / Archive Record",
+        "headline": "Check the 1692 Ann Woolfe Burial & Read Michael Jay’s 1682 Oxenbourne Will!",
+        "citation": "Original East Meon PR2 2 of 5 / BT (BUR #2004, 30 Nov 1692) + Buriton Burials (1692–1735) & HRO Will 1682P/22 (Michael Jay [endorsed Joy] of Oxenbourne, 1682 — Available on Ancestry)",
+        "unlocks": "Rules out the unlabelled 1692 Ann Woolfe burial as 5-year-old Ann Woollfe (bap. 10 Nov 1687) and reads Michael Jay/Joy’s 1682 will — potentially unlocking two full verified generations (Churchwarden Arthur Woolfe & Anne Joy → Michael Jay & Anne Penecod, m. 1658)!"
+      }
     },
     {
       "id": "p_m_thomas_gwenlan_1700",
@@ -10733,6 +10734,11 @@ window.FAMILY_DATA = {
           "title": "All Saints, East Meon Burial Register",
           "status": "Verified",
           "citation": "All Saints, East Meon Burial Register (PR2 1 of 5 #4, 6 May 1686)"
+        },
+        {
+          "title": "Candidate Probate Lead — HRO 1686AD/072 (Ramsdean, East Meon)",
+          "status": "Candidate",
+          "citation": "Hampshire Record Office (Available on Ancestry) · 1686AD/072 (PROB/AD/1686/072): Inventory of William Norman of Ramsdean, East Meon, Hampshire, 1686 (matches burial 6 May 1686; Ramsdean residence held as unverified until inventory is read). Zero Norman baptisms survive in East Meon 1560–1681."
         }
       ]
     },
@@ -10783,7 +10789,7 @@ window.FAMILY_DATA = {
           "citation": "All Saints, East Meon Baptism Register (EMBaps 1650–1669 Entry #1, PR1 2 of 2, 31 Mar 1661)"
         }
       ],
-      "researchNotes": "An unsourced GEDCOM father ('William Silvester, b. abt 1640', Barron Family 2011 GED) on WikiTree lacks primary register citation and is intentionally excluded.",
+      "researchNotes": "Calendar & audit note (Dec 2026): East Meon marriage MAR #652 ('16 Jan 1682', Entry #2 following 14 Jul 1681 Entry #1) is Old Style 16 Jan 1681/2. A second Margery Sylvester married Ralf Trib at East Meon on 14 Oct 1684 (MAR #667, baptising Sarah 1685 & Ann 1687 while our Margery remained married to William Norman through Jan 1685); inspect HRO 1668P/30 (Margery Sylvester of Bordean, widow) & 1686AD/072 (William Norman of Ramsdean) for added proof.",
       "fatherId": "p_m_william_silvester_em",
       "siblingNotes": [
         {
@@ -19807,6 +19813,11 @@ window.FAMILY_DATA = {
           "title": "All Saints, East Meon Burial Register",
           "status": "Verified",
           "citation": "All Saints, East Meon Burial Register (EMBur N–O #13, PR3 2 of 3, 29 Apr 1787)"
+        },
+        {
+          "title": "Candidate Probate & Neighbouring Parish Leads (West Tisted & West Meon)",
+          "status": "Candidate",
+          "citation": "Zero Norgate entries exist in East Meon 1560–1750. Top nearby leads: HRO Will 1752A/082 (William Norgate of West Tisted, yeoman, 1752 — 3 mi NW, Available on Ancestry) & FreeREG West Meon marriage 22 Oct 1721 (John Norgett of Newton Valence & Mary Walton — 2.5 mi W)."
         }
       ],
       "fatherId": null,
@@ -19868,6 +19879,11 @@ window.FAMILY_DATA = {
           "title": "All Saints, East Meon Burial Register",
           "status": "Verified",
           "citation": "All Saints, East Meon Burial Register (EMBur N–O #141, PR5 1 of 4, 15 Aug 1818)"
+        },
+        {
+          "title": "East Meon Negative Sweep (1560–1797)",
+          "status": "Verified",
+          "citation": "All Saints, East Meon PR1–PR3 complete sweep confirms zero Sharp/Sharps baptisms or burials in East Meon 1560–1797 (confirming migration from a neighbouring Meon Valley parish; cf. West Meon Sharp entries)."
         }
       ],
       "fatherId": null,
@@ -19922,6 +19938,11 @@ window.FAMILY_DATA = {
           "title": "All Saints, East Meon Baptism Register",
           "status": "Verified",
           "citation": "All Saints, East Meon Baptism Register (EMBaps 1755–1774 #7 & 1775–1799)"
+        },
+        {
+          "title": "Candidate Burial Lead — East Meon (1817) & Migrant Check",
+          "status": "Candidate",
+          "citation": "All Saints, East Meon PR5 1 of 4 · BUR #4395 (3 Apr 1817): James Rogers, abode Eastmeon, aged 79 (b. c. 1737–38; held pending separation from BUR #4082 20 Feb 1801 & BUR #4261 13 Jun 1812 James Rogers). Zero Rogers baptisms exist in East Meon 1560–1762; nearby HRO probates include Hambledon (1718P/39, 1736P/58) & Petersfield (1791A/55)."
         }
       ],
       "fatherId": null,
@@ -19937,7 +19958,7 @@ window.FAMILY_DATA = {
       "side": "megan",
       "relationToRoot": "Wife's Paternal 6× Great-Grandmother",
       "relationToMegan": "Paternal 6× Great-Grandmother",
-      "lifespan": "fl. 1762 – 1775",
+      "lifespan": "1740 – aft. 1775",
       "primaryPlace": "East Meon, Hampshire",
       "marriages": [
         {
@@ -19949,37 +19970,54 @@ window.FAMILY_DATA = {
       "residences": [
         "East Meon, Hampshire (1762–1775)"
       ],
-      "bio": "Member of an old East Meon Chace family (a surname that appears again seventy years later when Elizabeth Chace witnessed Henry Norgate and Lucy Norman's 1832 wedding before marrying Lucy's brother Robert Norman two days later), Hannah Chace married James Rodgers at All Saints, East Meon on 17 October 1762 and was mother of Mary Rogers (baptised 15 March 1763).",
+      "bio": "Baptised at All Saints, East Meon on 8 February 1739/40 (BAP #4432, PR2 5 of 5) — the sole Hannah Chase/Chace baptised in East Meon across 214 years (1560–1774) — daughter of John Chace and Hannah Lillewhite (married 23 May 1737). Orphaned of her mother in May 1749 at age nine when Hannah Lillewhite died in childbed, she married fellow East Meon parishioner James Rodgers by banns at All Saints on 17 October 1762 (aged 22) and baptised five children between 1763 and 1775, beginning with Mary Rogers (15 March 1763). (Strong Frogmore burial lead — Hannah Rogers, buried 9 Jan 1819 aged 80 at Frogmore, BUR #4428 — held as candidate pending reconstitution of East Meon's competing 1796/1801/1812 Rogers entries.)",
       "events": [
+        {
+          "year": "1740",
+          "date": "8 Feb 1739/40",
+          "type": "Baptism",
+          "place": "All Saints, East Meon, Hampshire",
+          "detail": "BAP #4432 (ent 29, PR2 5 of 5): Hannah, daughter of John Chase (sole Hannah Chase/Chace baptised in East Meon 1560–1774)."
+        },
         {
           "year": "1762",
           "date": "17 Oct 1762",
           "type": "Marriage",
           "place": "All Saints, East Meon, Hampshire",
-          "detail": "EMMarr 1732–1770, Entry #78: Hannah Chace of East Meon married James Rodgers by Banns."
+          "detail": "MAR #1098 (EMMarr 1732–1770 #78, PR6 1 of 5): Hannah Chace of East Meon married James Rodgers of East Meon by Banns (witnesses Tho. Habin Senr., Thomas Wells)."
         },
         {
           "year": "1763",
           "date": "15 Mar 1763",
           "type": "Baptism of Daughter Mary",
           "place": "All Saints, East Meon, Hampshire",
-          "detail": "EMBaps 1755–1774, Entry #7: Mary, daughter of James & Hannah Rogers."
+          "detail": "BAP #5082 (EMBaps 1755–1774 #7): Mary, daughter of James & Hannah Rogers (eldest of five children 1763–1775)."
         }
       ],
       "sources": [
         {
+          "title": "All Saints, East Meon Baptism Register (1560–1997)",
+          "status": "Verified",
+          "citation": "All Saints, East Meon PR2 5 of 5 · BAP #4432 (8 Feb 1739/40, Hannah dau. of John Chase; childbed burial of mother Hannah BUR #3066, 9 May 1749)"
+        },
+        {
           "title": "All Saints, East Meon Marriage Register",
           "status": "Verified",
-          "citation": "All Saints, East Meon Marriage Register (EMMarr 1732–1770 #78, 17 Oct 1762)"
+          "citation": "All Saints, East Meon PR6 1 of 5 (MAR #1098 / EMMarr 1732–1770 #78, 17 Oct 1762)"
         },
         {
           "title": "All Saints, East Meon Baptism Register",
           "status": "Verified",
-          "citation": "All Saints, East Meon Baptism Register (EMBaps 1755–1774 #7)"
+          "citation": "All Saints, East Meon PR3 1–2 of 3 · Baptisms of Mary (15 Mar 1763), James (30 Sep 1764), Hannah (26 Dec 1766), John (31 May 1772), Stephen (26 Nov 1775)"
+        },
+        {
+          "title": "Candidate Burial Lead — Frogmore (1819)",
+          "status": "Candidate",
+          "citation": "All Saints, East Meon PR5 1 of 4 · BUR #4428 (9 Jan 1819): Hannah Rogers, abode Frogmore, aged 80 (exact Chase hamlet & birth window c. 1738–39; held pending separation from BUR #4011 14 May 1796 Hannah Roges, Widow)."
         }
       ],
-      "fatherId": null,
-      "motherId": null
+      "fatherId": "p_m_john_chace_1737",
+      "motherId": "p_m_hannah_lillewhite"
     },
     {
       "id": "p_m_william_silvester_em",
@@ -19991,47 +20029,33 @@ window.FAMILY_DATA = {
       "side": "megan",
       "relationToRoot": "Wife's Paternal 9× Great-Grandfather",
       "relationToMegan": "Paternal 9× Great-Grandfather",
-      "lifespan": "fl. 1661 – 1671",
+      "lifespan": "fl. 1661",
       "primaryPlace": "East Meon, Hampshire",
       "residences": [
-        "East Meon, Hampshire (1661–1671)"
+        "East Meon, Hampshire (1661)"
       ],
-      "bio": "The deepest verified direct ancestor on Megan's entire family tree (Generation 12), William Silvester stood at the Norman font of All Saints, East Meon on 31 March 1661 — less than a year after the Restoration of King Charles II — to baptise his daughter Margery Silvester (PR1 2 of 2, Entry #1). He subsequently baptised daughters Mary (5 January 1663) and Sarah (19 December 1671) in the same parish. Because two contemporary William Silvesters were buried in East Meon in July 1673 and December 1678 (and earlier East Meon registers record Elizabethan/Stuart Silvesters back to Jesse Silvester in 1593), his own parentage awaits verification from Winchester Consistory/Archdeaconry probate records at the Hampshire Record Office.",
+      "bio": "The deepest verified direct ancestor on Megan's entire family tree (Generation 12), William Silvester stood at the Norman Tournai marble font of All Saints, East Meon on 31 March 1661 — less than a year after the Restoration of King Charles II — to baptise his daughter Margery Silvester (BAP #2436, PR1 2 of 2, Entry #1). A complete 1560–1685 sweep of All Saints, East Meon registers proved that TWO contemporary William Silvesters were simultaneously fathering children in the parish during 1661–1671 (two daughters named Mary were baptised on 5 January 1662/3 and 10 November 1665 with zero intervening Mary burial, alongside Willam [1663/4] and Sarah [1671]), matched by two competing William baptisms (28 December 1623, son of William & Margery; and 5 October 1634, son of Hugh, son of Jesse Silvester [1593]). Hampshire Record Office holds no 1673 or 1678 will for either William, making the extant Bordean wills of widow Margery Sylvester (1668P/30) and Hugh Silvester (1691P/21) the decisive keys to unlock Elizabethan East Meon.",
       "events": [
         {
           "year": "1661",
           "date": "31 Mar 1661",
           "type": "Baptism of Daughter Margery",
           "place": "All Saints, East Meon, Hampshire",
-          "detail": "EMBaps 1650–1669, Entry #1 (PR1 2 of 2): Margery, daughter of William Silvester."
-        },
-        {
-          "year": "1663",
-          "date": "5 Jan 1663",
-          "type": "Baptism of Daughter Mary",
-          "place": "All Saints, East Meon, Hampshire",
-          "detail": "EMBaps 1650–1669 (PR1 2 of 2): Mary, daughter of William Silvester."
-        },
-        {
-          "year": "1671",
-          "date": "19 Dec 1671",
-          "type": "Baptism of Daughter Sarah",
-          "place": "All Saints, East Meon, Hampshire",
-          "detail": "EMBaps 1670–1689 (PR1 2 of 2): Sarah, daughter of William Silvester."
+          "detail": "BAP #2436 (EMBaps 1650–1669, Entry #1, PR1 2 of 2): Margery, daughter of William Silvester. (Other 1663–1671 East Meon baptisms to 'William Silvester' — Mary 5 Jan 1662/3, Willam 26 Feb 1663/4, a second Mary 10 Nov 1665 with zero intervening burial, and Sarah 19 Dec 1671 — belong across TWO contemporary William Silvesters and are not assigned exclusively to Margery's father without probate proof.)"
         }
       ],
-      "researchNotes": "Two contemporary William Silvesters were buried at East Meon: 28 Jul 1673 and 23 Dec 1678 (and two wives: Margery Silvester 6 Nov 1667; 'Wife of William Silvester' 1 Aug 1672). The younger William is a strong candidate to be William, son of Hugh Sylvester (bap. 5 Oct 1634 East Meon, son of Hugh son of Jesse Silvester bap. 12 Aug 1593), documented strictly in candidate_leads pending Hampshire RO will verification.",
+      "researchNotes": "CRITICAL TWO-WILLIAM SILVESTER TRAP (verified Dec 2026): Complete East Meon register sweep (1560–1685) proves TWO contemporary William Silvesters were baptising children in East Meon 1661–1671 (Mary 5 Jan 1662/3 AND a second Mary 10 Nov 1665 with zero Mary burial 1636–1705), TWO competing William baptisms exist (28 Dec 1623 son of Wm. & Margery Selvester — note mother Margery! — vs 5 Oct 1634 son of Hugh son of Jesse), TWO Margery Silvesters married in East Meon (16 Jan 1681/2 to William Norman; 14 Oct 1684 to Ralf Trib), and HRO holds ZERO wills/inventories for William Silvester (bur. 4 Apr 1665, 28 Jul 1673, or 23 Dec 1678). However, HRO DOES hold extant Bordean wills: 1668P/30 (Margery Sylvester of Bordean, widow, bur. 6 Nov 1667 — Available on Ancestry) & 1691P/21 (Hugh Silvester of Bordean — Available on Ancestry), plus 1638AD/193 (Jesse Silvester) & 1591B/70 (Jesse Sylvester sen. of Froxfield).",
       "sources": [
         {
-          "title": "All Saints, East Meon Parish Register",
+          "title": "All Saints, East Meon Parish Register (1560–1997)",
           "status": "Verified",
-          "citation": "All Saints, East Meon Parish Register (PR1 2 of 2: EMBaps 1650–1669 Entry #1, 31 Mar 1661; 5 Jan 1663; 19 Dec 1671)"
+          "citation": "All Saints, East Meon PR1 2 of 2 · BAP #2436 (Entry #1, 31 Mar 1661): Margery, daughter of William Silvester"
         },
         {
-          "title": "Candidate Lead — Elizabethan & Stuart East Meon Silvesters (1593–1678): Hugh Sylvester (1593) & Jesse Silvester",
+          "title": "Candidate Leads — Two Competing East Meon Silvester Lines (1593–1691)",
           "status": "Candidate",
-          "citation": "All Saints, East Meon PR1 1 of 2 records William, son of Hugh Sylvester (bap. 5 Oct 1634, #14), son of Hugh, son of Jesse Silvester (bap. 12 Aug 1593, #15; Jesse Silvester bur. 31 Dec 1596 or 13 Jan 1638). Not promoted because two contemporary William Silvesters were buried in East Meon (28 Jul 1673 & 23 Dec 1678) alongside two wives (Margery Silvester 6 Nov 1667; 'Wife of William Silvester' 1 Aug 1672), plus a William & Margery Silvester baptised son John on 25 Jan 1646.",
-          "detail": "Next verification: Check Hampshire Record Office Winchester Consistory & Archdeaconry Wills (1673 & 1678) for William Silvester of East Meon to identify which William named daughter Margery (b. 1661)."
+          "citation": "Candidate A: William, son of Wm. & Margery Selvester (bap. 28 Dec 1623, BAP #1392; widow Margery Sylvester of Bordean bur. 6 Nov 1667, Will HRO 1668P/30). Candidate B: Willm., son of Hugh Sylvester (bap. 5 Oct 1634, BAP #1692; Hugh bap. 12 Aug 1593 to Jesse Silvester, BAP #640; Bordean grandson Hugh Will HRO 1691P/21).",
+          "detail": "HRO confirms NO 1673 or 1678 William Silvester will survives. Reading HRO 1668P/30 (Margery Sylvester of Bordean, widow, 1668 — Available on Ancestry) & 1691P/21 (Hugh Silvester of Bordean, 1691 — Available on Ancestry) is required to separate the two contemporary Williams and test the link to Elizabethan East Meon/Froxfield (1591B/70)."
         }
       ],
       "fatherId": null,
@@ -20039,9 +20063,9 @@ window.FAMILY_DATA = {
       "marriages": [],
       "researchNextStep": {
         "badge": "Parish / Archive Record",
-        "headline": "Push East Meon Into Elizabethan 1593 (Generation 14!)",
-        "citation": "Hampshire Record Office · Winchester Consistory & Archdeaconry Wills: William Silvester of East Meon (bur. 28 Jul 1673 & 23 Dec 1678)",
-        "unlocks": "Distinguishes East Meon’s two contemporary William Silvesters — proving whether Margery’s father was William (bap. 5 Oct 1634, son of Hugh), which jumps Megan’s tree to Generation 14 (Jesse Silvester, 1593)!"
+        "headline": "Read Two Bordean Silvester Wills to Untangle the Two Williams & Reach 1591!",
+        "citation": "Hampshire Record Office (Available on Ancestry) · Wills 1668P/30 (Margery Sylvester of Bordean, widow, 1668) & 1691P/21 (Hugh Silvester of Bordean, 1691)",
+        "unlocks": "HRO confirms no 1673/1678 William Silvester wills exist; reading extant Bordean wills 1668P/30 & 1691P/21 separates East Meon’s two contemporary William Silvesters (1623 Wm & Margery vs 1634 Hugh → 1593 Jesse → 1591 Froxfield)!"
       }
     },
     {
@@ -25251,6 +25275,124 @@ window.FAMILY_DATA = {
           "title": "1841 England Census — Holbeach Road, Spalding",
           "status": "Verified",
           "citation": "TNA HO107/610/9 f.6 p.5 · Rebecca Russell (20) & Elizabeth (1)"
+        }
+      ]
+    },
+    {
+      "id": "p_m_john_chace_1737",
+      "name": "John Chace (Chase)",
+      "shortName": "John Chace",
+      "sex": "M",
+      "generation": 10,
+      "branch": "garfield",
+      "side": "megan",
+      "relationToRoot": "Wife's Paternal 7× Great-Grandfather",
+      "relationToMegan": "Paternal 7× Great-Grandfather",
+      "lifespan": "m. 1737 – aft. 1749",
+      "primaryPlace": "East Meon, Hampshire",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_m_hannah_lillewhite",
+          "date": "23 May 1737",
+          "place": "All Saints, East Meon, Hampshire"
+        }
+      ],
+      "bio": "Parishioner of All Saints, East Meon, Hampshire, who married Hannah Lillewhite there on 23 May 1737 (MAR #942, PR2 5 of 5). Together they baptised five daughters at East Meon — Sarah (19 February 1737/8), Hannah (8 February 1739/40 — the sole Hannah Chase/Chace baptised in East Meon across 214 years, 1560–1774, and wife of James Rodgers), Olive (8 July 1744), Rebeccah (10 August 1746), and Susannah (7 May 1749) — before tragedy struck in May 1749 when Hannah died in childbed two days after Susannah's baptism (buried 9 May 1749) and newborn Susannah followed five days later (buried 14 May 1749). All four surviving daughters married in East Meon between 1762 and 1769. (Note: a possible earlier marriage to Anne [bur. 7 Nov 1734] and a pauper burial on 27 Feb 1775 are held pending probate resolution of East Meon's competing 1696/1698 John Chase baptisms.)",
+      "events": [
+        {
+          "year": "1737",
+          "date": "23 May 1737",
+          "type": "Marriage",
+          "place": "All Saints, East Meon, Hampshire",
+          "detail": "MAR #942 (ent 1, PR2 5 of 5): John Chace married Hannah Lillewhite at All Saints, East Meon."
+        },
+        {
+          "year": "1740",
+          "date": "8 Feb 1739/40",
+          "type": "Baptism of Daughter Hannah",
+          "place": "All Saints, East Meon, Hampshire",
+          "detail": "BAP #4432 (ent 29, PR2 5 of 5): Hannah, daughter of John Chase (alongside sisters Sarah 1737/8, Olive 1744, Rebeccah 1746, and Susannah 1749)."
+        },
+        {
+          "year": "1749",
+          "date": "9 & 14 May 1749",
+          "type": "Bereavement",
+          "place": "All Saints, East Meon, Hampshire",
+          "detail": "Wife Hannah buried 9 May 1749 (BUR #3066, PR3 1 of 3) two days after baptising newborn Susannah (7 May 1749, BAP #4674), who died five days later (BUR #3067, 14 May 1749)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "All Saints, East Meon Parish Registers (1560–1997)",
+          "status": "Verified",
+          "citation": "All Saints, East Meon PR2 5 of 5 & PR3 1 of 3 · MAR #942 (23 May 1737, John Chace & Hannah Lillewhite); BAP #4432 (8 Feb 1739/40, Hannah) & sisters (1737/8–1749); BUR #3066–3067 (9 & 14 May 1749)"
+        },
+        {
+          "title": "Candidate Lead — East Meon Chase Lineage Back to 1594 (Pending HRO Wills 1726P/17 & 1673P/09)",
+          "status": "Candidate",
+          "citation": "Competing East Meon baptisms: John, son of Nic. Chase (8 Nov 1698, BAP #3361) vs John, illegitimate son of Jane Chase (22 Nov 1696, BAP #3297 — both descending from Nicholas Chase bap. 2 Mar 1633/4 → Thomas Chase bap. 16 Dec 1602, bur. 28 Apr 1673, tailor → Edmond Chase fl. 1594–1638).",
+          "detail": "Held pending inspection of HRO 1726P/17 (Will & inventory of Nicholas Chase of East Meon, sawyer, 1726), HRO 1673P/09 (Will & inventory of Thomas Chase of East Meon, tailor, 1673 — distinguishing Thomas Chase, gent.), and the 25 Feb 1725 Bishop of Winchester licence for John Chase of East Meon & Ann Cole of Holybourne."
+        }
+      ],
+      "researchNextStep": {
+        "badge": "Parish / Archive Record",
+        "headline": "Read Two East Meon Chase Wills to Unlock the 1594 Elizabethan Line!",
+        "citation": "Hampshire Record Office (Available on Ancestry) · Wills 1726P/17 (Nicholas Chase, sawyer, 1726) & 1673P/09 (Thomas Chase, tailor, 1673) + 25 Feb 1725 Ann Cole Marriage Licence",
+        "unlocks": "Resolves the 1698 vs 1696 East Meon John Chase collision and overlapping Nicholas/Thomas generations — testing the continuous All Saints, East Meon Chase chain straight back to Edmond Chase (1594–1638)!"
+      }
+    },
+    {
+      "id": "p_m_hannah_lillewhite",
+      "name": "Hannah Chace (née Lillewhite)",
+      "shortName": "Hannah Lillewhite",
+      "sex": "F",
+      "generation": 10,
+      "branch": "garfield",
+      "side": "megan",
+      "relationToRoot": "Wife's Paternal 7× Great-Grandmother",
+      "relationToMegan": "Paternal 7× Great-Grandmother",
+      "lifespan": "m. 1737 – 1749",
+      "primaryPlace": "East Meon, Hampshire",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_m_john_chace_1737",
+          "date": "23 May 1737",
+          "place": "All Saints, East Meon, Hampshire"
+        }
+      ],
+      "bio": "Married John Chace (Chase) at All Saints, East Meon on 23 May 1737 (MAR #942, PR2 5 of 5) and bore five daughters in the parish over twelve years: Sarah (1737/8), Hannah (8 February 1739/40 — wife of James Rodgers), Olive (1744), Rebeccah (1746), and Susannah (7 May 1749). Tragically, Hannah died in childbed just two days after baptising newborn Susannah, buried at All Saints on 9 May 1749 (BUR #3066, PR3 1 of 3), with baby Susannah buried beside her five days later on 14 May 1749 (BUR #3067). (Although the Lillewhite family appeared in East Meon from 1709 [Francis Lillywhite], Hannah's own baptism is absent from East Meon registers — likely in nearby Hawkley, Priors Dean, or Buriton.)",
+      "events": [
+        {
+          "year": "1737",
+          "date": "23 May 1737",
+          "type": "Marriage",
+          "place": "All Saints, East Meon, Hampshire",
+          "detail": "MAR #942 (ent 1, PR2 5 of 5): Hannah Lillewhite married John Chace at All Saints, East Meon."
+        },
+        {
+          "year": "1740",
+          "date": "8 Feb 1739/40",
+          "type": "Baptism of Daughter Hannah",
+          "place": "All Saints, East Meon, Hampshire",
+          "detail": "Mother of Hannah Chase (BAP #4432, 8 Feb 1739/40) and sisters Sarah (1737/8), Olive (1744), Rebeccah (1746), and Susannah (7 May 1749)."
+        },
+        {
+          "year": "1749",
+          "date": "9 May 1749",
+          "type": "Burial",
+          "place": "All Saints, East Meon, Hampshire",
+          "detail": "BUR #3066 (ent 6, PR3 1 of 3): Hannah Chase buried two days after the baptism of newborn Susannah (7 May, buried 14 May 1749) — childbed death."
+        }
+      ],
+      "sources": [
+        {
+          "title": "All Saints, East Meon Parish Registers (1560–1997)",
+          "status": "Verified",
+          "citation": "All Saints, East Meon PR2 5 of 5 & PR3 1 of 3 · MAR #942 (23 May 1737); BAP #4432 (8 Feb 1739/40) & BAP #4674 (7 May 1749); BUR #3066 (9 May 1749) & BUR #3067 (14 May 1749)"
         }
       ]
     }
@@ -32073,7 +32215,7 @@ window.FAMILY_DATA = {
       "plateExcerpt": "31 Mar 1661: Margery, daughter of William Silvester (PR1 2 of 2, #1) · 6 May 1686: William Norman buried (PR2 1 of 5, #4) · 15 Jul 1804: John Norman, Eastmeon, Glazier.",
       "summary": "Primary transcripts of the All Saints, East Meon parish registers push Megan's paternal line back to Generation 12 (William Silvester, 1661), verify the early burial of William Norman just sixteen months after his son's baptism (1686), and reveal that G9 John Norman (1714–1804) — like his son Joseph — was a village Glazier.",
       "citation": "All Saints, East Meon Parish Registers (PR1 2 of 2 #1, 31 Mar 1661; PR2 1 of 5 #4, 6 May 1686; PR3 3 of 3, 15 Jul 1804 & #11, 22 Sep 1807)",
-      "parsedOriginal": "ALL SAINTS, EAST MEON — BAPTISMS & BURIALS\n\n• 31 Mar 1661 (PR1 2 of 2, #1): Margery, dau of William Silvester [also Mary 5 Jan 1663; Sarah 19 Dec 1671]\n• 16 Jan 1682 (PR2): William Norman & Margery Silvester married\n• 23 Nov 1682 (PR2 1 of 5, #9): Sarah, dau of William Norman\n• 8 Jan 1685: William, son of William Norman\n• 6 May 1686 (PR2 1 of 5, #4): William Norman buried\n• 15 Jul 1804 (PR3 3 of 3): John Norman, Eastmeon, Glazier — buried\n• 22 Sep 1807 (PR3 3 of 3, #11): Elizabeth Norman, Eastmeon, Widow — buried",
+      "parsedOriginal": "ALL SAINTS, EAST MEON — BAPTISMS & BURIALS\n\n• 31 Mar 1661 (BAP #2436, PR1 2 of 2, #1): Margery, dau of William Silvester [Audit note: 1662/3–1671 East Meon baptisms to 'William Silvester' — incl. two daughters named Mary on 5 Jan 1662/3 & 10 Nov 1665 with zero intervening burial — span TWO contemporary William Silvesters]\n• 16 Jan 1681/2 (MAR #652, PR2 1 of 5): William Norman & Margery Silvester married\n• 23 Nov 1682 (BAP #2981, PR2 1 of 5, #9): Sarah, dau of William Norman\n• 8 Jan 1684/5 (BAP #3039, PR2 1 of 5, #25): William, son of William Norman\n• 6 May 1686 (BUR #1916, PR2 1 of 5, #4): William Norman buried [cf. HRO 1686AD/072]\n• 15 Jul 1804 (PR3 3 of 3): John Norman, Eastmeon, Glazier — buried\n• 22 Sep 1807 (PR3 3 of 3, #11): Elizabeth Norman, Eastmeon, Widow — buried",
       "parsedModern": "Direct parish register evidence replaces earlier secondary notes on Margery Silvester's 1661 baptism, proving her father William Silvester as Megan's 9× Great-Grandfather (G12) and revealing a multi-generation Norman glazing craft in Georgian East Meon.",
       "personIds": [
         "p_m_william_silvester_em",
@@ -34492,6 +34634,43 @@ window.FAMILY_DATA = {
         "art_1906_eliza_woodhead_reighton_bap",
         "art_1965_buckrose_convergence",
         "art_photo_bridlington_priory"
+      ]
+    },
+    {
+      "id": "art_m_1737_1749_east_meon_chace_lillewhite",
+      "title": "1737–1749 All Saints, East Meon: John Chace & Hannah Lillewhite — Baptism & Childbed Tragedy",
+      "date": "23 May 1737 – 14 May 1749",
+      "recordType": "Parish Register",
+      "category": "parish",
+      "branch": "garfield",
+      "side": "megan",
+      "place": "All Saints Church, East Meon, Hampshire",
+      "plateHeading": "All Saints, East Meon — Chace & Lillewhite (PR2 & PR3, 1737–1749)",
+      "plateExcerpt": "23 May 1737: John Chace & Hannah Lillewhite · 8 Feb 1739/40: Hannah, dau of John Chase (sole Hannah Chase 1560–1774) · 9 May 1749: Hannah Chase buried (2 days after newborn Susannah).",
+      "summary": "Complete 1560–1997 transcripts of All Saints, East Meon unlock Megan's Generation 10 ancestors John Chace and Hannah Lillewhite — proving that Hannah Chace (wife of James Rodgers) was the sole Hannah Chase baptised in East Meon across 214 years (8 February 1739/40) and resolving the 9 May 1749 Hannah Chase burial as mother Hannah's childbed death two days after baptising newborn Susannah.",
+      "citation": "All Saints, East Meon Parish Registers (PR2 5 of 5: MAR #942, BAP #4432; PR3 1 of 3: BAP #4674, BUR #3066–3067)",
+      "parsedOriginal": "ALL SAINTS, EAST MEON — CHACE / CHASE FAMILY (PR2 5 of 5 & PR3 1 of 3)\n\n• 23 May 1737 (MAR #942, ent 1): John Chace & Hannah Lillewhite married\n• 19 Feb 1737/8: Sarah, dau of John Chase baptised (m. Thomas Blackman 24 Jul 1763)\n• 8 Feb 1739/40 (BAP #4432, ent 29): Hannah, dau of John Chase baptised [sole Hannah Chase/Chace in East Meon 1560–1774; m. James Rodgers 17 Oct 1762]\n• 8 Jul 1744: Olive, dau of John Chase baptised (m. John Sparshatt 10 Apr 1769)\n• 10 Aug 1746: Rebeccah, dau of John Chase baptised (m. Richard Newland 6 Jul 1766)\n• 7 May 1749 (BAP #4674, ent 7): Susannah, dau of John Chase baptised\n• 9 May 1749 (BUR #3066, ent 6): Hannah Chase buried [mother dying in childbed 2 days post-baptism]\n• 14 May 1749 (BUR #3067, ent 7): Susannah Chase buried [newborn dying 5 days later]",
+      "parsedModern": "Pushes Megan's Rogers–Chace line back to Generation 10 (1737) inside All Saints, East Meon while opening a documented probate frontier (HRO 1726P/17 & 1673P/09) toward East Meon's Elizabethan Chase family (1594).",
+      "personIds": [
+        "p_m_john_chace_1737",
+        "p_m_hannah_lillewhite",
+        "p_m_hannah_chace",
+        "p_m_james_rodgers"
+      ],
+      "topics": [
+        {
+          "label": "Sole 214-Year Match",
+          "detail": "Hannah Chase (8 Feb 1739/40) is the only Hannah Chase/Chace baptised in East Meon between 1560 and 1774."
+        },
+        {
+          "label": "May 1749 Childbed Tragedy",
+          "detail": "Synchronised baptism (7 May) and burial dates (9 & 14 May 1749) decisively identify BUR #3066 as mother Hannah Lillewhite rather than her 9-year-old daughter."
+        }
+      ],
+      "compareIds": [
+        "art_m_1751_1804_east_meon_norgate_rogers",
+        "art_m_1661_east_meon_silvester_norman",
+        "art_m_photo_east_meon"
       ]
     }
   ],
