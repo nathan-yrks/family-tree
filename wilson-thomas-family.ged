@@ -46,14 +46,14 @@
 1 FAMS @F1@
 1 NOTE Youngest of four daughters (and fourth of five children) born to Allan Charles Thomas and Joyce Webb, raised in Driffield, East Riding of Yorkshire. Her late-1971 Buckrose civil birth registration unlocked the Webb maternal maiden name and bridged the Thomas line from Hull back into fourteen generations of Yorkshire and Norfolk parish registers. Married Mark Anthony Wilson at All Saints Church, Driffield in August 1995 (given away by uncle Colin Thomas, with brother Nigel as usher).
 0 @I6@ INDI
-1 NAME Allan J /Wilson/
+1 NAME Allan John ("Alan") /Wilson/
 1 SEX M
 1 BIRT
 2 DATE Q2 (APR–JUN) 1945
 2 PLAC Buckrose, East Riding of Yorkshire
 1 FAMC @F4@
 1 FAMS @F2@
-1 NOTE Born in Buckrose, East Riding of Yorkshire in the spring of 1945 as World War II ended in Europe, the eldest child of Stanley L Wilson and Jean Brookes Brigham. Known in the family as Alan Wilson, he married fellow Buckrose native Doreen Allison in 1965; the young couple spent the late 1960s and early 1970s in Wiltshire (Marlborough and Swindon) before returning to Yorkshire.
+1 NOTE Born in Buckrose, East Riding of Yorkshire in the spring of 1945 as World War II ended in Europe, the eldest of three children of Stanley L Wilson and Jean Brookes Brigham (exhaustive 1943–1965 GRO sweep confirms siblings Margaret A and Lawrence M only). Registered as Allan J Wilson — with his full published name Allan John Wilson recorded in the 3 August 1995 Bridlington Free Press notice of son Mark's Driffield wedding — and known in the family as Alan Wilson, he married fellow Buckrose native Doreen Allison in 1965; the young couple spent the late 1960s and early 1970s in Wiltshire (Marlborough and Swindon) before returning to Yorkshire.
 0 @I7@ INDI
 1 NAME Doreen /Allison/
 1 SEX F
@@ -62,7 +62,7 @@
 2 PLAC Buckrose, East Riding of Yorkshire
 1 FAMC @F5@
 1 FAMS @F2@
-1 NOTE Discovery highlight: Nathan began without knowing his paternal grandmother's maiden name — GRO civil records revealed she was born Doreen Allison in Buckrose in early 1945, youngest daughter of George Stellings Allison and Eliza Margaret Woodhead. Her family connects straight into Victorian coastal Yorkshire across Flixton, Reighton, Hunmanby, Speeton, and Beverley.
+1 NOTE Discovery highlight: Nathan began without knowing his paternal grandmother's maiden name — GRO civil records revealed she was born Doreen Allison in Buckrose in early 1945, youngest of eight children of Farm Labourer and WWI RASC veteran George Stellings Allison and Eliza Margaret Woodhead. Her family connects straight into Victorian coastal Yorkshire across Flixton, Reighton, Hunmanby, Speeton, and Beverley. Married Allan John ('Alan') Wilson in Buckrose in spring 1965.
 0 @I8@ INDI
 1 NAME Allan Charles /Thomas/
 1 SEX M
@@ -100,38 +100,39 @@
 2 DATE 5 APR 1920
 2 PLAC Bridlington, East Riding of Yorkshire
 1 DEAT
-2 DATE Q1 (JAN–MAR) 1997
+2 DATE 7 JAN 1997
 2 PLAC Bridlington, Yorkshire
 1 FAMC @F8@
 1 FAMS @F4@
-1 NOTE Born on 5 April 1920 in Bridlington, daughter of Thomas Matthew Brigham and Nora Moore Fletcher. She married Stanley L Wilson in Buckrose in early 1943 and lived her entire 76 years along the East Riding coast, passing away in Bridlington in early 1997 — just a few months before her great-grandson Nathan was born.
+1 NOTE Born on 5 April 1920 in Bridlington, elder child of General Joinery Contractor and WWI/WWII officer Thomas Matthew Brigham and Nora Moore Fletcher (with younger brother Guy Brooks Brigham, b. 6 December 1921, Joiner). Working as a Shoe Trade Shop Assistant at the family home of 5 Marshall Avenue, Bridlington in 1939, she married Stanley L Wilson in Buckrose in early 1943 and lived her entire 76 years along the East Riding coast, passing away in Bridlington on 7 January 1997 — just six months before her great-grandson Nathan was born (HMCTS Administration granted at Newcastle Upon Tyne on 15 August 1997, Ref 9781806222).
 0 @I12@ INDI
 1 NAME George Stellings /Allison/
 1 SEX M
+1 OCCU Farm Labourer (1921 Reighton & 1939 Speeton); Driver, R.A.S.C. (WWI #T2/13508)
 1 BIRT
 2 DATE 1 DEC 1895
-2 PLAC Scarborough, Yorkshire
+2 PLAC Flixton (Scarborough district), Yorkshire
 1 DEAT
 2 DATE Q1 (JAN–MAR) 1976
 2 PLAC Bridlington, Yorkshire
 1 FAMC @F9@
 1 FAMS @F5@
-1 NOTE Born on 1 December 1895 in Scarborough, carrying his grandmother Maria Stellings's distinctive maiden surname as a middle name. He lost his mother Mary Eliza Biggins when he was just five years old (1900), married Bridlington-born Eliza Margaret Woodhead in early 1923, and lived to age 80 in Bridlington. Verified pedigree collapse: St Peter's Reighton records and the 1871 Hunmanby census prove that when George married Eliza Margaret Woodhead in Q1 1923 Bridlington, he wed his own first cousin — his mother Mary Eliza Biggins (1863) and Eliza Margaret's mother Annie Ellen Biggins (1865) were sisters raised side-by-side at Bake House Yard, Hunmanby!
+1 NOTE Born on 1 December 1895 in Scarborough (Flixton), carrying his grandmother Maria Stellings's distinctive maiden surname as a middle name. Losing his mother Mary Eliza Biggins when he was just five years old (1900), he served in the First World War as Driver T2/13508 in the Royal Army Service Corps (earning the British War Medal and Victory Medal, TNA WO 329/1967 & WO 372/1). On the 1921 Census in Reighton (RG15/23878 Sch 41) he was recorded as a Farm Labourer for employer Tom Chapman of Moor House — enumerated as 'Cousin' in the household of Eliza's older sister Rose Hannah Chapman (née Woodhead), powerfully cementing the verified Reighton pedigree collapse! He married his first cousin Eliza Margaret Woodhead at St Peter's Church, Reighton in early 1923 (YorkshireBMD C16SC/1/143), farmed at 1 Council Houses, Speeton on the 1939 Register (RG101/3191C/009/39 Sch 211), and with Eliza raised seven surviving children of eight born (Fred, Mabel, Edith, George Stanley, Thomas Gordon, Audrey, Margaret May, and Doreen) before dying in Bridlington in early 1976 aged 80.
 0 @I13@ INDI
 1 NAME Eliza Margaret /Woodhead/
 1 SEX F
 1 BIRT
 2 DATE 3 JUN 1906
-2 PLAC Bridlington, East Riding of Yorkshire
+2 PLAC Reighton (Bridlington district), East Riding of Yorkshire
 1 DEAT
-2 DATE Q1 (JAN–MAR) 1993
-2 PLAC Bridlington, Yorkshire
+2 DATE 13 NOV 1993
+2 PLAC St Columba Road, Bridlington, East Riding of Yorkshire
 1 CHR
 2 DATE 1 JUL 1906
 2 PLAC St Peter, Reighton, East Riding of Yorkshire
 1 FAMC @F10@
 1 FAMS @F5@
-1 NOTE Major archival discovery & pedigree-collapse breakthrough! Born on 3 June 1906 in Reighton (registered Bridlington Vol 9d p.377) and baptised on 1 July 1906 at St Peter's, Reighton ('Eliza Margaret d/o William and Ellen Woodhead', Reighton Parish Magazine p. 89). Primary parish registers corrected an earlier index assumption: Eliza Margaret and her brothers Hardy Taylor (1899) and George William (1903) were children of Reighton labourer William Woodhead and Hunmanby-born Annie Ellen Biggins — NOT William's older brother Joseph. Because Annie Ellen Biggins was the sister of Mary Eliza Biggins (mother of George Stellings Allison Jr), Eliza Margaret's 1923 marriage to George Stellings Allison was a first-cousin union uniting two strands of the Hunmanby Biggins & Deighton family — explaining why Eliza Margaret carried the exact forenames of her great-grandmother Eliza Margaret Jackson! She lived to age 86 in Bridlington.
+1 NOTE Major archival discovery & pedigree-collapse breakthrough! Born on 3 June 1906 in Reighton (registered Bridlington Vol 9d p.377) and baptised on 1 July 1906 at St Peter's, Reighton ('Eliza Margaret d/o William and Ellen Woodhead', Reighton Parish Magazine p. 89). Primary parish registers corrected an earlier index assumption: Eliza Margaret and her brothers Hardy Taylor (1899) and George William (1903) were children of Reighton labourer William Woodhead and Hunmanby-born Annie Ellen Biggins — NOT William's older brother Joseph. Because Annie Ellen Biggins was the sister of Mary Eliza Biggins (mother of George Stellings Allison Jr), Eliza Margaret's Q1 1923 wedding to George Stellings Allison at St Peter's Church, Reighton (YorkshireBMD C16SC/1/143) was a first-cousin union uniting two strands of the Hunmanby Biggins & Deighton family — explaining why Eliza Margaret carried the exact forenames of her great-grandmother Eliza Margaret Jackson! Known fondly as 'Maggie', she raised seven surviving children (of eight born: Fred, Mabel, Edith, Stanley, Gordon, Audrey, Margaret, and Doreen) at 1 Council Houses, Speeton (1939 Register) and later in Bridlington. She died peacefully at home on St Columba Road, Bridlington on 13 November 1993, aged 87; following a funeral service at Bridlington Priory on 19 November 1993 she was interred at Bridlington Cemetery.
 0 @I14@ INDI
 1 NAME Henry /Thomas/
 1 SEX M
@@ -164,52 +165,46 @@
 1 BIRT
 2 DATE 10 JUN 1904
 2 PLAC Yorkshire (1911 candidate: Hull)
+1 DEAT
+2 DATE 17 JAN 1991
+2 PLAC Lombrand, Tennyson Avenue, Bridlington, East Riding of Yorkshire
 1 FAMS @F7@
-1 NOTE Married Driffield-born Mary Amelia Turner in Bridlington at the end of 1933. Together they raised a lively family of seven children — David, Rose, June, Joyce, Nancy, Jean, and Dorothy — spanning the Bridlington and Buckrose district boundary change of 1937. The 1939 Register at 54a High Street, Bridlington (RG101/3175E/017/22 Sch 181) locks his exact birth date to 10 June 1904 and occupation to General Labourer alongside wife Mary A Webb and children David (20 Feb 1934) and June A (18 Jun 1937). A compelling 1911 Census candidate appears right in Bridlington at Anchor Yard, Quay Road (RG14/28893 SN 171): six-year-old boarder 'Tom Webb' (b. c.1905 Hull) lodging with bricklayer's labourer Henry & Edith Mary Coulson (kept strictly as candidate pending the Q4 1933 marriage certificate!).
+1 NOTE Married Driffield-born Mary Amelia Turner in Bridlington at the end of 1933. Together they raised a lively family of seven verified children — David, Rosemary ('Rose'), June, Joyce, Nancy, Jean, and Dorothy — spanning the Bridlington and Buckrose district boundary change of 1937. The 1939 Register at 54a High Street, Bridlington (RG101/3175E/017/22 Sch 181) locks his exact birth date to 10 June 1904 and occupation to General Labourer alongside wife Mary A Webb and children David (20 Feb 1934), June A (18 Jun 1937), Joyce (9 Jul 1939), and one closed child line (Rosemary, b. Q1 1936). Outliving Mary Amelia by twenty-six years, Thomas died peacefully in hospital in Bridlington on 17 January 1991 aged 86 (of Lombrand, Tennyson Avenue, Bridlington) and was interred at Bridlington Cemetery on 22 January 1991. A 1911 Census candidate appears right in Bridlington at Anchor Yard, Quay Road (RG14/28893 SN 171): six-year-old boarder 'Tom Webb' (b. c.1905 Hull) lodging with Henry & Edith Mary Coulson (unattached pending the Q4 1933 marriage certificate, as the 1921 Coulson household RG15/23865 Sch 152 no longer included Tom Webb).
 0 @I17@ INDI
 1 NAME Mary Amelia /Turner/
 1 SEX F
 1 OCCU Domestic Day Girl (1921 Kilham, age 14)
 1 BIRT
-2 DATE Q3 (JUL–SEP) 1906
-2 PLAC Driffield, East Riding of Yorkshire
-1 DEAT
-2 DATE Q3 (JUL–SEP) 1964
-2 PLAC Buckrose, East Riding of Yorkshire
-1 BIRT
 2 DATE 29 JUN 1906
 2 PLAC Hutton, Hutton Cranswick (Driffield), East Riding of Yorkshire
+1 DEAT
+2 DATE 30 AUG 1964
+2 PLAC 7 Jameson Road, Bridlington (Buckrose district), East Riding of Yorkshire
 1 CHR
 2 DATE 12 AUG 1906
 2 PLAC St Peter, Hutton Cranswick, East Riding of Yorkshire
 1 FAMC @F13@
 1 FAMS @F7@
-1 NOTE Born in the market town of Great Driffield on the Yorkshire Wolds in the summer of 1906, Mary Amelia Turner married Thomas Webb in Bridlington in late 1933. She raised seven children in the Bridlington and Buckrose area before passing away in Buckrose in the summer of 1964, aged 58. MAJOR BREAKTHROUGH: St Peter's, Hutton Cranswick baptism register reveals Mary Amelia was born on 29 June 1906 in Hutton and baptised on 12 August 1906, daughter of labourer Charles Turner and Cranswick native Elizabeth Ann Bewell (who wed at St Peter's on 16 October 1898). Her childhood was marked by stark tragedy: her father Charles was buried on 8 October 1911 aged 44 when Mary Amelia was five, her mother Elizabeth Ann was buried on 29 August 1913 aged 41 when she was seven, and her maternal grandmother Elizabeth Davison Bewell died eight months later in April 1914. Orphaned by age seven, Mary Amelia grew up to marry Thomas Webb in Bridlington (1933) and build a large seven-child family of her own. The 1911 Hutton Cranswick Census (RG14/28856 SN 59) shows four-year-old Mary Amelia with both parents and five siblings, while the newly uncovered 1921 Census in Kilham (RG15/23860 Sch 8) captures fourteen-year-old orphaned Mary Turner working as a 'Domestic Day Girl' for farmer T. Hornby while living with farm labourer George & Mary Scott — in the very Wolds village where her grandmother Elizabeth Davison had been baptised in 1837!
+1 NOTE Born on 29 June 1906 in Hutton (Hutton Cranswick, Driffield district) and baptised on 12 August 1906 at St Peter's, Hutton Cranswick, daughter of labourer Charles Turner and Cranswick native Elizabeth Ann Bewell (who wed at St Peter's on 16 October 1898). Her childhood was marked by stark tragedy: her father Charles was buried on 8 October 1911 aged 44 when Mary Amelia was five, her mother Elizabeth Ann was buried on 29 August 1913 aged 41 when she was seven, and her maternal grandmother Elizabeth Davison Bewell died eight months later in April 1914. Enumerated aged 4 with parents and five siblings on the 1911 Hutton Cranswick Census (RG14/28856 SN 59) and at age 14y 3m as a 'Domestic Day Girl' in Kilham (1921 Census, RG15/23860 Sch 8), she married Thomas Webb in Bridlington in late 1933 and built a devoted seven-child family of her own (David, Rosemary, June, Joyce, Nancy, Jean, and Dorothy). She passed away on 30 August 1964 aged 58 (of 7 Jameson Road, Bridlington), resting at Brigham's Chapel of Repose prior to her funeral service at Bridlington Priory Church on 2 September 1964.
 0 @I18@ INDI
 1 NAME Thomas Matthew /Brigham/
 1 SEX M
 1 OCCU General Joinery Contractor (Manor St, Bridlington) · Lt., Regular Army Reserve of Officers (#46532)
 1 BIRT
-2 DATE Q1 (JAN–MAR) 1892
+2 DATE 21 JAN 1892
 2 PLAC Beverley, East Riding of Yorkshire
-1 DEAT
-2 DATE Q2 (APR–JUN) 1958
-2 PLAC Buckrose, East Riding of Yorkshire
 1 DEAT
 2 DATE 31 MAR 1958
 2 PLAC 5 Marshall Avenue, Bridlington, Yorkshire
 1 FAMC @F14@
 1 FAMS @F8@
-1 NOTE Born in Beverley in early 1892 — the very same quarter his farmer grandfather Matthew Brigham died at Potterdown Hill Farm, Nunburnholme — Thomas Matthew Brigham carried the names of both his grandfathers (retired schoolmaster Thomas Brooks and yeoman farmer Matthew Brigham). Enumerated at age 9 in Nunburnholme (1901) alongside his 86-year-old grandfather Thomas Brooks, he married Bridlington-born Nora Moore Fletcher in summer 1919 and passed his mother's maiden name on to daughter Jean Brookes Brigham (1920). 1933 & 1958 National Probate Calendars unlock his trade, home address, exact death date, and estate: a skilled Joiner who lived at the Brigham family home of 5 Marshall Avenue, Bridlington (administering both his parents' estates in 1933). Thomas Matthew died on 31 March 1958, leaving an estate of £4,017 4s. 3d. to his widow Nora Moor Brigham. The 1921 Census and 1939 Register at 5 Marshall Avenue, Bridlington (RG101/3176G/015/17) reveal his Manor Street joinery contracting business, his exact birth date (21 January 1892), and a striking military marginal note: 'Lieutenant Reg. Army Reserve of Officers No. 46532'.
+1 NOTE Born on 21 January 1892 in Beverley — the very same quarter his farmer grandfather Matthew Brigham died at Potterdown Hill Farm, Nunburnholme — Thomas Matthew Brigham carried the names of both his grandfathers (retired schoolmaster Thomas Brooks and yeoman farmer Matthew Brigham). Enumerated at age 9 in Nunburnholme (1901) alongside his 86-year-old grandfather Thomas Brooks, he served as a commissioned officer across BOTH World Wars (#46532): commissioned Temp. 2nd Lt. in May 1917, promoted Lieutenant in the Machine Gun Corps in October 1918 (also noted as 'Lieut. Thomas Matthew Brigham, 6th East Yorks., 5 Marshall-avenue, Bridlington' in the 27 June 1919 Bridlington Free Press), appointed to the Regular Army Reserve of Officers in 1921, recalled for WWII with the Green Howards (Jan 1940), transferred to the Pioneer Corps (Apr 1940), and finally relinquishing his commission on age limit in July 1947 (seven London Gazette notices, 1917–1947). Married Bridlington-born Nora Moore Fletcher in summer 1919, ran his Manor Street joinery contracting business from 5 Marshall Avenue, Bridlington (1921 Census & 1939 Register, alongside children Jean Brookes and joiner son Guy Brooks Brigham), and died on 31 March 1958 leaving £4,017 4s. 3d. to widow Nora Moor Brigham.
 0 @I19@ INDI
 1 NAME Nora Moore /Fletcher/
 1 SEX F
 1 BIRT
-2 DATE Q2 (APR–JUN) 1892
+2 DATE 29 APR 1892
 2 PLAC Bridlington, East Riding of Yorkshire
-1 DEAT
-2 DATE Q3 (JUL–SEP) 1965
-2 PLAC Buckrose, East Riding of Yorkshire
 1 DEAT
 2 DATE 31 JUL 1965
 2 PLAC The Lloyd Hospital, Bridlington (of 5 Marshall Avenue, Bridlington)
@@ -1011,15 +1006,15 @@
 1 FAMC @F62@
 1 NOTE Older brother of Leon Jonathan Garfield, born in Worthing, West Sussex in spring 1965 shortly before the family settled across the county border in Gosport, Hampshire. Named alongside Leon in their parents Loz and Sonia Garfield's 50th Golden Wedding announcement in the Hampshire Chronicle (2009).
 0 @I93@ INDI
-1 NAME Laurence J /Garfield/
+1 NAME Laurence J ('Loz') /Garfield/
 1 SEX M
-1 OCCU Traditional Jazz Clarinetist & Tenor Saxophonist
+1 OCCU Cpl., Royal Engineers (1959); Sales Engineer (1974); Traditional Jazz Clarinetist & Tenor Saxophonist
 1 BIRT
 2 DATE Q1 (JAN–MAR) 1937
 2 PLAC Chichester, West Sussex
 1 FAMC @F63@
 1 FAMS @F62@
-1 NOTE Born in Chichester, West Sussex in early 1937 (indexed in the GRO with a double-L clerical typo as 'Llaurence J Garfield', mother's maiden name Hatt) to John Garfield and Margery Christabell Hatt — very likely named after his maternal uncle Laurie Vincent Hatt (1908–1975). Married Sonia Burl Gwenlan Clarke in Chichester in autumn 1959; they celebrated 50 years of marriage in October 2009 and remained devoted partners until Sonia's passing in April 2020. Known across southern England and Europe as 'Loz' Garfield, he enjoyed a distinguished decades-long career as a traditional New Orleans jazz clarinetist and tenor saxophonist — performing and recording with Cuff Billett's New Europa Jazz Band (including their live archival album 'At Last!', recorded April 1993 and issued on Upbeat Recordings URCD329, and tours to Switzerland's Ascona and Arosa Jazz Festivals), Acoustic Jass, Solent City Jazzmen, and Crescent City Jazzband at legendary venues including The Concorde Club (Eastleigh), Gosport Jazz Club, and Salisbury Jazz Club. Contemporary British Newspaper Archive features extend Loz's documented performing career back to 1960: the 13 April 1960 Portsmouth Evening News (p.12, with band photo!) praised his Solent City Jazzmen for 'authentic New Orleans jazz' at the Summa Cum Laude Jazz Club, followed by a 1 February 1974 Reading Evening Post (p.9) Basingstoke trad-jazz feature.
+1 NOTE Born in Chichester, West Sussex in early 1937 (indexed in the GRO with a double-L clerical typo as 'Llaurence J Garfield', mother's maiden name Hatt) as the only child of John Garfield and Margery Christabell Hatt — very likely named after his maternal uncle Laurie Vincent Hatt (1908–1975). While serving as Corporal in the Royal Engineers stationed at Southampton, he married Sonia Burl Gwenlan Clarke at Bosham Parish Church on 31 October 1959, with a reception for about eighty guests at the Sussex Barn, Fishbourne (Bognor Regis Observer, 6 November 1959); they celebrated 50 years of marriage in October 2009 and remained devoted partners until Sonia's passing in April 2020. Alongside his day-job career as a Sales Engineer (profiled in the 1 February 1974 Reading Evening Post), he became renowned across southern England and Europe as 'Loz' Garfield, a traditional New Orleans jazz clarinetist and tenor saxophonist — performing from the Solent City Jazzmen (1959–1960, Portsmouth Evening News 13 April 1960 p.12, with band photograph) through Cuff Billett's New Europa Jazz Band (including their live April 1993 archival album 'At Last!', released on Upbeat Recordings URCD329 on 8 September 2023, and tours to Switzerland's Ascona and Arosa Jazz Festivals), Acoustic Jass, and Crescent City Jazzband at The Concorde Club (Eastleigh), Gosport Jazz Club, and Salisbury Jazz Club.
 0 @I94@ INDI
 1 NAME Sonia Burl Gwenlan /Garfield/
 1 SEX F
@@ -1031,19 +1026,20 @@
 2 PLAC Horton Heath, Hampshire
 1 FAMC @F64@
 1 FAMS @F62@
-1 NOTE Born in Uxbridge, Middlesex in April 1937 as Sonia Burl Gwenlan Clarke, eldest child of James G Clarke and Welsh-born Dorothy Annie Gwenlan — carrying her mother's rare Monmouthshire surname 'Gwenlan' right in her middle name. Her family moved from Uxbridge to Chichester, West Sussex between 1939 and early 1941, where her younger siblings Eileen and Russell were born and where she met and married Laurence ('Loz') Garfield in late 1959. Together for over sixty years, they raised sons Jason and Leon in West Sussex and Hampshire. Sonia passed away peacefully on 21 April 2020, aged 83, at Home Park Nursing Home, Horton Heath, Hampshire.
+1 NOTE Born in Uxbridge, Middlesex in April 1937 as Sonia Burl Gwenlan Clarke, eldest of four children of RAF airman James George Clarke and Welsh-born Dorothy Annie Gwenlan — carrying her mother's rare Monmouthshire surname 'Gwenlan' right in her middle name. Her family moved from Uxbridge to Chichester and Bognor Regis, West Sussex between 1939 and early 1941, where her younger siblings Eileen and Russell were born. On 31 October 1959 she married Cpl. Laurence ('Loz') Garfield, R.E. at Bosham Parish Church (given away by her uncle Mr. Gwenlan, with a reception for eighty guests at the Sussex Barn, Fishbourne). Together for over sixty years, they raised sons Jason and Leon in West Sussex and Hampshire. Sonia passed away peacefully on 21 April 2020, aged 83, at Home Park Nursing Home, Horton Heath, Hampshire (HMCTS Probate granted 7 November 2020, Ref 1603208904059118).
 0 @I95@ INDI
 1 NAME John /Garfield/
 1 SEX M
+1 OCCU Brewery Lorry Driver Mate (Heavy Worker, 1939 Register)
 1 BIRT
 2 DATE 17 APR 1912 (Q2 REG.)
 2 PLAC Kidderminster, Worcestershire
 1 DEAT
 2 DATE 4 JAN 1995
-2 PLAC Bosham, Chichester, West Sussex
+2 PLAC 6 Williams Road, Bosham, Chichester, West Sussex
 1 FAMC @F65@
 1 FAMS @F63@
-1 NOTE Born on 17 April 1912 in Kidderminster, Worcestershire to George Garfield and Hampshire-born Mary Mabel Norgate. Between 1912 and 1919 — spanning the First World War — his parents relocated south to Westbourne and Bosham on Chichester Harbour, where his younger brother Leslie was born in 1919 and where his father George died in early 1923 when John was just ten years old. In spring 1936 John married local West Dean woman Margery Christabell Hatt in Chichester; they raised their son Laurence ('Loz') in the Chichester district. John lived out his long retirement in the harbourside village of Bosham, dying on 4 January 1995 aged 82.
+1 NOTE Born on 17 April 1912 in Kidderminster, Worcestershire to Royal Garrison Artillery veteran George Garfield and Hampshire-born Mary Mabel Norgate. Between 1912 and 1919 — spanning the First World War — his parents relocated south to Westbourne and Bosham on Chichester Harbour, where his younger brother Leslie was born in 1919 and where his father George died in early 1923 when John was ten years old. On 11 April 1936 John married Margery Christabell Hatt (of 29 Lewis Road, Chichester) at Portfield Church, Chichester (Chichester Observer, 22 April 1936 p.1). Recorded on the 1939 Register at 4 Green Lane, Chichester (RG101/2582C/002/15 Sch 6) as a Brewery Lorry Driver Mate (Heavy Worker) alongside Margery and one closed child line, confirming Laurence ('Loz') as their only child (backed by an exhaustive 1935–1960 GRO sweep). Later residing at 2 North Road (1959) and 6 Williams Road in Bosham, John died on 4 January 1995 aged 82.
 0 @I96@ INDI
 1 NAME Margery Christabell /Hatt/
 1 SEX F
@@ -1063,20 +1059,24 @@
 1 BIRT
 2 DATE 5 JUL 1911
 2 PLAC England
+1 DEAT
+2 DATE Q2 (APR–JUN) 1973
+2 PLAC Worthing, West Sussex
 1 FAMS @F64@
-1 NOTE Megan's paternal great-grandfather — brought dramatically out of the shadows by the 1939 Register and 1945 British Newspaper Archive! Enumerated at 288 Windsor Avenue, Hillingdon, Uxbridge on 29 September 1939 (RG101/0939A/021/22), James George Clarke (exact DOB 5 July 1911) was serving as Royal Air Force Leading Aircraftman #571383 alongside Dorothy A Clarke, their two young children, and widowed Mary A Clarke (born 23 May 1875, Private Means — his prime candidate mother, pending certificate confirmation!). On 28 December 1945, both the Buckinghamshire Advertiser (p.5) and Uxbridge & West Drayton Gazette (p.5) reported his Uxbridge summons for bigamy after it emerged he had previously married Margaret Ada Bowden in Portsmouth (Q4 1933 Vol 2b p.1396) prior to marrying Dorothy Annie Gwenlan in Uxbridge (Q1 1937 Vol 3a p.200) — drawing Dorothy's heartfelt courtroom pledge: 'He has been an excellent husband and an excellent father: It is my wish to go through a proper ceremony of marriage with him.'
+1 NOTE Megan's paternal great-grandfather — brought dramatically out of the shadows by the 1939 Register, 1945–1959 newspapers, and civil death records! Enumerated at 288 Windsor Avenue, Hillingdon, Uxbridge on 29 September 1939 (RG101/0939A/021/22–25), James George Clarke (exact DOB 5 July 1911) was serving as Royal Air Force Leading Aircraftman #571383 alongside Dorothy A Clarke, their two young children, and widowed Mary A Clarke (born 23 May 1875, Private Means — his prime candidate mother, pending certificate confirmation). On 28 December 1945, the Buckinghamshire Advertiser and Uxbridge & West Drayton Gazette (p.5) reported that he pleaded guilty at Uxbridge Court to bigamy — having married Margaret Ada Bowden in Portsmouth (Q4 1933 Vol 2b p.1396) prior to his January 1937 Uxbridge wedding to Dorothy Annie Gwenlan (Q1 1937 Vol 3a p.200) — and was committed for trial to the Central Criminal Court (Old Bailey), drawing Dorothy's heartfelt courtroom pledge: 'He has been an excellent husband and an excellent father: It is my wish to go through a proper ceremony of marriage with him.' Though he and Dorothy never legally remarried (her 1957 death certificate records her as 'Spinster'), James remained in West Sussex, named alive 'of Bognor Regis' in daughter Sonia's 6 November 1959 Bosham wedding report, and died in Worthing, West Sussex in Q2 1973 aged 61 (GRO Vol 5H, p.2301, exact printed DOB 5 July 1911 — sole nationwide match).
 0 @I98@ INDI
 1 NAME Dorothy Annie /Gwenlan/
 1 SEX F
+1 OCCU Chemists' Assistant (1957 Certified GRO Death Certificate)
 1 BIRT
 2 DATE 7 NOV 1908 (Q4 REG.)
 2 PLAC Glyncorrwg (Neath district), Glamorgan
 1 DEAT
 2 DATE 28 MAY 1957
-2 PLAC Chichester, West Sussex
+2 PLAC High Street, Bognor Regis (resided "The Den", William Street, Bognor Regis)
 1 FAMC @F67@
 1 FAMS @F64@
-1 NOTE Born on 7 November 1908 in the coal-mining valley of Glyncorrwg (Neath registration district), Glamorgan — one of twelve children born to Welsh coal hewer Thomas Gwenlan and peace-petition signatory Sarah Ann Beynon. Growing up at 10 Gadlys Terrace, Glyncorrwg during the turbulent 1920s coalfield depressions, Dorothy joined the great interwar Welsh migration to southern England, following her older sister Alice (who married in Horsham in 1930) and grandmother Margaret (who had settled in Petworth by 1901). Dorothy married James G Clarke in Uxbridge in early 1937 and moved to Chichester by 1941, giving both her daughters ('Sonia Burl Gwenlan' and 'Eileen Avis Gwenlan') her proud Welsh surname as a middle name. She died prematurely in Chichester on 28 May 1957, aged just 48 — two years before seeing Sonia marry. Recorded aged 12y 7m at 10 Pleasant View, Glyncorrwg on the 1921 Census (RG15/27051 Sch 15) alongside eight siblings and uncle David O Beynon, and at 288 Windsor Avenue, Hillingdon on the 1939 Register (RG101/0939A/021/21), Dorothy made headlines on 28 December 1945 defending James George Clarke in Uxbridge court: 'He has been an excellent husband and an excellent father: It is my wish to go through a proper ceremony of marriage with him.'
+1 NOTE Born on 7 November 1908 in the coal-mining valley of Glyncorrwg (Neath registration district), Glamorgan — one of twelve children born to Welsh coal hewer Thomas Gwenlan and peace-petition signatory Sarah Ann Beynon. Growing up at 10 Gadlys Terrace and 10 Pleasant View, Glyncorrwg (1921 Census aged 12y 7m, RG15/27051 Sch 15) during the coalfield depressions, Dorothy joined the interwar Welsh migration to southern England, following her older sister Alice (Mrs Boakes) to West Sussex. She went through a January 1937 Uxbridge marriage with RAF airman James George Clarke (moving to Chichester and Bognor Regis by 1941), gave both daughters ('Sonia Burl Gwenlan' and 'Eileen Avis Gwenlan') her proud Welsh surname as a middle name, and stood loyally by James in Uxbridge Court on 28 December 1945: 'He has been an excellent husband and an excellent father: It is my wish to go through a proper ceremony of marriage with him.' Certified GRO Death Certificate DA 387252 (Entry #479) proves they never legally remarried: working as a Chemists' Assistant and residing at 'The Den', William Street, Bognor Regis, she was legally recorded as 'Spinster, daughter of Thomas Gwenlan, Retired Coal Miner' when she died suddenly of natural heart-valve failure on High Street, Bognor Regis on 28 May 1957, aged 48 — her death registered by elder sister Alice Ethel Maud Boakes (of 39 Essex Road, Bognor Regis).
 0 @I99@ INDI
 1 NAME George /Garfield/
 1 SEX M
@@ -1541,33 +1541,33 @@
 2 DATE 24 JUNE 2023
 2 PLAC Yorkshire, England
 1 FAMC @F98@
-1 NOTE Older half-brother of Megan's grandfather Ralph Malcolm Canale — and the key to a cherished family mystery. Family memory held that Ralph Malcolm had a brother whose surname was misspelled 'Peter Canal'. Primary GRO and YorkshireBMD records solve the puzzle completely: Peter was born in Thirsk, North Yorkshire in late 1931 to Raffaele ('Ralph') Canale and his first wife May V Wilkinson, whose June 1927 Thirsk marriage had dropped the trailing 'e' to 'Ralph Canal'. All four Wilkinson-line children kept the anglicised 'Canal' registration, yet when Peter wed Ada B Charlton at St Barnabas Church, York in 1953, the General Register Office cross-indexed the marriage under BOTH 'Peter Canale' and 'Peter Canal' — a smoking-gun link between the two spellings. Peter and Ada welcomed daughter Sandra Canal (born Howden, 1963), and Peter lived to the age of 91, passing away on 24 June 2023.
+1 NOTE Older half-brother of Megan's grandfather Ralph Malcolm Canale — and the key to a cherished family mystery. Family memory held that Ralph Malcolm had a brother whose surname was misspelled 'Peter Canal'. Primary GRO and YorkshireBMD records solve the puzzle completely: Peter was born in Thirsk, North Yorkshire in late 1931 to Raffaele ('Ralph') Canale and his first wife May Valentine Wilkinson (b. 14 February 1899), whose June 1927 Thirsk marriage had dropped the trailing 'e' to 'Ralph Canal'. All four Wilkinson-line children kept the anglicised 'Canal' registration, yet when Peter wed Ada B ('Beryl') Charlton at St Barnabas Church, York in 1953, the General Register Office cross-indexed the marriage under BOTH 'Peter Canale' and 'Peter Canal' — a smoking-gun link between the two spellings. Peter and Beryl welcomed daughter Sandra Canal (born Howden, 1963), and Peter lived to the age of 91, passing away on 24 June 2023.
 0 @I141@ INDI
-1 NAME Raffaele /Canale/
+1 NAME Raffaele ("Ralph") /Canale/
 1 SEX M
 1 OCCU Fishmonger (1921 Bridlington); Lorry Driver (1939 Register)
 1 BIRT
 2 DATE 5 APRIL 1904
 2 PLAC Humber, Kingston upon Hull, East Riding of Yorkshire
 1 DEAT
-2 DATE Q1 (JAN–MAR) 1985
-2 PLAC Bridlington, East Riding of Yorkshire
+2 DATE 27 APRIL 1985
+2 PLAC 9 Thompson Street, Bridlington · Woodlands Crematorium, Scarborough
 1 FAMC @F99@
 1 FAMS @F97@
 1 FAMS @F98@
-1 NOTE Born Raffaele Canale on 5 April 1904 in the Humber dockland sub-district of Kingston upon Hull to Italian immigrant parents (father a Canale, mother a Chalone — English phonetic spelling of the Italian surname Cialone). Growing up in Hull's cosmopolitan maritime quarter alongside surviving sisters Rose and Filomena after losing two baby brothers named Alfred in infancy, Raffaele anglicised his forename to 'Ralph'. By the mid-1920s he and sister Rose had moved inland to Thirsk, where Rose wed Antonico Valento (1926) and Ralph wed May V Wilkinson (1927) — both recorded by North Riding registrars without the final 'e' as 'Canal'. After relocating to Bridlington by early 1937, Ralph began a lifelong partnership with Hull-born Dorothy Lillian Rose Foster, welcoming sons Ralph Malcolm (1942) and David (1947) and marrying formally in Buckrose in spring 1945 as 'Ralph Canale'. He died in Bridlington in early 1985 aged 80 and rests beside Dorothy beneath a black granite stone in Bridlington Cemetery inscribed: 'God is good, the Lord will provide.' Major civil-registration discoveries illuminate both Ralph's first marriage and his mother's rare Chalone (Cialone) family in East Yorkshire! First, YorkshireBMD reveals his daughter Anne M Canal was born in Bridlington in 1937 (BRI/61/146) and his first wife May V Canale (née Wilkinson) remarried John Ditchfield at St John's Methodist Church, Bridlington in 1946 (BRDF4/3/19) — explaining why Ralph and Dorothy Foster married in Q2 1945 once the first marriage ended. Second, Ralph's sister Filomena Canale (b. Q4 1912 Hull, MMN Chalone) married Cyril Spivey in Beverley in Q2 1935 (Vol 9d p.277, cross-indexed 'Canals') and raised twelve Spivey children in Beverley and Holderness (1936–1952, including twins Ann & David in Dec 1950). Third, FreeBMD/YBMD uncovered the ONLY two 'Chalone' marriages in all England & Wales (1885–1940) — both right in East Yorkshire: Angelina Chalone (b. c.1896, m. Frank Railton Q4 1916 Hull Vol 9d p.539 / YBMD HRO/64/138; five children in Beverley MMN Chalone 1918–1926; died Q4 1945 Holderness age 49) and Benedetta Chalone (m. Alfred Sunley Q4 1917 Bridlington Vol 9d p.703 — establishing a Chalone family link to Bridlington twenty years before Ralph relocated there!). HMCTS 1985–86 probate check confirmed no probate grant was issued for Ralph. Phase 2 completely unlocked both of Ralph's Italian parents — Cervaro boot repairer & ice-cream maker Antonio Canale (son of Pasqua Di Ponio) and Isola del Liri-born organ grinder Benedetta Cialone (traced six further generations to Evangelista Galante, c.1725)! Recorded aged 7 at 54 North Street, Hull (1911), as a 17-year-old Bridlington fishmonger ('Fish pade') living with mother Benedetta & stepfather Alfred Sunley at 2 Rothbone Row (1921), and as a Lorry Driver at 3 Grange Road, Bridlington on the 1939 Register (RG101/3174G/019/20, amended CANALE 20.2.68), his 15 July 1944 York Assizes divorce from May Valentine Canale (Driffield Times p.3) paved the way for his Q2 1945 Bridlington marriage to Dorothy Lilian Rose Foster.
+1 NOTE Born Raffaele Canale on 5 April 1904 in the Humber dockland sub-district of Kingston upon Hull to Italian immigrant parents Antonio Canale (boot repairer and ice-cream maker from Cervaro, Lazio, son of Pasqua Di Ponio) and Isola del Liri-born organ grinder Benedetta Cialone (traced six further generations in Portale Antenati back to Evangelista Galante, c.1725). Growing up at 54 North Street, Hull (1911 Census, age 7) alongside surviving sisters Rose and Filomena after losing two baby brothers named Alfred in infancy, Raffaele anglicised his forename to 'Ralph' and worked at age 17 as a Bridlington fishmonger living with his mother Benedetta and stepfather Alfred Sunley at 2 Rothbone Row (1921 Census). By the mid-1920s he and sister Rose had moved inland to Thirsk, where Rose wed Antonico Valento (1926) and Ralph wed May Valentine Wilkinson (b. 14 February 1899) in Q2 1927 — both recorded by North Riding registrars as 'Canal', with four children (Andrew W, Jean, Peter, and Anne M). Returning to Bridlington by early 1937, he was recorded as a Lorry Driver at 3 Grange Road on the 1939 Register (RG101/3174G/019/20, amended CANALE 20.2.68). Following his 15 July 1944 York Assizes divorce, Ralph married Hull-born Dorothy Lillian Rose ('Fairy') Foster in Buckrose in spring 1945 as 'Ralph Canale', raising sons Ralph Malcolm (1942) and David (1947). He died peacefully after a short illness on 27 April 1985 aged 81 at 9 Thompson Street, Bridlington; following a funeral service at the Church of Our Lady & St Peter, Victoria Road, Bridlington on 3 May 1985 and cremation at Woodlands Crematorium, Scarborough, he is commemorated alongside Dorothy on their black granite stone in Bridlington Cemetery (Headstone #5016) inscribed: 'God is good, the Lord will provide.'
 0 @I142@ INDI
-1 NAME Dorothy Lillian Rose /Canale/
+1 NAME Dorothy Lillian Rose ("Fairy") /Canale/
 1 SEX F
 1 BIRT
 2 DATE Q1 1919 (LIKELY 18 FEB 1919)
 2 PLAC Drypool, Sculcoates, Kingston upon Hull
 1 DEAT
 2 DATE 6 SEPTEMBER 1993
-2 PLAC Driffield & Bridlington, East Riding of Yorkshire
+2 PLAC Driffield & Bridlington · Woodlands Crematorium, Scarborough
 1 FAMC @F100@
 1 FAMS @F97@
-1 NOTE Eldest child of John George Foster and wartime widow Ethel May Foster (née Hildreth, formerly Johnson), born in the Drypool district of Kingston upon Hull in early 1919 just months after the First World War Armistice — and raised as the sole sister among seven brothers (two older Johnson half-brothers and five younger Foster brothers). By the Second World War she had relocated north along the East Riding coast to Bridlington, where she and Ralph Canale raised sons Ralph Malcolm (1942) and David (1947) and wed in Buckrose in spring 1945. She outlived Ralph by eight years, passing away on 6 September 1993 at The Northfield Manor Nursing Home in Driffield, and was laid to rest alongside Ralph in Bridlington Cemetery.
+1 NOTE Eldest child of Royal Navy veteran John George Foster and wartime widow Ethel May Foster (née Hildreth, formerly Johnson), born in the Drypool district of Kingston upon Hull in early 1919 (likely 18 February 1919) just months after the First World War Armistice — and raised as the sole sister among seven brothers (two older Johnson half-brothers and five younger Foster brothers, all double-verified in Drypool). Known affectionately to family and friends as 'Fairy', she relocated north along the East Riding coast to Bridlington (9 Thompson Street), where she and Ralph Canale welcomed sons Ralph Malcolm (1942) and David (1947) and married formally in Buckrose in spring 1945. She outlived Ralph by eight years, passing away on 6 September 1993 at The Northfield Manor Nursing Home in Driffield aged 74 (reported as 75 via a one-year '18 Feb 1918' informant slip). Following a service at Christ Church, Bridlington on 10 September 1993 and cremation at Woodlands Crematorium, Scarborough, she is commemorated alongside Ralph on Headstone #5016 in Bridlington Cemetery — remembered by Peter, Malcolm, David, daughters-in-law Beryl and Diane, and grandchildren Billy, Sandra, Maria, and Alex.
 0 @I143@ INDI
 1 NAME John George /Foster/
 1 SEX M
@@ -1776,38 +1776,48 @@
 1 FAMS @F179@
 1 NOTE Megan's maternal grandmother and the third consecutive generation of Bridlington women to bear the distinctive name Lenora — inheriting it from her mother Lenora Siddall (1902–1971) and maternal grandmother Leonora Wilson (1865–1948). Born in Buckrose in spring 1942, she was widely known as "Leo" during her first marriage to Ralph Malcolm Canale (1963), with whom she had one daughter, Maria Teresa Canale (1966). After marrying Paul M Bruce in Bridlington in 1982, she remained a lifelong pillar of the Bridlington community: a devoted volunteer, avid gardener, and keen naturalist passionate about birdwatching and mothing. She passed away peacefully on 11 July 2025 at Riverhead Hall Residential Care Home in Driffield, aged 83, with donations in her memory dedicated to the RSPB and the Alzheimer's Society.
 0 @I164@ INDI
-1 NAME Paul M /Bruce/
+1 NAME Paul Michael /Bruce/
 1 SEX M
+1 BIRT
+2 DATE 28 MAY 1945
+2 PLAC Yorkshire (parents of Royston, Barnsley)
+1 DEAT
+2 DATE 20 AUG 1989
+2 PLAC Wellington Road, Bridlington · Woodlands Crematorium, Scarborough
 1 FAMS @F179@
-1 NOTE Second husband of Lenora "Leo" Jarvis (formerly Canale), whom he married in Bridlington in the autumn of 1982. He predeceased Lenora prior to her death in July 2025.
+1 NOTE Second husband of Lenora 'Leo' Jarvis (formerly Canale), born on 28 May 1945, loving son of Horace and Rene Bruce of Royston, Barnsley. He married Lenora in Bridlington in late summer 1982 and made his home with her on Wellington Road, Bridlington. Paul passed away peacefully after an illness bravely borne on 20 August 1989, aged 44, with a service and cremation at Woodlands Crematorium, Scarborough on 23 August 1989 — remembered in Lenora's heartfelt Bridlington Free Press tribute: 'Goodnight my wonderfulness. All my love.'
 0 @I165@ INDI
-1 NAME Ethel J /Jarvis/
+1 NAME Ethel J ("Josephine") /Jarvis/
 1 SEX F
 1 BIRT
 2 DATE Q3 (JUL–SEP) 1928
 2 PLAC Bridlington, East Riding of Yorkshire
 1 FAMC @F111@
-1 NOTE Eldest child of George Christopher Jarvis and Lenora Siddall, born in Bridlington in summer 1928 — fourteen years before her youngest sister Lenora.
+1 NOTE Eldest child of George Christopher Jarvis and Lenora Siddall, born in Bridlington in summer 1928 — fourteen years before her youngest sister Lenora — and known throughout the family as 'Josephine'. Confirmed alive in both her father's February 1993 Bridlington Free Press obituary and her brother George Henry's August 2002 tribute ('Beloved brother of Josephine and Lenora').
 0 @I166@ INDI
-1 NAME George H /Jarvis/
+1 NAME George Henry /Jarvis/
 1 SEX M
 1 BIRT
-2 DATE Q3 (JUL–SEP) 1936
+2 DATE 26 JUN 1936
 2 PLAC Bridlington, East Riding of Yorkshire
+1 DEAT
+2 DATE 9 AUG 2002
+2 PLAC East Yorkshire (Bridlington)
 1 FAMC @F111@
-1 NOTE Only son of George Christopher Jarvis and Lenora Siddall, born in Bridlington in summer 1936 and carrying the initials of his grandfather George Henry Jarvis (1870–1962).
+1 NOTE Only son of George Christopher Jarvis and Lenora Siddall, born in Bridlington on 26 June 1936 and carrying the full name of his grandfather George Henry Jarvis (1870–1962). He died on 9 August 2002 aged 66 in East Yorkshire (HMCTS Probate Newcastle-upon-Tyne #1068838), remembered in Bridlington Free Press notices by his wife Janet, son Alan, daughter Christine, and sisters Josephine and Lenora.
 0 @I167@ INDI
 1 NAME George Christopher /Jarvis/
 1 SEX M
+1 OCCU Electrician Apprentice (1921); Plumber & Electrician (1939 Register)
 1 BIRT
 2 DATE 3 MAR 1904
 2 PLAC Bridlington, East Riding of Yorkshire
 1 DEAT
 2 DATE 7 FEB 1993
-2 PLAC 23 Wellington Road, Bridlington
+2 PLAC 23 Wellington Road, Bridlington · Woodlands Crematorium, Scarborough
 1 FAMC @F112@
 1 FAMS @F111@
-1 NOTE Born in Bridlington on 3 March 1904, shortly after his parents George Henry Jarvis (a Hull plumber) and Florence Annie Christopher settled on the Yorkshire coast — carrying both his father's given name and his mother's maiden name as his middle name. He married Lenora Siddall in Bridlington in late 1927, and the couple made their long family home at 23 Wellington Road, Bridlington — literally next door to Lenora's brother Oscar Siddall at 25 Wellington Road. He survived his wife by twenty-one years and died on 7 February 1993 aged 88, leaving a substantial estate of £203,264 and resting beside Lenora in Bridlington Cemetery.
+1 NOTE Born in Bridlington on 3 March 1904, shortly after his parents George Henry Jarvis (a Hull plumber) and Florence Annie Christopher settled on the Yorkshire coast — carrying both his father's given name and his mother's maiden name as his middle name. The 1921 Census (RG15/23865 Sch 160) and 1939 Register (RG101/3175C/020/24 Sch 175) at 194 Quay Road, Bridlington solve the career behind his substantial £203,264 estate: at age 17 he apprenticed as an Electrician under his father George Henry ('Plumber, Employer') alongside older plumber brothers Harold and Leonard, and by 1939 worked from 194 Quay Road as a Plumber & Electrician. He married Lenora Siddall in Bridlington in late 1927, and the couple made their long family home at 23 Wellington Road, Bridlington — next door to where Lenora's brother Oscar Siddall died at number 25. Surviving Lenora by twenty-one years, he died on 7 February 1993 aged 88; following a service and cremation at Woodlands Crematorium, Scarborough on 11 February 1993 (Bridlington Free Press), he is commemorated alongside Lenora in Bridlington Cemetery (Headstone Jarvis6818).
 0 @I168@ INDI
 1 NAME Lenora /Jarvis/
 1 SEX F
@@ -1829,17 +1839,20 @@
 2 PLAC West Sculcoates, Hull
 1 DEAT
 2 DATE 1 OCT 1973
-2 PLAC Buckrose / Bridlington
+2 PLAC High Street, Flamborough (Buckrose / Bridlington)
 1 FAMC @F112@
-1 NOTE Eldest son of George Henry Jarvis and Florence Annie Christopher, born in West Sculcoates, Hull in early 1896 before the family relocated to Bridlington. During the First World War he enlisted as a Sapper in the Royal Engineers from the family home at 194 Quay Road, Bridlington (recorded in the Bridlington Free Press Roll of Honour, entry 681). Returning safely from the war, he followed his father into the plumbing trade and served as co-executor of his father's £8,308 estate in 1963. He died on 1 October 1973 aged 77 and lies in Bridlington Cemetery beside his wife Mary Theresa (d. 31 January 1968, aged 60).
+1 NOTE Eldest son of George Henry Jarvis and Florence Annie Christopher, born in West Sculcoates, Hull in early 1896 before the family relocated to Bridlington. During the First World War he enlisted as a Sapper in the Royal Engineers from the family home at 194 Quay Road, Bridlington (Bridlington Free Press Roll of Honour, entry 681). Returning safely from the war, he worked alongside his father and brother Leonard as 'Plumber, Employer' at 194 Quay Road (1921 Census, RG15/23865 Sch 160), served as co-executor of his father's £8,308 estate in 1963, and later lived on High Street, Flamborough. He died on 1 October 1973 aged 77 (Probate granted at Leeds on 22 October 1973, £6,275, Ref 731501522D) and lies in Bridlington Cemetery beside his wife Mary Theresa (d. 31 January 1968, aged 60).
 0 @I170@ INDI
 1 NAME Ethel /Parrott/
 1 SEX F
 1 BIRT
-2 DATE 1905
+2 DATE 6 SEP 1905
+2 PLAC Bridlington, East Riding of Yorkshire
+1 DEAT
+2 DATE 18 JUL 1998
 2 PLAC Bridlington, East Riding of Yorkshire
 1 FAMC @F112@
-1 NOTE Sister of George Christopher Jarvis, born in Bridlington in 1905. She married Thomas H Parrott in Bridlington in late 1932 and served alongside her brother Harold as co-executor of their father George Henry Jarvis's will in February 1963.
+1 NOTE Sister of George Christopher Jarvis, born in Bridlington on 6 September 1905 (enumerated aged 15 at 194 Quay Road on the 1921 Census). She married Thomas H Parrott in Bridlington in late 1932, served alongside her brother Harold as co-executor of their father George Henry Jarvis's will in February 1963, and lived to the age of 92, passing away in Bridlington on 18 July 1998 (HMCTS Probate granted Newcastle-upon-Tyne 15 September 1998, Ref 9881808285).
 0 @I171@ INDI
 1 NAME Robert /Jarvis/
 1 SEX M
@@ -1856,11 +1869,8 @@
 2 DATE Q3 (JUL–SEP) 1891
 2 PLAC Bridlington, East Riding of Yorkshire
 1 DEAT
-2 DATE 13 OCT 1918
-2 PLAC Kassel, Germany (POW)
-1 DEAT
 2 DATE 12 OCT 1918 (CWGC 13 OCT; BUR. 16 OCT)
-2 PLAC Quedlinburg POW Camp -> reinterred Kassel, Germany
+2 PLAC Quedlinburg German POW Camp -> reinterred Kassel, Germany
 1 FAMC @F113@
 1 NOTE Eldest brother of Lenora Siddall, born in Bridlington in summer 1891 to painter and decorator John Thomas Siddall and Leonora Wilson of 14 Windsor Crescent. Before enlisting he worked in the Bridlington Town Clerk's office and managed his father's painting business. Serving as Private #235021 in the 4th Battalion, Alexandra, Princess of Wales's Own (Yorkshire Regiment), the 3 January 1919 Bridlington Free Press (p.5) and 11 January 1919 Hull & East Yorkshire Times (p.6) record his extraordinary front-line endurance: in France since April 1915, twice wounded and twice invalided home to England, he returned to the line only to be captured on 20 May 1918 during the German Spring Offensive. He died in captivity at Quedlinburg German POW camp on 12 October 1918 aged 27 (interred 16 October; CWGC records 13 October 1918), just 29 days before the Armistice, and was later reinterred in CWGC Niederzwehren Cemetery, Kassel (Plot VIII.D.2) beneath the epitaph 'GREATER LOVE HATH NO MAN.'
 0 @I173@ INDI
@@ -1868,13 +1878,13 @@
 1 SEX M
 1 OCCU Electrician; Private, Yorkshire Regiment (WWI)
 1 BIRT
-2 DATE Q1 (JAN–MAR) 1893
+2 DATE LATE 1892 (Q1 1893 REG.)
 2 PLAC Bridlington, East Riding of Yorkshire
 1 DEAT
 2 DATE 2 MAY 1961
-2 PLAC 25 Wellington Road, Bridlington
+2 PLAC 25 Wellington Road, Bridlington (of 19 St. Oswald Road)
 1 FAMC @F113@
-1 NOTE Brother of Lenora Siddall, born in Bridlington in early 1893. He served as a Private in the Yorkshire Regiment during the First World War alongside his brothers William Henry and Ernest from 14 Windsor Crescent, and worked afterwards as an electrician. After his wife Margaret Clark died in February 1960 (at 19 St Oswald Road), Oscar spent his final months at 25 Wellington Road, Bridlington — immediately next door to his sister Lenora and brother-in-law George Christopher Jarvis at number 23. He died on 2 May 1961, leaving £2,391 11s. to his brother Sidney Siddall.
+1 NOTE Brother of Lenora Siddall, born in Bridlington in late 1892 (registered Q1 1893, YorkshireBMD 1892 BRI/33/24). He served as a Private in the Yorkshire Regiment during the First World War alongside his brothers William Henry and Ernest from 14 Windsor Crescent, and worked afterwards as an electrician ('retired electrician' on his wife Margaret Clark Siddall's September 1960 administration, p. 283). Residing at 19 St. Oswald Road, Bridlington, Oscar died on 2 May 1961 at 25 Wellington Road — immediately next door to his sister Lenora and brother-in-law George Christopher Jarvis at number 23 — with Administration granted at York on 2 June 1961 (£2,391 11s.) to his brother Sidney Siddall, supervisor, Metropolitan Water Board.
 0 @I174@ INDI
 1 NAME Ernest /Siddall/
 1 SEX M
@@ -1892,7 +1902,7 @@
 1 SEX M
 1 OCCU Supervisor, Metropolitan Water Board
 1 FAMC @F113@
-1 NOTE Brother of Lenora, William Henry, Oscar, and Ernest Siddall, who moved south to work as a Supervisor for the Metropolitan Water Board in London. Explicitly identified in the 1961 National Probate Calendar as the executor of his brother Oscar Siddall's estate.
+1 NOTE Brother of Lenora, William Henry, Oscar, and Ernest Siddall, who moved south to work as a Supervisor for the Metropolitan Water Board in London. Explicitly identified in the 1961 National Probate Calendar (p. 309) as the administrator of his brother Oscar Siddall's estate (Administration York, 2 June 1961, £2,391 11s.).
 0 @I176@ INDI
 1 NAME George Henry /Jarvis/
 1 SEX M
@@ -3499,6 +3509,14 @@
 2 PLAC Beverley, East Riding of Yorkshire
 1 FAMC @F3@
 1 NOTE Youngest child and only son of Allan Charles Thomas and Joyce Webb, registered in late 1979 in the Beverley registration district (East Riding of Yorkshire) — five years after the historic Buckrose district closed in 1974. Confirmed across his original GRO birth index scan (with initials 'A C.' echoing his father Allan Charles), grandmother Eveline Thomas's January 1986 obituary, father Allan's September 1990 notices ('only son Nigel'), and as usher at sister Samantha's August 1995 wedding at All Saints Church, Driffield.
+0 @I352@ INDI
+1 NAME Colin /Thomas/
+1 SEX M
+1 BIRT
+2 DATE Q3 (JUL–SEP) 1939
+2 PLAC Drypool, Kingston upon Hull
+1 FAMC @F6@
+1 NOTE Younger son of Henry ('Harry') Thomas and Eveline Turner, born in Kingston upon Hull in summer 1939 on the eve of the Second World War (GRO Q3 1939 Hull Vol 9d p.480; YorkshireBMD Drypool Ref DRY/9a/5, enumerated as the single closed infant record at Alaska Villas, Barnsley Street, Hull on the 1939 Register). Settling in East Yorkshire, he married Irene McCourty in late 1989 (Beverley district), served as 1991 President of the Humberside County Bowls Association as a prominent member of Driffield Bowls Club (with Irene serving as club chairlady in 1994), and stepped into his late brother Allan's shoes to give his niece Samantha Jane Thomas away at her August 1995 wedding at All Saints Church, Driffield.
 0 @F1@ FAM
 1 HUSB @I3@
 1 WIFE @I5@
@@ -3535,7 +3553,7 @@
 1 WIFE @I13@
 1 MARR
 2 DATE Q1 1923
-2 PLAC Bridlington, East Riding of Yorkshire
+2 PLAC St Peter's Church, Reighton (Bridlington district), East Riding of Yorkshire
 1 CHIL @I7@
 0 @F6@ FAM
 1 HUSB @I14@
@@ -3544,6 +3562,7 @@
 2 DATE Q1 1936
 2 PLAC Sculcoates, Kingston upon Hull
 1 CHIL @I8@
+1 CHIL @I352@
 0 @F7@ FAM
 1 HUSB @I16@
 1 WIFE @I17@
@@ -3914,16 +3933,16 @@
 1 HUSB @I93@
 1 WIFE @I94@
 1 MARR
-2 DATE OCT–DEC 1959
-2 PLAC Chichester, West Sussex
+2 DATE 31 OCT 1959
+2 PLAC Bosham Parish Church, West Sussex
 1 CHIL @I91@
 1 CHIL @I92@
 0 @F63@ FAM
 1 HUSB @I95@
 1 WIFE @I96@
 1 MARR
-2 DATE Q2 (APR–JUN) 1936
-2 PLAC Chichester, West Sussex
+2 DATE 11 APR 1936
+2 PLAC Portfield Church, Chichester, West Sussex
 1 CHIL @I93@
 0 @F64@ FAM
 1 HUSB @I97@

@@ -16,19 +16,19 @@ window.FAMILY_DATA = {
     "nathanTimelineSubtitle": "Primary-source parish registers, probate calendars, Victorian censuses, and civil indexes across Nathan’s East Yorkshire, North Sea, and 1680 Norfolk lines.",
     "meganTimelineSubtitle": "Primary-source Hampshire, Welsh, Lincolnshire, and Yorkshire parish registers, probate wills, and newspapers tracing Megan’s Garfield, Clarke, Canale & Jarvis lines (1661 – Present).",
     "migrationsIntro": "Tracing ancestral journeys across Britain, Europe, and the North Atlantic — from Isola del Liri & Cervaro (Italy) via Hull and Felling-on-Tyne to New York & Detroit (1923), Bromsgrove nailers via India & Fort Southwick to Bosham, Epping Forest north to Fridaythorpe, Monmouthshire's Black Mountains, Hampshire's Meon Valley, and rural Norfolk to Bridlington Bay.",
-    "colophon": "Compiled from Italy’s Portale Antenati (Archivi di Stato di Frosinone & Caserta, 1809–1877), UK Censuses (1841–1921) & 1939 Register, TNA WO 363 British Army & ADM 188 Royal Navy Service Records, TNA BT 27 & NARA T715 SS Carmania Passenger Manifests, St Patrick’s RC Hull Latin Baptisms, British Newspaper Archive (1882–1995), Yorkshire, Pembrokeshire, Worcestershire, Hampshire & Norfolk Parish Registers, PCY & HMCTS National Probate Calendars, National Library of Wales Peace Petition, and Commonwealth War Graves Commission Records.",
+    "colophon": "Compiled from Italy’s Portale Antenati (Archivi di Stato di Frosinone & Caserta, 1809–1877), UK Censuses (1841–1921) & 1939 Register, TNA WO 363 British Army & ADM 188 Royal Navy Service Records, TNA BT 27 & NARA T715 SS Carmania Passenger Manifests, St Patrick’s RC Hull Latin Baptisms, British Newspaper Archive (1882–2002), Yorkshire, Pembrokeshire, Worcestershire, Hampshire & Norfolk Parish Registers, PCY & HMCTS National Probate Calendars, National Library of Wales Peace Petition, and Commonwealth War Graves Commission Records.",
     "generations": 14,
     "generatedDate": "2026-12-25",
     "stats": {
-      "totalPeople": 351,
-      "nathanPeople": 155,
+      "totalPeople": 352,
+      "nathanPeople": 156,
       "meganPeople": 196,
       "maxGenerations": 14,
       "nathanGenerations": 14,
       "meganGenerations": 12,
-      "totalArtifacts": 219,
-      "nathanArtifacts": 81,
-      "meganArtifacts": 138,
+      "totalArtifacts": 225,
+      "nathanArtifacts": 83,
+      "meganArtifacts": 142,
       "totalStories": 76,
       "totalPlaces": 98,
       "totalMigrations": 39,
@@ -352,7 +352,7 @@ window.FAMILY_DATA = {
       "siblingNotes": [
         {
           "name": "Susan A Thomas",
-          "detail": "b. Q3 1960, Buckrose (Vol 2a, p.31 · MMN Webb)"
+          "detail": "b. Q3 1960, Buckrose (Vol 2a, p.31 · MMN Webb); named 'Sue & Paul' in father Allan's Sep 1990 notices (resolving grandmother Eveline's Jan 1986 'in-law Paul and great-grandson Mark' reference)"
         },
         {
           "name": "Dawn E Thomas",
@@ -432,7 +432,7 @@ window.FAMILY_DATA = {
     },
     {
       "id": "p_allan_j_wilson",
-      "name": "Allan J Wilson",
+      "name": "Allan John (\"Alan\") Wilson",
       "sex": "M",
       "generation": 3,
       "branch": "wilson",
@@ -448,7 +448,7 @@ window.FAMILY_DATA = {
           "place": "Buckrose, East Riding of Yorkshire"
         }
       ],
-      "bio": "Born in Buckrose, East Riding of Yorkshire in the spring of 1945 as World War II ended in Europe, the eldest child of Stanley L Wilson and Jean Brookes Brigham. Known in the family as Alan Wilson, he married fellow Buckrose native Doreen Allison in 1965; the young couple spent the late 1960s and early 1970s in Wiltshire (Marlborough and Swindon) before returning to Yorkshire.",
+      "bio": "Born in Buckrose, East Riding of Yorkshire in the spring of 1945 as World War II ended in Europe, the eldest of three children of Stanley L Wilson and Jean Brookes Brigham (exhaustive 1943–1965 GRO sweep confirms siblings Margaret A and Lawrence M only). Registered as Allan J Wilson — with his full published name Allan John Wilson recorded in the 3 August 1995 Bridlington Free Press notice of son Mark's Driffield wedding — and known in the family as Alan Wilson, he married fellow Buckrose native Doreen Allison in 1965; the young couple spent the late 1960s and early 1970s in Wiltshire (Marlborough and Swindon) before returning to Yorkshire.",
       "siblingNotes": [
         {
           "name": "Margaret A Wilson",
@@ -456,7 +456,7 @@ window.FAMILY_DATA = {
         },
         {
           "name": "Lawrence M Wilson",
-          "detail": "b. Q3 1958, Buckrose (Vol 2a, p.9 · MMN Brigham)"
+          "detail": "b. Q3 1958, Buckrose (Vol 2a, p.9 · MMN Brigham · exhaustive 1943–1965 GRO sweep confirms exactly 3 children of Stanley & Jean)"
         }
       ],
       "events": [
@@ -465,7 +465,7 @@ window.FAMILY_DATA = {
           "date": "Q2 (Apr–Jun) 1945",
           "type": "Birth",
           "place": "Buckrose, East Riding of Yorkshire",
-          "detail": "Registered as Allan J Wilson (mother's maiden name BRIGHAM)."
+          "detail": "Registered as Allan J Wilson (mother's maiden name BRIGHAM); full name Allan John Wilson confirmed in published Aug 1995 family wedding notice."
         },
         {
           "year": "1965",
@@ -492,11 +492,17 @@ window.FAMILY_DATA = {
           "title": "England & Wales Marriage Index",
           "status": "Verified",
           "citation": "GRO Marriages Jun 1965 · WILSON Allan J & ALLISON Doreen · Buckrose · Vol 2a, p.12"
+        },
+        {
+          "title": "Bridlington Free Press Wedding Notice (3 Aug 1995, p.18)",
+          "status": "Verified",
+          "citation": "Bridlington Free Press, 3 Aug 1995, p.18 — names 'Mr Allan John Wilson & Mrs Doreen Wilson' at son Mark Antony Wilson & Samantha Jane Thomas's wedding at All Saints Church, Driffield"
         }
       ],
-      "researchNotes": "Registered with double-L 'Allan J Wilson' at both his 1945 birth and 1965 marriage, matching the family spelling 'Alan Wilson'.",
+      "researchNotes": "Registered with double-L 'Allan J Wilson' at both his 1945 birth and 1965 marriage, with full published name 'Allan John Wilson' confirmed in the 3 Aug 1995 Bridlington Free Press wedding notice, matching the family spelling 'Alan Wilson'.",
       "likelyTrade": "Wiltshire sojourn (1967–1971, Marlborough & Swindon) coincided with Swindon's rapid industrial, engineering, and service expansion and RAF/military postings nearby, before returning to Yorkshire's coastal/Wolds economy.",
-      "side": "nathan"
+      "side": "nathan",
+      "shortName": "Alan Wilson"
     },
     {
       "id": "p_doreen_allison",
@@ -516,19 +522,35 @@ window.FAMILY_DATA = {
           "place": "Buckrose, East Riding of Yorkshire"
         }
       ],
-      "bio": "Discovery highlight: Nathan began without knowing his paternal grandmother's maiden name — GRO civil records revealed she was born Doreen Allison in Buckrose in early 1945, youngest daughter of George Stellings Allison and Eliza Margaret Woodhead. Her family connects straight into Victorian coastal Yorkshire across Flixton, Reighton, Hunmanby, Speeton, and Beverley.",
+      "bio": "Discovery highlight: Nathan began without knowing his paternal grandmother's maiden name — GRO civil records revealed she was born Doreen Allison in Buckrose in early 1945, youngest of eight children of Farm Labourer and WWI RASC veteran George Stellings Allison and Eliza Margaret Woodhead. Her family connects straight into Victorian coastal Yorkshire across Flixton, Reighton, Hunmanby, Speeton, and Beverley. Married Allan John ('Alan') Wilson in Buckrose in spring 1965.",
       "siblingNotes": [
         {
-          "name": "Thomas G Allison",
-          "detail": "b. Q1 1931, Bridlington (Vol 9d, p.561 · MMN Woodhead)"
+          "name": "Fred Allison (1923–1923)",
+          "detail": "Eldest brother; b. Q3 1923 Bridlington (Vol 9d, p.635 · MMN Woodhead); died in infancy age 0 (Q3 1923 Bridlington Vol 9d, p.327)."
+        },
+        {
+          "name": "Mabel M Allison",
+          "detail": "b. Q2 1924, Bridlington (Vol 9d, p.624 · MMN Woodhead); named with late husband Jim and children Barry & Sylvia in mother Eliza's Nov 1993 obituary."
+        },
+        {
+          "name": "Edith A Allison",
+          "detail": "b. 6 Apr 1926 (Q2 1926 Bridlington Vol 9d, p.595 · MMN Woodhead; DOB locked from 1939 Register, 1 Council Houses, Speeton)."
+        },
+        {
+          "name": "George Stanley ('Stanley') Allison (1929–2013)",
+          "detail": "b. Q4 1929, Bridlington (Vol 9d, p.533 · MMN Woodhead); died 9 Oct 2013 in Bridlington (HMCTS Probate Leeds #4207530, 3 Dec 2013; London Gazette L-60748-1970352, 9 Jan 2014, co-executors Margaret May Norfolk & Doreen Wilson)."
+        },
+        {
+          "name": "Thomas Gordon ('Gordon') Allison",
+          "detail": "b. Q1 1931, Bridlington (Vol 9d, p.561 · MMN Woodhead; named 'Gordon' in mother Eliza's Nov 1993 obituary)."
         },
         {
           "name": "Audrey H Allison",
-          "detail": "b. Q3 1932, Bridlington (Vol 9d, p.558 · MMN Woodhead)"
+          "detail": "b. Q3 1932, Bridlington (Vol 9d, p.558 · MMN Woodhead; named in mother Eliza's Nov 1993 obituary)."
         },
         {
-          "name": "Margaret M Allison",
-          "detail": "b. Q2 1937, Buckrose (Vol 9d, p.104 · MMN Woodhead — registered right after the April 1937 Bridlington→Buckrose boundary reform!)"
+          "name": "Margaret May ('Margaret') Norfolk (née Allison)",
+          "detail": "b. Q2 1937, Buckrose (Vol 9d, p.104 · MMN Woodhead — registered right after the April 1937 Bridlington->Buckrose boundary reform); co-executor with Doreen of brother George Stanley Allison's 2013 estate (London Gazette L-60748-1970352)."
         }
       ],
       "events": [
@@ -544,7 +566,7 @@ window.FAMILY_DATA = {
           "date": "Q2 (Apr–Jun) 1965",
           "type": "Marriage",
           "place": "Buckrose, East Riding of Yorkshire",
-          "detail": "Married Allan J Wilson."
+          "detail": "Married Allan John ('Alan') Wilson."
         }
       ],
       "sources": [
@@ -557,6 +579,11 @@ window.FAMILY_DATA = {
           "title": "England & Wales Marriage Index",
           "status": "Verified",
           "citation": "GRO Marriages Jun 1965 · ALLISON Doreen & WILSON Allan J · Buckrose · Vol 2a, p.12"
+        },
+        {
+          "title": "Bridlington Free Press (18 Nov 1993, p.12) & The London Gazette (9 Jan 2014)",
+          "status": "Verified",
+          "citation": "Eliza Margaret Allison obituary (18 Nov 1993 p.12) naming all 7 surviving children; London Gazette L-60748-1970352 & HMCTS Probate #4207530 (George Stanley Allison, d. 9 Oct 2013, co-executors Margaret May Norfolk & Doreen Wilson)"
         }
       ],
       "side": "nathan"
@@ -583,7 +610,7 @@ window.FAMILY_DATA = {
       "siblingNotes": [
         {
           "name": "Colin Thomas",
-          "detail": "b. Q3 1939, Hull (Vol 9d, p.480 · MMN Turner — Sculcoates merged into Hull district in 1937); married Irene; gave niece Samantha away at her Aug 1995 Driffield wedding"
+          "detail": "b. Q3 1939, Hull (Vol 9d, p.480 · MMN Turner; YorkshireBMD Drypool DRY/9a/5 — dedicated profile p_colin_thomas); m. Irene McCourty Q4 1989 Beverley (Vol 7, p.76); 1991 Humberside County Bowls Association President; gave niece Samantha away at All Saints Church, Driffield in Aug 1995."
         }
       ],
       "events": [
@@ -666,27 +693,27 @@ window.FAMILY_DATA = {
       "siblingNotes": [
         {
           "name": "David Webb",
-          "detail": "b. Q1 1934, Bridlington (Vol 9d, p.523 · MMN Turner)"
+          "detail": "b. 20 Feb 1934 (Q1 1934 Bridlington Vol 9d, p.523 · MMN Turner; YorkshireBMD BRI/59/46; 1939 Register)."
         },
         {
-          "name": "Rose M Webb",
-          "detail": "b. Q1 1936, Bridlington (Vol 9d, p.507 · MMN Turner)"
+          "name": "Rosemary ('Rose') M Webb",
+          "detail": "b. Q1 1936, Bridlington (Vol 9d, p.507 · MMN Turner; YorkshireBMD BRI/60/311; closed line #4 on 1939 Register; named 'Rosemary' in 1964 & 'Rose' in 1991)."
         },
         {
-          "name": "June A Webb",
-          "detail": "b. Q3 1937, Buckrose (Vol 9d, p.93 · MMN Turner)"
+          "name": "June A Webb (m. Ward)",
+          "detail": "b. 18 Jun 1937 (Q3 1937 Buckrose Vol 9d, p.93 · MMN Turner; 1939 Register preserves NHS married surname 'Ward')."
         },
         {
           "name": "Nancy L Webb",
-          "detail": "b. Q4 1941, Buckrose (Vol 9d, p.89 · MMN Turner)"
+          "detail": "b. Q4 1941, Buckrose (Vol 9d, p.89 · MMN Turner; corroborated in 1964 & 1991 parental obituaries)."
         },
         {
           "name": "Jean M Webb",
-          "detail": "b. Q2 1944, Buckrose (Vol 9d, p.61 · MMN Turner)"
+          "detail": "b. Q2 1944, Buckrose (Vol 9d, p.61 · MMN Turner; corroborated in 1964 & 1991 parental obituaries)."
         },
         {
           "name": "Dorothy K Webb",
-          "detail": "b. Q3 1946, Buckrose (Vol 2a, p.23 · MMN Turner)"
+          "detail": "b. Q3 1946, Buckrose (Vol 2a, p.23 · MMN Turner; corroborated in 1964 & 1991 parental obituaries)."
         }
       ],
       "events": [
@@ -709,7 +736,7 @@ window.FAMILY_DATA = {
           "date": "26 Dec 2009",
           "type": "Death",
           "place": "Driffield, East Riding of Yorkshire",
-          "detail": "Died aged 70 (England & Wales Deaths 2007–2024, Driffield)."
+          "detail": "Died aged 70 (England & Wales Deaths 2007–2024, Driffield); HMCTS Administration granted 6 May 2010 at Newcastle Upon Tyne (Ref #3279973)."
         }
       ],
       "sources": [
@@ -732,6 +759,16 @@ window.FAMILY_DATA = {
           "title": "East Riding Newspaper Family Notices (1990–1995)",
           "status": "Verified",
           "citation": "Hull Daily Mail (12 Sep 1990, p.33), Driffield Times (13 Sep 1990, p.12; 16 Aug 1995, p.10) & Beverley Guardian (10 Jan 1991, p.9)"
+        },
+        {
+          "title": "HMCTS Probate Record (2010)",
+          "status": "Verified",
+          "citation": "HMCTS Probate Search · THOMAS Joyce · d. 26 Dec 2009 · Administration granted Newcastle Upon Tyne 6 May 2010 (Ref #3279973)"
+        },
+        {
+          "title": "Parental Obituaries (1964 & 1991 — All 7 Webb Children)",
+          "status": "Verified",
+          "citation": "Hull Daily Mail (31 Aug 1964, p.2 — Mary Amelia Webb) & Bridlington Free Press (24 Jan 1991, p.12 — Thomas Webb)"
         }
       ],
       "side": "nathan",
@@ -739,6 +776,77 @@ window.FAMILY_DATA = {
         "54a High Street, Bridlington (infant, 1939)",
         "Driffield, East Riding of Yorkshire (1960–2009)"
       ]
+    },
+    {
+      "id": "p_colin_thomas",
+      "name": "Colin Thomas",
+      "shortName": "Colin Thomas",
+      "sex": "M",
+      "generation": 3,
+      "branch": "thomas",
+      "side": "nathan",
+      "relationToRoot": "Maternal Great-Uncle",
+      "lifespan": "b. 1939",
+      "primaryPlace": "Kingston upon Hull & Driffield, East Riding of Yorkshire",
+      "fatherId": "p_henry_thomas",
+      "motherId": "p_eveline_turner",
+      "otherMarriages": [
+        {
+          "spouse": "Irene McCourty",
+          "date": "Q4 (Oct–Dec) 1989",
+          "place": "Beverley (Driffield district), East Riding of Yorkshire",
+          "note": "GRO Marriages Dec 1989 · Beverley · Vol 7, p.76 (named 'brother Colin & Irene' in Allan Charles Thomas's Sep 1990 notices)."
+        }
+      ],
+      "bio": "Younger son of Henry ('Harry') Thomas and Eveline Turner, born in Kingston upon Hull in summer 1939 on the eve of the Second World War (GRO Q3 1939 Hull Vol 9d p.480; YorkshireBMD Drypool Ref DRY/9a/5, enumerated as the single closed infant record at Alaska Villas, Barnsley Street, Hull on the 1939 Register). Settling in East Yorkshire, he married Irene McCourty in late 1989 (Beverley district), served as 1991 President of the Humberside County Bowls Association as a prominent member of Driffield Bowls Club (with Irene serving as club chairlady in 1994), and stepped into his late brother Allan's shoes to give his niece Samantha Jane Thomas away at her August 1995 wedding at All Saints Church, Driffield.",
+      "events": [
+        {
+          "year": "1939",
+          "date": "Q3 (Jul–Sep) 1939",
+          "type": "Birth",
+          "place": "Drypool, Kingston upon Hull",
+          "detail": "Born to Henry Thomas and Eveline Turner (GRO Births Sep 1939 Hull Vol 9d p.480, MMN Turner; YorkshireBMD Drypool Ref DRY/9a/5; recorded as 1 closed infant line on 1939 Register, RG101/3161G/005/3 Sch 46)."
+        },
+        {
+          "year": "1989",
+          "date": "Q4 (Oct–Dec) 1989",
+          "type": "Marriage",
+          "place": "Beverley (Driffield district), East Riding of Yorkshire",
+          "detail": "Married Irene McCourty (GRO Marriages Dec 1989 Beverley Vol 7 p.76)."
+        },
+        {
+          "year": "1991",
+          "date": "1991",
+          "type": "Community",
+          "place": "Driffield, East Riding of Yorkshire",
+          "detail": "Served as 1991 President of the Humberside County Bowls Association (Driffield Bowls Club; Driffield Times 1991 & 1994)."
+        },
+        {
+          "year": "1995",
+          "date": "Aug 1995",
+          "type": "Family Event",
+          "place": "All Saints Church, Driffield, East Riding of Yorkshire",
+          "detail": "Gave away his niece Samantha Jane Thomas at her wedding to Mark Anthony Wilson (Bridlington Free Press 3 Aug 1995 p.18; Driffield Times 16 Aug 1995 p.10)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "England & Wales Birth Index & YorkshireBMD",
+          "status": "Verified",
+          "citation": "GRO Births Sep 1939 · THOMAS Colin (MMN: TURNER) · Hull · Vol 9d, p.480; YorkshireBMD Hull 1939 Drypool Ref DRY/9a/5"
+        },
+        {
+          "title": "England & Wales Marriage Index",
+          "status": "Verified",
+          "citation": "GRO Marriages Dec 1989 · THOMAS Colin & McCOURTY Irene · Beverley · Vol 7, p.76"
+        },
+        {
+          "title": "East Riding Family Notices & Driffield Bowls Press (1983–1995)",
+          "status": "Verified",
+          "citation": "Hull Daily Mail (20 Aug 1983 p.2; 21 Jan 1986 p.2; 12 Sep 1990 p.33), Driffield Times (13 Sep 1990 p.12; 1991 & 1994 Driffield Bowls reports; 16 Aug 1995 p.10) & Bridlington Free Press (3 Aug 1995 p.18)"
+        }
+      ],
+      "researchNotes": "Living-relative privacy applied (zero post-2000 street addresses or Electoral Roll entries included; treated as living). An unrelated 1981 Hull marriage candidate was excluded because both parents' 1983 and 1986 obituaries explicitly name only 'in-law Joyce'."
     },
     {
       "id": "p_stanley_l_wilson",
@@ -773,14 +881,14 @@ window.FAMILY_DATA = {
           "citation": "GRO Marriages Mar 1943 · WILSON Stanley L & BRIGHAM Jean B · Buckrose · Vol 9d, p.48"
         }
       ],
-      "researchNotes": "Two exact Yorkshire birth registrations match Stanley L Wilson: (1) Q4 1919 Hull (MMN Buck — Ernest Wilson & Elsie M Buck) and (2) Q1 1920 Selby (MMN Lund — Harry Wilson & Florence A Lund). A second Stanley L Wilson married in Hull in Sep 1945 (spouse Stevenson). Ordering the £12 GRO PDF of the 1943 Buckrose marriage (Vol 9d, p.48) will instantly prove Stanley's exact middle name, age, and father. 1921 Census narrowed the two prime Yorkshire birth candidates: (A) Stanley Lawrence Wilson (1y 8m, b. Hull Q4 1919 MMN Buck, 4 Avon Vale, Estcourt St, Sculcoates, RG15/23675 Sch 304, parents Ernest & Elsie May Wilson); (B) Stanley Wilson (1y 3m, b. Selby Q1 1920 MMN Lund, 7 Millgate, Selby, RG15/23432 Sch 210, grandmother Mary Ann Wilson). GRO Q1 1943 Buckrose 9d/48 marriage cert remains the decisive unlock.",
+      "researchNotes": "Two exact Yorkshire birth–1921–death pairings match Stanley Lawrence Wilson (kept strictly UNATTACHED until the £12.50 Q1 1943 Buckrose marriage certificate confirms his father): (1) #1 PRIME CANDIDATE — Selby -> Bridlington: Stanley L Wilson, b. 16 Mar 1920 (Q1 1920 Selby Vol 9C p.2346, MMN Lund; 1921 Census aged 1y 3m at 7 Millgate, Selby, RG15/23432 Sch 210 with grandmother Mary Ann Wilson), died Q1 2000 (Reg 0300) in Bridlington Dist 5441 (46A/187, exact DOB 16 Mar 1920 — same Bridlington registration district 5441 as Jean Brookes Wilson!); (2) Rival Hull -> Hull line: Stanley Lawrence Wilson, b. 25 Oct 1919 (Q4 1919 Hull Vol 9D p.519, YBMD HUM/29a/487, MMN Buck; 1921 Census at 4 Avon Vale, Estcourt St, Sculcoates, RG15/23675 Sch 304, parents Ernest & Elsie May Wilson), matching the Q3 1945 Holy Trinity Hull marriage (HD/43/25) to Margaret Stevenson and dying Q4 2001 in Hull Dist 5501B (B73A/082). A 31 March 1973 Hull Daily Mail (p.10) item names 'Stanley Lawrence Wilson (53), of St. Oswald-road, Bridlington' (both 1919 and 1920 candidates were 53 on that date), and two Bridlington probate grants (d. 3 Sep 1984 ref 8451615224N & d. 14 Sep 1990 ref 9051410207X) remain unchecked for DOB. Ordering GRO Q1 1943 Buckrose 9d/48 (or £1.50 HMCTS Admin for Jean Brookes Wilson, 9781806222) will definitively lock Stanley's father.",
       "likelyTrade": "Married in Buckrose in early 1943 at the height of WWII (potentially serving in the Armed Forces or reserved East Riding agricultural/coastal industry). Ordering the 1943 marriage PDF (Vol 9d p.48) will reveal his exact wartime occupation!",
       "side": "nathan",
       "researchNextStep": {
         "badge": "£12.50 GRO Marriage",
-        "headline": "Unlock Stanley L Wilson’s Parents (Hull vs Selby 1921 Candidates Ready!)",
+        "headline": "Unlock Stanley L Wilson’s Parents (Selby 16 Mar 1920 #1 Candidate vs Hull 1919)",
         "citation": "GRO Marriages Q1 1943 · WILSON Stanley L & BRIGHAM Jean B · Buckrose · Vol 9d, p.48",
-        "unlocks": "Instantly chooses between the two verified 1921 Census candidates — Stanley Lawrence Wilson of 4 Avon Vale, Hull (parents Ernest & Elsie May, MMN Buck) vs Stanley Wilson of 7 Millgate, Selby (MMN Lund)!"
+        "unlocks": "Selby-born Stanley L Wilson (16 Mar 1920, MMN Lund) died in Bridlington Dist 5441 (Q1 2000) while Hull-born Stanley (25 Oct 1919, MMN Buck) died in Hull (Q4 2001) — ordering this 1943 marriage cert (or £1.50 Jean Admin 9781806222) legally locks his father and unlocks Nathan's direct Wilson line!"
       }
     },
     {
@@ -790,7 +898,7 @@ window.FAMILY_DATA = {
       "generation": 4,
       "branch": "wilson",
       "relationToRoot": "Paternal Great-Grandmother",
-      "lifespan": "1920–1997",
+      "lifespan": "5 Apr 1920 – 7 Jan 1997",
       "primaryPlace": "Bridlington & Buckrose, Yorkshire",
       "fatherId": "p_thomas_brigham",
       "motherId": "p_nora_fletcher",
@@ -801,35 +909,35 @@ window.FAMILY_DATA = {
           "place": "Buckrose, East Riding of Yorkshire"
         }
       ],
-      "bio": "Born on 5 April 1920 in Bridlington, daughter of Thomas Matthew Brigham and Nora Moore Fletcher. She married Stanley L Wilson in Buckrose in early 1943 and lived her entire 76 years along the East Riding coast, passing away in Bridlington in early 1997 — just a few months before her great-grandson Nathan was born.",
+      "bio": "Born on 5 April 1920 in Bridlington, elder child of General Joinery Contractor and WWI/WWII officer Thomas Matthew Brigham and Nora Moore Fletcher (with younger brother Guy Brooks Brigham, b. 6 December 1921, Joiner). Working as a Shoe Trade Shop Assistant at the family home of 5 Marshall Avenue, Bridlington in 1939, she married Stanley L Wilson in Buckrose in early 1943 and lived her entire 76 years along the East Riding coast, passing away in Bridlington on 7 January 1997 — just six months before her great-grandson Nathan was born (HMCTS Administration granted at Newcastle Upon Tyne on 15 August 1997, Ref 9781806222).",
       "events": [
         {
           "year": "1920",
           "date": "5 Apr 1920",
           "type": "Birth",
           "place": "Bridlington, East Riding of Yorkshire",
-          "detail": "Registered Q2 1920 (mother's maiden name FLETCHER)."
-        },
-        {
-          "year": "1943",
-          "date": "Q1 1943",
-          "type": "Marriage",
-          "place": "Buckrose, East Riding of Yorkshire",
-          "detail": "Married Stanley L Wilson."
-        },
-        {
-          "year": "1997",
-          "date": "Q1 (Jan–Mar) 1997",
-          "type": "Death",
-          "place": "Bridlington, Yorkshire",
-          "detail": "Died aged 76 (exact DOB 5 Apr 1920 recorded in GRO death register)."
+          "detail": "Registered Q2 1920 (mother's maiden name FLETCHER; YorkshireBMD BRI/51/8)."
         },
         {
           "year": "1939",
           "date": "29 Sep 1939",
           "type": "Register",
           "place": "5 Marshall Avenue, Bridlington",
-          "detail": "Jean Brooks Brigham, DOB 05 Apr 1920, Shop Assistant Shoe Trade, Single (RG101/3176G/015/17)."
+          "detail": "Jean Brooks Brigham, DOB 05 Apr 1920, Shop Assistant Shoe Trade, Single, with parents Thomas Matthew & Norah (DOB 29 Apr 1892) and brother Guy Brooks Brigham (DOB 6 Dec 1921, Joiner) (RG101/3176G/015/17 Sch 124)."
+        },
+        {
+          "year": "1943",
+          "date": "Q1 1943",
+          "type": "Marriage",
+          "place": "Buckrose, East Riding of Yorkshire",
+          "detail": "Married Stanley L Wilson (GRO Vol 9d, p.48)."
+        },
+        {
+          "year": "1997",
+          "date": "7 Jan 1997",
+          "type": "Death & Probate",
+          "place": "Bridlington, Yorkshire",
+          "detail": "Died aged 76 (GRO Deaths Q1 1997 Reg 0197 Bridlington Dist 5441/39A/266, DOB 5 Apr 1920); HMCTS Administration granted 15 August 1997 at Newcastle Upon Tyne (Ref 9781806222)."
         }
       ],
       "sources": [
@@ -846,7 +954,7 @@ window.FAMILY_DATA = {
         {
           "title": "England & Wales Death Index",
           "status": "Verified",
-          "citation": "GRO Deaths Mar 1997 · WILSON Jean Brookes (DOB 5AP1920) · Bridlington · Vol 5441, p.266"
+          "citation": "GRO Deaths Q1 1997 (Reg 0197, Jan 1997) · WILSON Jean Brookes (DOB 5 Apr 1920) · Bridlington · Dist 5441, Reg 39A, Entry 266"
         },
         {
           "title": "YorkshireBMD Birth Index",
@@ -857,10 +965,21 @@ window.FAMILY_DATA = {
           "title": "1939 Register — 5 Marshall Avenue, Bridlington",
           "status": "Verified",
           "citation": "TNA RG101/3176G/015/17 Sch 124"
+        },
+        {
+          "title": "HMCTS Probate Record (1997)",
+          "status": "Verified",
+          "citation": "HMCTS Probate Search · WILSON Jean Brookes · d. 7 Jan 1997 · Administration granted Newcastle Upon Tyne 15 Aug 1997 (Ref 9781806222)"
         }
       ],
       "side": "nathan",
-      "occupation": "Shop Assistant (Shoe Trade, 1939)"
+      "occupation": "Shop Assistant (Shoe Trade, 1939)",
+      "siblingNotes": [
+        {
+          "name": "Guy Brooks Brigham",
+          "detail": "Younger brother; b. 6 Dec 1921, Bridlington (YorkshireBMD Ref BRI/52/27); recorded as a Joiner alongside sister Jean and parents Thomas Matthew & Norah at 5 Marshall Avenue, Bridlington on the 1939 Register (TNA RG101/3176G/015/17 Sch 124)."
+        }
+      ]
     },
     {
       "id": "p_george_allison_jr",
@@ -877,17 +996,17 @@ window.FAMILY_DATA = {
         {
           "spouseId": "p_eliza_woodhead",
           "date": "Q1 1923",
-          "place": "Bridlington, East Riding of Yorkshire"
+          "place": "St Peter's Church, Reighton (Bridlington district), East Riding of Yorkshire"
         }
       ],
-      "bio": "Born on 1 December 1895 in Scarborough, carrying his grandmother Maria Stellings's distinctive maiden surname as a middle name. He lost his mother Mary Eliza Biggins when he was just five years old (1900), married Bridlington-born Eliza Margaret Woodhead in early 1923, and lived to age 80 in Bridlington.\n\nVerified pedigree collapse: St Peter's Reighton records and the 1871 Hunmanby census prove that when George married Eliza Margaret Woodhead in Q1 1923 Bridlington, he wed his own first cousin — his mother Mary Eliza Biggins (1863) and Eliza Margaret's mother Annie Ellen Biggins (1865) were sisters raised side-by-side at Bake House Yard, Hunmanby!",
+      "bio": "Born on 1 December 1895 in Scarborough (Flixton), carrying his grandmother Maria Stellings's distinctive maiden surname as a middle name. Losing his mother Mary Eliza Biggins when he was just five years old (1900), he served in the First World War as Driver T2/13508 in the Royal Army Service Corps (earning the British War Medal and Victory Medal, TNA WO 329/1967 & WO 372/1). On the 1921 Census in Reighton (RG15/23878 Sch 41) he was recorded as a Farm Labourer for employer Tom Chapman of Moor House — enumerated as 'Cousin' in the household of Eliza's older sister Rose Hannah Chapman (née Woodhead), powerfully cementing the verified Reighton pedigree collapse! He married his first cousin Eliza Margaret Woodhead at St Peter's Church, Reighton in early 1923 (YorkshireBMD C16SC/1/143), farmed at 1 Council Houses, Speeton on the 1939 Register (RG101/3191C/009/39 Sch 211), and with Eliza raised seven surviving children of eight born (Fred, Mabel, Edith, George Stanley, Thomas Gordon, Audrey, Margaret May, and Doreen) before dying in Bridlington in early 1976 aged 80.",
       "events": [
         {
           "year": "1895",
           "date": "1 Dec 1895",
           "type": "Birth",
-          "place": "Scarborough, Yorkshire",
-          "detail": "Registered Q1 1896 as George Stellings Allison."
+          "place": "Flixton (Scarborough district), Yorkshire",
+          "detail": "Registered Q1 1896 as George Stellings Allison (GRO Vol 9d, p.345)."
         },
         {
           "year": "1900",
@@ -897,18 +1016,39 @@ window.FAMILY_DATA = {
           "detail": "Mother Mary Eliza Biggins died aged 36, leaving George aged five."
         },
         {
+          "year": "1914",
+          "date": "1914 – 1918",
+          "type": "Military Service",
+          "place": "Royal Army Service Corps (WWI)",
+          "detail": "Served as Driver T2/13508, Royal Army Service Corps (R.A.S.C.), awarded British War Medal & Victory Medal (TNA WO 329/1967 & WO 372/1, Discovery URI D1018425)."
+        },
+        {
+          "year": "1921",
+          "date": "19 Jun 1921",
+          "type": "Census",
+          "place": "Reighton, Bridlington, East Riding of Yorkshire",
+          "detail": "Farm Labourer for Tom Chapman (Moor House, Reighton), enumerated as 'Cousin' in the household of Joseph & Rose Hannah Chapman (née Woodhead) (TNA RG15/23878 Sch 41)."
+        },
+        {
           "year": "1923",
           "date": "Q1 (Jan–Mar) 1923",
           "type": "Marriage",
-          "place": "Bridlington, East Riding of Yorkshire",
-          "detail": "Married Eliza Margaret Woodhead."
+          "place": "St Peter's Church, Reighton (Bridlington district), East Riding of Yorkshire",
+          "detail": "Married first cousin Eliza Margaret Woodhead (GRO Vol 9d, p.529; YorkshireBMD C16SC/1/143)."
+        },
+        {
+          "year": "1939",
+          "date": "29 Sep 1939",
+          "type": "Register",
+          "place": "1 Council Houses, Speeton, Burton Fleming, Bridlington R.D.",
+          "detail": "DOB 1 Dec 1895, Farm Labourer, with wife Eliza M Allison, daughter Edith (b. 6 Apr 1926), and 4 closed child lines (TNA RG101/3191C/009/39 Sch 211)."
         },
         {
           "year": "1976",
           "date": "Q1 (Jan–Mar) 1976",
           "type": "Death",
           "place": "Bridlington, Yorkshire",
-          "detail": "Died aged 80 (exact DOB 1 Dec 1895 recorded in GRO death register)."
+          "detail": "Died aged 80 (exact DOB 1 Dec 1895 recorded in GRO death register, Vol 7, p.262; zero 1976–77 probate)."
         }
       ],
       "sources": [
@@ -918,18 +1058,44 @@ window.FAMILY_DATA = {
           "citation": "GRO Births Mar 1896 · ALLISON George Stellings · Scarborough · Vol 9d, p.345"
         },
         {
-          "title": "England & Wales Marriage Index",
+          "title": "WWI Campaign Medal Roll & Index Card (R.A.S.C.)",
           "status": "Verified",
-          "citation": "GRO Marriages Mar 1923 · ALLISON George S & WOODHEAD Eliza M · Bridlington · Vol 9d, p.529"
+          "citation": "TNA WO 329/1967 & WO 372/1 (Discovery URI D1018425) · Driver George Stellings Allison, Service No. T2/13508, Royal Army Service Corps — British War Medal & Victory Medal"
+        },
+        {
+          "title": "1921 Census — Reighton, Bridlington",
+          "status": "Verified",
+          "citation": "TNA RG15/23878 Sch 41 (RD 526 RS 3 ED 5–8) · George Stelling Allison, Farm Labourer for Tom Chapman (Moor House), enumerated as 'Cousin' with Joseph & Rose Hannah Chapman (née Woodhead)"
+        },
+        {
+          "title": "England & Wales Marriage Index & YorkshireBMD",
+          "status": "Verified",
+          "citation": "GRO Marriages Mar 1923 · ALLISON George S & WOODHEAD Eliza M · Bridlington · Vol 9d, p.529; YorkshireBMD St Peter's Church, Reighton Ref C16SC/1/143"
+        },
+        {
+          "title": "1939 Register — 1 Council Houses, Speeton",
+          "status": "Verified",
+          "citation": "TNA RG101/3191C/009/39 (JCDI) Sch 211 · George S Allison (1 Dec 1895, Farm Labourer) & Eliza M Allison"
         },
         {
           "title": "England & Wales Death Index",
           "status": "Verified",
           "citation": "GRO Deaths Mar 1976 · ALLISON George Stellings (DOB 1DE1895) · Bridlington · Vol 7, p.262"
+        },
+        {
+          "title": "Bridlington Free Press (18 Nov 1993, p.12 — Wife's Obituary)",
+          "status": "Verified",
+          "citation": "Confirms all 7 surviving children in exact birth order (Mabel, Edith, Stanley, Gordon, Audrey, Margaret, Doreen) alongside infant-loss eldest son Fred (Q3 1923)"
         }
       ],
-      "likelyTrade": "Born into a multi-generation Yorkshire Wolds agricultural & railway family (father a farm servant/labourer, grandfather a railway labourer). Bridlington interwar trades centered on building, coastal haulage, agriculture, and resort services.",
-      "side": "nathan"
+      "side": "nathan",
+      "occupation": "Farm Labourer (1921 Reighton & 1939 Speeton); Driver, R.A.S.C. (WWI #T2/13508)",
+      "residences": [
+        "Flixton / Scarborough, Yorkshire (1895–1900)",
+        "Reighton, Bridlington (1921 Census — living with cousin Rose Hannah Chapman née Woodhead)",
+        "1 Council Houses, Speeton, Burton Fleming, Bridlington R.D. (1939 Register)",
+        "Bridlington, East Riding of Yorkshire (d. 1976)"
+      ]
     },
     {
       "id": "p_eliza_woodhead",
@@ -945,10 +1111,10 @@ window.FAMILY_DATA = {
         {
           "spouseId": "p_george_allison_jr",
           "date": "Q1 1923",
-          "place": "Bridlington, East Riding of Yorkshire"
+          "place": "St Peter's Church, Reighton (Bridlington district), East Riding of Yorkshire"
         }
       ],
-      "bio": "Major archival discovery & pedigree-collapse breakthrough! Born on 3 June 1906 in Reighton (registered Bridlington Vol 9d p.377) and baptised on 1 July 1906 at St Peter's, Reighton ('Eliza Margaret d/o William and Ellen Woodhead', Reighton Parish Magazine p. 89). Primary parish registers corrected an earlier index assumption: Eliza Margaret and her brothers Hardy Taylor (1899) and George William (1903) were children of Reighton labourer William Woodhead and Hunmanby-born Annie Ellen Biggins — NOT William's older brother Joseph. Because Annie Ellen Biggins was the sister of Mary Eliza Biggins (mother of George Stellings Allison Jr), Eliza Margaret's 1923 marriage to George Stellings Allison was a first-cousin union uniting two strands of the Hunmanby Biggins & Deighton family — explaining why Eliza Margaret carried the exact forenames of her great-grandmother Eliza Margaret Jackson! She lived to age 86 in Bridlington.",
+      "bio": "Major archival discovery & pedigree-collapse breakthrough! Born on 3 June 1906 in Reighton (registered Bridlington Vol 9d p.377) and baptised on 1 July 1906 at St Peter's, Reighton ('Eliza Margaret d/o William and Ellen Woodhead', Reighton Parish Magazine p. 89). Primary parish registers corrected an earlier index assumption: Eliza Margaret and her brothers Hardy Taylor (1899) and George William (1903) were children of Reighton labourer William Woodhead and Hunmanby-born Annie Ellen Biggins — NOT William's older brother Joseph. Because Annie Ellen Biggins was the sister of Mary Eliza Biggins (mother of George Stellings Allison Jr), Eliza Margaret's Q1 1923 wedding to George Stellings Allison at St Peter's Church, Reighton (YorkshireBMD C16SC/1/143) was a first-cousin union uniting two strands of the Hunmanby Biggins & Deighton family — explaining why Eliza Margaret carried the exact forenames of her great-grandmother Eliza Margaret Jackson! Known fondly as 'Maggie', she raised seven surviving children (of eight born: Fred, Mabel, Edith, Stanley, Gordon, Audrey, Margaret, and Doreen) at 1 Council Houses, Speeton (1939 Register) and later in Bridlington. She died peacefully at home on St Columba Road, Bridlington on 13 November 1993, aged 87; following a funeral service at Bridlington Priory on 19 November 1993 she was interred at Bridlington Cemetery.",
       "siblingNotes": [
         {
           "name": "Alice Woodhead",
@@ -980,22 +1146,8 @@ window.FAMILY_DATA = {
           "year": "1906",
           "date": "3 Jun 1906",
           "type": "Birth",
-          "place": "Bridlington, East Riding of Yorkshire",
-          "detail": "Registered Q3 1906."
-        },
-        {
-          "year": "1923",
-          "date": "Q1 1923",
-          "type": "Marriage",
-          "place": "Bridlington, East Riding of Yorkshire",
-          "detail": "Married George Stellings Allison."
-        },
-        {
-          "year": "1993",
-          "date": "Q1 (Jan–Mar) 1993",
-          "type": "Death",
-          "place": "Bridlington, Yorkshire",
-          "detail": "Died aged 86 (exact DOB 3 Jun 1906 recorded in GRO death register)."
+          "place": "Reighton (Bridlington district), East Riding of Yorkshire",
+          "detail": "Registered Q3 1906 (GRO Vol 9d, p.377)."
         },
         {
           "year": "1906",
@@ -1003,6 +1155,27 @@ window.FAMILY_DATA = {
           "type": "Baptism",
           "place": "St Peter, Reighton, East Riding of Yorkshire",
           "detail": "Baptised 'Eliza Margaret d/o William and Ellen Woodhead' on Trinity III (Reighton Parish Magazine, East Riding Archives PM/105/7, p. 89)."
+        },
+        {
+          "year": "1923",
+          "date": "Q1 (Jan–Mar) 1923",
+          "type": "Marriage",
+          "place": "St Peter's Church, Reighton (Bridlington district), East Riding of Yorkshire",
+          "detail": "Married first cousin George Stellings Allison (GRO Vol 9d, p.529; YorkshireBMD C16SC/1/143)."
+        },
+        {
+          "year": "1939",
+          "date": "29 Sep 1939",
+          "type": "Register",
+          "place": "1 Council Houses, Speeton, Burton Fleming, Bridlington R.D.",
+          "detail": "Eliza M Allison (DOB 3 Jun 1906, Unpaid Domestic Duties) with husband George S Allison, daughter Edith, and 4 closed child lines (TNA RG101/3191C/009/39 Sch 211)."
+        },
+        {
+          "year": "1993",
+          "date": "13 Nov 1993",
+          "type": "Death",
+          "place": "St Columba Road, Bridlington, East Riding of Yorkshire",
+          "detail": "Died peacefully at home aged 87; funeral service at Bridlington Priory on 19 November 1993 followed by interment at Bridlington Cemetery (GRO Deaths Q4 1993 Reg 1193 Bridlington Dist 5441/33A/043; Bridlington Free Press 18 & 25 Nov 1993 p.12)."
         }
       ],
       "sources": [
@@ -1012,23 +1185,39 @@ window.FAMILY_DATA = {
           "citation": "GRO Births Sep 1906 · WOODHEAD Eliza Margaret · Bridlington · Vol 9d, p.377"
         },
         {
-          "title": "England & Wales Marriage Index",
+          "title": "Reighton Parish Magazine (1906)",
           "status": "Verified",
-          "citation": "GRO Marriages Mar 1923 · WOODHEAD Eliza M & ALLISON George S · Bridlington · Vol 9d, p.529"
+          "citation": "East Riding Archives PM/105/7 · Reighton Parish Magazine, July 1906, p. 89 · 'Baptism: July 1st Eliza Margaret d/o William and Ellen Woodhead'"
+        },
+        {
+          "title": "England & Wales Marriage Index & YorkshireBMD",
+          "status": "Verified",
+          "citation": "GRO Marriages Mar 1923 · WOODHEAD Eliza M & ALLISON George S · Bridlington · Vol 9d, p.529; YorkshireBMD St Peter's Church, Reighton Ref C16SC/1/143"
+        },
+        {
+          "title": "1939 Register — 1 Council Houses, Speeton",
+          "status": "Verified",
+          "citation": "TNA RG101/3191C/009/39 (JCDI) Sch 211 · George S Allison (1 Dec 1895, Farm Labourer), Eliza M Allison (3 Jun 1906), Edith & 4 closed records"
         },
         {
           "title": "England & Wales Death Index",
           "status": "Verified",
-          "citation": "GRO Deaths Mar 1993 · ALLISON Eliza Margaret (DOB 3JE1906) · Bridlington · Vol 5441, p.43"
+          "citation": "GRO Deaths Q4 1993 (Reg 1193, Nov 1993) · ALLISON Eliza Margaret (DOB 3 Jun 1906) · Bridlington · Dist 5441, Reg 33A, Entry 043"
         },
         {
-          "title": "Reighton Parish Magazine (1906)",
+          "title": "Bridlington Free Press Obituary & Tributes (18 & 25 Nov 1993)",
           "status": "Verified",
-          "citation": "East Riding Archives PM/105/7 · Reighton Parish Magazine, July 1906, p. 89 · 'Baptism: July 1st Eliza Margaret d/o William and Ellen Woodhead'"
+          "citation": "Bridlington Free Press, 18 Nov 1993 p.12 & 25 Nov 1993 p.12 — Eliza Margaret ('Maggie') Allison, d. 13 Nov 1993 aged 87 of St Columba Road, Bridlington; service Bridlington Priory 19 Nov -> Bridlington Cemetery"
         }
       ],
       "side": "nathan",
-      "motherId": "p_annie_ellen_biggins"
+      "motherId": "p_annie_ellen_biggins",
+      "residences": [
+        "Reighton, East Riding of Yorkshire (1906–1923)",
+        "1 Council Houses, Speeton, Burton Fleming, Bridlington R.D. (1939 Register)",
+        "St Columba Road, Bridlington (d. 13 Nov 1993)"
+      ],
+      "researchNotes": "Verified Archive Correction (Dec 2026): Earlier FreeBMD transcript rolled up post-1984 annual entries under 'Mar 1993', misstating her death as Q1 1993 aged 86. Original GRO Death Reg 1193 (Nov 1993, Bridlington 5441/33A/043) and her 18 Nov 1993 Bridlington Free Press obituary lock her exact death to 13 November 1993 aged 87 (zero 1993–94 probate grant). All four marrying children of William Woodhead & Annie Ellen Biggins wed at St Peter's, Reighton (C16SC/1/130, 135, 143, 150), independently reinforcing the Reighton pedigree collapse proof."
     },
     {
       "id": "p_henry_thomas",
@@ -1086,9 +1275,19 @@ window.FAMILY_DATA = {
       ],
       "sources": [
         {
-          "title": "England & Wales Marriage Index",
+          "title": "England & Wales Birth Index",
           "status": "Verified",
-          "citation": "GRO Marriages Mar 1936 · THOMAS Henry & TURNER Eveline · Sculcoates · Vol 9d, p.300"
+          "citation": "GRO Births Jun 1910 · THOMAS Henry (MMN: CLIPSON) · Tadcaster · Vol 9c, p.1019"
+        },
+        {
+          "title": "England & Wales Marriage Index & YorkshireBMD",
+          "status": "Verified",
+          "citation": "GRO Marriages Mar 1936 · THOMAS Henry & TURNER Eveline · Sculcoates · Vol 9d, p.300; YorkshireBMD Hull Ref SRO/154/148 (Sculcoates Register Office)"
+        },
+        {
+          "title": "1921 Hull Census & 1939 Register",
+          "status": "Verified",
+          "citation": "TNA RG15/23667 Sch 131 (82 Victor St, Hull — parents Herbert Charles & Alice Thomas) & RG101/3161G/005/3 Sch 46 (Alaska Villas, Barnsley St — Motor Driver Heavy Worker, with Eveline, Allan, 1 closed child [Colin] & brother-in-law Frederick D Turner)"
         },
         {
           "title": "England & Wales Death Index",
@@ -1096,28 +1295,12 @@ window.FAMILY_DATA = {
           "citation": "GRO Deaths Sep 1983 · THOMAS Henry (DOB 8MR1910) · Bridlington · Vol 7, p.273"
         },
         {
-          "title": "Candidate Birth Index",
-          "status": "Candidate",
-          "citation": "GRO Births Jun 1910 · THOMAS Henry · Tadcaster · Vol 9c, p.1019 (sole Yorkshire Henry Thomas registered Q1–Q2 1910)"
-        },
-        {
-          "title": "YorkshireBMD Hull Marriage Index",
-          "status": "Verified",
-          "citation": "YorkshireBMD Hull · 1936 · THOMAS Henry & TURNER Eveline · Sculcoates Register Office / Registrar Attended · Ref SRO/154/148"
-        },
-        {
-          "title": "GRO Birth (1910), 1921 Hull Census & 1939 Register",
-          "status": "Verified",
-          "citation": "GRO Q2 1910 Tadcaster 9c/1019 (MMN Clipson); TNA RG15/23667 Sch 131 & RG101/3161G/005/3"
-        },
-        {
           "title": "Hull Daily Mail Death Notice (20 Aug 1983)",
           "status": "Verified",
           "citation": "Hull Daily Mail, 20 Aug 1983, p.2 — Harry Thomas (73), d. 18 Aug 1983 East Riding General Hospital; names wife Eveline, sons Colin & Allan, in-law Joyce, and brother Stan & Win"
         }
       ],
-      "researchNotes": "Only one plain 'Henry Thomas' birth was registered in all of Yorkshire in Q1–Q2 1910: Tadcaster Vol 9c, p.1019 (Q2 1910, fitting an 8 March birth registered in April). Obtaining his 1936 Sculcoates marriage certificate (Vol 9d, p.300) will confirm his father's name and occupation.",
-      "likelyTrade": "Married in Sculcoates (Hull) in 1936 before settling in Bridlington — Hull's 1930s economy centered on docks, shipping, engineering, railways, and food/oil milling; ordering the 1936 marriage PDF (Vol 9d p.300) will confirm his exact occupation.",
+      "researchNotes": "Parents Herbert Charles Thomas & Alice Clipson and exact occupation (Motor Driver, Heavy Worker) are fully verified across GRO Births Q2 1910 Tadcaster (9c/1019), 1911 Garforth (RG14/28345), 1921 Hull (RG15/23667 Sch 131), and 1939 Register (RG101/3161G/005/3 Sch 46). Exhaustive GRO sweep confirms exactly two children with Eveline Turner: Allan Charles (1936) and Colin (1939). Visually checked 1983–84 National Probate Calendars: zero probate grant.",
       "side": "nathan",
       "occupation": "Motor Driver (Heavy Worker, 1939 Register)",
       "fatherId": "p_herbert_charles_thomas",
@@ -1155,8 +1338,12 @@ window.FAMILY_DATA = {
       "bio": "Born on 22 July 1912 in Kingston upon Hull, daughter of Fred Turner and Alice M Mears. Eveline is the golden key to the deepest branch in the entire family tree: through her mother Alice Mears, Nathan's lineage stretches unbroken out of Victorian Hull and back across twelve documented generations into 1730s rural Norfolk. The 1921 Census at 10 Emily Street, Sculcoates (RG15/23683 Sch 297) captures eight-year-old Evelyn Turner marked 'Mother Dead' — raised by widowed father Fred Turner alongside grandparents Henry & Eliza Atkinson after Alice Maud Mears's early death aged 26 in 1913.",
       "siblingNotes": [
         {
+          "name": "Frederick D Turner",
+          "detail": "Elder brother; b. 24 Dec 1910, Hull; enumerated aged 10 on 1921 Census at 10 Emily Street, Sculcoates (RG15/23683 Sch 297) and as 'Brother-in-law, General Labourer' in Henry & Eveline Thomas's household at Alaska Villas, Barnsley Street, Hull on the 1939 Register (RG101/3161G/005/3 Sch 46)."
+        },
+        {
           "name": "Stanley Turner",
-          "detail": "b. Q4 1913, Sculcoates (Vol 9d, p.387 · MMN Mears)"
+          "detail": "Younger brother; b. Q4 1913, Sculcoates (Vol 9d, p.387 · MMN Mears); enumerated aged 7 on 1921 Census at 10 Emily Street, Sculcoates (RG15/23683 Sch 297)."
         }
       ],
       "events": [
@@ -1186,7 +1373,7 @@ window.FAMILY_DATA = {
           "date": "29 Sep 1939",
           "type": "Register",
           "place": "Alaska Villas, Barnsley Street, Hull",
-          "detail": "DOB 22 Jul 1912, with husband Henry Thomas & brother Frederick D Turner (RG101/3161G/005/3)."
+          "detail": "DOB 22 Jul 1912, with husband Henry Thomas (Motor Driver), son Allan (1936), 1 closed child record (Colin, b. Q3 1939), and elder brother Frederick D Turner (b. 24 Dec 1910, General Labourer) (RG101/3161G/005/3 Sch 46)."
         },
         {
           "year": "1986",
@@ -1232,8 +1419,8 @@ window.FAMILY_DATA = {
       "generation": 4,
       "branch": "webb",
       "relationToRoot": "Maternal Great-Grandfather",
-      "lifespan": "10 Jun 1904 – aft. 1939",
-      "primaryPlace": "54a High Street, Bridlington (possible 1911 Anchor Yard, Bridlington)",
+      "lifespan": "10 Jun 1904 – 17 Jan 1991",
+      "primaryPlace": "54a High Street & Tennyson Avenue, Bridlington, Yorkshire",
       "marriages": [
         {
           "spouseId": "p_mary_amelia_turner",
@@ -1241,28 +1428,42 @@ window.FAMILY_DATA = {
           "place": "Bridlington, East Riding of Yorkshire"
         }
       ],
-      "bio": "Married Driffield-born Mary Amelia Turner in Bridlington at the end of 1933. Together they raised a lively family of seven children — David, Rose, June, Joyce, Nancy, Jean, and Dorothy — spanning the Bridlington and Buckrose district boundary change of 1937. The 1939 Register at 54a High Street, Bridlington (RG101/3175E/017/22 Sch 181) locks his exact birth date to 10 June 1904 and occupation to General Labourer alongside wife Mary A Webb and children David (20 Feb 1934) and June A (18 Jun 1937). A compelling 1911 Census candidate appears right in Bridlington at Anchor Yard, Quay Road (RG14/28893 SN 171): six-year-old boarder 'Tom Webb' (b. c.1905 Hull) lodging with bricklayer's labourer Henry & Edith Mary Coulson (kept strictly as candidate pending the Q4 1933 marriage certificate!).",
+      "bio": "Married Driffield-born Mary Amelia Turner in Bridlington at the end of 1933. Together they raised a lively family of seven verified children — David, Rosemary ('Rose'), June, Joyce, Nancy, Jean, and Dorothy — spanning the Bridlington and Buckrose district boundary change of 1937. The 1939 Register at 54a High Street, Bridlington (RG101/3175E/017/22 Sch 181) locks his exact birth date to 10 June 1904 and occupation to General Labourer alongside wife Mary A Webb and children David (20 Feb 1934), June A (18 Jun 1937), Joyce (9 Jul 1939), and one closed child line (Rosemary, b. Q1 1936). Outliving Mary Amelia by twenty-six years, Thomas died peacefully in hospital in Bridlington on 17 January 1991 aged 86 (of Lombrand, Tennyson Avenue, Bridlington) and was interred at Bridlington Cemetery on 22 January 1991. A 1911 Census candidate appears right in Bridlington at Anchor Yard, Quay Road (RG14/28893 SN 171): six-year-old boarder 'Tom Webb' (b. c.1905 Hull) lodging with Henry & Edith Mary Coulson (unattached pending the Q4 1933 marriage certificate, as the 1921 Coulson household RG15/23865 Sch 152 no longer included Tom Webb).",
       "events": [
-        {
-          "year": "1933",
-          "date": "Q4 (Oct–Dec) 1933",
-          "type": "Marriage",
-          "place": "Bridlington, East Riding of Yorkshire",
-          "detail": "Married Mary Amelia Turner."
-        },
         {
           "year": "1904",
           "date": "10 Jun 1904",
           "type": "Birth",
           "place": "Yorkshire (1911 candidate: Hull)",
-          "detail": "Exact DOB 10 Jun 1904 recorded on 1939 Register (RG101/3175E/017/22)."
+          "detail": "Exact DOB 10 Jun 1904 locked across both the 1939 Register (RG101/3175E/017/22) and his Jan 1991 Bridlington GRO death record."
+        },
+        {
+          "year": "1933",
+          "date": "Q4 (Oct–Dec) 1933",
+          "type": "Marriage",
+          "place": "Bridlington, East Riding of Yorkshire",
+          "detail": "Married Mary Amelia Turner (GRO Vol 9d, p.811)."
         },
         {
           "year": "1939",
           "date": "29 Sep 1939",
           "type": "Register",
           "place": "54a High Street, Bridlington",
-          "detail": "General Labourer, with Mary A Webb & children (RG101/3175E/017/22 Sch 181)."
+          "detail": "General Labourer, DOB 10 Jun 1904, with Mary A Webb & children David, June A, Joyce, and 1 closed line (Rosemary) (RG101/3175E/017/22 Sch 181)."
+        },
+        {
+          "year": "1964",
+          "date": "30 Aug 1964",
+          "type": "Residence",
+          "place": "7 Jameson Road, Bridlington",
+          "detail": "Widowed on the death of wife Mary Amelia Webb (Hull Daily Mail, 31 Aug 1964 p.2)."
+        },
+        {
+          "year": "1991",
+          "date": "17 Jan 1991",
+          "type": "Death",
+          "place": "Lombrand, Tennyson Avenue, Bridlington, East Riding of Yorkshire",
+          "detail": "Died peacefully in hospital aged 86; service and interment at Bridlington Cemetery on 22 January 1991 (GRO Deaths Q1 1991 Reg 191 Bridlington Vol 7 p.227, DOB 10 Jun 1904; Bridlington Free Press 24 Jan 1991 p.12)."
         }
       ],
       "sources": [
@@ -1272,39 +1473,39 @@ window.FAMILY_DATA = {
           "citation": "GRO Marriages Dec 1933 · WEBB Thomas & TURNER Mary A · Bridlington · Vol 9d, p.811"
         },
         {
-          "title": "Probable Death Index",
-          "status": "Candidate",
-          "citation": "GRO Deaths Jun 1975 · WEBB Thomas (DOB 3MR1909) · Scarborough · Vol 2, p.2399"
-        },
-        {
-          "title": "Unproven Candidate Lead — Candidate death: Thomas Webb, DOB 3 Mar 1909, died Q2 1975 Scarborough (",
-          "status": "Candidate",
-          "citation": "FreeBMD comprehensive sweep 1900–1915 proved ZERO Thomas Webb births in Bridlington, Scarborough, or Driffield, strongly suggesting Thomas Webb migrated into Bridlington from elsewhere in Yorkshire or England prior to his Q4 1933 marriage.",
-          "detail": "Hypothesis (not attached to tree): Candidate death: Thomas Webb, DOB 3 Mar 1909, died Q2 1975 Scarborough (GRO Vol 2 p.2399) — sole Thomas Webb death in Bridlington/Buckrose/Scarborough/Driffield 1946–1995. Candidate 1909 Yorkshire birth: Thomas Henry Webb (Q1 1909 Rotherham Vol 9c p.779), or out-of-county plain Thomas Webb (Wincanton / Wigan / Bedwellty). Next verification: Order GRO marriage certificate Q4 1933 Bridlington Vol 9d p.811."
-        },
-        {
           "title": "1939 Register — 54a High Street, Bridlington",
           "status": "Verified",
           "citation": "TNA RG101/3175E/017/22 Sch 181 · Thomas Webb, DOB 10 Jun 1904, General Labourer"
         },
         {
+          "title": "England & Wales Death Index",
+          "status": "Verified",
+          "citation": "GRO Deaths Q1 1991 (Reg 191, Jan 1991) · WEBB Thomas (DOB 10 Jun 1904) · Bridlington · Vol 7, p.227"
+        },
+        {
+          "title": "Bridlington Free Press Obituary (24 Jan 1991, p.12)",
+          "status": "Verified",
+          "citation": "Bridlington Free Press, 24 Jan 1991, p.12 — Thomas Webb (86) of Lombrand, Tennyson Avenue, Bridlington, d. 17 Jan 1991, interred Bridlington Cemetery 22 Jan 1991; names late wife Mary Amelia and all 7 children"
+        },
+        {
           "title": "1911 Census Candidate — Anchor Yard, Bridlington",
           "status": "Candidate",
-          "citation": "TNA RG14/28893 SN 171 · Tom Webb, age 6, Boarder, b. 1905 Hull (with Henry & Edith Mary Coulson)"
+          "citation": "TNA RG14/28893 SN 171 · Tom Webb, age 6, Boarder, b. 1905 Hull (with Henry & Edith Mary Coulson; absent from Coulsons' 1921 household RG15/23865 Sch 152)"
         }
       ],
-      "researchNotes": "Comprehensive FreeBMD & Probate Calendar check confirms: (1) Zero plain 'Thomas Webb' births occurred in Bridlington, Scarborough, or Driffield between 1900 and 1915, and the sole Yorkshire 'Thomas * Webb' in Q1–Q2 1909 was Thomas Henry Webb (Mar 1909 Rotherham, Vol 9c p.779); (2) Only one Thomas Webb death appears in Bridlington/Buckrose/Scarborough/Driffield from 1946–1995 — Q2 1975 Scarborough (DOB 3 Mar 1909, Vol 2 p.2399), with no 1975 Scarborough probate entry. Ordering the Q4 1933 Bridlington marriage certificate (GRO Vol 9d p.811) is the definitive next step to prove his exact age, occupation, and father's name.",
-      "likelyTrade": "Married in Bridlington in 1933 and raised seven children in Bridlington/Buckrose — likely employed in East Riding agriculture, coastal fishing, building, or town trades. Ordering the 1933 Bridlington marriage PDF (Vol 9d p.811) will confirm his exact job and father.",
+      "researchNotes": "Verified Archive Correction (Dec 2026): Retired stale pre-1939 candidate death (GRO Jun 1975 Scarborough Vol 2 p.2399, DOB 3 Mar 1909) and Q1 1909 Rotherham birth — disproved by exact 10 Jun 1904 DOB match on GRO Deaths Q1 1991 Bridlington Vol 7 p.227 Reg 191 and the 24 Jan 1991 Bridlington Free Press obituary (also disproving a tentative 16 Feb 1996 Leeds admin lead; zero 1991 probate grant). Exhaustive YorkshireBMD sweep (1902–1906, 100% of Hull & East Riding sub-districts) proved ZERO Thomas/Tom Webb civil births; 1921 Census of Anchor Yard Coulsons (RG15/23865 Sch 152) lacked Tom Webb, and 1904 Hull Thomas M Coulson was ruled out. Ordering the £12.50 Q4 1933 Bridlington marriage certificate (Vol 9d p.811) is now the sole decisive key to Thomas Webb's father.",
       "side": "nathan",
       "researchNextStep": {
         "badge": "£12.50 GRO Marriage",
-        "headline": "Unlock Thomas Webb’s Father (DOB 10 Jun 1904 · Test 1911 Hull Boarder Lead!)",
+        "headline": "Unlock Thomas Webb’s Father (10 Jun 1904 – 17 Jan 1991 · Zero 1902–06 ERY Births)",
         "citation": "GRO Marriages Q4 1933 · WEBB Thomas & TURNER Mary A · Bridlington · Vol 9d, p.811",
-        "unlocks": "Exact DOB 10 Jun 1904 is now locked from 1939 Register (54a High St), yet no Q2/Q3 1904 Hull 'Thomas Webb' birth matches — this marriage cert names his father (or proves pre-marriage/adopted surname) and tests the 1911 Anchor Yard boarder Tom Webb!"
+        "unlocks": "Exact life span (10 Jun 1904 – 17 Jan 1991) and all 7 children are locked, while exhaustive 1902–1906 Hull/East Riding birth checks found zero Thomas Webb births and 1921 Anchor Yard Coulsons lacked Tom Webb — this marriage cert is now the sole key to his father!"
       },
       "occupation": "General Labourer (1939 Register)",
       "residences": [
-        "54a High Street, Bridlington (1939 Register)"
+        "54a High Street, Bridlington (1939 Register)",
+        "7 Jameson Road, Bridlington (1964)",
+        "Lombrand, Tennyson Avenue, Bridlington (d. 17 Jan 1991)"
       ]
     },
     {
@@ -1314,7 +1515,7 @@ window.FAMILY_DATA = {
       "generation": 4,
       "branch": "webb",
       "relationToRoot": "Maternal Great-Grandmother",
-      "lifespan": "1906–1964",
+      "lifespan": "29 Jun 1906 – 30 Aug 1964",
       "primaryPlace": "Hutton Cranswick (Driffield) & Buckrose, East Riding of Yorkshire",
       "marriages": [
         {
@@ -1323,35 +1524,14 @@ window.FAMILY_DATA = {
           "place": "Bridlington, East Riding of Yorkshire"
         }
       ],
-      "bio": "Born in the market town of Great Driffield on the Yorkshire Wolds in the summer of 1906, Mary Amelia Turner married Thomas Webb in Bridlington in late 1933. She raised seven children in the Bridlington and Buckrose area before passing away in Buckrose in the summer of 1964, aged 58.\n\nMAJOR BREAKTHROUGH: St Peter's, Hutton Cranswick baptism register reveals Mary Amelia was born on 29 June 1906 in Hutton and baptised on 12 August 1906, daughter of labourer Charles Turner and Cranswick native Elizabeth Ann Bewell (who wed at St Peter's on 16 October 1898). Her childhood was marked by stark tragedy: her father Charles was buried on 8 October 1911 aged 44 when Mary Amelia was five, her mother Elizabeth Ann was buried on 29 August 1913 aged 41 when she was seven, and her maternal grandmother Elizabeth Davison Bewell died eight months later in April 1914. Orphaned by age seven, Mary Amelia grew up to marry Thomas Webb in Bridlington (1933) and build a large seven-child family of her own. The 1911 Hutton Cranswick Census (RG14/28856 SN 59) shows four-year-old Mary Amelia with both parents and five siblings, while the newly uncovered 1921 Census in Kilham (RG15/23860 Sch 8) captures fourteen-year-old orphaned Mary Turner working as a 'Domestic Day Girl' for farmer T. Hornby while living with farm labourer George & Mary Scott — in the very Wolds village where her grandmother Elizabeth Davison had been baptised in 1837!",
+      "bio": "Born on 29 June 1906 in Hutton (Hutton Cranswick, Driffield district) and baptised on 12 August 1906 at St Peter's, Hutton Cranswick, daughter of labourer Charles Turner and Cranswick native Elizabeth Ann Bewell (who wed at St Peter's on 16 October 1898). Her childhood was marked by stark tragedy: her father Charles was buried on 8 October 1911 aged 44 when Mary Amelia was five, her mother Elizabeth Ann was buried on 29 August 1913 aged 41 when she was seven, and her maternal grandmother Elizabeth Davison Bewell died eight months later in April 1914. Enumerated aged 4 with parents and five siblings on the 1911 Hutton Cranswick Census (RG14/28856 SN 59) and at age 14y 3m as a 'Domestic Day Girl' in Kilham (1921 Census, RG15/23860 Sch 8), she married Thomas Webb in Bridlington in late 1933 and built a devoted seven-child family of her own (David, Rosemary, June, Joyce, Nancy, Jean, and Dorothy). She passed away on 30 August 1964 aged 58 (of 7 Jameson Road, Bridlington), resting at Brigham's Chapel of Repose prior to her funeral service at Bridlington Priory Church on 2 September 1964.",
       "events": [
-        {
-          "year": "1906",
-          "date": "Q3 (Jul–Sep) 1906",
-          "type": "Birth",
-          "place": "Driffield, East Riding of Yorkshire",
-          "detail": "Registered Q3 1906 as Mary Amelia Turner."
-        },
-        {
-          "year": "1933",
-          "date": "Q4 1933",
-          "type": "Marriage",
-          "place": "Bridlington, East Riding of Yorkshire",
-          "detail": "Married Thomas Webb."
-        },
-        {
-          "year": "1964",
-          "date": "Q3 (Jul–Sep) 1964",
-          "type": "Death",
-          "place": "Buckrose, East Riding of Yorkshire",
-          "detail": "Died aged 58 (exact match to Q3 1906 birth)."
-        },
         {
           "year": "1906",
           "date": "29 Jun 1906",
           "type": "Birth",
           "place": "Hutton, Hutton Cranswick (Driffield), East Riding of Yorkshire",
-          "detail": "Exact date of birth recorded in St Peter's Hutton Cranswick baptism register (GRO Sep 1906 Driffield Vol 9d p.356; YorkshireBMD DRI/37/398)."
+          "detail": "Exact date of birth recorded in St Peter's Hutton Cranswick baptism register (GRO Births Sep 1906 Driffield Vol 9d p.356; YorkshireBMD DRI/37/398)."
         },
         {
           "year": "1906",
@@ -1361,18 +1541,18 @@ window.FAMILY_DATA = {
           "detail": "Baptised daughter of Charles Turner (Labourer) and Elizabeth Ann, abode Hutton (FreeREG File line 2898)."
         },
         {
-          "year": "1913",
-          "date": "Oct 1911 – Aug 1913",
-          "type": "Family Event",
-          "place": "Hutton Cranswick, East Riding of Yorkshire",
-          "detail": "Orphaned by age 7: father Charles Turner buried 8 Oct 1911 (age 44) and mother Elizabeth Ann buried 29 Aug 1913 (age 41) at St Peter's."
-        },
-        {
           "year": "1911",
           "date": "2 Apr 1911",
           "type": "Census",
           "place": "Hutton Cranswick, Driffield",
           "detail": "Age 4, with parents Charles (44, b. Fridaythorpe) & Elizabeth Ann (38) and 5 elder siblings (RG14/28856 SN 59)."
+        },
+        {
+          "year": "1913",
+          "date": "Oct 1911 – Aug 1913",
+          "type": "Family Event",
+          "place": "Hutton Cranswick, East Riding of Yorkshire",
+          "detail": "Orphaned by age 7: father Charles Turner buried 8 Oct 1911 (age 44) and mother Elizabeth Ann buried 29 Aug 1913 (age 41) at St Peter's."
         },
         {
           "year": "1921",
@@ -1382,11 +1562,25 @@ window.FAMILY_DATA = {
           "detail": "Orphaned age 14y 3m, Domestic Day Girl for T. Hornby Farmer, in George & Mary Scott's home (RG15/23860 Sch 8)."
         },
         {
+          "year": "1933",
+          "date": "Q4 1933",
+          "type": "Marriage",
+          "place": "Bridlington, East Riding of Yorkshire",
+          "detail": "Married Thomas Webb (GRO Vol 9d, p.811)."
+        },
+        {
           "year": "1939",
           "date": "29 Sep 1939",
           "type": "Register",
           "place": "54a High Street, Bridlington",
           "detail": "With husband Thomas Webb & children (DOB listed 29 Jun 1908 vs 1906 baptism) (RG101/3175E/017/22)."
+        },
+        {
+          "year": "1964",
+          "date": "30 Aug 1964",
+          "type": "Death",
+          "place": "7 Jameson Road, Bridlington (Buckrose district), East Riding of Yorkshire",
+          "detail": "Died aged 58; resting at Brigham's Chapel of Repose, cortege from 7 Jameson Road to Bridlington Priory Church on 2 September 1964 (GRO Q3 1964 Buckrose Vol 2A p.21; Hull Daily Mail 31 Aug 1964 p.2; zero 1964–65 probate)."
         }
       ],
       "sources": [
@@ -1419,6 +1613,11 @@ window.FAMILY_DATA = {
           "title": "1911 Hutton Cranswick, 1921 Kilham & 1939 Bridlington Records",
           "status": "Verified",
           "citation": "TNA RG14/28856 SN 59; RG15/23860 Sch 8; RG101/3175E/017/22"
+        },
+        {
+          "title": "Hull Daily Mail Death Notices (31 Aug 1964, p.2)",
+          "status": "Verified",
+          "citation": "Hull Daily Mail, 31 Aug 1964, p.2 (BL/0000324/19640831) — Mary Amelia Webb, d. 30 Aug 1964, 7 Jameson Road, Bridlington, service Bridlington Priory; names husband Thomas & all 7 children (David, Rosemary, June, Joyce, Nancy, Jean, Dorothy)"
         }
       ],
       "side": "nathan",
@@ -1434,7 +1633,8 @@ window.FAMILY_DATA = {
       "residences": [
         "Hutton Cranswick (1911 Census)",
         "Kilham, Lowthorpe, Driffield (1921 Census — Domestic Day Girl)",
-        "54a High Street, Bridlington (1939 Register)"
+        "54a High Street, Bridlington (1939 Register)",
+        "7 Jameson Road, Bridlington (d. 30 Aug 1964)"
       ]
     },
     {
@@ -1453,14 +1653,14 @@ window.FAMILY_DATA = {
           "place": "Bridlington, East Riding of Yorkshire"
         }
       ],
-      "bio": "Born in Beverley in early 1892 — the very same quarter his farmer grandfather Matthew Brigham died at Potterdown Hill Farm, Nunburnholme — Thomas Matthew Brigham carried the names of both his grandfathers (retired schoolmaster Thomas Brooks and yeoman farmer Matthew Brigham). Enumerated at age 9 in Nunburnholme (1901) alongside his 86-year-old grandfather Thomas Brooks, he married Bridlington-born Nora Moore Fletcher in summer 1919 and passed his mother's maiden name on to daughter Jean Brookes Brigham (1920).\n\n1933 & 1958 National Probate Calendars unlock his trade, home address, exact death date, and estate: a skilled Joiner who lived at the Brigham family home of 5 Marshall Avenue, Bridlington (administering both his parents' estates in 1933). Thomas Matthew died on 31 March 1958, leaving an estate of £4,017 4s. 3d. to his widow Nora Moor Brigham. The 1921 Census and 1939 Register at 5 Marshall Avenue, Bridlington (RG101/3176G/015/17) reveal his Manor Street joinery contracting business, his exact birth date (21 January 1892), and a striking military marginal note: 'Lieutenant Reg. Army Reserve of Officers No. 46532'.",
+      "bio": "Born on 21 January 1892 in Beverley — the very same quarter his farmer grandfather Matthew Brigham died at Potterdown Hill Farm, Nunburnholme — Thomas Matthew Brigham carried the names of both his grandfathers (retired schoolmaster Thomas Brooks and yeoman farmer Matthew Brigham). Enumerated at age 9 in Nunburnholme (1901) alongside his 86-year-old grandfather Thomas Brooks, he served as a commissioned officer across BOTH World Wars (#46532): commissioned Temp. 2nd Lt. in May 1917, promoted Lieutenant in the Machine Gun Corps in October 1918 (also noted as 'Lieut. Thomas Matthew Brigham, 6th East Yorks., 5 Marshall-avenue, Bridlington' in the 27 June 1919 Bridlington Free Press), appointed to the Regular Army Reserve of Officers in 1921, recalled for WWII with the Green Howards (Jan 1940), transferred to the Pioneer Corps (Apr 1940), and finally relinquishing his commission on age limit in July 1947 (seven London Gazette notices, 1917–1947). Married Bridlington-born Nora Moore Fletcher in summer 1919, ran his Manor Street joinery contracting business from 5 Marshall Avenue, Bridlington (1921 Census & 1939 Register, alongside children Jean Brookes and joiner son Guy Brooks Brigham), and died on 31 March 1958 leaving £4,017 4s. 3d. to widow Nora Moor Brigham.",
       "events": [
         {
           "year": "1892",
-          "date": "Q1 (Jan–Mar) 1892",
+          "date": "21 Jan 1892",
           "type": "Birth",
           "place": "Beverley, East Riding of Yorkshire",
-          "detail": "Born to William Brigham and Mary Brooks (exact quarter grandfather Matthew Brigham died)."
+          "detail": "Born to William Brigham and Mary Brooks (exact quarter grandfather Matthew Brigham died; DOB from 1939 Register)."
         },
         {
           "year": "1901",
@@ -1470,32 +1670,18 @@ window.FAMILY_DATA = {
           "detail": "Age 9, living with parents William & Mary, siblings Mabel, Annie F & Guy, and 86-yr-old grandfather Thomas Brooks."
         },
         {
+          "year": "1917",
+          "date": "1917 – 1947",
+          "type": "Military Service",
+          "place": "Machine Gun Corps, 6th East Yorks., Green Howards & Pioneer Corps",
+          "detail": "Officer #46532 across 7 London Gazette notices: Temp. 2nd Lt. (22 May 1917), Lt. M.G.C. (26 Oct 1918), 6th East Yorks. (BFP 27 Jun 1919 p.7), Regular Army Reserve (1921), recalled WWII Green Howards (10 Jan 1940) -> Pioneer Corps (17 Apr 1940) until age-limit retirement (18 Jul 1947)."
+        },
+        {
           "year": "1919",
           "date": "Q3 (Jul–Sep) 1919",
           "type": "Marriage",
           "place": "Bridlington, East Riding of Yorkshire",
           "detail": "Married Nora Moore Fletcher."
-        },
-        {
-          "year": "1958",
-          "date": "Q2 (Apr–Jun) 1958",
-          "type": "Death",
-          "place": "Buckrose, East Riding of Yorkshire",
-          "detail": "Died aged 66."
-        },
-        {
-          "year": "1933",
-          "date": "Oct 1933",
-          "type": "Occupation / Probate",
-          "place": "5 Marshall Avenue, Bridlington",
-          "detail": "Named as 'Thomas Matthew Brigham, joiner' as executor/administrator of both parents Mary (d. 17 Mar 1933) and William Brigham (d. 7 Sep 1933)."
-        },
-        {
-          "year": "1958",
-          "date": "31 Mar 1958",
-          "type": "Death",
-          "place": "5 Marshall Avenue, Bridlington, Yorkshire",
-          "detail": "Died aged 66; Probate granted London 19 May 1958 to widow Nora Moor Brigham (Effects £4,017 4s. 3d.)."
         },
         {
           "year": "1921",
@@ -1505,11 +1691,25 @@ window.FAMILY_DATA = {
           "detail": "Joinery Contractor (Own Account, Manor Street), with Norah, parents William & Mary Brigham & 5 visitors."
         },
         {
+          "year": "1933",
+          "date": "Oct 1933",
+          "type": "Occupation / Probate",
+          "place": "5 Marshall Avenue, Bridlington",
+          "detail": "Named as 'Thomas Matthew Brigham, joiner' as executor/administrator of both parents Mary (d. 17 Mar 1933) and William Brigham (d. 7 Sep 1933)."
+        },
+        {
           "year": "1939",
           "date": "29 Sep 1939",
           "type": "Register",
           "place": "5 Marshall Avenue, Bridlington",
-          "detail": "DOB 21 Jan 1892, General Joinery Contractor; marginal note 'Lieutenant Reg. Army Reserve of Officers No. 46532' (RG101/3176G/015/17)."
+          "detail": "DOB 21 Jan 1892, General Joinery Contractor; marginal note 'Lieutenant Reg. Army Reserve of Officers No. 46532', with wife Norah (29 Apr 1892), Jean Brooks (5 Apr 1920) & Guy Brooks (6 Dec 1921, Joiner) (RG101/3176G/015/17 Sch 124)."
+        },
+        {
+          "year": "1958",
+          "date": "31 Mar 1958",
+          "type": "Death",
+          "place": "5 Marshall Avenue, Bridlington, Yorkshire",
+          "detail": "Died aged 66; Probate granted London 19 May 1958 to widow Nora Moor Brigham (Effects £4,017 4s. 3d.)."
         }
       ],
       "sources": [
@@ -1542,6 +1742,16 @@ window.FAMILY_DATA = {
           "title": "1939 Register & 1921 Census — 5 Marshall Avenue, Bridlington",
           "status": "Verified",
           "citation": "TNA RG101/3176G/015/17 Sch 124 (Lt. Reg. Army Reserve #46532) & 1921 Census"
+        },
+        {
+          "title": "The London Gazette Officer Record (1917–1947, 7 Notices)",
+          "status": "Verified",
+          "citation": "London Gazette Officer #46532: Suppl. 30087 p.5044 (22 May 1917), 31036 p.14066 (26 Nov 1918), 32128 p.11214 (16 Nov 1920), 32456 p.7295 (13 Sep 1921), 34802 p.1226 (27 Feb 1940), Issue 35629 p.3086 (14 Jul 1942), Suppl. 38018 p.3328 (15 Jul 1947)"
+        },
+        {
+          "title": "Bridlington Free Press (27 Jun 1919, p.7)",
+          "status": "Verified",
+          "citation": "Bridlington Free Press, 27 Jun 1919, p.7 — 'Lieut. Thomas Matthew Brigham, 6th East Yorks., 5 Marshall-avenue, Bridlington'"
         }
       ],
       "fatherId": "p_william_brigham",
@@ -1591,10 +1801,10 @@ window.FAMILY_DATA = {
       "events": [
         {
           "year": "1892",
-          "date": "Q2 (Apr–Jun) 1892",
+          "date": "29 Apr 1892",
           "type": "Birth",
           "place": "Bridlington, East Riding of Yorkshire",
-          "detail": "Born to Fred Fletcher and Nancy Hotham Moore."
+          "detail": "Born to Fred Fletcher and Nancy Hotham Moore (exact DOB 29 Apr 1892 locked from 1939 Register, RG101/3176G/015/17 Sch 124; registered Q2 1892 GRO Vol 9d p.373)."
         },
         {
           "year": "1919",
@@ -1604,18 +1814,18 @@ window.FAMILY_DATA = {
           "detail": "Married Thomas Matthew Brigham."
         },
         {
-          "year": "1965",
-          "date": "Q3 (Jul–Sep) 1965",
-          "type": "Death",
-          "place": "Buckrose, East Riding of Yorkshire",
-          "detail": "Died aged 73."
+          "year": "1939",
+          "date": "29 Sep 1939",
+          "type": "Register",
+          "place": "5 Marshall Avenue, Bridlington",
+          "detail": "Recorded as Norah Brigham (DOB 29 Apr 1892), with husband Thomas Matthew Brigham and children Jean Brooks (1920) & Guy Brooks Brigham (1921, Joiner) (TNA RG101/3176G/015/17 Sch 124)."
         },
         {
           "year": "1965",
           "date": "31 Jul 1965",
           "type": "Death",
           "place": "The Lloyd Hospital, Bridlington (of 5 Marshall Avenue, Bridlington)",
-          "detail": "Died aged 73; Probate granted York 27 Sep 1965 to Westminster Bank Limited (£7,055)."
+          "detail": "Died aged 73; Probate granted York 27 Sep 1965 to Westminster Bank Limited (£7,055; London Gazette Issue 43740, p.7853, 17 Aug 1965)."
         }
       ],
       "sources": [
@@ -1638,6 +1848,16 @@ window.FAMILY_DATA = {
           "title": "National Probate Calendar (1965)",
           "status": "Verified",
           "citation": "HMCTS National Probate Calendar 1965, p. 764 · BRIGHAM Nora Moor of 5 Marshall Avenue Bridlington Yorkshire died 31 July 1965 at The Lloyd Hospital Bridlington · Probate York 27 September to Westminster Bank Limited · £7,055"
+        },
+        {
+          "title": "1939 Register — 5 Marshall Avenue, Bridlington",
+          "status": "Verified",
+          "citation": "TNA RG101/3176G/015/17 Sch 124 · Norah Brigham (DOB 29 Apr 1892) with Thomas Matthew, Jean Brooks & Guy Brooks Brigham"
+        },
+        {
+          "title": "The London Gazette Estate Notice (17 Aug 1965)",
+          "status": "Verified",
+          "citation": "The London Gazette, Issue 43740, p.7853 (17 Aug 1965) — Nora Moor Brigham of 5 Marshall Avenue, Bridlington, d. 31 Jul 1965"
         }
       ],
       "side": "nathan"
@@ -6744,38 +6964,45 @@ window.FAMILY_DATA = {
       "relationToMegan": "Paternal Grandfather",
       "lifespan": "b. 1937",
       "primaryPlace": "Chichester, West Sussex & Hampshire",
-      "occupation": "Traditional Jazz Clarinetist & Tenor Saxophonist",
+      "occupation": "Cpl., Royal Engineers (1959); Sales Engineer (1974); Traditional Jazz Clarinetist & Tenor Saxophonist",
       "fatherId": "p_m_john_garfield",
       "motherId": "p_m_margery_hatt",
       "marriages": [
         {
           "spouseId": "p_m_sonia_clarke",
-          "date": "Oct–Dec 1959",
-          "place": "Chichester, West Sussex"
+          "date": "31 Oct 1959",
+          "place": "Bosham Parish Church, West Sussex"
         }
       ],
-      "bio": "Born in Chichester, West Sussex in early 1937 (indexed in the GRO with a double-L clerical typo as 'Llaurence J Garfield', mother's maiden name Hatt) to John Garfield and Margery Christabell Hatt — very likely named after his maternal uncle Laurie Vincent Hatt (1908–1975). Married Sonia Burl Gwenlan Clarke in Chichester in autumn 1959; they celebrated 50 years of marriage in October 2009 and remained devoted partners until Sonia's passing in April 2020. Known across southern England and Europe as 'Loz' Garfield, he enjoyed a distinguished decades-long career as a traditional New Orleans jazz clarinetist and tenor saxophonist — performing and recording with Cuff Billett's New Europa Jazz Band (including their live archival album 'At Last!', recorded April 1993 and issued on Upbeat Recordings URCD329, and tours to Switzerland's Ascona and Arosa Jazz Festivals), Acoustic Jass, Solent City Jazzmen, and Crescent City Jazzband at legendary venues including The Concorde Club (Eastleigh), Gosport Jazz Club, and Salisbury Jazz Club. Contemporary British Newspaper Archive features extend Loz's documented performing career back to 1960: the 13 April 1960 Portsmouth Evening News (p.12, with band photo!) praised his Solent City Jazzmen for 'authentic New Orleans jazz' at the Summa Cum Laude Jazz Club, followed by a 1 February 1974 Reading Evening Post (p.9) Basingstoke trad-jazz feature.",
+      "bio": "Born in Chichester, West Sussex in early 1937 (indexed in the GRO with a double-L clerical typo as 'Llaurence J Garfield', mother's maiden name Hatt) as the only child of John Garfield and Margery Christabell Hatt — very likely named after his maternal uncle Laurie Vincent Hatt (1908–1975). While serving as Corporal in the Royal Engineers stationed at Southampton, he married Sonia Burl Gwenlan Clarke at Bosham Parish Church on 31 October 1959, with a reception for about eighty guests at the Sussex Barn, Fishbourne (Bognor Regis Observer, 6 November 1959); they celebrated 50 years of marriage in October 2009 and remained devoted partners until Sonia's passing in April 2020. Alongside his day-job career as a Sales Engineer (profiled in the 1 February 1974 Reading Evening Post), he became renowned across southern England and Europe as 'Loz' Garfield, a traditional New Orleans jazz clarinetist and tenor saxophonist — performing from the Solent City Jazzmen (1959–1960, Portsmouth Evening News 13 April 1960 p.12, with band photograph) through Cuff Billett's New Europa Jazz Band (including their live April 1993 archival album 'At Last!', released on Upbeat Recordings URCD329 on 8 September 2023, and tours to Switzerland's Ascona and Arosa Jazz Festivals), Acoustic Jass, and Crescent City Jazzband at The Concorde Club (Eastleigh), Gosport Jazz Club, and Salisbury Jazz Club.",
       "events": [
         {
           "year": "1937",
           "date": "Q1 (Jan–Mar) 1937",
           "type": "Birth",
           "place": "Chichester, West Sussex",
-          "detail": "Registered as 'Llaurence J Garfield' (clerical double-L typo in GRO index; mother's maiden name HATT)."
+          "detail": "Registered as 'Llaurence J Garfield' (clerical double-L typo in GRO index; MMN HATT); confirmed only child via 1939 Register & exhaustive 1935–1960 GRO sweep."
         },
         {
           "year": "1959",
-          "date": "Q4 (Oct–Dec) 1959",
-          "type": "Marriage",
-          "place": "Chichester, West Sussex",
-          "detail": "Married Sonia Burl Gwenlan Clarke (GRO Chichester, Vol 5h, p.699)."
+          "date": "31 Oct 1959",
+          "type": "Marriage & Military",
+          "place": "Bosham Parish Church, West Sussex",
+          "detail": "Married Sonia Burl Gwenlan Clarke while serving as Corporal, Royal Engineers (stationed Southampton, playing clarinet in the Solent City Jazz Band); reception at Sussex Barn, Fishbourne (Bognor Regis Observer 6 Nov 1959 p.13; GRO Q4 1959 Chichester Vol 5h p.699)."
+        },
+        {
+          "year": "1974",
+          "date": "1 Feb 1974",
+          "type": "Occupation & Press",
+          "place": "Basingstoke, Hampshire",
+          "detail": "Profiled in the Reading Evening Post (p.9) working as a Sales Engineer while playing traditional jazz across Hampshire."
         },
         {
           "year": "1993",
           "date": "Apr 1993",
           "type": "Recording",
           "place": "Sand Bay Chalet Hotel, Weston-super-Mare",
-          "detail": "Recorded clarinet & tenor saxophone on Cuff Billett's New Europa Jazz Band live album 'At Last!' (Upbeat Recordings URCD329)."
+          "detail": "Recorded clarinet & tenor saxophone on Cuff Billett's New Europa Jazz Band live album 'At Last!' (Upbeat Recordings URCD329, issued 8 Sep 2023)."
         },
         {
           "year": "2009",
@@ -6789,7 +7016,7 @@ window.FAMILY_DATA = {
           "date": "9 Jan 2019",
           "type": "Performance",
           "place": "Gosport Jazz Club, Hampshire",
-          "detail": "Featured clarinet/saxophone performance at Gosport Jazz Club (aged 81)."
+          "detail": "Featured clarinet/saxophone performance at Gosport Jazz Club."
         }
       ],
       "sources": [
@@ -6822,9 +7049,14 @@ window.FAMILY_DATA = {
           "title": "Portsmouth Evening News (13 Apr 1960, p.12) & Reading Evening Post (1 Feb 1974, p.9)",
           "status": "Verified",
           "citation": "BNA · Solent City Jazzmen at Summa Cum Laude Jazz Club (1960, with band photo) & Basingstoke trad-jazz feature (1974)"
+        },
+        {
+          "title": "Bognor Regis Observer Wedding Report (6 Nov 1959, p.13)",
+          "status": "Verified",
+          "citation": "Bognor Regis Observer, 6 Nov 1959, p.13 — 31 Oct 1959 Bosham Parish Church wedding of Cpl. Lawrence ('Loz') Garfield, R.E. (stationed Southampton, Solent City Jazz Band) & Miss Sonia Clarke"
         }
       ],
-      "researchNotes": "The family uses 'Laurance' / 'Laurence' and universally knows him as 'Loz'. The Q1 1937 Chichester GRO birth index contains a double-L typographical error ('Llaurence J Garfield') that hides him from naive wildcard searches, resolved by checking all Chichester Garfield births. Unrelated to blues harmonica player Rod Garfield (1944–2023). No death entry in HMCTS Probate 2020–2026; treated as living for privacy."
+      "researchNotes": "The family uses 'Laurance' / 'Laurence' and universally knows him as 'Loz'. The Q1 1937 Chichester GRO birth index contains a double-L typographical error ('Llaurence J Garfield') resolved by exhaustive Chichester sweep (safe birth window late 1936 / early 1937 within England & Wales's 42-day registration lag). Confirmed only child of John Garfield & Margery Hatt via 1935–1960 GRO sweep and single closed child line on 1939 Register (4 Green Lane, Chichester). Unrelated to blues harmonica player Rod Garfield (1944–2023). Zero death entries in England & Wales Deaths 2007–2024 or HMCTS Probate 2020–2026; living-relative privacy applied (zero private residential addresses included)."
     },
     {
       "id": "p_m_sonia_clarke",
@@ -6843,23 +7075,23 @@ window.FAMILY_DATA = {
       "marriages": [
         {
           "spouseId": "p_m_laurance_garfield",
-          "date": "Oct–Dec 1959",
-          "place": "Chichester, West Sussex"
+          "date": "31 Oct 1959",
+          "place": "Bosham Parish Church, West Sussex"
         }
       ],
-      "bio": "Born in Uxbridge, Middlesex in April 1937 as Sonia Burl Gwenlan Clarke, eldest child of James G Clarke and Welsh-born Dorothy Annie Gwenlan — carrying her mother's rare Monmouthshire surname 'Gwenlan' right in her middle name. Her family moved from Uxbridge to Chichester, West Sussex between 1939 and early 1941, where her younger siblings Eileen and Russell were born and where she met and married Laurence ('Loz') Garfield in late 1959. Together for over sixty years, they raised sons Jason and Leon in West Sussex and Hampshire. Sonia passed away peacefully on 21 April 2020, aged 83, at Home Park Nursing Home, Horton Heath, Hampshire.",
+      "bio": "Born in Uxbridge, Middlesex in April 1937 as Sonia Burl Gwenlan Clarke, eldest of four children of RAF airman James George Clarke and Welsh-born Dorothy Annie Gwenlan — carrying her mother's rare Monmouthshire surname 'Gwenlan' right in her middle name. Her family moved from Uxbridge to Chichester and Bognor Regis, West Sussex between 1939 and early 1941, where her younger siblings Eileen and Russell were born. On 31 October 1959 she married Cpl. Laurence ('Loz') Garfield, R.E. at Bosham Parish Church (given away by her uncle Mr. Gwenlan, with a reception for eighty guests at the Sussex Barn, Fishbourne). Together for over sixty years, they raised sons Jason and Leon in West Sussex and Hampshire. Sonia passed away peacefully on 21 April 2020, aged 83, at Home Park Nursing Home, Horton Heath, Hampshire (HMCTS Probate granted 7 November 2020, Ref 1603208904059118).",
       "siblingNotes": [
         {
           "name": "James Thomas Clarke",
-          "detail": "b. 20 Sep 1939, Uxbridge (GRO Dec 1939 Vol 3a, p.166 · MMN Gwenlan); m. 1982 Chichester"
+          "detail": "b. 20 Sep 1939, Uxbridge (GRO Births Q4 1939 Uxbridge Vol 3a, p.166 · MMN Gwenlan)."
         },
         {
-          "name": "Eileen Avis Gwenlan Clarke",
-          "detail": "b. 5 Mar 1941, Chichester (GRO Mar 1941 Vol 2b, p.986 · MMN Gwenlan); m. 7 Aug 1965 Chichester; d. 14 Jun 2015"
+          "name": "Eileen Avis Gwenlan Hardwell (née Clarke)",
+          "detail": "b. 5 Mar 1941, Chichester (GRO Births Q1 1941 Chichester Vol 2b, p.986 · MMN Gwenlan); married Robert Hardwell in Q3 1965, Chichester (GRO Marriages Sep 1965 Vol 5H, p.1121)."
         },
         {
           "name": "Russell G Clarke",
-          "detail": "b. Q2 (Apr–Jun) 1943, Chichester (GRO Vol 2b, p.653 · MMN indexed 'Gwenan')"
+          "detail": "b. Q2 (Apr–Jun) 1943, Chichester (GRO Births Jun 1943 Chichester Vol 2b, p.653 · MMN Gwenlan)."
         }
       ],
       "events": [
@@ -6879,10 +7111,10 @@ window.FAMILY_DATA = {
         },
         {
           "year": "1959",
-          "date": "Q4 (Oct–Dec) 1959",
+          "date": "31 Oct 1959",
           "type": "Marriage",
-          "place": "Chichester, West Sussex",
-          "detail": "Married Laurence J Garfield (GRO Chichester, Vol 5h, p.699)."
+          "place": "Bosham Parish Church, West Sussex",
+          "detail": "Married Cpl. Laurence J ('Loz') Garfield, R.E., given away by uncle Mr. Gwenlan; reception at Sussex Barn, Fishbourne (~80 guests) (Bognor Regis Observer 6 Nov 1959 p.13; GRO Q4 1959 Chichester Vol 5h p.699)."
         },
         {
           "year": "2009",
@@ -6896,7 +7128,7 @@ window.FAMILY_DATA = {
           "date": "21 Apr 2020",
           "type": "Death",
           "place": "Horton Heath, Hampshire",
-          "detail": "Died aged 83 at Home Park Nursing Home, Horton Heath; Probate granted 7 Nov 2020 (Principal Registry)."
+          "detail": "Died aged 83 at Home Park Nursing Home, Horton Heath; HMCTS Probate granted 7 Nov 2020 at the Principal Registry (Ref 1603208904059118)."
         }
       ],
       "sources": [
@@ -6918,7 +7150,17 @@ window.FAMILY_DATA = {
         {
           "title": "HMCTS Probate Record",
           "status": "Verified",
-          "citation": "HMCTS Probate Search (England & Wales) · GARFIELD Sonia Burl Gwenlan · d. 21 Apr 2020 · Grant 7 Nov 2020 (Principal Registry)"
+          "citation": "HMCTS Probate Search (England & Wales) · GARFIELD Sonia Burl Gwenlan · d. 21 Apr 2020 · Grant 7 Nov 2020 (Principal Registry, Ref 1603208904059118)"
+        },
+        {
+          "title": "Bognor Regis Observer Wedding Report (6 Nov 1959, p.13)",
+          "status": "Verified",
+          "citation": "Bognor Regis Observer, 6 Nov 1959, p.13 — 31 Oct 1959 Bosham Parish Church wedding of Miss Sonia Clarke & Cpl. Lawrence ('Loz') Garfield, R.E."
+        },
+        {
+          "title": "England & Wales Marriage Index (Sister Eileen A G Clarke)",
+          "status": "Verified",
+          "citation": "GRO Marriages Sep 1965 · CLARKE Eileen A G & HARDWELL Robert · Chichester · Vol 5H, p.1121"
         }
       ],
       "researchNotes": "Sonia's previously unknown maiden surname was unlocked through sons Jason (1965 Worthing) and Leon (1967 Gosport) GRO birth indexes (MMN: CLARKE), triangulated with her Dec 1959 Chichester marriage and her full HMCTS probate name 'Sonia Burl Gwenlan Garfield'. Her middle name 'Burl' echoes her maternal aunt Amy Beryl Gwenlan (1911–1991)."
@@ -6934,25 +7176,32 @@ window.FAMILY_DATA = {
       "relationToMegan": "Paternal Great-Grandfather",
       "lifespan": "1912 – 1995",
       "primaryPlace": "Kidderminster, Worcestershire & Bosham, West Sussex",
-      "likelyTrade": "Born in Kidderminster (famous for carpet weaving and Worcestershire metalwork) before moving as a child to the coastal village of Bosham near Chichester, where interwar employment centred on marine boatyards, coastal trades, horticulture, and Chichester district commerce.",
       "fatherId": "p_m_george_garfield",
       "motherId": "p_m_mary_norgate",
       "marriages": [
         {
           "spouseId": "p_m_margery_hatt",
-          "date": "Q2 (Apr–Jun) 1936",
-          "place": "Chichester, West Sussex"
+          "date": "11 Apr 1936",
+          "place": "Portfield Church, Chichester, West Sussex"
         }
       ],
-      "bio": "Born on 17 April 1912 in Kidderminster, Worcestershire to George Garfield and Hampshire-born Mary Mabel Norgate. Between 1912 and 1919 — spanning the First World War — his parents relocated south to Westbourne and Bosham on Chichester Harbour, where his younger brother Leslie was born in 1919 and where his father George died in early 1923 when John was just ten years old. In spring 1936 John married local West Dean woman Margery Christabell Hatt in Chichester; they raised their son Laurence ('Loz') in the Chichester district. John lived out his long retirement in the harbourside village of Bosham, dying on 4 January 1995 aged 82.",
+      "bio": "Born on 17 April 1912 in Kidderminster, Worcestershire to Royal Garrison Artillery veteran George Garfield and Hampshire-born Mary Mabel Norgate. Between 1912 and 1919 — spanning the First World War — his parents relocated south to Westbourne and Bosham on Chichester Harbour, where his younger brother Leslie was born in 1919 and where his father George died in early 1923 when John was ten years old. On 11 April 1936 John married Margery Christabell Hatt (of 29 Lewis Road, Chichester) at Portfield Church, Chichester (Chichester Observer, 22 April 1936 p.1). Recorded on the 1939 Register at 4 Green Lane, Chichester (RG101/2582C/002/15 Sch 6) as a Brewery Lorry Driver Mate (Heavy Worker) alongside Margery and one closed child line, confirming Laurence ('Loz') as their only child (backed by an exhaustive 1935–1960 GRO sweep). Later residing at 2 North Road (1959) and 6 Williams Road in Bosham, John died on 4 January 1995 aged 82.",
       "siblingNotes": [
         {
-          "name": "Leslie F I Garfield",
-          "detail": "Younger brother, b. Q3 (Jul–Sep) 1919, Westbourne, West Sussex (GRO Vol 2b, p.562 · MMN Norgate) — proves Kidderminster-to-Westbourne migration between 1912 and 1919."
+          "name": "George H J Garfield (b. 1901)",
+          "detail": "Older brother; enumerated with parents George & Mary Mabel on the 1911 Census (Outwood Cottage, Chaddesley Corbett, RG14/17532 SN 49) and 1939 Register (Broadbridge, RG101/2613A/009/39)."
         },
         {
-          "name": "Recorded Siblings (Parish & Census)",
-          "detail": "Younger brother Leslie F I Garfield (b. Q3 1919 Westbourne) married in Q2 1952, Hove RD (Vol 5h p.520)."
+          "name": "David Moses Garfield (b. Q1 1910, Kidderminster)",
+          "detail": "Older brother (GRO Births Mar 1910 Kidderminster Vol 6c, p.193); enumerated among the five children in parents' 1911 Chaddesley Corbett household (RG14/17532 SN 49)."
+        },
+        {
+          "name": "Additional Older Siblings (1911 & 1921 Censuses)",
+          "detail": "Parents George & Mary Mabel enumerated five children at Outwood Cottage, Chaddesley Corbett (1911, RG14/17532 SN 49) and five children at 8 Portland Terrace, Bosham (1921, RG15/05144 Sch 156); full transcription of the remaining three older siblings pending."
+        },
+        {
+          "name": "Leslie F I Garfield (b. Q3 1919, Westbourne)",
+          "detail": "Younger brother (GRO Births Sep 1919 Westbourne Vol 2b, p.562 · MMN Norgate); married Q2 1952 Hove RD (Vol 5h, p.520) — proves Kidderminster-to-Westbourne migration between 1912 and 1919."
         }
       ],
       "events": [
@@ -6971,32 +7220,32 @@ window.FAMILY_DATA = {
           "detail": "Family relocated from Worcestershire back to the Hampshire–West Sussex border (brother Leslie born Westbourne Q3 1919)."
         },
         {
-          "year": "1936",
-          "date": "Q2 (Apr–Jun) 1936",
-          "type": "Marriage",
-          "place": "Chichester, West Sussex",
-          "detail": "Married Margery Christabell Hatt (GRO Chichester, Vol 2b, p.1098)."
-        },
-        {
-          "year": "1995",
-          "date": "4 Jan 1995",
-          "type": "Death & Probate",
-          "place": "Bosham, Chichester, West Sussex",
-          "detail": "Died aged 82 at Bosham, Chichester; Probate granted Winchester 14 Feb 1995 (Ref 9552404199X, estate not exceeding £125,000)."
-        },
-        {
           "year": "1921",
           "date": "19 Jun 1921",
           "type": "Census",
           "place": "8 Portland Terrace, Bosham",
-          "detail": "Age 9, b. Kidderminster, with parents George & Mary Mabel Garfield (RG15/05144 Sch 156)."
+          "detail": "Age 9, b. Kidderminster, with parents George & Mary Mabel Garfield and siblings (RG15/05144 Sch 156)."
+        },
+        {
+          "year": "1936",
+          "date": "11 Apr 1936",
+          "type": "Marriage",
+          "place": "Portfield Church, Chichester, West Sussex",
+          "detail": "Married Margery Christabell Hatt of 29 Lewis Road, Chichester; bridesmaid Olive Johnson (Chichester Observer 22 Apr 1936 p.1; GRO Q2 1936 Chichester Vol 2b p.1098)."
         },
         {
           "year": "1939",
           "date": "29 Sep 1939",
           "type": "Register",
           "place": "4 Green Lane, Chichester, West Sussex",
-          "detail": "DOB 17 Apr 1912, with wife Margery C Garfield (DOB 17 Jul 1912) (RG101/2582C/002/15 Sch 6)."
+          "detail": "DOB 17 Apr 1912, Brewery Lorry Driver Mate (Heavy Worker), with wife Margery C Garfield (DOB 17 Jul 1912) and 1 closed child line (confirming Loz as only child) (RG101/2582C/002/15 Sch 6)."
+        },
+        {
+          "year": "1995",
+          "date": "4 Jan 1995",
+          "type": "Death & Probate",
+          "place": "6 Williams Road, Bosham, Chichester, West Sussex",
+          "detail": "Died aged 82; Probate granted Winchester 14 Feb 1995 (Ref 9552404199X, estate not exceeding £125,000)."
         }
       ],
       "sources": [
@@ -7029,13 +7278,21 @@ window.FAMILY_DATA = {
           "title": "1921 Bosham Census & 1939 Chichester Register",
           "status": "Verified",
           "citation": "TNA RG15/05144 Sch 156 & RG101/2582C/002/15 Sch 6"
+        },
+        {
+          "title": "Chichester Observer Wedding Notice (22 Apr 1936, p.1)",
+          "status": "Verified",
+          "citation": "Chichester Observer, 22 Apr 1936, p.1 ('PORTFIELD WEDDING') — 11 Apr 1936 wedding of John Garfield (of Bosham) & Margory Christabel Hatt (29 Lewis Rd, Chichester) at Portfield Church; bridesmaid Olive Johnson"
         }
       ],
       "researchNotes": "Exact DOB 17 Apr 1912 in the 1995 Chichester GRO death entry locks 100% onto the Q2 Jun 1912 Kidderminster birth (MMN Norgate). Other Chichester Garfields — Arthur Harold Garfield (1907–1988, b. Aston) and David Garfield (c.1908–1983) — have no proven parent/sibling link to John and are intentionally excluded.",
       "residences": [
         "8 Portland Terrace, Bosham (1921 Census)",
-        "4 Green Lane, Chichester, West Sussex (1939 Register)"
-      ]
+        "4 Green Lane, Chichester, West Sussex (1939 Register)",
+        "2 North Road, Bosham (1959)",
+        "6 Williams Road, Bosham (d. 4 Jan 1995)"
+      ],
+      "occupation": "Brewery Lorry Driver Mate (Heavy Worker, 1939 Register)"
     },
     {
       "id": "p_m_margery_hatt",
@@ -7053,8 +7310,8 @@ window.FAMILY_DATA = {
       "marriages": [
         {
           "spouseId": "p_m_john_garfield",
-          "date": "Q2 (Apr–Jun) 1936",
-          "place": "Chichester, West Sussex"
+          "date": "11 Apr 1936",
+          "place": "Portfield Church, Chichester, West Sussex"
         }
       ],
       "bio": "Born on 17 July 1912 in the Westbourne district (West Dean), West Sussex — the youngest of at least ten children born to Buckinghamshire-born farm labourer Walter Hatt and Emily Jane Steele, arriving just fifteen months after the April 1911 Census recorded the family at Lower Colworth, West Dean. Registered as 'Marjorie C Hatt' at birth, she used 'Margery Christabell' at her spring 1936 Chichester wedding to John Garfield and throughout her married life. Her older brother Laurie Vincent Hatt (1908–1975) was almost certainly the namesake for her son Laurence ('Loz') Garfield. Margery died in Chichester in summer 1980, aged 68.",
@@ -7102,17 +7359,24 @@ window.FAMILY_DATA = {
         },
         {
           "year": "1936",
-          "date": "Q2 (Apr–Jun) 1936",
+          "date": "11 Apr 1936",
           "type": "Marriage",
-          "place": "Chichester, West Sussex",
-          "detail": "Married John Garfield (GRO Chichester, Vol 2b, p.1098)."
+          "place": "Portfield Church, Chichester, West Sussex",
+          "detail": "Of 29 Lewis Road, Chichester; married John Garfield of Bosham wearing ivory velvet, attended by bridesmaid Olive Johnson (Chichester Observer 22 Apr 1936 p.1; GRO Chichester Vol 2b p.1098)."
+        },
+        {
+          "year": "1939",
+          "date": "29 Sep 1939",
+          "type": "Register",
+          "place": "4 Green Lane, Chichester, West Sussex",
+          "detail": "DOB 17 Jul 1912, Unpaid Domestic Duties, with husband John Garfield (Brewery Lorry Driver Mate) and 1 closed child line (Loz) (TNA RG101/2582C/002/15 Sch 6)."
         },
         {
           "year": "1980",
           "date": "Q3 (Jul–Sep) 1980",
           "type": "Death",
           "place": "Chichester, West Sussex",
-          "detail": "Died aged 68 (GRO Death Index confirms exact DOB 17 Jul 1912 and full name Margery Christabell Garfield)."
+          "detail": "Died aged 68 (GRO Death Index confirms exact DOB 17 Jul 1912 and full name Margery Christabell Garfield; zero 1980–81 probate)."
         }
       ],
       "sources": [
@@ -7135,6 +7399,16 @@ window.FAMILY_DATA = {
           "title": "HMCTS National Probate Calendar 1980",
           "status": "Verified",
           "citation": "HMCTS National Probate Calendar 1980 (pp.3161–3162) & 1981 (p.3166): visually verified no probate grant"
+        },
+        {
+          "title": "Chichester Observer Wedding Notice (22 Apr 1936, p.1)",
+          "status": "Verified",
+          "citation": "Chichester Observer, 22 Apr 1936, p.1 ('PORTFIELD WEDDING') — 11 Apr 1936 wedding at Portfield Church, Chichester"
+        },
+        {
+          "title": "1939 Register — 4 Green Lane, Chichester",
+          "status": "Verified",
+          "citation": "TNA RG101/2582C/002/15 Sch 6 · John & Margery C Garfield (DOB 17 Jul 1912)"
         }
       ]
     },
@@ -7147,9 +7421,8 @@ window.FAMILY_DATA = {
       "side": "megan",
       "relationToRoot": "Great-Grandfather-in-Law",
       "relationToMegan": "Paternal Great-Grandfather",
-      "lifespan": "5 Jul 1911 – aft. 1957",
-      "primaryPlace": "288 Windsor Avenue, Hillingdon (Uxbridge) & West Sussex",
-      "likelyTrade": "Uxbridge's 1930s industrial boom (aircraft components, RAF Uxbridge, Grand Union Canal industries) followed by wartime relocation to Chichester, West Sussex (1939–1941), where RAF Tangmere, horticulture, and local trades expanded rapidly.",
+      "lifespan": "5 Jul 1911 – Q2 1973",
+      "primaryPlace": "288 Windsor Avenue, Hillingdon (Uxbridge), Bognor Regis & Worthing, West Sussex",
       "marriages": [
         {
           "spouseId": "p_m_dorothy_gwenlan",
@@ -7157,28 +7430,14 @@ window.FAMILY_DATA = {
           "place": "Uxbridge, Middlesex"
         }
       ],
-      "bio": "Megan's paternal great-grandfather — brought dramatically out of the shadows by the 1939 Register and 1945 British Newspaper Archive! Enumerated at 288 Windsor Avenue, Hillingdon, Uxbridge on 29 September 1939 (RG101/0939A/021/22), James George Clarke (exact DOB 5 July 1911) was serving as Royal Air Force Leading Aircraftman #571383 alongside Dorothy A Clarke, their two young children, and widowed Mary A Clarke (born 23 May 1875, Private Means — his prime candidate mother, pending certificate confirmation!). On 28 December 1945, both the Buckinghamshire Advertiser (p.5) and Uxbridge & West Drayton Gazette (p.5) reported his Uxbridge summons for bigamy after it emerged he had previously married Margaret Ada Bowden in Portsmouth (Q4 1933 Vol 2b p.1396) prior to marrying Dorothy Annie Gwenlan in Uxbridge (Q1 1937 Vol 3a p.200) — drawing Dorothy's heartfelt courtroom pledge: 'He has been an excellent husband and an excellent father: It is my wish to go through a proper ceremony of marriage with him.'",
+      "bio": "Megan's paternal great-grandfather — brought dramatically out of the shadows by the 1939 Register, 1945–1959 newspapers, and civil death records! Enumerated at 288 Windsor Avenue, Hillingdon, Uxbridge on 29 September 1939 (RG101/0939A/021/22–25), James George Clarke (exact DOB 5 July 1911) was serving as Royal Air Force Leading Aircraftman #571383 alongside Dorothy A Clarke, their two young children, and widowed Mary A Clarke (born 23 May 1875, Private Means — his prime candidate mother, pending certificate confirmation). On 28 December 1945, the Buckinghamshire Advertiser and Uxbridge & West Drayton Gazette (p.5) reported that he pleaded guilty at Uxbridge Court to bigamy — having married Margaret Ada Bowden in Portsmouth (Q4 1933 Vol 2b p.1396) prior to his January 1937 Uxbridge wedding to Dorothy Annie Gwenlan (Q1 1937 Vol 3a p.200) — and was committed for trial to the Central Criminal Court (Old Bailey), drawing Dorothy's heartfelt courtroom pledge: 'He has been an excellent husband and an excellent father: It is my wish to go through a proper ceremony of marriage with him.' Though he and Dorothy never legally remarried (her 1957 death certificate records her as 'Spinster'), James remained in West Sussex, named alive 'of Bognor Regis' in daughter Sonia's 6 November 1959 Bosham wedding report, and died in Worthing, West Sussex in Q2 1973 aged 61 (GRO Vol 5H, p.2301, exact printed DOB 5 July 1911 — sole nationwide match).",
       "events": [
-        {
-          "year": "1937",
-          "date": "Q1 (Jan–Mar) 1937",
-          "type": "Marriage",
-          "place": "Uxbridge, Middlesex",
-          "detail": "Married Dorothy Annie Gwenlan (GRO Uxbridge, Vol 3a, p.200)."
-        },
-        {
-          "year": "1941",
-          "date": "1939 – 1941",
-          "type": "Migration",
-          "place": "Uxbridge to Chichester, West Sussex",
-          "detail": "Relocated with wife Dorothy and children from Uxbridge to Chichester (daughter Eileen born Mar 1941; son Russell born Jun 1943)."
-        },
         {
           "year": "1911",
           "date": "5 Jul 1911",
           "type": "Birth",
           "place": "England",
-          "detail": "Exact DOB 05 Jul 1911 recorded on 1939 Register (RG101/0939A/021/22)."
+          "detail": "Exact DOB 05 Jul 1911 locked across both the 1939 Register (RG101/0939A/021/22–25) and his Q2 1973 Worthing GRO death record."
         },
         {
           "year": "1933",
@@ -7188,58 +7447,92 @@ window.FAMILY_DATA = {
           "detail": "First marriage to Margaret Ada Bowden (GRO Dec 1933 Portsmouth Vol 2b p.1396)."
         },
         {
+          "year": "1937",
+          "date": "Jan 1937 (Q1 reg.)",
+          "type": "Marriage",
+          "place": "Uxbridge, Middlesex",
+          "detail": "Ceremony with Dorothy Annie Gwenlan (GRO Uxbridge Vol 3a, p.200; ruled void in 1945 bigamy proceedings)."
+        },
+        {
           "year": "1939",
           "date": "29 Sep 1939",
           "type": "Register",
           "place": "288 Windsor Avenue, Hillingdon, Uxbridge",
-          "detail": "571383 L.A.C. R.A.F., with Dorothy A Clarke, 2 closed children & widowed Mary A Clarke (b. 23 May 1875) (RG101/0939A/021/21–22)."
+          "detail": "L.A.C. R.A.F. (#571383; transcript variant 511383), with Dorothy A Clarke, 2 closed children (Sonia & James T) & widowed Mary A Clarke (b. 23 May 1875) (RG101/0939A/021/21–25)."
+        },
+        {
+          "year": "1941",
+          "date": "1939 – 1941",
+          "type": "Migration",
+          "place": "Uxbridge to Chichester, West Sussex",
+          "detail": "Family relocated from Uxbridge to West Sussex (daughter Eileen born Mar 1941; son Russell born Jun 1943)."
         },
         {
           "year": "1945",
           "date": "28 Dec 1945",
           "type": "Court Record",
-          "place": "Uxbridge, Middlesex",
-          "detail": "Bigamy summons reported in Buckinghamshire Advertiser & Uxbridge Gazette (p.5); Dorothy defended him warmly in court."
+          "place": "Uxbridge, Middlesex -> Central Criminal Court (Old Bailey)",
+          "detail": "Pleaded guilty at Uxbridge Court to bigamy and committed for trial at the Central Criminal Court (Old Bailey); Dorothy defended him warmly in court (Buckinghamshire Advertiser & Uxbridge Gazette, p.5)."
+        },
+        {
+          "year": "1959",
+          "date": "31 Oct 1959",
+          "type": "Family Event",
+          "place": "Bognor Regis / Bosham, West Sussex",
+          "detail": "Confirmed living ('of Bognor Regis') in daughter Sonia's 6 November 1959 Bognor Regis Observer wedding report."
+        },
+        {
+          "year": "1973",
+          "date": "Q2 (Apr–Jun) 1973",
+          "type": "Death",
+          "place": "Worthing, West Sussex",
+          "detail": "Died aged 61 (GRO Deaths Jun 1973 Worthing Vol 5H, p.2301, exact printed DOB 5 Jul 1911 — sole nationwide match; zero 1973–74 probate)."
         }
       ],
       "sources": [
         {
           "title": "England & Wales Marriage Index",
           "status": "Verified",
-          "citation": "GRO Marriages Mar 1937 · CLARKE James G & GWENLAN Dorothy A · Uxbridge · Vol 3a, p.200"
+          "citation": "GRO Marriages Mar 1937 · CLARKE James G & GWENLAN Dorothy A · Uxbridge · Vol 3a, p.200 (prior Q4 1933 Portsmouth 2b/1396 to Margaret Ada Bowden)"
         },
         {
           "title": "England & Wales Birth Indexes (Children)",
           "status": "Verified",
-          "citation": "GRO Births: Sonia B G (Jun 1937 Uxbridge), James T (Dec 1939 Uxbridge), Eileen A G (Mar 1941 Chichester), Russell G (Jun 1943 Chichester)"
-        },
-        {
-          "title": "Candidate Lead — James G Clarke Candidate Death: James George Clarke (DOB 5 Jul 1911, d. Q2 1973 Worthing)",
-          "status": "Candidate",
-          "citation": "GRO Deaths Jun 1973 Worthing Vol 5h p.2301: CLARKE, James George, DOB 5 Jul 1911 — sole West Sussex/Hampshire death match for 'James G Clarke' after Dorothy's 1957 Chichester death (note: grandson Jason L Garfield was born in Worthing in 1965).",
-          "detail": "Next verification: Order GRO Marriage Certificate Q1 1937 Uxbridge Vol 3a p.200 (James G Clarke & Dorothy Annie Gwenlan) to confirm exact middle name ('George'?), age (25 in Q1 1937?), occupation, and father's name."
+          "citation": "GRO Births: Sonia B G (Q2 1937 Uxbridge 3a/146), James T (Q4 1939 Uxbridge 3a/166), Eileen A G (Q1 1941 Chichester 2b/986), Russell G (Q2 1943 Chichester 2b/653)"
         },
         {
           "title": "1939 Register — 288 Windsor Avenue, Hillingdon",
           "status": "Verified",
-          "citation": "TNA RG101/0939A/021/21–22 · James G Clarke (05 Jul 1911, 571383 L.A.C. R.A.F.) & Mary A Clarke (23 May 1875, Widowed)"
+          "citation": "TNA RG101/0939A/021/21–25 Sch 209 · James G Clarke (05 Jul 1911, L.A.C. R.A.F. #571383 [transcript variant 511383]) & Mary A Clarke (23 May 1875, Widowed)"
         },
         {
           "title": "Buckinghamshire Advertiser & Uxbridge Gazette (28 Dec 1945, p.5)",
           "status": "Verified",
-          "citation": "BNA · 'Alleged Bigamy Summons' citing GRO Q4 1933 Portsmouth 2b/1396 & Q1 1937 Uxbridge 3a/200"
+          "citation": "BNA · Guilty plea at Uxbridge Court & committal to Central Criminal Court (Old Bailey), citing 1933 Portsmouth & Jan 1937 Uxbridge marriages and 'four children of the association'"
+        },
+        {
+          "title": "Bognor Regis Observer Wedding Report (6 Nov 1959, p.13)",
+          "status": "Verified",
+          "citation": "Confirms James Clarke living in Oct/Nov 1959 ('of Bognor Regis') at daughter Sonia's Bosham Parish Church wedding"
+        },
+        {
+          "title": "England & Wales Death Index",
+          "status": "Verified",
+          "citation": "GRO Deaths Jun 1973 · CLARKE James George (DOB 5 Jul 1911) · Worthing · Vol 5H, p.2301 (sole nationwide 5 Jul 1911 match)"
         }
       ],
-      "researchNotes": "Because 'James G Clarke' is a very common English name and the Q1 1937 Uxbridge marriage index gives only his middle initial 'G', ordering the Q1 1937 Uxbridge marriage certificate (Vol 3a, p.200) is required to confirm his exact middle name, age, occupation, and father's name before extending the paternal Clarke line further. Exact parentage and full middle name await the Q1 1937 Uxbridge marriage certificate (Vol 3a p.200) to Dorothy Annie Gwenlan. Sole GRO death candidate in West Sussex/Hampshire matching initials 'James G Clarke' (kept strictly in candidate_leads): GRO Deaths Jun 1973 Worthing Vol 5h p.2301 — James George Clarke, DOB 5 Jul 1911.",
+      "researchNotes": "Death is now verified as Q2 1973 Worthing (Vol 5H p.2301, exact printed DOB 5 Jul 1911 — sole nationwide match; zero 1973–74 probate), superseding earlier 'aft. 1957' estimate and corroborated by his Oct/Nov 1959 mention in Sonia's wedding report. Note 1939 Register (RG101/0939A/021/25) RAF number is transcribed as '511383' vs archive '#571383' — retained pending visual inspection of original 1939 image or TNA AIR 78/79. Exhaustive Q3–Q4 1911 GRO birth sweep found zero exact 'James George Clarke' entries (James G W Clark Paddington 1A/17 ruled out via 1921 Lewisham Census; James G Clark Q4 1911 Pancras 1B/90 MMN Brealey unattached lead), and 1921 two-person sweep with Mary A Clarke (b. 23 May 1875) returned zero matches — confirming either £12.50 GRO marriage cert (Q4 1933 Portsmouth 2b/1396 or Q1 1937 Uxbridge 3a/200) is the decisive key to his father.",
       "researchNextStep": {
         "badge": "£12.50 GRO Marriage",
-        "headline": "Unlock RAF L.A.C. James George Clarke’s Father & Confirm Widow Mary A Clarke",
+        "headline": "Unlock RAF L.A.C. James George Clarke’s Father (Death Now Locked Q2 1973 Worthing)",
         "citation": "GRO Marriages Q4 1933 Portsmouth Vol 2b p.1396 (Margaret Ada Bowden) OR Q1 1937 Uxbridge Vol 3a p.200 (Dorothy Annie Gwenlan)",
-        "unlocks": "Names James George Clarke’s (DOB 5 Jul 1911, RAF #571383) father & tests whether 1939 household widow Mary A Clarke (b. 23 May 1875) is his mother!"
+        "unlocks": "His death (Q2 1973 Worthing 5H/2301, DOB 5 Jul 1911) is now locked, while exhaustive 1911 birth & 1921 Census two-person sweeps found no match — ordering either marriage cert names his father and tests widow Mary A Clarke (b. 23 May 1875)!"
       },
       "occupation": "Leading Aircraftman (#571383), Royal Air Force (1939 Register)",
       "residences": [
-        "288 Windsor Avenue, Hillingdon, Uxbridge, Middlesex (1939 Register)"
+        "288 Windsor Avenue, Hillingdon, Uxbridge, Middlesex (1939 Register)",
+        "Bognor Regis, West Sussex (1959)",
+        "Worthing, West Sussex (d. Q2 1973)"
       ]
     },
     {
@@ -7262,7 +7555,7 @@ window.FAMILY_DATA = {
           "place": "Uxbridge, Middlesex"
         }
       ],
-      "bio": "Born on 7 November 1908 in the coal-mining valley of Glyncorrwg (Neath registration district), Glamorgan — one of twelve children born to Welsh coal hewer Thomas Gwenlan and peace-petition signatory Sarah Ann Beynon. Growing up at 10 Gadlys Terrace, Glyncorrwg during the turbulent 1920s coalfield depressions, Dorothy joined the great interwar Welsh migration to southern England, following her older sister Alice (who married in Horsham in 1930) and grandmother Margaret (who had settled in Petworth by 1901). Dorothy married James G Clarke in Uxbridge in early 1937 and moved to Chichester by 1941, giving both her daughters ('Sonia Burl Gwenlan' and 'Eileen Avis Gwenlan') her proud Welsh surname as a middle name. She died prematurely in Chichester on 28 May 1957, aged just 48 — two years before seeing Sonia marry. Recorded aged 12y 7m at 10 Pleasant View, Glyncorrwg on the 1921 Census (RG15/27051 Sch 15) alongside eight siblings and uncle David O Beynon, and at 288 Windsor Avenue, Hillingdon on the 1939 Register (RG101/0939A/021/21), Dorothy made headlines on 28 December 1945 defending James George Clarke in Uxbridge court: 'He has been an excellent husband and an excellent father: It is my wish to go through a proper ceremony of marriage with him.'",
+      "bio": "Born on 7 November 1908 in the coal-mining valley of Glyncorrwg (Neath registration district), Glamorgan — one of twelve children born to Welsh coal hewer Thomas Gwenlan and peace-petition signatory Sarah Ann Beynon. Growing up at 10 Gadlys Terrace and 10 Pleasant View, Glyncorrwg (1921 Census aged 12y 7m, RG15/27051 Sch 15) during the coalfield depressions, Dorothy joined the interwar Welsh migration to southern England, following her older sister Alice (Mrs Boakes) to West Sussex. She went through a January 1937 Uxbridge marriage with RAF airman James George Clarke (moving to Chichester and Bognor Regis by 1941), gave both daughters ('Sonia Burl Gwenlan' and 'Eileen Avis Gwenlan') her proud Welsh surname as a middle name, and stood loyally by James in Uxbridge Court on 28 December 1945: 'He has been an excellent husband and an excellent father: It is my wish to go through a proper ceremony of marriage with him.' Certified GRO Death Certificate DA 387252 (Entry #479) proves they never legally remarried: working as a Chemists' Assistant and residing at 'The Den', William Street, Bognor Regis, she was legally recorded as 'Spinster, daughter of Thomas Gwenlan, Retired Coal Miner' when she died suddenly of natural heart-valve failure on High Street, Bognor Regis on 28 May 1957, aged 48 — her death registered by elder sister Alice Ethel Maud Boakes (of 39 Essex Road, Bognor Regis).",
       "siblingNotes": [
         {
           "name": "Mary Margaret ('May') Gwenlan",
@@ -7301,20 +7594,6 @@ window.FAMILY_DATA = {
           "detail": "Recorded aged 2 in the household of Thomas & Sarah Ann Gwenlan."
         },
         {
-          "year": "1937",
-          "date": "Q1 (Jan–Mar) 1937",
-          "type": "Marriage",
-          "place": "Uxbridge, Middlesex",
-          "detail": "Married James G Clarke (GRO Uxbridge, Vol 3a, p.200)."
-        },
-        {
-          "year": "1957",
-          "date": "28 May 1957",
-          "type": "Death",
-          "place": "Chichester, West Sussex",
-          "detail": "Died aged 48 in Chichester (GRO Deaths Jun 1957, Vol 5h, p.519)."
-        },
-        {
           "year": "1921",
           "date": "19 Jun 1921",
           "type": "Census",
@@ -7322,11 +7601,25 @@ window.FAMILY_DATA = {
           "detail": "Age 12y 7m, b. Neath, with parents Thomas & Sarah A Gwenlan, 8 siblings & uncle David O Beynon (RG15/27051 Sch 15)."
         },
         {
+          "year": "1937",
+          "date": "Jan 1937 (Q1 reg.)",
+          "type": "Marriage",
+          "place": "Uxbridge, Middlesex",
+          "detail": "Ceremony with James George Clarke (GRO Uxbridge Vol 3a, p.200; ruled void in 1945 bigamy proceedings)."
+        },
+        {
           "year": "1939",
           "date": "29 Sep 1939",
           "type": "Register",
           "place": "288 Windsor Avenue, Hillingdon, Uxbridge",
           "detail": "RG101/0939A/021/21 (DOB listed 07 Nov 1906 vs Nov 1908 birth)."
+        },
+        {
+          "year": "1957",
+          "date": "28 May 1957",
+          "type": "Death",
+          "place": "High Street, Bognor Regis (resided \"The Den\", William Street, Bognor Regis)",
+          "detail": "Chemists' Assistant; died suddenly aged 48 of natural heart-valve failure (post-mortem without inquest); legally recorded as Spinster daughter of Thomas Gwenlan, Retired Coal Miner; informant elder sister A. E. M. Boakes (Certified GRO Death Certificate DA 387252, Entry #479; GRO Deaths Jun 1957 Chichester Vol 5h p.519; zero 1957–58 probate)."
         }
       ],
       "sources": [
@@ -7359,8 +7652,20 @@ window.FAMILY_DATA = {
           "title": "1921 Glyncorrwg Census, 1939 Register & 1945 Uxbridge Gazette",
           "status": "Verified",
           "citation": "TNA RG15/27051 Sch 15; RG101/0939A/021/21; Uxbridge & W. Drayton Gazette 28 Dec 1945 p.5"
+        },
+        {
+          "title": "Certified GRO Death Certificate (DA 387252, Entry #479)",
+          "status": "Verified",
+          "citation": "Certified GRO Death Certificate DA 387252 (sealed 21 Nov 1961, Entry #479, Bognor Regis / Chichester) · Dorothy Annie Clarke otherwise Gwenlan, d. 28 May 1957 High Street, Bognor Regis, aged 48, of 'The Den', William Street, Chemists' Assistant, Spinster daughter of Thomas Gwenlan (Retired Coal Miner); natural heart-valve failure after post-mortem without inquest; informant A. E. M. Boakes, Sister (39 Essex Rd, Bognor Regis), reg. 31 May 1957"
         }
-      ]
+      ],
+      "occupation": "Chemists' Assistant (1957 Certified GRO Death Certificate)",
+      "residences": [
+        "10 Gadlys Terrace & 10 Pleasant View, Glyncorrwg, Glamorgan (1911–1921)",
+        "288 Windsor Avenue, Hillingdon, Uxbridge (1939 Register)",
+        "\"The Den\", William Street, Bognor Regis, West Sussex (d. 28 May 1957)"
+      ],
+      "researchNotes": "Visually verified against certified GRO Death Certificate DA 387252 (Entry #479). Confirms occupation (Chemists' Assistant), residence ('The Den', William Street, Bognor Regis), informant sister Alice Ethel Maud Boakes (39 Essex Road, Bognor Regis), natural causes (heart-valve incompetence, post-mortem without inquest by West Sussex Coroner G. F. L. Bridgman), and spinster legal status — proving Dorothy and James George Clarke never legally remarried after December 1945 (zero 1957–58 probate grant)."
     },
     {
       "id": "p_m_george_garfield",
@@ -10658,15 +10963,15 @@ window.FAMILY_DATA = {
         },
         {
           "name": "Andrew W Canal (b. Q1 1928, Thirsk)",
-          "detail": "Older half-brother from father Ralph Canale's first marriage to May V Wilkinson; surname registered without the final 'e' (GRO Births Mar 1928 Thirsk Vol 9d p.680)."
+          "detail": "Older half-brother from father Ralph Canale's first marriage to May Valentine Wilkinson (b. 14 Feb 1899); surname registered without the final 'e' (GRO Births Mar 1928 Thirsk Vol 9d p.680)."
         },
         {
           "name": "Jean Canal (b. Q3 1929, Thirsk)",
-          "detail": "Older half-sister (MMN Wilkinson, GRO Births Sep 1929 Thirsk Vol 9d p.657); married into the Grimshaw family in Buckrose, Q2 1950 (Vol 2a p.79)."
+          "detail": "Older half-sister, b. 28 May 1929 (1939 Register RG101/3174G/019/20; GRO Births Sep 1929 Thirsk Vol 9d p.657, MMN Wilkinson); married into the Grimshaw family in Buckrose, Q2 1950 (Vol 2a p.79)."
         },
         {
           "name": "Peter Canal / Canale (1931–2023)",
-          "detail": "Older half-brother whose misspelled surname ('Peter Canal') was a key family clue — born Q4 1931 Thirsk (MMN Wilkinson, Vol 9d p.594), married Ada B Charlton at St Barnabas, York in 1953 under both spellings, died 24 June 2023."
+          "detail": "Older half-brother whose misspelled surname ('Peter Canal') was a key family clue — born Q4 1931 Thirsk (MMN Wilkinson, Vol 9d p.594), married Ada B ('Beryl') Charlton at St Barnabas, York in 1953 under both spellings, died 24 June 2023."
         },
         {
           "name": "Anne M Canal (b. Q1 1937, Bridlington)",
@@ -10748,24 +11053,24 @@ window.FAMILY_DATA = {
       "marriages": [],
       "otherMarriages": [
         {
-          "spouse": "Ada B Charlton",
+          "spouse": "Ada B (\"Beryl\") Charlton",
           "date": "Q3 (Jul–Sep) 1953",
           "place": "St Barnabas, York, Yorkshire",
-          "note": "Dual-indexed in the GRO under both CANALE and CANAL (York Vol 2d p.1879; YorkshireBMD SBAR/5/23)."
+          "note": "Dual-indexed in the GRO under both CANALE and CANAL (York Vol 2d p.1879; YorkshireBMD SBAR/5/23); everyday name 'Beryl' confirmed in Dorothy ('Fairy') Canale's 9 Sep 1993 Bridlington Free Press obituary."
         }
       ],
       "siblingNotes": [
         {
           "name": "Andrew W (1928), Jean (1929) & Anne M Canal (1937)",
-          "detail": "Full siblings born to Ralph Canal(e) and May V Wilkinson in Thirsk (1928–1931) and Bridlington (1937)."
+          "detail": "Full siblings born to Ralph Canal(e) and May Valentine Wilkinson (b. 14 Feb 1899, 1939 Register RG101/3174G/019/20) in Thirsk (Andrew W Q1 1928; Jean b. 28 May 1929, m. Grimshaw Q2 1950) and Bridlington (Anne M Q1 1937, BRI/61/146)."
         },
         {
           "name": "Ralph Malcolm (b. 1942) & David C Canale (b. 1947)",
           "detail": "Younger half-brothers born in Buckrose from their father Ralph Canale's union with Dorothy Lillian Rose Foster, retaining the original Italian spelling 'Canale'."
         }
       ],
-      "bio": "Older half-brother of Megan's grandfather Ralph Malcolm Canale — and the key to a cherished family mystery. Family memory held that Ralph Malcolm had a brother whose surname was misspelled 'Peter Canal'. Primary GRO and YorkshireBMD records solve the puzzle completely: Peter was born in Thirsk, North Yorkshire in late 1931 to Raffaele ('Ralph') Canale and his first wife May V Wilkinson, whose June 1927 Thirsk marriage had dropped the trailing 'e' to 'Ralph Canal'. All four Wilkinson-line children kept the anglicised 'Canal' registration, yet when Peter wed Ada B Charlton at St Barnabas Church, York in 1953, the General Register Office cross-indexed the marriage under BOTH 'Peter Canale' and 'Peter Canal' — a smoking-gun link between the two spellings. Peter and Ada welcomed daughter Sandra Canal (born Howden, 1963), and Peter lived to the age of 91, passing away on 24 June 2023.",
-      "researchNotes": "Mother is May V Wilkinson (married Ralph Canal Q2 1927 Thirsk Vol 9d p.914; remarried John Ditchfield Q2 1946 at St John's Methodist Church, Bridlington, GRO Buckrose Vol 9d p.227 / YorkshireBMD BRDF4/3/19). MotherId is left null because May V Wilkinson is not Megan's direct ancestor. Peter's 1953 dual-indexed marriage (GRO York Sep 1953 Vol 2d p.1879) and his 24 June 2023 death (HMCTS Principal Registry Probate grant 21 Dec 2023, ref 1691346315718808) prove his full life span.",
+      "bio": "Older half-brother of Megan's grandfather Ralph Malcolm Canale — and the key to a cherished family mystery. Family memory held that Ralph Malcolm had a brother whose surname was misspelled 'Peter Canal'. Primary GRO and YorkshireBMD records solve the puzzle completely: Peter was born in Thirsk, North Yorkshire in late 1931 to Raffaele ('Ralph') Canale and his first wife May Valentine Wilkinson (b. 14 February 1899), whose June 1927 Thirsk marriage had dropped the trailing 'e' to 'Ralph Canal'. All four Wilkinson-line children kept the anglicised 'Canal' registration, yet when Peter wed Ada B ('Beryl') Charlton at St Barnabas Church, York in 1953, the General Register Office cross-indexed the marriage under BOTH 'Peter Canale' and 'Peter Canal' — a smoking-gun link between the two spellings. Peter and Beryl welcomed daughter Sandra Canal (born Howden, 1963), and Peter lived to the age of 91, passing away on 24 June 2023.",
+      "researchNotes": "Mother is May Valentine Wilkinson (exact DOB 14 Feb 1899 from 1939 Register scan at 3 Grange Road, Bridlington, RG101/3174G/019/20; married Ralph Canal Q2 1927 Thirsk Vol 9d p.914; remarried John Ditchfield Q2 1946 at St John's Methodist Church, Bridlington, BRDF4/3/19; sister Jean Canal exact DOB 28 May 1929, amended GRIMSHAW 27-4-50). MotherId is left null because May Valentine Wilkinson is not Megan's direct ancestor. Wife Ada B Charlton's everyday name 'Beryl' is confirmed by Dorothy Canale's Sep 1993 Bridlington Free Press obituary. Peter's 1953 dual-indexed marriage (GRO York Sep 1953 Vol 2d p.1879) and his 24 June 2023 death (HMCTS Principal Registry Probate grant 21 Dec 2023, ref 1691346315718808) prove his full life span.",
       "events": [
         {
           "year": "1931",
@@ -10779,7 +11084,7 @@ window.FAMILY_DATA = {
           "date": "Q3 (Jul–Sep) 1953",
           "type": "Marriage",
           "place": "St Barnabas, York, Yorkshire",
-          "detail": "Married Ada B Charlton; cross-indexed in the GRO under both CANALE and CANAL."
+          "detail": "Married Ada B ('Beryl') Charlton; cross-indexed in the GRO under both CANALE and CANAL."
         },
         {
           "year": "1963",
@@ -10827,14 +11132,13 @@ window.FAMILY_DATA = {
       "lifespan": "1904 – 1985",
       "primaryPlace": "54 North St (Hull), 2 Rothbone Row & 3 Grange Rd (Bridlington) & Thirsk",
       "occupation": "Fishmonger (1921 Bridlington); Lorry Driver (1939 Register)",
-      "likelyTrade": "Italian-Yorkshire diaspora trades — Hull dockland/catering, ice-cream or coastal hospitality, or general trade (exact trade awaits 1911 census & 1927/1945 marriage certificates)",
       "residences": [
         "Humber sub-district, Kingston upon Hull (1904–1912)",
-        "Thirsk, North Yorkshire (1927–c. 1932)",
-        "Bridlington / Buckrose, East Riding of Yorkshire (by 1937–1985)",
         "54 North Street, Hull (1911 Census)",
         "2 Rothbone Row, Bridlington (1921 Census)",
-        "3 Grange Road, Bridlington (1939 Register)"
+        "Thirsk, North Yorkshire (1927–c. 1932)",
+        "3 Grange Road, Bridlington (1939 Register)",
+        "9 Thompson Street, Bridlington (d. 27 Apr 1985)"
       ],
       "fatherId": "p_m_antonio_canale",
       "motherId": "p_m_benedetta_cialone",
@@ -10847,10 +11151,10 @@ window.FAMILY_DATA = {
       ],
       "otherMarriages": [
         {
-          "spouse": "May V Wilkinson",
+          "spouse": "May Valentine Wilkinson (b. 14 Feb 1899)",
           "date": "Q2 (Apr–Jun) 1927",
           "place": "Thirsk, North Yorkshire",
-          "note": "First marriage, registered as 'Ralph Canal' (GRO Marriages Jun 1927 Thirsk Vol 9d p.914); four children registered Canal (1928–1937). May remarried John Ditchfield in Bridlington in June 1946."
+          "note": "First marriage, registered as 'Ralph Canal' (GRO Marriages Jun 1927 Thirsk Vol 9d p.914); four children registered Canal (1928–1937); exact DOB 14 Feb 1899 locked from 1939 Register (3 Grange Rd, RG101/3174G/019/20). Divorced 15 Jul 1944 (York Assizes); May remarried John Ditchfield at St John's Methodist Church, Bridlington in 1946."
         }
       ],
       "siblingNotes": [
@@ -10871,64 +11175,15 @@ window.FAMILY_DATA = {
           "detail": "Born Q4 1912 Humber, Hull (Vol 9d p.561; HUM/23a/303) — critically recording mother's maiden name CHALONE (Italian Cialone)! Married Cyril Spivey in Beverley, Q2 1935 (Vol 9d p.277, cross-indexed Canale/Canals)."
         }
       ],
-      "bio": "Born Raffaele Canale on 5 April 1904 in the Humber dockland sub-district of Kingston upon Hull to Italian immigrant parents (father a Canale, mother a Chalone — English phonetic spelling of the Italian surname Cialone). Growing up in Hull's cosmopolitan maritime quarter alongside surviving sisters Rose and Filomena after losing two baby brothers named Alfred in infancy, Raffaele anglicised his forename to 'Ralph'. By the mid-1920s he and sister Rose had moved inland to Thirsk, where Rose wed Antonico Valento (1926) and Ralph wed May V Wilkinson (1927) — both recorded by North Riding registrars without the final 'e' as 'Canal'. After relocating to Bridlington by early 1937, Ralph began a lifelong partnership with Hull-born Dorothy Lillian Rose Foster, welcoming sons Ralph Malcolm (1942) and David (1947) and marrying formally in Buckrose in spring 1945 as 'Ralph Canale'. He died in Bridlington in early 1985 aged 80 and rests beside Dorothy beneath a black granite stone in Bridlington Cemetery inscribed: 'God is good, the Lord will provide.'\n\nMajor civil-registration discoveries illuminate both Ralph's first marriage and his mother's rare Chalone (Cialone) family in East Yorkshire! First, YorkshireBMD reveals his daughter Anne M Canal was born in Bridlington in 1937 (BRI/61/146) and his first wife May V Canale (née Wilkinson) remarried John Ditchfield at St John's Methodist Church, Bridlington in 1946 (BRDF4/3/19) — explaining why Ralph and Dorothy Foster married in Q2 1945 once the first marriage ended. Second, Ralph's sister Filomena Canale (b. Q4 1912 Hull, MMN Chalone) married Cyril Spivey in Beverley in Q2 1935 (Vol 9d p.277, cross-indexed 'Canals') and raised twelve Spivey children in Beverley and Holderness (1936–1952, including twins Ann & David in Dec 1950). Third, FreeBMD/YBMD uncovered the ONLY two 'Chalone' marriages in all England & Wales (1885–1940) — both right in East Yorkshire: Angelina Chalone (b. c.1896, m. Frank Railton Q4 1916 Hull Vol 9d p.539 / YBMD HRO/64/138; five children in Beverley MMN Chalone 1918–1926; died Q4 1945 Holderness age 49) and Benedetta Chalone (m. Alfred Sunley Q4 1917 Bridlington Vol 9d p.703 — establishing a Chalone family link to Bridlington twenty years before Ralph relocated there!). HMCTS 1985–86 probate check confirmed no probate grant was issued for Ralph. Phase 2 completely unlocked both of Ralph's Italian parents — Cervaro boot repairer & ice-cream maker Antonio Canale (son of Pasqua Di Ponio) and Isola del Liri-born organ grinder Benedetta Cialone (traced six further generations to Evangelista Galante, c.1725)! Recorded aged 7 at 54 North Street, Hull (1911), as a 17-year-old Bridlington fishmonger ('Fish pade') living with mother Benedetta & stepfather Alfred Sunley at 2 Rothbone Row (1921), and as a Lorry Driver at 3 Grange Road, Bridlington on the 1939 Register (RG101/3174G/019/20, amended CANALE 20.2.68), his 15 July 1944 York Assizes divorce from May Valentine Canale (Driffield Times p.3) paved the way for his Q2 1945 Bridlington marriage to Dorothy Lilian Rose Foster.",
-      "researchNotes": "Exact DOB (5 April 1904) comes from his Q1 1985 Bridlington death registration ('5AP1904', matching his Q2 1904 Hull birth registration Vol 9d p.275, YorkshireBMD HUM/12a/490). His parents' exact first names are NOT recorded in pre-1911 GRO birth indexes and did not appear in open FreeBMD/YorkshireBMD/Probate indexes (they likely married in Italy before arriving in Hull by April 1904); therefore fatherId and motherId are intentionally left null rather than guessed. Mother's maiden name CHALONE (Cialone — a surname strongly linked to Val di Comino / Frosinone, Lazio alongside Valente) is proven by youngest sister Filomena's Dec 1912 Hull birth (Vol 9d p.561), reinforced by East Yorkshire Chalone kin Angelina Chalone (m. Frank Railton 1916 Hull, d. 1945 Holderness age 49) and Benedetta Chalone (m. Alfred Sunley 1917 Bridlington). Note: A separate Leeds Canale cluster (including Raffaele Canale d. 1961 Leeds age 95 and Philomena Canale d. 1934 Leeds North age 65) lived in West Yorkshire — possible extended Italian kin, not proven to be Raffaele's parents. Next primary-record unlock: order GRO 1904 birth certificate (Hull Vol 9d p.275 / HUM/12a/490) or inspect the paywalled 1911 Hull Census schedule.",
+      "bio": "Born Raffaele Canale on 5 April 1904 in the Humber dockland sub-district of Kingston upon Hull to Italian immigrant parents Antonio Canale (boot repairer and ice-cream maker from Cervaro, Lazio, son of Pasqua Di Ponio) and Isola del Liri-born organ grinder Benedetta Cialone (traced six further generations in Portale Antenati back to Evangelista Galante, c.1725). Growing up at 54 North Street, Hull (1911 Census, age 7) alongside surviving sisters Rose and Filomena after losing two baby brothers named Alfred in infancy, Raffaele anglicised his forename to 'Ralph' and worked at age 17 as a Bridlington fishmonger living with his mother Benedetta and stepfather Alfred Sunley at 2 Rothbone Row (1921 Census). By the mid-1920s he and sister Rose had moved inland to Thirsk, where Rose wed Antonico Valento (1926) and Ralph wed May Valentine Wilkinson (b. 14 February 1899) in Q2 1927 — both recorded by North Riding registrars as 'Canal', with four children (Andrew W, Jean, Peter, and Anne M). Returning to Bridlington by early 1937, he was recorded as a Lorry Driver at 3 Grange Road on the 1939 Register (RG101/3174G/019/20, amended CANALE 20.2.68). Following his 15 July 1944 York Assizes divorce, Ralph married Hull-born Dorothy Lillian Rose ('Fairy') Foster in Buckrose in spring 1945 as 'Ralph Canale', raising sons Ralph Malcolm (1942) and David (1947). He died peacefully after a short illness on 27 April 1985 aged 81 at 9 Thompson Street, Bridlington; following a funeral service at the Church of Our Lady & St Peter, Victoria Road, Bridlington on 3 May 1985 and cremation at Woodlands Crematorium, Scarborough, he is commemorated alongside Dorothy on their black granite stone in Bridlington Cemetery (Headstone #5016) inscribed: 'God is good, the Lord will provide.'",
+      "researchNotes": "Verified Archive Correction (Dec 2026): Earlier FreeBMD transcript rolled up post-1984 annual deaths under 'Mar 1985', misstating his death as Q1 1985 aged 80. Original GRO Death Reg 485 (Apr 1985, Bridlington Vol 7 p.266, DOB 5 Apr 1904) and the 30 Apr 1985 Hull Daily Mail obituary lock exact death to 27 April 1985 aged 81 at 9 Thompson Street, Bridlington, with cremation at Woodlands Crematorium, Scarborough (3 May 1985) and commemoration/ashes at Bridlington Cemetery (#5016). Parents Antonio Canale & Benedetta Cialone and occupations (Fishmonger 1921; Lorry Driver 1939) are fully verified (zero 1985–86 probate grant). 1939 scan (RG101/3174G/019/20) locks first wife May Valentine Wilkinson's DOB to 14 Feb 1899 (amended DITCHFIELD 15.4.46) and daughter Jean Canal's DOB to 28 May 1929 (amended GRIMSHAW 27-4-50).",
       "events": [
         {
           "year": "1904",
           "date": "5 April 1904",
           "type": "Birth",
           "place": "Humber, Kingston upon Hull, East Riding of Yorkshire",
-          "detail": "Born Raffaele Canale (registered Q2 1904 Hull; DOB confirmed on 1985 death index)."
-        },
-        {
-          "year": "1927",
-          "date": "Q2 (Apr–Jun) 1927",
-          "type": "Marriage",
-          "place": "Thirsk, North Yorkshire",
-          "detail": "First marriage to May V Wilkinson, registered under the shortened surname 'Ralph Canal'."
-        },
-        {
-          "year": "1937",
-          "date": "By Q1 1937",
-          "type": "Residence",
-          "place": "Bridlington, East Riding of Yorkshire",
-          "detail": "Moved from Thirsk to Bridlington, where fourth Wilkinson-line child Anne M Canal was born."
-        },
-        {
-          "year": "1942",
-          "date": "Q1 (Jan–Mar) 1942",
-          "type": "Family",
-          "place": "Buckrose (Bridlington), East Riding of Yorkshire",
-          "detail": "Birth of son Ralph Malcolm Canale with Dorothy Lillian Rose Foster."
-        },
-        {
-          "year": "1945",
-          "date": "Q2 (Apr–Jun) 1945",
-          "type": "Marriage",
-          "place": "Buckrose (Bridlington), East Riding of Yorkshire",
-          "detail": "Married Dorothy Lillian Rose Foster under his full Italian surname Ralph Canale."
-        },
-        {
-          "year": "1985",
-          "date": "Q1 (Jan–Mar) 1985",
-          "type": "Death & Burial",
-          "place": "Bridlington, East Riding of Yorkshire",
-          "detail": "Died aged 80 in Bridlington; buried in Bridlington Cemetery (Headstone #5016)."
-        },
-        {
-          "year": "1935",
-          "date": "Q2 1935",
-          "type": "Family",
-          "place": "Beverley, East Riding of Yorkshire",
-          "detail": "Younger sister Filomena Canale (b. 1912 Hull, MMN Chalone) married Cyril Spivey (GRO Jun 1935 Beverley Vol 9d p.277; twelve children in Beverley & Holderness 1936–1952)."
-        },
-        {
-          "year": "1937",
-          "date": "1937",
-          "type": "Family",
-          "place": "Bridlington, East Riding of Yorkshire",
-          "detail": "Daughter Anne M Canal registered in Bridlington (YBMD BRI/61/146); first wife May V Canale later remarried John Ditchfield at St John's Methodist Church, Bridlington in 1946 (YBMD BRDF4/3/19)."
+          "detail": "Born Raffaele Canale (registered Q2 1904 Hull Vol 9d p.275; YorkshireBMD HUM/12a/490; DOB confirmed on 1939 Register & 1985 death index)."
         },
         {
           "year": "1911",
@@ -10945,18 +11200,60 @@ window.FAMILY_DATA = {
           "detail": "Age 17y 2m, Fishmonger ('Fish pade', own acct), stepson of Alfred Sunley & son of Benedetta (RG15/23865 Sch 342)."
         },
         {
+          "year": "1927",
+          "date": "Q2 (Apr–Jun) 1927",
+          "type": "Marriage",
+          "place": "Thirsk, North Yorkshire",
+          "detail": "First marriage to May Valentine Wilkinson (b. 14 Feb 1899), registered under the shortened surname 'Ralph Canal' (GRO Vol 9d, p.914)."
+        },
+        {
+          "year": "1935",
+          "date": "Q2 1935",
+          "type": "Family",
+          "place": "Beverley, East Riding of Yorkshire",
+          "detail": "Younger sister Filomena Canale (b. 1912 Hull, MMN Chalone) married Cyril Spivey (GRO Jun 1935 Beverley Vol 9d p.277)."
+        },
+        {
+          "year": "1937",
+          "date": "By Q1 1937",
+          "type": "Residence",
+          "place": "Bridlington, East Riding of Yorkshire",
+          "detail": "Moved from Thirsk to Bridlington, where fourth Wilkinson-line child Anne M Canal was registered (YBMD BRI/61/146)."
+        },
+        {
           "year": "1939",
           "date": "29 Sep 1939",
           "type": "Register",
           "place": "3 Grange Road, Bridlington",
-          "detail": "DOB 05 Apr 1904, Lorry Driver (amended CANALE 20.2.68), with May V Canal & family (RG101/3174G/019/20)."
+          "detail": "DOB 05 Apr 1904, Lorry Driver (amended CANALE 20.2.68), with May Valentine Canal (14 Feb 1899), Jean (28 May 1929) & 3 other child lines (RG101/3174G/019/20 Sch 177)."
+        },
+        {
+          "year": "1942",
+          "date": "Q1 (Jan–Mar) 1942",
+          "type": "Family",
+          "place": "Buckrose (Bridlington), East Riding of Yorkshire",
+          "detail": "Birth of son Ralph Malcolm Canale with Dorothy Lillian Rose Foster."
         },
         {
           "year": "1944",
           "date": "15 Jul 1944",
           "type": "Divorce",
           "place": "York Assizes (Driffield Times, p.3)",
-          "detail": "Divorce decree granted to May Valentine Canale citing Dorothy Lilian Rose Foster at Thompson St, Bridlington."
+          "detail": "Divorce decree granted to May Valentine Canale citing Dorothy Lilian Rose Foster at Thompson Street, Bridlington."
+        },
+        {
+          "year": "1945",
+          "date": "Q2 (Apr–Jun) 1945",
+          "type": "Marriage",
+          "place": "Buckrose (Bridlington), East Riding of Yorkshire",
+          "detail": "Married Dorothy Lillian Rose Foster under his full Italian surname Ralph Canale (GRO Vol 9d, p.165)."
+        },
+        {
+          "year": "1985",
+          "date": "27 April 1985",
+          "type": "Death & Cremation",
+          "place": "9 Thompson Street, Bridlington · Woodlands Crematorium, Scarborough",
+          "detail": "Died peacefully aged 81; service at Church of Our Lady & St Peter, Victoria Road, Bridlington on 3 May 1985 followed by cremation at Woodlands Crematorium, Scarborough, commemorated with Dorothy in Bridlington Cemetery (Headstone #5016; GRO Q2 1985 Reg 485 Bridlington Vol 7 p.266; Hull Daily Mail 30 Apr 1985 p.2)."
         }
       ],
       "sources": [
@@ -10971,6 +11268,11 @@ window.FAMILY_DATA = {
           "citation": "GRO Births Dec 1912 · CANALE, Filomena (MMN: CHALONE) · Hull · Vol 9d, p.561; YorkshireBMD HUM/23a/303"
         },
         {
+          "title": "1911 Hull, 1921 Bridlington, 1939 Register & 1944 Driffield Times",
+          "status": "Verified",
+          "citation": "TNA RG14/28759 SN 134; RG15/23865 Sch 342; RG101/3174G/019/20 Sch 177; Driffield Times 15 Jul 1944 p.3"
+        },
+        {
           "title": "England & Wales Marriage Index (1st)",
           "status": "Verified",
           "citation": "GRO Marriages Jun 1927 · CANAL, Ralph & WILKINSON, May V · Thirsk · Vol 9d, p.914"
@@ -10983,7 +11285,12 @@ window.FAMILY_DATA = {
         {
           "title": "England & Wales Death Index",
           "status": "Verified",
-          "citation": "GRO Deaths Mar 1985 · CANALE, Ralph (DOB 5AP1904) · Bridlington · Vol 7, p.266"
+          "citation": "GRO Deaths Q2 1985 (Reg 485, Apr 1985) · CANALE, Ralph (DOB 5 Apr 1904) · Bridlington · Vol 7, p.266"
+        },
+        {
+          "title": "Hull Daily Mail Obituary (30 Apr 1985, p.2)",
+          "status": "Verified",
+          "citation": "Hull Daily Mail, 30 Apr 1985, p.2 — Ralph Canale (81), 9 Thompson St, Bridlington, d. 27 Apr 1985; service Church of Our Lady & St Peter (3 May 1985) -> cremation Woodlands Crematorium, Scarborough"
         },
         {
           "title": "Bridlington Cemetery Gravestone Photograph",
@@ -10994,28 +11301,12 @@ window.FAMILY_DATA = {
           "title": "YorkshireBMD & FreeBMD (Canale / Canal / Chalone cluster)",
           "status": "Verified",
           "citation": "YBMD BRI/61/146 (Anne M Canal 1937 Bridlington); BRDF4/3/19 (May V Canale & John Ditchfield 1946 St John's Methodist Bridlington); GRO Jun 1935 Beverley Vol 9d p.277 (Filomena Canale & Cyril Spivey)"
-        },
-        {
-          "title": "YorkshireBMD & FreeBMD (East Riding Chalone network)",
-          "status": "Verified",
-          "citation": "GRO Dec 1916 Hull Vol 9d p.539 / YBMD HRO/64/138 (Angelina Chalone & Frank Railton; 5 Beverley births MMN Chalone 1918–26; d. Dec 1945 Holderness age 49); GRO Dec 1917 Bridlington Vol 9d p.703 (Benedetta Chalone & Alfred Sunley)"
-        },
-        {
-          "title": "Unproven Candidate Lead (Very High)",
-          "status": "Candidate",
-          "citation": "FreeBMD 1885–1940: Only TWO Chalone marriages in all England & Wales — Hull 1916 (Angelina) and Bridlington 1917 (Benedetta). Shared Beverley/Holderness geography between Angelina Railton (née Chalone) and Filomena Spivey (née Canale, MMN Chalone).",
-          "detail": "Hypothesis (not attached to tree): Angelina Chalone (b. c.1896, m. Frank Railton Dec 1916 Hull 9d/539, d. Dec 1945 Holderness age 49) & Benedetta Chalone (m. Alfred Sunley Dec 1917 Bridlington 9d/703) were maternal aunts or elder sisters/kin of Ralph Canale's mother née Chalone (Cialone), explaining both Filomena Canale's Beverley/Holderness settlement and Ralph's move to Bridlington; also note Leeds North Canale & Valento Italian community (Philomena Canale d. Mar 1934 Leeds North age 65; Antonio Valento b. 1898 Leeds North). How to prove: Order £3 GRO PDF of Raffaele Canale's Q2 1904 Hull birth (Vol 9d p.275) + 1911 Census lookup for Hull Humber sub-district (Canale/Chalone) + check St Charles Borromeo RC Church Hull baptismal registers."
-        },
-        {
-          "title": "1911 Hull, 1921 Bridlington, 1939 Register & 1944 Driffield Times",
-          "status": "Verified",
-          "citation": "TNA RG14/28759; RG15/23865; RG101/3174G/019/20; Driffield Times 15 Jul 1944 p.3"
         }
       ]
     },
     {
       "id": "p_m_dorothy_foster",
-      "name": "Dorothy Lillian Rose Canale (née Foster)",
+      "name": "Dorothy Lillian Rose (\"Fairy\") Canale (née Foster)",
       "shortName": "Dorothy Foster",
       "sex": "F",
       "generation": 4,
@@ -11029,8 +11320,8 @@ window.FAMILY_DATA = {
       "likelyTrade": "East Yorkshire homemaker / coastal town resident",
       "residences": [
         "Drypool, Sculcoates, Kingston upon Hull (1919)",
-        "Bridlington / Buckrose, East Riding of Yorkshire (1942–c. 1993)",
-        "The Northfield Manor Nursing Home, Long Lane, Driffield (1993 — historical probate record)"
+        "9 Thompson Street, Bridlington (1944–1993)",
+        "The Northfield Manor Nursing Home, Long Lane, Driffield (d. 6 Sep 1993 — historical probate record)"
       ],
       "fatherId": "p_m_john_g_foster",
       "motherId": "p_m_ethel_hildreth",
@@ -11044,16 +11335,16 @@ window.FAMILY_DATA = {
       "otherMarriages": [],
       "siblingNotes": [
         {
-          "name": "George Johnson (b. Q3 1912) & Edgar Johnson (b. Q4 1914)",
-          "detail": "Older half-brothers born in Sculcoates (MMN Hildreth, Vol 9d p.397 & p.368) from mother Ethel May's first marriage to WWI casualty George Johnson (KIA 19 July 1917, Flanders)."
+          "name": "George Johnson (1912) & Edgar Johnson (1914)",
+          "detail": "Older half-brothers double-verified in Drypool, Hull (MMN Hildreth: George Q3 1912 Sculcoates 9d/397, YorkshireBMD DRY/107/88; Edgar Q4 1914 Sculcoates 9d/368, YorkshireBMD DRY/112/434 — named alive with wife Madge in Dorothy's Sep 1993 notices) from mother Ethel May's first marriage to WWI casualty George Johnson (KIA 19 Jul 1917, Flanders)."
         },
         {
           "name": "James F (1921), William H (1923), Peter (1925), Frederick J (1928) & Alfred Foster (1930)",
-          "detail": "Five younger full brothers born in Sculcoates, Hull (MMN Hildreth: Mar 1921 9d/327, Mar 1923 9d/366, Jun 1925 9d/353, Mar 1928 9d/317, Sep 1930 9d/309)."
+          "detail": "Five younger full brothers double-verified in Drypool, Hull (MMN Hildreth): James F (Q1 1921 9d/327, DRY/125/127), William H (Q1 1923 9d/366, DRY/130/198), Peter (Q2 1925 9d/353, DRY/134/476), Frederick J (Q1 1928 9d/317, DRY/139/486 — noted as late brother Fred, sister-in-law Dorothy in 1993), and Alfred (Q3 1930 9d/309, DRY/146/437)."
         }
       ],
-      "bio": "Eldest child of John George Foster and wartime widow Ethel May Foster (née Hildreth, formerly Johnson), born in the Drypool district of Kingston upon Hull in early 1919 just months after the First World War Armistice — and raised as the sole sister among seven brothers (two older Johnson half-brothers and five younger Foster brothers). By the Second World War she had relocated north along the East Riding coast to Bridlington, where she and Ralph Canale raised sons Ralph Malcolm (1942) and David (1947) and wed in Buckrose in spring 1945. She outlived Ralph by eight years, passing away on 6 September 1993 at The Northfield Manor Nursing Home in Driffield, and was laid to rest alongside Ralph in Bridlington Cemetery.",
-      "researchNotes": "Birth-year discrepancy audited and resolved: Dorothy's civil birth registration is indisputably Q1 1919 in Drypool/Sculcoates (GRO Births Mar 1919 Sculcoates Vol 9d p.247; YorkshireBMD DRY/121/13, MMN Hildreth), immediately following her parents' 1918 wedding at St Philips (Bilton Grange), Hull. Both her 1993 death index (DOB '18FE1918') and her Bridlington gravestone ('1918 – 1993') record 1918 — a classic one-year informant slip at death, strongly indicating an actual birthday of 18 February 1919! Also note her 1993 GRO death entry appears in the March roll-up index (Vol 5442 p.231, Bridlington), while her National Probate Calendar entry (visually inspected PDF, p. 1623) proves the exact death date of 6 September 1993 with grant at Newcastle-upon-Tyne on 5 October 1993 (estate not exceeding £125,000, ref 9352009012Y).",
+      "bio": "Eldest child of Royal Navy veteran John George Foster and wartime widow Ethel May Foster (née Hildreth, formerly Johnson), born in the Drypool district of Kingston upon Hull in early 1919 (likely 18 February 1919) just months after the First World War Armistice — and raised as the sole sister among seven brothers (two older Johnson half-brothers and five younger Foster brothers, all double-verified in Drypool). Known affectionately to family and friends as 'Fairy', she relocated north along the East Riding coast to Bridlington (9 Thompson Street), where she and Ralph Canale welcomed sons Ralph Malcolm (1942) and David (1947) and married formally in Buckrose in spring 1945. She outlived Ralph by eight years, passing away on 6 September 1993 at The Northfield Manor Nursing Home in Driffield aged 74 (reported as 75 via a one-year '18 Feb 1918' informant slip). Following a service at Christ Church, Bridlington on 10 September 1993 and cremation at Woodlands Crematorium, Scarborough, she is commemorated alongside Ralph on Headstone #5016 in Bridlington Cemetery — remembered by Peter, Malcolm, David, daughters-in-law Beryl and Diane, and grandchildren Billy, Sandra, Maria, and Alex.",
+      "researchNotes": "Birth-year discrepancy audited and conclusively resolved: parents wed in Q2 1918 (St Philips, Bilton Grange, Hull), Dorothy's civil birth registration is indisputably Q1 1919 in Drypool/Sculcoates (GRO Births Mar 1919 Sculcoates Vol 9d p.247; YorkshireBMD DRY/121/13, MMN Hildreth), and the 1921 Census (19 Jun 1921, 26 James St) enumerates her aged 2 (2y 4m, NOT 3y 4m). Thus '18 Feb 1918' / 'aged 75' on her 1993 GRO death record (Reg 0993, Bridlington Dist 5442, Reg 22A, Entry 231), newspaper notices, and Bridlington headstone (#5016) is a proven 1-year informant slip (actual DOB likely 18 Feb 1919; actual age 74). National Probate Calendar (1993 p.1623) confirms DOD 6 Sep 1993 and grant at Newcastle-upon-Tyne on 5 Oct 1993 (Ref 9352009012Y). Cremated at Woodlands Crematorium, Scarborough on 10 Sep 1993.",
       "events": [
         {
           "year": "1919",
@@ -11079,9 +11370,9 @@ window.FAMILY_DATA = {
         {
           "year": "1993",
           "date": "6 September 1993",
-          "type": "Death & Probate",
-          "place": "Driffield & Bridlington, East Riding of Yorkshire",
-          "detail": "Died at The Northfield Manor Nursing Home, Long Lane, Driffield; buried with Ralph in Bridlington Cemetery (Headstone #5016); Probate granted 5 Oct 1993, Newcastle-upon-Tyne."
+          "type": "Death, Cremation & Probate",
+          "place": "Driffield & Bridlington · Woodlands Crematorium, Scarborough",
+          "detail": "Died aged 74 (reported as 75 via 1-year '18 Feb 1918' informant slip) at The Northfield Manor Nursing Home, Driffield (formerly of 9 Thompson Street, Bridlington); service at Christ Church, Bridlington (10 Sep 1993) followed by cremation at Woodlands Crematorium, Scarborough, commemorated alongside Ralph in Bridlington Cemetery (Headstone #5016); Probate Newcastle-upon-Tyne 5 Oct 1993 (Ref 9352009012Y)."
         }
       ],
       "sources": [
@@ -11104,6 +11395,16 @@ window.FAMILY_DATA = {
           "title": "Bridlington Cemetery Gravestone Photograph",
           "status": "Verified",
           "citation": "GENUKI Bridlington Cemetery Photo #5016 (Canale5016): 'RALPH CANALE 1904 – 1985 AND HIS DEAR WIFE DOROTHY 1918 – 1993'"
+        },
+        {
+          "title": "England & Wales Death Index",
+          "status": "Verified",
+          "citation": "GRO Deaths Q3 1993 (Reg 0993, Sep 1993) · CANALE Dorothy Lilian R (printed DOB 18 Feb 1918 [1-yr slip vs Q1 1919 birth]) · Bridlington · Dist 5442, Reg 22A, Entry 231"
+        },
+        {
+          "title": "Bridlington Free Press & Hull Daily Mail Notices (Sep 1993)",
+          "status": "Verified",
+          "citation": "Bridlington Free Press (9 Sep 1993, p.12) & Hull Daily Mail (7 Sep p.15; 8 Sep p.22) — Dorothy ('Fairy') Canale, formerly 9 Thompson St, Christ Church Bridlington (10 Sep 1993) -> Woodlands Crematorium, Scarborough"
         }
       ]
     },
@@ -12855,12 +13156,12 @@ window.FAMILY_DATA = {
       "bio": "Megan's maternal grandmother and the third consecutive generation of Bridlington women to bear the distinctive name Lenora — inheriting it from her mother Lenora Siddall (1902–1971) and maternal grandmother Leonora Wilson (1865–1948). Born in Buckrose in spring 1942, she was widely known as \"Leo\" during her first marriage to Ralph Malcolm Canale (1963), with whom she had one daughter, Maria Teresa Canale (1966). After marrying Paul M Bruce in Bridlington in 1982, she remained a lifelong pillar of the Bridlington community: a devoted volunteer, avid gardener, and keen naturalist passionate about birdwatching and mothing. She passed away peacefully on 11 July 2025 at Riverhead Hall Residential Care Home in Driffield, aged 83, with donations in her memory dedicated to the RSPB and the Alzheimer's Society.",
       "siblingNotes": [
         {
-          "name": "Ethel J Jarvis",
-          "detail": "Older sister; b. Q3 1928, Bridlington (Vol 9d p.573, MMN Siddall)."
+          "name": "Ethel J (\"Josephine\") Jarvis",
+          "detail": "Older sister; b. Q3 1928, Bridlington (GRO Vol 9d p.573, MMN Siddall; YorkshireBMD BRI/56/13); confirmed alive in Aug 2002 (brother George's obituary)."
         },
         {
-          "name": "George H Jarvis",
-          "detail": "Older brother; b. Q3 1936, Bridlington (Vol 9d p.540, MMN Siddall)."
+          "name": "George Henry Jarvis (1936–2002)",
+          "detail": "Older brother; b. 26 Jun 1936, Bridlington (GRO Vol 9d p.540, MMN Siddall; YorkshireBMD BRI/60/466); d. 9 Aug 2002 aged 66 (wife Janet, children Alan & Christine; HMCTS Probate Newcastle #1068838)."
         }
       ],
       "events": [
@@ -12883,14 +13184,14 @@ window.FAMILY_DATA = {
           "date": "Q3 (Jul–Sep) 1982",
           "type": "Marriage",
           "place": "Bridlington, East Riding of Yorkshire",
-          "detail": "Second marriage to Paul M Bruce (GRO Vol 7, p.253)."
+          "detail": "Second marriage to Paul Michael Bruce (1945–1989) (GRO Vol 7, p.253)."
         },
         {
           "year": "2025",
           "date": "11 Jul 2025",
           "type": "Death",
           "place": "Driffield, East Riding of Yorkshire",
-          "detail": "Died peacefully aged 83 at Riverhead Hall Residential Care Home, Driffield; funeral held 8 August 2025 at East Riding Crematorium, Octon. HMCTS Probate granted 16 August 2025."
+          "detail": "Died peacefully aged 83 at Riverhead Hall Residential Care Home, Driffield; funeral held 8 August 2025 at East Riding Crematorium, Octon. HMCTS Probate granted 16 August 2025 at Principal Registry (Ref 1754404572455624)."
         }
       ],
       "sources": [
@@ -12917,14 +13218,14 @@ window.FAMILY_DATA = {
         {
           "title": "HMCTS Probate Record",
           "status": "Verified",
-          "citation": "Principal Registry Probate Index · BRUCE, Lenora · Date of death 11 Jul 2025 · Grant date 16 Aug 2025"
+          "citation": "Principal Registry Probate Index · BRUCE, Lenora · Date of death 11 Jul 2025 · Grant date 16 Aug 2025 (Ref 1754404572455624)"
         }
       ],
       "researchNotes": "Cross-branch bridge: Mother of Maria Teresa Garfield née Canale (p_m_maria_canale, b. Q1 1966 Buckrose Vol 2A p.16, MMN Jarvis) and first wife of Ralph Malcolm Canale (p_m_ralph_m_canale, both owned by the Canale branch)."
     },
     {
       "id": "p_m_paul_bruce",
-      "name": "Paul M Bruce",
+      "name": "Paul Michael Bruce",
       "shortName": "Paul Bruce",
       "sex": "M",
       "generation": 3,
@@ -12932,8 +13233,8 @@ window.FAMILY_DATA = {
       "side": "megan",
       "relationToRoot": "Wife's Maternal Step-Grandfather",
       "relationToMegan": "Maternal Step-Grandfather",
-      "lifespan": "d. bef. 2025",
-      "primaryPlace": "Bridlington, East Riding of Yorkshire",
+      "lifespan": "28 May 1945 – 20 Aug 1989",
+      "primaryPlace": "Royston (Barnsley) & Wellington Road, Bridlington, Yorkshire",
       "marriages": [
         {
           "spouseId": "p_m_lenora_jarvis",
@@ -12941,14 +13242,28 @@ window.FAMILY_DATA = {
           "place": "Bridlington, East Riding of Yorkshire"
         }
       ],
-      "bio": "Second husband of Lenora \"Leo\" Jarvis (formerly Canale), whom he married in Bridlington in the autumn of 1982. He predeceased Lenora prior to her death in July 2025.",
+      "bio": "Second husband of Lenora 'Leo' Jarvis (formerly Canale), born on 28 May 1945, loving son of Horace and Rene Bruce of Royston, Barnsley. He married Lenora in Bridlington in late summer 1982 and made his home with her on Wellington Road, Bridlington. Paul passed away peacefully after an illness bravely borne on 20 August 1989, aged 44, with a service and cremation at Woodlands Crematorium, Scarborough on 23 August 1989 — remembered in Lenora's heartfelt Bridlington Free Press tribute: 'Goodnight my wonderfulness. All my love.'",
       "events": [
+        {
+          "year": "1945",
+          "date": "28 May 1945",
+          "type": "Birth",
+          "place": "Yorkshire (parents of Royston, Barnsley)",
+          "detail": "Exact DOB 28 May 1945 preserved on his 1989 Bridlington GRO death record; son of Horace and Rene Bruce of Royston, Barnsley."
+        },
         {
           "year": "1982",
           "date": "Q3 (Jul–Sep) 1982",
           "type": "Marriage",
           "place": "Bridlington, East Riding of Yorkshire",
-          "detail": "Married Lenora Canale (née Jarvis) in Bridlington registration district."
+          "detail": "Married Lenora Canale (née Jarvis) in Bridlington registration district (GRO Vol 7, p.253)."
+        },
+        {
+          "year": "1989",
+          "date": "20 Aug 1989",
+          "type": "Death & Cremation",
+          "place": "Wellington Road, Bridlington · Woodlands Crematorium, Scarborough",
+          "detail": "Died peacefully aged 44 after an illness; service and cremation at Woodlands Crematorium, Scarborough on 23 August 1989 (GRO Deaths Q3 1989 Reg 0889 Bridlington Vol 7 p.200; Bridlington Free Press 24 & 31 Aug 1989 p.2)."
         }
       ],
       "sources": [
@@ -12958,17 +13273,27 @@ window.FAMILY_DATA = {
           "citation": "GRO Marriages Sep 1982 · BRUCE Paul M & CANALE Lenora · Bridlington · Vol 7, p.253"
         },
         {
+          "title": "England & Wales Death Index",
+          "status": "Verified",
+          "citation": "GRO Deaths Q3 1989 (Reg 0889, Aug 1989) · BRUCE Paul Michael (DOB 28 May 1945) · Bridlington · Vol 7, p.200"
+        },
+        {
+          "title": "Bridlington Free Press Obituary & Acknowledgements (24 & 31 Aug 1989, p.2)",
+          "status": "Verified",
+          "citation": "Bridlington Free Press, 24 Aug 1989 p.2 & 31 Aug 1989 p.2 — Paul Bruce of Wellington Road, Bridlington, d. 20 Aug 1989; husband of Lenora, son of Horace & Rene of Royston, Barnsley; Woodlands Crematorium 23 Aug 1989"
+        },
+        {
           "title": "Bridlington Echo Obituary (Wife)",
           "status": "Verified",
           "citation": "Bridlington Echo, July 2025 · notes Lenora Bruce was predeceased by husband Paul"
         }
       ],
-      "researchNotes": "A plausible HMCTS probate candidate exists in the Leeds registry for 'Paul Bruce' (date of death 17 January 2007), but without a middle initial or Bridlington address on the public index it remains an unconfirmed candidate and is not asserted as fact."
+      "researchNotes": "Fully resolved (Dec 2026): An earlier Leeds probate candidate for 'Paul Bruce' (d. 17 Jan 2007, Ref #2473480) was disproved as an unrelated Halifax (Sowerby Bridge) resident born 1947. Exact full name, DOB (28 May 1945), death (20 Aug 1989), and parents (Horace & Rene of Royston, Barnsley) are verified by GRO Q3 1989 Bridlington Vol 7 p.200 and the 24 August 1989 Bridlington Free Press."
     },
     {
       "id": "p_m_ethel_j_jarvis",
-      "name": "Ethel J Jarvis",
-      "shortName": "Ethel Jarvis",
+      "name": "Ethel J (\"Josephine\") Jarvis",
+      "shortName": "Josephine Jarvis",
       "sex": "F",
       "generation": 3,
       "branch": "jarvis",
@@ -12979,27 +13304,40 @@ window.FAMILY_DATA = {
       "primaryPlace": "Bridlington, East Riding of Yorkshire",
       "fatherId": "p_m_george_christopher_jarvis",
       "motherId": "p_m_lenora_siddall",
-      "bio": "Eldest child of George Christopher Jarvis and Lenora Siddall, born in Bridlington in summer 1928 — fourteen years before her youngest sister Lenora.",
+      "bio": "Eldest child of George Christopher Jarvis and Lenora Siddall, born in Bridlington in summer 1928 — fourteen years before her youngest sister Lenora — and known throughout the family as 'Josephine'. Confirmed alive in both her father's February 1993 Bridlington Free Press obituary and her brother George Henry's August 2002 tribute ('Beloved brother of Josephine and Lenora').",
       "events": [
         {
           "year": "1928",
           "date": "Q3 (Jul–Sep) 1928",
           "type": "Birth",
           "place": "Bridlington, East Riding of Yorkshire",
-          "detail": "Born in Bridlington registration district (mother's maiden name SIDDALL)."
+          "detail": "Born in Bridlington registration district (GRO Vol 9d p.573, MMN SIDDALL; YorkshireBMD BRI/56/13)."
+        },
+        {
+          "year": "2002",
+          "date": "Aug 2002",
+          "type": "Family Mention",
+          "place": "Bridlington, East Riding of Yorkshire",
+          "detail": "Confirmed alive and named 'Josephine' alongside sister Lenora in brother George Henry Jarvis's Bridlington Free Press death notice."
         }
       ],
       "sources": [
         {
-          "title": "England & Wales Birth Index",
+          "title": "England & Wales Birth Index & YorkshireBMD",
           "status": "Verified",
-          "citation": "GRO Births Sep 1928 · JARVIS Ethel J (MMN: SIDDALL) · Bridlington · Vol 9d, p.573"
+          "citation": "GRO Births Sep 1928 · JARVIS Ethel J (MMN: SIDDALL) · Bridlington · Vol 9d, p.573; YorkshireBMD Bridlington Ref BRI/56/13"
+        },
+        {
+          "title": "Bridlington Free Press Notices (1993 & 2002)",
+          "status": "Verified",
+          "citation": "Bridlington Free Press, 11 Feb 1993 p.12 (father George Christopher Jarvis) & 15 Aug 2002 p.12 (brother George Henry Jarvis) — naming her 'Josephine'"
         }
-      ]
+      ],
+      "researchNotes": "Confirmed alive in August 2002; treated as living / unconfirmed post-2002 for privacy. A Q4 1958 Buckrose marriage index candidate (Vol 2A p.14) is intentionally left unattached because neither 1993 nor 2002 family notices print her married surname (ordering George Christopher Jarvis's 1993 will copy, Ref 9381806750F, would test it)."
     },
     {
       "id": "p_m_george_h_jarvis",
-      "name": "George H Jarvis",
+      "name": "George Henry Jarvis",
       "shortName": "George H Jarvis",
       "sex": "M",
       "generation": 3,
@@ -13007,27 +13345,50 @@ window.FAMILY_DATA = {
       "side": "megan",
       "relationToRoot": "Wife's Maternal Great-Uncle",
       "relationToMegan": "Maternal Great-Uncle",
-      "lifespan": "b. 1936",
+      "lifespan": "26 Jun 1936 – 9 Aug 2002",
       "primaryPlace": "Bridlington, East Riding of Yorkshire",
       "fatherId": "p_m_george_christopher_jarvis",
       "motherId": "p_m_lenora_siddall",
-      "bio": "Only son of George Christopher Jarvis and Lenora Siddall, born in Bridlington in summer 1936 and carrying the initials of his grandfather George Henry Jarvis (1870–1962).",
+      "bio": "Only son of George Christopher Jarvis and Lenora Siddall, born in Bridlington on 26 June 1936 and carrying the full name of his grandfather George Henry Jarvis (1870–1962). He died on 9 August 2002 aged 66 in East Yorkshire (HMCTS Probate Newcastle-upon-Tyne #1068838), remembered in Bridlington Free Press notices by his wife Janet, son Alan, daughter Christine, and sisters Josephine and Lenora.",
       "events": [
         {
           "year": "1936",
-          "date": "Q3 (Jul–Sep) 1936",
+          "date": "26 Jun 1936",
           "type": "Birth",
           "place": "Bridlington, East Riding of Yorkshire",
-          "detail": "Born in Bridlington registration district (mother's maiden name SIDDALL)."
+          "detail": "Registered Q3 1936 Bridlington (GRO Vol 9d p.540, MMN SIDDALL; YorkshireBMD BRI/60/466; exact DOB preserved on 2002 death register)."
+        },
+        {
+          "year": "2002",
+          "date": "9 Aug 2002",
+          "type": "Death & Probate",
+          "place": "East Yorkshire (Bridlington)",
+          "detail": "Died aged 66 (GRO Deaths Q3 2002 Reg 0802 East Yorkshire Dist 5411F/ER1F/069, DOB 26 Jun 1936); HMCTS Probate granted Newcastle-upon-Tyne (Ref #1068838); Bridlington Free Press 15 & 22 Aug, 5 Sep 2002."
         }
       ],
       "sources": [
         {
-          "title": "England & Wales Birth Index",
+          "title": "England & Wales Birth Index & YorkshireBMD",
           "status": "Verified",
-          "citation": "GRO Births Sep 1936 · JARVIS George H (MMN: SIDDALL) · Bridlington · Vol 9d, p.540"
+          "citation": "GRO Births Sep 1936 · JARVIS George H (MMN: SIDDALL) · Bridlington · Vol 9d, p.540; YorkshireBMD Bridlington Ref BRI/60/466"
+        },
+        {
+          "title": "England & Wales Death Index",
+          "status": "Verified",
+          "citation": "GRO Deaths Q3 2002 (Reg 0802, Aug 2002) · JARVIS George Henry (DOB 26 Jun 1936) · East Yorkshire · Dist 5411F, Reg ER1F, Entry 069"
+        },
+        {
+          "title": "HMCTS Probate Record (2002)",
+          "status": "Verified",
+          "citation": "HMCTS Probate Search · JARVIS George Henry · d. 9 Aug 2002 · Grant Newcastle-upon-Tyne (Ref #1068838)"
+        },
+        {
+          "title": "Bridlington Free Press Notices (Aug–Sep 2002)",
+          "status": "Verified",
+          "citation": "Bridlington Free Press, 15 Aug 2002 p.12, 22 Aug 2002 p.12 & 5 Sep 2002 p.10 — names wife Janet, son Alan, daughter Christine, and sisters Josephine & Lenora"
         }
-      ]
+      ],
+      "researchNotes": "Wife Janet and children Alan & Christine are verified across both father George Christopher Jarvis's Feb 1993 obituary and George Henry's Aug/Sep 2002 notices. A Q4 1960 Buckrose marriage index entry (Vol 2A p.21) with a different first name remains strictly unattached pending MMN verification on Alan & Christine's birth registrations."
     },
     {
       "id": "p_m_george_christopher_jarvis",
@@ -13050,23 +13411,27 @@ window.FAMILY_DATA = {
           "place": "Bridlington, East Riding of Yorkshire"
         }
       ],
-      "bio": "Born in Bridlington on 3 March 1904, shortly after his parents George Henry Jarvis (a Hull plumber) and Florence Annie Christopher settled on the Yorkshire coast — carrying both his father's given name and his mother's maiden name as his middle name. He married Lenora Siddall in Bridlington in late 1927, and the couple made their long family home at 23 Wellington Road, Bridlington — literally next door to Lenora's brother Oscar Siddall at 25 Wellington Road. He survived his wife by twenty-one years and died on 7 February 1993 aged 88, leaving a substantial estate of £203,264 and resting beside Lenora in Bridlington Cemetery.",
+      "bio": "Born in Bridlington on 3 March 1904, shortly after his parents George Henry Jarvis (a Hull plumber) and Florence Annie Christopher settled on the Yorkshire coast — carrying both his father's given name and his mother's maiden name as his middle name. The 1921 Census (RG15/23865 Sch 160) and 1939 Register (RG101/3175C/020/24 Sch 175) at 194 Quay Road, Bridlington solve the career behind his substantial £203,264 estate: at age 17 he apprenticed as an Electrician under his father George Henry ('Plumber, Employer') alongside older plumber brothers Harold and Leonard, and by 1939 worked from 194 Quay Road as a Plumber & Electrician. He married Lenora Siddall in Bridlington in late 1927, and the couple made their long family home at 23 Wellington Road, Bridlington — next door to where Lenora's brother Oscar Siddall died at number 25. Surviving Lenora by twenty-one years, he died on 7 February 1993 aged 88; following a service and cremation at Woodlands Crematorium, Scarborough on 11 February 1993 (Bridlington Free Press), he is commemorated alongside Lenora in Bridlington Cemetery (Headstone Jarvis6818).",
       "siblingNotes": [
         {
           "name": "Harold Jarvis (1896–1973)",
-          "detail": "Older brother; b. Q1 1896 West Sculcoates, Hull; Sapper in Royal Engineers (WWI) & Bridlington plumber."
+          "detail": "Older brother; b. Q1 1896 West Sculcoates, Hull; Sapper in Royal Engineers (WWI), Plumber Employer (1921) & High Street, Flamborough (d. 1 Oct 1973, £6,275)."
         },
         {
-          "name": "Ethel Parrott née Jarvis (b. 1905)",
-          "detail": "Younger sister; b. 1905 Bridlington; m. Thomas H Parrott Q4 1932 Bridlington; co-executor of father's 1963 will."
+          "name": "Leonard Jarvis (b. c.1899)",
+          "detail": "Older brother; newly confirmed on the 1921 Census at 194 Quay Road, Bridlington (RG15/23865 Sch 160), enumerated aged 22 as 'Plumber, Employer' alongside father George Henry & brother Harold."
+        },
+        {
+          "name": "Ethel Parrott née Jarvis (1905–1998)",
+          "detail": "Younger sister; b. 6 Sep 1905 Bridlington (GRO 9D/377, YBMD BRI/42/116); m. Thomas H Parrott Q4 1932; co-executor of father's 1963 will; d. 18 Jul 1998 Bridlington (Probate 9881808285)."
         },
         {
           "name": "Phyllis Jarvis (b. 1908)",
-          "detail": "Younger sister; b. 1908 Bridlington (YBMD BRI/43/434)."
+          "detail": "Younger sister; b. 1908 Bridlington (YBMD BRI/43/434; enumerated aged 13 at 194 Quay Road in 1921)."
         },
         {
-          "name": "Robert Jarvis (b. 1911)",
-          "detail": "Younger brother; b. Q3 1911 Bridlington (Vol 9d p.726, MMN Christopher — confirming the parents' marriage)."
+          "name": "Robert Jarvis (b. Q3 1911)",
+          "detail": "Younger brother; b. Q3 1911 Bridlington (GRO Vol 9d p.726, MMN Christopher; YBMD BRI/46/3; enumerated aged 10 at 194 Quay Road in 1921)."
         }
       ],
       "events": [
@@ -13075,7 +13440,14 @@ window.FAMILY_DATA = {
           "date": "3 Mar 1904",
           "type": "Birth",
           "place": "Bridlington, East Riding of Yorkshire",
-          "detail": "Born in Bridlington (registered Q2 1904, Vol 9d p.368; exact DOB confirmed on 1993 GRO death index)."
+          "detail": "Born in Bridlington (registered Q2 1904, Vol 9d p.368; YBMD BRI/41/11; exact DOB confirmed on 1939 Register & 1993 GRO death index)."
+        },
+        {
+          "year": "1921",
+          "date": "19 Jun 1921",
+          "type": "Census",
+          "place": "194 Quay Road, Bridlington",
+          "detail": "Age 17y 3m, Electrician (Apprentice to father G H Jarvis, Plumber Employer), with mother Florence Annie and siblings Harold, Leonard, Ethel, Phyllis & Robert (TNA RG15/23865 Sch 160)."
         },
         {
           "year": "1927",
@@ -13083,6 +13455,13 @@ window.FAMILY_DATA = {
           "type": "Marriage",
           "place": "Bridlington, East Riding of Yorkshire",
           "detail": "Married Lenora Siddall (GRO Vol 9d, p.794)."
+        },
+        {
+          "year": "1939",
+          "date": "29 Sep 1939",
+          "type": "Register",
+          "place": "194 Quay Road, Bridlington",
+          "detail": "DOB 3 Mar 1904, Plumber & Electrician, with wife Lenora (16 Oct 1902) and 1 closed child line (George H) (TNA RG101/3175C/020/24 Sch 175)."
         },
         {
           "year": "1971",
@@ -13094,9 +13473,9 @@ window.FAMILY_DATA = {
         {
           "year": "1993",
           "date": "7 Feb 1993",
-          "type": "Death",
-          "place": "23 Wellington Road, Bridlington",
-          "detail": "Died aged 88; buried with Lenora in Bridlington Cemetery. Probate granted at Newcastle-upon-Tyne on 23 December 1993 (£203,264)."
+          "type": "Death & Cremation",
+          "place": "23 Wellington Road, Bridlington · Woodlands Crematorium, Scarborough",
+          "detail": "Died aged 88; service and cremation at Woodlands Crematorium, Scarborough on 11 February 1993, commemorated with Lenora in Bridlington Cemetery (Jarvis6818); Probate granted Newcastle-upon-Tyne 23 December 1993 (£203,264, Ref 9381806750F)."
         }
       ],
       "sources": [
@@ -13124,9 +13503,29 @@ window.FAMILY_DATA = {
           "title": "Bridlington Cemetery Monumental Inscription",
           "status": "Verified",
           "citation": "Bridlington Cemetery headstone (GENUKI Ref Jarvis6818) · 'GEORGE CHRISTOPHER A DEAR HUSBAND AND FATHER DIED 7TH FEBRUARY 1993 AGED 88 YEARS. REUNITED.'"
+        },
+        {
+          "title": "1921 Census — 194 Quay Road, Bridlington",
+          "status": "Verified",
+          "citation": "TNA RG15/23865 Sch 160 (RD 526 RS 2 ED 4) · George Christopher Jarvis (17y 3m, Electrician Apprentice to father G H Jarvis) with parents & siblings Harold, Leonard, Ethel, Phyllis & Robert"
+        },
+        {
+          "title": "1939 Register — 194 Quay Road, Bridlington",
+          "status": "Verified",
+          "citation": "TNA RG101/3175C/020/24 (JBBH) Sch 175 · George C Jarvis (3 Mar 1904, Plumber & Electrician) & Lenora Jarvis (16 Oct 1902)"
+        },
+        {
+          "title": "Bridlington Free Press Obituary (11 Feb 1993, p.12)",
+          "status": "Verified",
+          "citation": "Bridlington Free Press, 11 Feb 1993, p.12 — George Christopher Jarvis (88), Wellington Rd, d. 7 Feb 1993; cremation Woodlands Crematorium, Scarborough (11 Feb 1993); names children Josephine, George & Lenora, in-law Janet, grandchildren Alan, Christine & Maria"
         }
       ],
-      "researchNotes": "Although both his father George Henry Jarvis and older brother Harold Jarvis were established Bridlington plumbers (and George Christopher left a £203,264 estate in 1993), his exact occupation is not printed in the modern National Probate Calendar and has not been inferred without a primary record (1939 Register lookup recommended). On the Bridlington Cemetery photograph (Jarvis6818), shrubbery partially covers the second digit of his age, which is confirmed as 88 from his 3 March 1904 birth date."
+      "researchNotes": "Trade & £203,264 estate resolved (Dec 2026): 1921 Census (Electrician apprentice to father G H Jarvis) and 1939 Register (Plumber & Electrician, 194 Quay Road) confirm he worked within the multi-generational Jarvis family plumbing and electrical trade partnership (zero UK Companies House incorporations). Cremated at Woodlands Crematorium, Scarborough on 11 February 1993 and commemorated alongside Lenora on Bridlington Cemetery headstone Jarvis6818 (where shrubbery partially covers the second digit of age 88, confirmed by his 3 Mar 1904 DOB).",
+      "occupation": "Electrician Apprentice (1921); Plumber & Electrician (1939 Register)",
+      "residences": [
+        "194 Quay Road, Bridlington (1921 Census & 1939 Register)",
+        "23 Wellington Road, Bridlington (1971–1993)"
+      ]
     },
     {
       "id": "p_m_lenora_siddall",
@@ -13153,19 +13552,19 @@ window.FAMILY_DATA = {
       "siblingNotes": [
         {
           "name": "Pte. William Henry Siddall (1891–1918)",
-          "detail": "Eldest brother; Bridlington Town Clerk's office clerk; 4th Bn Yorkshire Regt; died as POW at Kassel, Germany, 13 Oct 1918."
+          "detail": "Eldest brother; Bridlington Town Clerk's office clerk; 4th Bn Yorkshire Regt (#235021); twice wounded in France, captured 20 May 1918, died at Quedlinburg German POW camp on 12 Oct 1918 (bur. 16 Oct; CWGC 13 Oct), reinterred at Niederzwehren CWGC Cemetery, Kassel (Plot VIII.D.2)."
         },
         {
-          "name": "Oscar Siddall (1893–1961)",
-          "detail": "Brother; Yorkshire Regt (WWI) & electrician; died at 25 Wellington Road, next door to Lenora."
+          "name": "Oscar Siddall (1892/93–1961)",
+          "detail": "Brother; Yorkshire Regt (WWI) & retired electrician; resided at 19 St. Oswald Road, died 2 May 1961 at 25 Wellington Road (next door to Lenora at #23); Administration granted at York on 2 June 1961 (£2,391 11s.)."
         },
         {
           "name": "Ernest Siddall (1897–1984)",
-          "detail": "Brother; Royal Engineers (WWI); lived to age 87 in Bridlington."
+          "detail": "Brother; Royal Engineers (WWI); lived to age 87 at 25 St Aidan Road, Bridlington (Probate Newcastle 1 Nov 1984, Ref 8452008214A)."
         },
         {
           "name": "Sidney Siddall",
-          "detail": "Brother; Supervisor, Metropolitan Water Board (executor of Oscar's 1961 estate)."
+          "detail": "Brother; Supervisor, Metropolitan Water Board (administrator of Oscar's estate, York 2 June 1961)."
         }
       ],
       "events": [
@@ -13242,11 +13641,11 @@ window.FAMILY_DATA = {
       "relationToRoot": "Wife's Maternal 2× Great-Uncle",
       "relationToMegan": "Maternal 2× Great-Uncle",
       "lifespan": "1896 – 1973",
-      "primaryPlace": "Bridlington, East Riding of Yorkshire",
+      "primaryPlace": "Bridlington & High Street, Flamborough, East Riding of Yorkshire",
       "occupation": "Plumber; Sapper, Royal Engineers (WWI)",
       "fatherId": "p_m_george_henry_jarvis",
       "motherId": "p_m_florence_christopher",
-      "bio": "Eldest son of George Henry Jarvis and Florence Annie Christopher, born in West Sculcoates, Hull in early 1896 before the family relocated to Bridlington. During the First World War he enlisted as a Sapper in the Royal Engineers from the family home at 194 Quay Road, Bridlington (recorded in the Bridlington Free Press Roll of Honour, entry 681). Returning safely from the war, he followed his father into the plumbing trade and served as co-executor of his father's £8,308 estate in 1963. He died on 1 October 1973 aged 77 and lies in Bridlington Cemetery beside his wife Mary Theresa (d. 31 January 1968, aged 60).",
+      "bio": "Eldest son of George Henry Jarvis and Florence Annie Christopher, born in West Sculcoates, Hull in early 1896 before the family relocated to Bridlington. During the First World War he enlisted as a Sapper in the Royal Engineers from the family home at 194 Quay Road, Bridlington (Bridlington Free Press Roll of Honour, entry 681). Returning safely from the war, he worked alongside his father and brother Leonard as 'Plumber, Employer' at 194 Quay Road (1921 Census, RG15/23865 Sch 160), served as co-executor of his father's £8,308 estate in 1963, and later lived on High Street, Flamborough. He died on 1 October 1973 aged 77 (Probate granted at Leeds on 22 October 1973, £6,275, Ref 731501522D) and lies in Bridlington Cemetery beside his wife Mary Theresa (d. 31 January 1968, aged 60).",
       "events": [
         {
           "year": "1896",
@@ -13263,6 +13662,13 @@ window.FAMILY_DATA = {
           "detail": "Served as Sapper in the Royal Engineers during WWI (Bridlington Free Press Roll of Honour #681)."
         },
         {
+          "year": "1921",
+          "date": "19 Jun 1921",
+          "type": "Census",
+          "place": "194 Quay Road, Bridlington",
+          "detail": "Age 25, Plumber (Employer), living with parents George Henry & Florence Annie Jarvis and siblings (TNA RG15/23865 Sch 160)."
+        },
+        {
           "year": "1963",
           "date": "19 Feb 1963",
           "type": "Probate",
@@ -13272,9 +13678,9 @@ window.FAMILY_DATA = {
         {
           "year": "1973",
           "date": "1 Oct 1973",
-          "type": "Death",
-          "place": "Buckrose / Bridlington",
-          "detail": "Died aged 77; buried with wife Mary Theresa in Bridlington Cemetery (Jarvis7292)."
+          "type": "Death & Probate",
+          "place": "High Street, Flamborough (Buckrose / Bridlington)",
+          "detail": "Died aged 77; buried with wife Mary Theresa in Bridlington Cemetery (Jarvis7292); Probate granted Leeds 22 October 1973 (£6,275, Ref 731501522D)."
         }
       ],
       "sources": [
@@ -13302,6 +13708,16 @@ window.FAMILY_DATA = {
           "title": "England & Wales Death Index",
           "status": "Verified",
           "citation": "GRO Deaths Dec 1973 · JARVIS Harold (indexed DOB 28JE1896) · Buckrose · Vol 2A, p.3"
+        },
+        {
+          "title": "1921 Census — 194 Quay Road, Bridlington",
+          "status": "Verified",
+          "citation": "TNA RG15/23865 Sch 160 · Harold Jarvis (age 25, Plumber, Employer)"
+        },
+        {
+          "title": "National Probate Calendar (1973)",
+          "status": "Verified",
+          "citation": "1973 National Probate Calendar, p.4650 (Ref 731501522D) · JARVIS Harold of High Street, Flamborough, Yorks · d. 1 Oct 1973 · Probate Leeds 22 Oct 1973, £6,275"
         }
       ],
       "researchNotes": "His 1973 GRO death index records DOB '28JE1896' (28 June 1896), whereas the only Harold Jarvis birth in Sculcoates in 1896 is Q1 1896 (Vol 9d p.231, YBMD WES/89/69) — a classic informant month-slip (June for January) on a death registration."
@@ -13316,18 +13732,25 @@ window.FAMILY_DATA = {
       "side": "megan",
       "relationToRoot": "Wife's Maternal 2× Great-Aunt",
       "relationToMegan": "Maternal 2× Great-Aunt",
-      "lifespan": "b. 1905",
+      "lifespan": "6 Sep 1905 – 18 Jul 1998",
       "primaryPlace": "Bridlington, East Riding of Yorkshire",
       "fatherId": "p_m_george_henry_jarvis",
       "motherId": "p_m_florence_christopher",
-      "bio": "Sister of George Christopher Jarvis, born in Bridlington in 1905. She married Thomas H Parrott in Bridlington in late 1932 and served alongside her brother Harold as co-executor of their father George Henry Jarvis's will in February 1963.",
+      "bio": "Sister of George Christopher Jarvis, born in Bridlington on 6 September 1905 (enumerated aged 15 at 194 Quay Road on the 1921 Census). She married Thomas H Parrott in Bridlington in late 1932, served alongside her brother Harold as co-executor of their father George Henry Jarvis's will in February 1963, and lived to the age of 92, passing away in Bridlington on 18 July 1998 (HMCTS Probate granted Newcastle-upon-Tyne 15 September 1998, Ref 9881808285).",
       "events": [
         {
           "year": "1905",
-          "date": "1905",
+          "date": "6 Sep 1905",
           "type": "Birth",
           "place": "Bridlington, East Riding of Yorkshire",
-          "detail": "Registered in Bridlington (YBMD BRI/42/116)."
+          "detail": "Registered Q3 1905 Bridlington (GRO Vol 9D p.377; YorkshireBMD BRI/42/116; exact DOB preserved on 1998 death register)."
+        },
+        {
+          "year": "1921",
+          "date": "19 Jun 1921",
+          "type": "Census",
+          "place": "194 Quay Road, Bridlington",
+          "detail": "Age 15, living with parents George Henry & Florence Annie Jarvis and siblings (TNA RG15/23865 Sch 160)."
         },
         {
           "year": "1932",
@@ -13342,13 +13765,25 @@ window.FAMILY_DATA = {
           "type": "Probate",
           "place": "Bridlington",
           "detail": "Named 'Ethel Parrott married woman', co-executor of father George Henry Jarvis's £8,308 estate."
+        },
+        {
+          "year": "1998",
+          "date": "18 Jul 1998",
+          "type": "Death & Probate",
+          "place": "Bridlington, East Riding of Yorkshire",
+          "detail": "Died aged 92 (GRO Deaths Q3 1998 Reg 0798 Bridlington Dist 5441/43A/051, DOB 6 Sep 1905); HMCTS Probate granted Newcastle-upon-Tyne 15 September 1998 (Ref 9881808285)."
         }
       ],
       "sources": [
         {
-          "title": "YorkshireBMD Birth Index",
+          "title": "England & Wales Birth Index & YorkshireBMD",
           "status": "Verified",
-          "citation": "YorkshireBMD · JARVIS Ethel · Bridlington · 1905 · Ref BRI/42/116"
+          "citation": "GRO Births Q3 1905 · JARVIS Ethel · Bridlington · Vol 9D, p.377; YorkshireBMD Bridlington Ref BRI/42/116"
+        },
+        {
+          "title": "1921 Census — 194 Quay Road, Bridlington",
+          "status": "Verified",
+          "citation": "TNA RG15/23865 Sch 160 · Ethel Jarvis (age 15)"
         },
         {
           "title": "England & Wales Marriage Index",
@@ -13359,6 +13794,11 @@ window.FAMILY_DATA = {
           "title": "National Probate Calendar (1963)",
           "status": "Verified",
           "citation": "1963 Probate Calendar p.133 · Probate of George Henry Jarvis granted to Harold Jarvis plumber and Ethel Parrott married woman"
+        },
+        {
+          "title": "England & Wales Death Index & HMCTS Probate (1998)",
+          "status": "Verified",
+          "citation": "GRO Deaths Q3 1998 (Reg 0798) · PARROTT Ethel (DOB 6 Sep 1905) · Bridlington · Dist 5441/43A/051; HMCTS Probate Newcastle-upon-Tyne 15 Sep 1998 (Ref 9881808285)"
         }
       ]
     },
@@ -13383,16 +13823,29 @@ window.FAMILY_DATA = {
           "date": "Q3 (Jul–Sep) 1911",
           "type": "Birth",
           "place": "Bridlington, East Riding of Yorkshire",
-          "detail": "Born in Bridlington registration district (mother's maiden name CHRISTOPHER)."
+          "detail": "Born in Bridlington registration district (GRO Vol 9d p.726, MMN CHRISTOPHER; YorkshireBMD BRI/46/3)."
+        },
+        {
+          "year": "1921",
+          "date": "19 Jun 1921",
+          "type": "Census",
+          "place": "194 Quay Road, Bridlington",
+          "detail": "Age 10, living with parents George Henry & Florence Annie Jarvis and siblings (TNA RG15/23865 Sch 160)."
         }
       ],
       "sources": [
         {
-          "title": "England & Wales Birth Index",
+          "title": "England & Wales Birth Index & YorkshireBMD",
           "status": "Verified",
-          "citation": "GRO Births Sep 1911 · JARVIS Robert (MMN: CHRISTOPHER) · Bridlington · Vol 9d, p.726"
+          "citation": "GRO Births Sep 1911 · JARVIS Robert (MMN: CHRISTOPHER) · Bridlington · Vol 9d, p.726; YorkshireBMD Bridlington Ref BRI/46/3"
+        },
+        {
+          "title": "1921 Census — 194 Quay Road, Bridlington",
+          "status": "Verified",
+          "citation": "TNA RG15/23865 Sch 160 · Robert Jarvis (age 10)"
         }
-      ]
+      ],
+      "researchNotes": "An unconfirmed 17 Feb 1985 Bridlington death/probate record (164 Queensgate, Ref 8581800841P, printed DOB 7 Apr 1911) carries both a Scottish surname alias never used by this family and an 85+ day lag before Q3 1911 registration (over double the 42-day UK legal limit) and is kept strictly UNATTACHED pending exact-month inspection of the 1921 Census image and Feb 1985 press notices."
     },
     {
       "id": "p_m_william_henry_siddall",
@@ -13416,7 +13869,7 @@ window.FAMILY_DATA = {
           "date": "Q3 (Jul–Sep) 1891",
           "type": "Birth",
           "place": "Bridlington, East Riding of Yorkshire",
-          "detail": "Born to John Thomas Siddall and Leonora Wilson (GRO Vol 9d p.338)."
+          "detail": "Born to John Thomas Siddall and Leonora Wilson (GRO Vol 9d p.338; YorkshireBMD 1891 Bridlington Ref BRI/32/38)."
         },
         {
           "year": "1914",
@@ -13424,13 +13877,6 @@ window.FAMILY_DATA = {
           "type": "Occupation",
           "place": "Bridlington",
           "detail": "Worked for four years as a clerk in the Bridlington Town Clerk's office before enlisting."
-        },
-        {
-          "year": "1918",
-          "date": "13 Oct 1918",
-          "type": "Death",
-          "place": "Kassel, Germany (POW)",
-          "detail": "Died aged 27 as a British prisoner of war in Germany, 29 days before the Armistice; buried at Niederzwehren Cemetery, Kassel (Plot VIII.D.2)."
         },
         {
           "year": "1915",
@@ -13443,16 +13889,11 @@ window.FAMILY_DATA = {
           "year": "1918",
           "date": "12 Oct 1918 (CWGC 13 Oct; bur. 16 Oct)",
           "type": "Death",
-          "place": "Quedlinburg POW Camp -> reinterred Kassel, Germany",
-          "detail": "Died as POW at Quedlinburg camp age 27 (Bridlington Free Press 3 Jan 1919 p.5); reinterred Niederzwehren Cemetery, Kassel (Plot VIII.D.2)."
+          "place": "Quedlinburg German POW Camp -> reinterred Kassel, Germany",
+          "detail": "Died as POW at Quedlinburg German POW camp aged 27 (Bridlington Free Press 3 Jan 1919 p.5; Hull & East Yorkshire Times 11 Jan 1919 p.6), 29 days before the Armistice; subsequently reinterred at CWGC Niederzwehren Cemetery, Kassel (Plot VIII.D.2)."
         }
       ],
       "sources": [
-        {
-          "title": "England & Wales Birth Index",
-          "status": "Verified",
-          "citation": "GRO Births Sep 1891 · SIDDALL William Henry · Bridlington · Vol 9d, p.338"
-        },
         {
           "title": "Commonwealth War Graves Commission / WW1 Yorkshires",
           "status": "Verified",
@@ -13467,6 +13908,11 @@ window.FAMILY_DATA = {
           "title": "Bridlington Free Press (3 Jan 1919, p.5) & Hull & E. Yorks Times (11 Jan 1919, p.6)",
           "status": "Verified",
           "citation": "BNA · Detailed obituary confirming France since Apr 1915, twice wounded, captured 20 May 1918, died Quedlinburg POW camp 12 Oct 1918"
+        },
+        {
+          "title": "England & Wales Birth Index & YorkshireBMD",
+          "status": "Verified",
+          "citation": "GRO Births Sep 1891 · SIDDALL William Henry · Bridlington · Vol 9d, p.338; YorkshireBMD 1891 Bridlington Ref BRI/32/38"
         }
       ]
     },
@@ -13485,14 +13931,14 @@ window.FAMILY_DATA = {
       "occupation": "Electrician; Private, Yorkshire Regiment (WWI)",
       "fatherId": "p_m_john_thomas_siddall",
       "motherId": "p_m_leonora_wilson",
-      "bio": "Brother of Lenora Siddall, born in Bridlington in early 1893. He served as a Private in the Yorkshire Regiment during the First World War alongside his brothers William Henry and Ernest from 14 Windsor Crescent, and worked afterwards as an electrician. After his wife Margaret Clark died in February 1960 (at 19 St Oswald Road), Oscar spent his final months at 25 Wellington Road, Bridlington — immediately next door to his sister Lenora and brother-in-law George Christopher Jarvis at number 23. He died on 2 May 1961, leaving £2,391 11s. to his brother Sidney Siddall.",
+      "bio": "Brother of Lenora Siddall, born in Bridlington in late 1892 (registered Q1 1893, YorkshireBMD 1892 BRI/33/24). He served as a Private in the Yorkshire Regiment during the First World War alongside his brothers William Henry and Ernest from 14 Windsor Crescent, and worked afterwards as an electrician ('retired electrician' on his wife Margaret Clark Siddall's September 1960 administration, p. 283). Residing at 19 St. Oswald Road, Bridlington, Oscar died on 2 May 1961 at 25 Wellington Road — immediately next door to his sister Lenora and brother-in-law George Christopher Jarvis at number 23 — with Administration granted at York on 2 June 1961 (£2,391 11s.) to his brother Sidney Siddall, supervisor, Metropolitan Water Board.",
       "events": [
         {
           "year": "1893",
-          "date": "Q1 (Jan–Mar) 1893",
+          "date": "Late 1892 (Q1 1893 reg.)",
           "type": "Birth",
           "place": "Bridlington, East Riding of Yorkshire",
-          "detail": "Registered in Bridlington (Vol 9d p.339)."
+          "detail": "Registered in Bridlington (GRO Mar 1893 Vol 9d p.339; YorkshireBMD 1892 Bridlington Ref BRI/33/24)."
         },
         {
           "year": "1914",
@@ -13504,16 +13950,16 @@ window.FAMILY_DATA = {
         {
           "year": "1961",
           "date": "2 May 1961",
-          "type": "Death",
-          "place": "25 Wellington Road, Bridlington",
-          "detail": "Died next door to sister Lenora Jarvis (23 Wellington Rd); Probate London 29 May 1961 to brother Sidney Siddall, supervisor Metropolitan Water Board (£2,391 11s.)."
+          "type": "Death & Administration",
+          "place": "25 Wellington Road, Bridlington (of 19 St. Oswald Road)",
+          "detail": "Of 19 St. Oswald Road, Bridlington; died at 25 Wellington Road (next door to sister Lenora Jarvis at #23); Administration granted at York on 2 June 1961 to brother Sidney Siddall, supervisor (Metropolitan Water Board) (£2,391 11s., 1961 Calendar p. 309)."
         }
       ],
       "sources": [
         {
-          "title": "England & Wales Birth Index",
+          "title": "England & Wales Birth Index & YorkshireBMD",
           "status": "Verified",
-          "citation": "GRO Births Mar 1893 · SIDDALL Oscar · Bridlington · Vol 9d, p.339"
+          "citation": "GRO Births Mar 1893 · SIDDALL Oscar · Bridlington · Vol 9d, p.339; YorkshireBMD 1892 Bridlington Ref BRI/33/24"
         },
         {
           "title": "Bridlington WWI Roll of Honour",
@@ -13523,7 +13969,7 @@ window.FAMILY_DATA = {
         {
           "title": "National Probate Calendar (1960 & 1961)",
           "status": "Verified",
-          "citation": "1960 Probate Calendar (wife Margaret Clark Siddall d. 12 Feb 1960, 19 St Oswald Rd) & 1961 Probate Calendar (Oscar Siddall, retired electrician, d. 2 May 1961 at 25 Wellington Rd, Bridlington; £2,391 11s. to Sidney Siddall)"
+          "citation": "1960 Probate Calendar p. 283 (Margaret Clark Siddall of 19 St Oswald Rd, d. 12 Feb 1960 at Bempton Lane Hospital; Admin London 16 Sep 1960, £2,165 16s. to Oscar Siddall, retired electrician) & 1961 Probate Calendar p. 309 (Oscar Siddall of 19 St. Oswald Road, d. 2 May 1961 at 25 Wellington Road; Administration York 2 June 1961, £2,391 11s. to Sidney Siddall, supervisor Metropolitan Water Board)"
         }
       ]
     },
@@ -13549,7 +13995,7 @@ window.FAMILY_DATA = {
           "date": "Q3 (Jul–Sep) 1897",
           "type": "Birth",
           "place": "Bridlington, East Riding of Yorkshire",
-          "detail": "Registered in Bridlington (Vol 9d p.381)."
+          "detail": "Registered in Bridlington (GRO Vol 9d p.381; YorkshireBMD 1897 Bridlington Ref BRI/36/21)."
         },
         {
           "year": "1915",
@@ -13563,14 +14009,14 @@ window.FAMILY_DATA = {
           "date": "4 Oct 1984",
           "type": "Death",
           "place": "25 St Aidan Road, Bridlington",
-          "detail": "Died aged 87; buried in Bridlington Cemetery beside Edith Mabel ('Codge', d. 3 Jun 1981)."
+          "detail": "Died aged 87; buried in Bridlington Cemetery beside Edith Mabel ('Codge', d. 3 Jun 1981, Probate Newcastle 20 Jul 1981, £21,307, Ref 812204926B); Ernest's Probate granted Newcastle-upon-Tyne 1 Nov 1984 (not exceeding £40,000, Ref 8452008214A)."
         }
       ],
       "sources": [
         {
-          "title": "England & Wales Birth Index",
+          "title": "England & Wales Birth Index & YorkshireBMD",
           "status": "Verified",
-          "citation": "GRO Births Sep 1897 · SIDDALL Ernest · Bridlington · Vol 9d, p.381"
+          "citation": "GRO Births Sep 1897 · SIDDALL Ernest · Bridlington · Vol 9d, p.381; YorkshireBMD 1897 Bridlington Ref BRI/36/21"
         },
         {
           "title": "Bridlington WWI Roll of Honour",
@@ -13583,9 +14029,9 @@ window.FAMILY_DATA = {
           "citation": "Bridlington Cemetery headstone (GENUKI Ref Siddall7993) · Ernest Siddall d. 4 Oct 1984 aged 87 & Edith Mabel ('Codge') d. 3 Jun 1981 aged 85"
         },
         {
-          "title": "National Probate Calendar (1984)",
+          "title": "National Probate Calendar (1981 & 1984)",
           "status": "Verified",
-          "citation": "1984 Probate Calendar (Ref 008468) · SIDDALL Ernest of 25 St Aidan Road Bridlington died 4 Oct 1984"
+          "citation": "1984 Probate Calendar p. 8467 (Ref 8452008214A) · SIDDALL Ernest of 25 St Aidan Road, Bridlington, North Humberside, d. 4 Oct 1984, Probate Newcastle-upon-Tyne 1 Nov 1984 (<£40,000); 1981 Calendar p. 7836 (Ref 812204926B) · Edith Mabel Siddall d. 3 Jun 1981, Probate Newcastle-upon-Tyne 20 Jul 1981 (£21,307)"
         }
       ]
     },
@@ -13604,24 +14050,24 @@ window.FAMILY_DATA = {
       "occupation": "Supervisor, Metropolitan Water Board",
       "fatherId": "p_m_john_thomas_siddall",
       "motherId": "p_m_leonora_wilson",
-      "bio": "Brother of Lenora, William Henry, Oscar, and Ernest Siddall, who moved south to work as a Supervisor for the Metropolitan Water Board in London. Explicitly identified in the 1961 National Probate Calendar as the executor of his brother Oscar Siddall's estate.",
+      "bio": "Brother of Lenora, William Henry, Oscar, and Ernest Siddall, who moved south to work as a Supervisor for the Metropolitan Water Board in London. Explicitly identified in the 1961 National Probate Calendar (p. 309) as the administrator of his brother Oscar Siddall's estate (Administration York, 2 June 1961, £2,391 11s.).",
       "events": [
         {
           "year": "1961",
-          "date": "29 May 1961",
-          "type": "Probate",
-          "place": "London",
-          "detail": "Proved the will of his brother Oscar Siddall of 25 Wellington Road, Bridlington, described as 'Sidney Siddall supervisor Metropolitan Water Board'."
+          "date": "2 Jun 1961",
+          "type": "Administration",
+          "place": "York",
+          "detail": "Granted Administration at York for his brother Oscar Siddall (of 19 St. Oswald Road, died 2 May 1961 at 25 Wellington Road, Bridlington; £2,391 11s.), described as 'Sidney Siddall supervisor (metropolitan water board)' (1961 Calendar p. 309)."
         }
       ],
       "sources": [
         {
           "title": "National Probate Calendar (1961, Brother's Estate)",
           "status": "Verified",
-          "citation": "1961 Probate Calendar · Estate of Oscar Siddall (£2,391 11s.) granted London 29 May 1961 to Sidney Siddall, supervisor Metropolitan Water Board"
+          "citation": "1961 Probate Calendar p. 309 · Estate of Oscar Siddall of 19 St. Oswald Road (d. 2 May 1961 at 25 Wellington Road, £2,391 11s.) — Administration York 2 June 1961 to Sidney Siddall, supervisor (Metropolitan Water Board)"
         }
       ],
-      "researchNotes": "No Bridlington birth under 'Sidney/Sydney Siddall' appears in 1890–1906; he may have been born in Leeds shortly after his parents' Dec 1889 Leeds marriage, or registered under another given name (e.g., Silvester Siddall, Mar 1899 Bridlington Vol 9d p.358, remains unverified)."
+      "researchNotes": "Open Research Frontier: No Bridlington birth under 'Sidney/Sydney Siddall' appears in 1890–1906; next £0 step is inspecting John Thomas & Leonora Siddall's 1901/1911 Bridlington households (14 Windsor Crescent) and 1939 Register Metropolitan Water Board entries. Ruled-out same-name lookalike: The 11 September 1966 London NW10 probate entry ('Sydney Charles Siddall', 33 Woodheyes Rd, Calendar p. 276) is proven completely UNRELATED — GRO Births Q1 1909 Hendon (Vol 3A p.301) shows MMN Camp (son of Horace Charles & Ada Siddall, Railway Fireman)."
     },
     {
       "id": "p_m_george_henry_jarvis",
@@ -27758,7 +28204,7 @@ window.FAMILY_DATA = {
       "summary": "Photographic primary monument in Bridlington Cemetery uniting Hull-born Raffaele ('Ralph') Canale (1904–1985) and his wife Dorothy Lillian Rose Foster (1919–1993, inscribed 1918) beneath a cherished scriptural blessing.",
       "citation": "GENUKI Bridlington Cemetery Monumental Inscriptions · Photo #5016 (Canale5016)",
       "parsedOriginal": "BRIDLINGTON CEMETERY, EAST RIDING OF YORKSHIRE\nBlack Granite Upright Headstone · GENUKI Archive Ref: Canale5016\n\nIN LOVING MEMORY OF\nRALPH CANALE\n1904 – 1985\nAND HIS DEAR WIFE\nDOROTHY\n1918 – 1993\n\nGod is good, the Lord will provide",
-      "parsedModern": "Visually verified from the GENUKI Bridlington Cemetery photographic survey. Confirms Ralph Canale's 1904–1985 lifespan (matching his 5 April 1904 Hull birth and Q1 1985 Bridlington death) and shows the same one-year slip ('1918') for Dorothy that appeared on her 1993 death registration, whereas her Drypool birth was registered in Q1 1919 (likely 18 February 1919).",
+      "parsedModern": "Visually verified from the GENUKI Bridlington Cemetery photographic survey. Commemorates Ralph Canale (5 April 1904 – 27 April 1985, aged 81, cremated at Woodlands Crematorium, Scarborough on 3 May 1985) and Dorothy Lillian Rose ('Fairy') Canale née Foster (cremated Woodlands Crematorium on 10 September 1993), showing the same one-year informant slip ('1918') that appeared on her 1993 death registration vs her Q1 1919 Drypool birth (likely 18 Feb 1919).",
       "topics": [
         {
           "label": "Bridlington",
@@ -29658,7 +30104,7 @@ window.FAMILY_DATA = {
         },
         {
           "label": "Prisoner of War",
-          "detail": "Private William Henry Siddall died in German captivity at Kassel on 13 October 1918, 29 days before Armistice."
+          "detail": "Private William Henry Siddall died in German captivity at Quedlinburg POW camp on 12 October 1918 (bur. 16 Oct; CWGC 13 Oct; reinterred Niederzwehren CWGC Cemetery, Kassel), 29 days before the Armistice."
         },
         {
           "label": "Bridlington",
@@ -29728,7 +30174,7 @@ window.FAMILY_DATA = {
       "summary": "Combines the Bridlington Cemetery gravestone inscription with the official 1972 and 1993 National Probate Calendar entries for Megan's maternal great-grandparents at 23 Wellington Road, Bridlington.",
       "citation": "Bridlington Cemetery (GENUKI Jarvis6818) · National Probate Calendar 1972 p.82 (Leeds) & 1993 Week 70 Ref 9381806750F (Newcastle-upon-Tyne)",
       "parsedOriginal": "BRIDLINGTON CEMETERY MONUMENTAL INSCRIPTION (Jarvis6818):\nWITH FONDEST MEMORIES OF A DEAR WIFE AND MOTHER\nLENORA JARVIS, DIED 11TH OCTOBER 1971, AGED 68 YEARS.\nAND GEORGE CHRISTOPHER A DEAR HUSBAND AND FATHER\nDIED 7TH FEBRUARY 1993 AGED 88 YEARS. REUNITED.\n\n1993 PROBATE CALENDAR (Week 70):\nJARVIS, GEORGE CHRISTOPHER of 23 Wellington Road Bridlington, North [Humberside], died 07 February 1993, Probate Newcastle-upon-Tyne 23 December, £203,264.",
-      "parsedModern": "Together with GRO death indexes giving exact birth dates (16 Oct 1902 and 3 Mar 1904), these documents lock every vital date of Megan's Bridlington great-grandparents.",
+      "parsedModern": "Together with GRO death indexes giving exact birth dates (16 Oct 1902 and 3 Mar 1904), the 1921 Census / 1939 Register confirming George Christopher Jarvis's career as a Bridlington Plumber & Electrician, and his 11 Feb 1993 Bridlington Free Press obituary (cremation at Woodlands Crematorium, Scarborough, commemorated alongside Lenora here), these documents lock the full life arc of Megan's Bridlington great-grandparents.",
       "personIds": [
         "p_m_george_christopher_jarvis",
         "p_m_lenora_siddall",
@@ -32726,7 +33172,7 @@ window.FAMILY_DATA = {
       "summary": "A stunning 20th-century archival twist behind Megan's paternal grandfather's maternal line: the 1939 Register at 288 Windsor Avenue, Hillingdon identifies James George Clarke (DOB 5 July 1911) as Royal Air Force Leading Aircraftman #571383 living alongside widowed Mary A Clarke (b. 23 May 1875, likely mother) and Dorothy A Clarke. Six years later, the 28 December 1945 Buckinghamshire Advertiser and Uxbridge & West Drayton Gazette reveal that James was summoned for bigamy over a prior Q4 1933 Portsmouth marriage to Margaret Ada Bowden — drawing a deeply moving courtroom defence from Dorothy Gwenlan!",
       "citation": "TNA RG101/0939A/021/21–22 (288 Windsor Ave, Hillingdon); BNA Buckinghamshire Advertiser (28 Dec 1945, p.5) & Uxbridge & W. Drayton Gazette (28 Dec 1945, p.5); GRO Q4 1933 Portsmouth 2b/1396 & Q1 1937 Uxbridge 3a/200",
       "parsedOriginal": "1939 REGISTER — 288 WINDSOR AVENUE, HILLINGDON, UXBRIDGE U.D. (ED BVAH):\n• Sch 209 (RG101/0939A/021/22): James G Clarke (DOB 05 Jul 1911, '571383 L.A.C. R.A.F.'), 2 closed records (Sonia & James T), Mary A Clarke (23 May 1875, Widowed, Private Means — prime mother candidate), Johanna E Czajkiwska (26 Sep 1887).\n• Sch 208 (RG101/0939A/021/21): Dorothy A Clarke (listed 07 Nov 1906 vs Nov 1908 birth) with Kathleen & Norman Clements.\n\nBUCKINGHAMSHIRE ADVERTISER & UXBRIDGE AND WEST DRAYTON GAZETTE — 28 DECEMBER 1945, p.5:\n'ALLEGED BIGAMY SUMMONS': James George Clarke summoned at Uxbridge for bigamy, having married Margaret Ada Bowden in Portsmouth (Q4 1933 Vol 2b p.1396) prior to marrying Dorothy Annie Gwenlan in Uxbridge (Q1 1937 Vol 3a p.200).\nDorothy A. Gwenlan (of Bognor) told the court: 'He has been an excellent husband and an excellent father: It is my wish to go through a proper ceremony of marriage with him.'",
-      "parsedModern": "Unlocks James George Clarke's exact middle name, birth date (5 July 1911), RAF service number (571383), prime mother candidate (widow Mary A Clarke, b. 23 May 1875), and an extraordinary postwar courtroom story proving the deep devotion between James and Dorothy Annie Gwenlan.",
+      "parsedModern": "Unlocks James George Clarke's exact middle name, birth date (5 July 1911), RAF service number (571383; transcript variant 511383 pending image check), prime mother candidate (widow Mary A Clarke, b. 23 May 1875), committal to the Central Criminal Court (Old Bailey), and an extraordinary postwar courtroom story proving Dorothy Annie Gwenlan's deep devotion.",
       "personIds": [
         "p_m_james_clarke",
         "p_m_dorothy_gwenlan",
@@ -33634,7 +34080,8 @@ window.FAMILY_DATA = {
         "p_joyce_webb",
         "p_samantha_thomas",
         "p_mark_wilson",
-        "p_nigel_thomas"
+        "p_nigel_thomas",
+        "p_colin_thomas"
       ],
       "topics": [
         {
@@ -33653,6 +34100,239 @@ window.FAMILY_DATA = {
       "compareIds": [
         "art_1965_buckrose_convergence",
         "art_photo_driffield"
+      ]
+    },
+    {
+      "id": "art_1936_garfield_hatt_portfield_wedding",
+      "title": "1936 Chichester Observer Wedding Notice: John Garfield & Margery Christabell Hatt",
+      "date": "22 Apr 1936",
+      "recordType": "Historic Newspaper",
+      "category": "newspaper",
+      "branch": "garfield",
+      "side": "megan",
+      "place": "Portfield Church, Chichester & Bosham, West Sussex",
+      "plateHeading": "Chichester Observer — Wednesday, 22 April 1936, Page 1 ('PORTFIELD WEDDING')",
+      "plateExcerpt": "11 April 1936 at Portfield Church, Chichester: John Garfield (of Bosham) wed Margory Christabel Hatt (29 Lewis Road, Chichester) in ivory velvet, bridesmaid Olive Johnson.",
+      "summary": "Primary local press report unlocking the exact wedding date (Saturday 11 April 1936), church (Portfield Church, Chichester), pre-marriage addresses, wedding dress, and bridesmaid of Megan's paternal great-grandparents John Garfield and Margery Christabell Hatt.",
+      "citation": "British Newspaper Archive (Findmypast): Chichester Observer, Wednesday 22 April 1936, Page 1 ('PORTFIELD WEDDING'); cross-referenced with GRO Marriages Q2 1936 Chichester Vol 2b p.1098 & 1939 Register RG101/2582C/002/15 Sch 6",
+      "parsedOriginal": "CHICHESTER OBSERVER — WEDNESDAY, 22 APRIL 1936, PAGE 1 ('PORTFIELD WEDDING')\nThe marriage between Mr. John Garfield, of Bosham, and Miss Margory Christabel Hatt, of 29, Lewis Road, Chichester, took place at Portfield Church on Saturday, April 11th [1936]. The bride was dressed in ivory velvet, and was attended by one bridesmaid, Olive Johnson, who wore pink silk. The ceremony was performed by the Vicar of Portfield. The presents were both numerous and useful.",
+      "parsedModern": "Locks the exact date and church of John Garfield & Margery Hatt's spring 1936 marriage and pairs with their 1939 Register entry (4 Green Lane, Chichester — John working as a Brewery Lorry Driver Mate, Heavy Worker, with one closed child line confirming Loz as their only child).",
+      "personIds": [
+        "p_m_john_garfield",
+        "p_m_margery_hatt",
+        "p_m_laurance_garfield"
+      ],
+      "topics": [
+        {
+          "label": "Exact Wedding Date",
+          "detail": "Establishes Saturday 11 April 1936 at Portfield Church, Chichester."
+        },
+        {
+          "label": "Bosham & Chichester Roots",
+          "detail": "Places John Garfield in Bosham and Margery Christabell Hatt at 29 Lewis Road, Chichester prior to marriage."
+        }
+      ],
+      "compareIds": [
+        "art_m_1936_1937_dual_marriages",
+        "art_m_1780_1921_garfield_bromsgrove_lineage",
+        "art_m_photo_chichester"
+      ]
+    },
+    {
+      "id": "art_1959_garfield_clarke_bosham_wedding",
+      "title": "1959 Bognor Regis Observer Wedding Report: Cpl. Loz Garfield, R.E. & Sonia Clarke at Bosham",
+      "date": "6 Nov 1959",
+      "recordType": "Historic Newspaper",
+      "category": "newspaper",
+      "branch": "garfield",
+      "side": "megan",
+      "place": "Bosham Parish Church & Fishbourne, West Sussex",
+      "plateHeading": "Bognor Regis Observer — Friday, 6 November 1959, Page 13",
+      "plateExcerpt": "31 October 1959 at Bosham Parish Church: Cpl. Lawrence ('Loz') Garfield, R.E. (stationed Southampton, clarinetist in the Solent City Jazz Band) wed Miss Sonia Clarke; reception at Sussex Barn, Fishbourne.",
+      "summary": "Contemporary Sussex newspaper report unlocking Laurence ('Loz') Garfield's Royal Engineers military service (Corporal, R.E., stationed at Southampton), exact wedding date (31 October 1959) at Bosham Parish Church, Fishbourne reception, and confirming James George Clarke was alive in autumn 1959.",
+      "citation": "British Newspaper Archive (Findmypast): Bognor Regis Observer, Friday 6 November 1959, Page 13; cross-referenced with GRO Marriages Q4 1959 Chichester Vol 5h p.699 & Hampshire Chronicle Golden Wedding (28 Oct 2009)",
+      "parsedOriginal": "BOGNOR REGIS OBSERVER — FRIDAY, 6 NOVEMBER 1959, PAGE 13\nMiss Sonia Clarke, eldest daughter of Mr. J. Clarke and the late Mrs. Clarke, of Bognor Regis, was married to Cpl. Lawrence Garfield, R.E., the son of Mr. and Mrs. Garfield, of 2, North Road, Bosham, at Bosham Parish Church on Saturday [31 October 1959]. The bride, who was given away by her uncle, Mr. Gwenlan, wore a gown of white whipcord velvet and carried a posy of lily-of-the-valley and roses. Mr. B. Robinson was best man. About 80 guests attended the reception at the Sussex Barn, Fishbourne. Garfield, known locally as Loz Garfield, is stationed at Southampton and plays the clarinet in the Solent City Jazz Band.\n[Bridesmaid name omitted pending visual scan check due to source OCR distortion.]",
+      "parsedModern": "Unlocks Loz Garfield's Royal Engineers military service, extends his documented Solent City Jazzmen clarinet career back to October 1959, aligns to the exact week with the couple's 28 October 2009 Golden Wedding notice, and bridges James George Clarke's survival between 1945 and his Q2 1973 Worthing death.",
+      "personIds": [
+        "p_m_laurance_garfield",
+        "p_m_sonia_clarke",
+        "p_m_john_garfield",
+        "p_m_margery_hatt",
+        "p_m_james_clarke"
+      ],
+      "topics": [
+        {
+          "label": "Royal Engineers Service",
+          "detail": "Identifies Loz Garfield as Corporal, Royal Engineers (Cpl., R.E.), stationed at Southampton in October 1959."
+        },
+        {
+          "label": "Bosham Parish Church",
+          "detail": "Exact 31 October 1959 wedding date with 80-guest reception at the Sussex Barn, Fishbourne."
+        },
+        {
+          "label": "James Clarke Confirmed Living",
+          "detail": "Confirms Sonia's father James George Clarke was alive in Bognor Regis in autumn 1959."
+        }
+      ],
+      "compareIds": [
+        "art_m_1960_1974_loz_garfield_jazz_press",
+        "art_m_1939_1945_james_clarke_raf_bigamy",
+        "art_m_1995_2020_probates"
+      ]
+    },
+    {
+      "id": "art_1964_1991_webb_bridlington_notices",
+      "title": "Bridlington & Hull Death Notices (1964 & 1991): Mary Amelia & Thomas Webb",
+      "date": "1964 & 1991",
+      "recordType": "Historic Newspaper",
+      "category": "newspaper",
+      "branch": "webb",
+      "side": "nathan",
+      "place": "Bridlington, East Riding of Yorkshire",
+      "plateHeading": "Hull Daily Mail (31 Aug 1964, p.2) & Bridlington Free Press (24 Jan 1991, p.12)",
+      "plateExcerpt": "Mary Amelia Webb (d. 30 Aug 1964, 7 Jameson Road -> Bridlington Priory) & Thomas Webb (d. 17 Jan 1991 aged 86, Lombrand, Tennyson Avenue -> Bridlington Cemetery), naming all seven children.",
+      "summary": "Two primary East Yorkshire newspaper notices twenty-seven years apart locking the exact death dates, Bridlington homes, and funerals of Nathan's maternal great-grandparents Thomas Webb and Mary Amelia Turner — retiring a stale 1975 Scarborough death candidate and triple-verifying all seven Webb children with zero phantoms.",
+      "citation": "British Newspaper Archive (Findmypast): Hull Daily Mail, Monday 31 August 1964, p.2 (BL/0000324/19640831) & Bridlington Free Press, Thursday 24 January 1991, p.12; GRO Deaths Q3 1964 Buckrose 2A/21 & Q1 1991 Bridlington 7/227 Reg 191",
+      "parsedOriginal": "HULL DAILY MAIL — MONDAY, 31 AUGUST 1964, PAGE 2\nWEBB.—Mary Amelia, on August 30 [1964], beloved wife of Thomas. Resting [at] Brigham's Chapel of Repose. Cortege leaves 7, Jameson Road, Bridlington, Wednesday, 1.15 p.m., for service [at] Priory Church, 1.30 p.m.\nWEBB.—Mary Amelia. August 30. God bless.—David, Rosemary, June, Joyce, Nancy, Jean, Dorothy, in-laws and grandchildren.\n\nBRIDLINGTON FREE PRESS — THURSDAY, 24 JANUARY 1991, PAGE 12\nWEBB. — On 17th January 1991. Peacefully in hospital at Bridlington, Thomas, aged 86 years, of Lombrand, Tennyson Avenue, Bridlington. Dearly loved husband of the late Mary Amelia, and loving father of David, Rose, June, Joyce, Nancy, Jean and Dorothy, and in-laws, and much loved grandad and great grandad. Will be sadly missed. A service and interment was held at Bridlington Cemetery on Tuesday 22nd January 1991.",
+      "parsedModern": "Permanently settles Thomas Webb's exact death date (17 January 1991 aged 86, matching his locked 10 June 1904 DOB), locks Mary Amelia's death to 30 August 1964, unlocks daughter Rose M's full name ('Rosemary'), and confirms all seven children (David, Rosemary, June, Joyce, Nancy, Jean, and Dorothy) with zero missing or phantom entries.",
+      "personIds": [
+        "p_thomas_webb",
+        "p_mary_amelia_turner",
+        "p_joyce_webb"
+      ],
+      "topics": [
+        {
+          "label": "Seven-Child Verification",
+          "detail": "Both 1964 and 1991 notices list the exact seven children in birth order: David, Rosemary ('Rose'), June, Joyce, Nancy, Jean, and Dorothy."
+        },
+        {
+          "label": "Exact Bridlington Deaths",
+          "detail": "Locks Mary Amelia Webb (30 Aug 1964, Bridlington Priory) and Thomas Webb (17 Jan 1991, Bridlington Cemetery), retiring stale 1975/1996 candidates."
+        }
+      ],
+      "compareIds": [
+        "art_1831_1939_webb_turner_epping_kilham",
+        "art_1906_mary_amelia_turner_bap",
+        "art_photo_bridlington_priory"
+      ]
+    },
+    {
+      "id": "art_1985_1993_canale_bridlington_notices",
+      "title": "Bridlington & Hull Death Notices (1985 & 1993): Ralph & Dorothy ('Fairy') Canale",
+      "date": "1985 & 1993",
+      "recordType": "Historic Newspaper",
+      "category": "newspaper",
+      "branch": "canale",
+      "side": "megan",
+      "place": "9 Thompson Street, Bridlington & Woodlands Crematorium, Scarborough",
+      "plateHeading": "Hull Daily Mail (30 Apr 1985, p.2; 7–8 Sep 1993) & Bridlington Free Press (9 Sep 1993, p.12)",
+      "plateExcerpt": "Ralph Canale (d. 27 Apr 1985 aged 81, Church of Our Lady & St Peter -> Woodlands Crematorium) & Dorothy ('Fairy') Canale (d. 6 Sep 1993, Christ Church -> Woodlands Crematorium).",
+      "summary": "Primary press obituaries correcting Ralph Canale's exact death date from a FreeBMD roll-up error to 27 April 1985 (aged 81), preserving Dorothy's affectionate family nickname ('Fairy') and family roll-call, and clarifying that both were cremated at Woodlands Crematorium, Scarborough before commemoration at Bridlington Cemetery (#5016).",
+      "citation": "British Newspaper Archive (Findmypast): Hull Daily Mail (30 Apr 1985 p.2; 7 Sep 1993 p.15; 8 Sep 1993 p.22) & Bridlington Free Press (9 Sep 1993 p.12); GRO Deaths Q2 1985 Bridlington 7/266 (Reg 485) & Q3 1993 Bridlington 5442/22A/231",
+      "parsedOriginal": "HULL DAILY MAIL — TUESDAY, 30 APRIL 1985, PAGE 2\nCANALE— April 27 1985 peacefully after a short illness aged 81 years Ralph 9 Thompson Street Bridlington dearly loved husband of Dorothy and a much loved dad and grandad... Service at Church of Our Lady and St Peter Victoria Road Bridlington on Friday May 3 at 9.30 am followed by cremation at Woodlands Crematorium Scarborough at 11 am.\n\nBRIDLINGTON FREE PRESS — THURSDAY, 9 SEPTEMBER 1993, PAGE 12 (ALSO HULL DAILY MAIL 7–8 SEP 1993)\nCANALE. September 6, 1993, peacefully at Driffield, aged 75 years [actual age 74 per Q1 1919 Drypool birth]. Dorothy (Fairy) formerly of 9 Thompson Street, Bridlington, dearly loved wife of the late Ralph, dear mother of Peter, Malcolm and David, mother in law of Beryl and Diane and much loved Nana of Billy, Sandra, Maria and Alex. Re-united with Dad. Cortege leaves F. Kneeshaw & Sons Private Chapel, 58 Richmond Street, Bridlington, tomorrow, Friday, September 10th, at 10.30 am, for service at Christ Church, Bridlington, at 10.45 am, followed by cremation at Woodlands Crematorium, Scarborough at 12noon. [Additional family notices remember late brother Fred (sister-in-law Dorothy) and living brother Edgar (in-law Madge).]",
+      "parsedModern": "Fixes Ralph Canale's exact death to 27 April 1985 (aged 81), preserves Dorothy's beloved nickname 'Fairy' and Peter Canal's wife Ada B Charlton's everyday name 'Beryl', clarifies Woodlands Crematorium Scarborough cremations alongside Bridlington Cemetery memorial Headstone #5016, and confirms the 1-year '1918' informant slip on Dorothy's 1993 records.",
+      "personIds": [
+        "p_m_ralph_canale",
+        "p_m_dorothy_foster",
+        "p_m_ralph_m_canale",
+        "p_m_peter_canal"
+      ],
+      "topics": [
+        {
+          "label": "Woodlands Crematorium Nuance",
+          "detail": "Both Ralph (3 May 1985) and Dorothy (10 Sep 1993) were cremated at Woodlands Crematorium, Scarborough and commemorated on Bridlington Cemetery stone #5016."
+        },
+        {
+          "label": "Family Nicknames & Roll-Call",
+          "detail": "Preserves Dorothy's nickname 'Fairy', daughter-in-law 'Beryl' (Ada B Charlton), and grandchildren Billy, Sandra, Maria, and Alex."
+        }
+      ],
+      "compareIds": [
+        "art_m_canale_1985_gravestone",
+        "art_m_canale_1993_probate",
+        "art_m_canale_1927_1953_peter_canal"
+      ]
+    },
+    {
+      "id": "art_1989_2002_jarvis_bruce_notices",
+      "title": "Bridlington Free Press Family Notices (1989–2002): Paul Michael Bruce, George Christopher & George Henry Jarvis",
+      "date": "1989–2002",
+      "recordType": "Historic Newspaper",
+      "category": "newspaper",
+      "branch": "jarvis",
+      "side": "megan",
+      "place": "Wellington Road, Bridlington & Woodlands Crematorium, Scarborough",
+      "plateHeading": "Bridlington Free Press — 1989, 1993 & 2002 Family Notices",
+      "plateExcerpt": "Paul Michael Bruce (d. 20 Aug 1989 aged 44, son of Horace & Rene of Royston, Barnsley), George Christopher Jarvis (d. 7 Feb 1993 aged 88, Woodlands Crematorium), & George Henry Jarvis (d. 9 Aug 2002 aged 66).",
+      "summary": "Three sets of Bridlington Free Press notices spanning thirteen years that completely solve Paul Michael Bruce's 1989 death (disproving an unrelated 2007 Halifax probate lead), clarify George Christopher Jarvis's 1993 Scarborough cremation, and unlock George Henry Jarvis's 2002 death and surviving family (wife Janet, children Alan & Christine, sisters Josephine & Lenora).",
+      "citation": "British Newspaper Archive (Findmypast): Bridlington Free Press (24 & 31 Aug 1989 p.2; 11 Feb 1993 p.12; 15 & 22 Aug 2002 p.12; 5 Sep 2002 p.10); GRO Deaths Q3 1989 Bridlington 7/200, Q1 1993 Bridlington 5441/167 & Q3 2002 East Yorkshire 5411F/ER1F/069",
+      "parsedOriginal": "BRIDLINGTON FREE PRESS — THURSDAY, 24 AUGUST 1989, PAGE 2 (ACKNOWLEDGEMENTS 31 AUG 1989, P.2)\nBRUCE. — On August 20th, 1989. Peacefully after an illness bravely borne, Paul of Wellington Road, Bridlington. Dearly loved husband of Lenora and loving son of Horace and Rene of Royston, Barnsley and a much loved brother and uncle. A service and cremation was held at Woodlands Crematorium, Scarborough on Wednesday, 23rd August, 1989.\nBRUCE. — Paul. Goodnight my wonderfulness. All my love. — Lenora.\n\nBRIDLINGTON FREE PRESS — THURSDAY, 11 FEBRUARY 1993, PAGE 12\nJARVIS. On February 7, 1993, peacefully in hospital in Bridlington, George Christopher, aged 88 years, of Wellington Road. Dear husband of the late Nora, dear father of Josephine, George and Lenora, in law Janet, grandfather of Alan, Christine and Maria. A service and cremation was held on Thursday, February 11, at Woodlands Crematorium, Scarborough. Donations if desired for the R.N.L.I. may be sent c/o Ernest Brigham (Funeral Directors) Ltd, 51 St John Street, Bridlington.\n\nBRIDLINGTON FREE PRESS — 15 & 22 AUGUST 2002 (P.12) & 5 SEPTEMBER 2002 (P.10)\nJARVIS. — George Henry died 9th August 2002 aged 66 years. In loving memory from wife Janet, son Alan, daughter Christine, son-in-law...\nJARVIS. — George. Beloved brother of Josephine and Lenora. Will be greatly missed.",
+      "parsedModern": "Closes three major modern gaps in Megan's maternal Jarvis–Bruce line at once: locks Paul Michael Bruce (28 May 1945 – 20 Aug 1989), adds Woodlands Crematorium accuracy to George Christopher Jarvis's memorial stone (Jarvis6818), locks George Henry Jarvis (26 Jun 1936 – 9 Aug 2002, Probate #1068838), and proves sister Ethel J ('Josephine') was alive in August 2002.",
+      "personIds": [
+        "p_m_paul_bruce",
+        "p_m_lenora_jarvis",
+        "p_m_george_christopher_jarvis",
+        "p_m_george_h_jarvis",
+        "p_m_ethel_j_jarvis"
+      ],
+      "topics": [
+        {
+          "label": "Paul Michael Bruce Solved",
+          "detail": "Exact life span (28 May 1945 – 20 Aug 1989, aged 44) and Royston, Barnsley parentage, ruling out a 2007 Halifax lookalike."
+        },
+        {
+          "label": "George Henry Jarvis (1936–2002)",
+          "detail": "Confirms 9 August 2002 death aged 66, wife Janet, children Alan & Christine, and surviving sisters Josephine & Lenora."
+        },
+        {
+          "label": "Woodlands Crematorium",
+          "detail": "Clarifies that both Paul Bruce (1989) and George Christopher Jarvis (1993) were cremated at Woodlands Crematorium, Scarborough."
+        }
+      ],
+      "compareIds": [
+        "art_m_1971_1993_jarvis_headstone_probate",
+        "art_m_2025_lenora_bruce_obituary"
+      ]
+    },
+    {
+      "id": "art_1993_allison_woodhead_bridlington_notices",
+      "title": "1993 Bridlington Free Press Obituary & Family Tributes: Eliza Margaret ('Maggie') Allison",
+      "date": "18 & 25 Nov 1993",
+      "recordType": "Historic Newspaper",
+      "category": "newspaper",
+      "branch": "allison",
+      "side": "nathan",
+      "place": "St Columba Road, Bridlington Priory & Bridlington Cemetery",
+      "plateHeading": "Bridlington Free Press — Thursday, 18 & 25 November 1993, Page 12",
+      "plateExcerpt": "Eliza Margaret ('Maggie') Allison, d. 13 Nov 1993 aged 87 of St Columba Road, Bridlington; service Bridlington Priory 19 Nov -> Bridlington Cemetery; names all 7 surviving children.",
+      "summary": "Primary Bridlington obituary and heartfelt family tributes correcting Eliza Margaret Woodhead's death date from a FreeBMD 'Mar 1993' roll-up error to 13 November 1993 (aged 87) and locking all seven surviving children of George Stellings Allison and Eliza Margaret Woodhead in exact birth order.",
+      "citation": "British Newspaper Archive (Findmypast): Bridlington Free Press, Thursday 18 November 1993 p.12 (Deaths & Family Notices) & Thursday 25 November 1993 p.12 (Acknowledgements); GRO Deaths Q4 1993 Reg 1193 Bridlington 5441/33A/043",
+      "parsedOriginal": "BRIDLINGTON FREE PRESS — THURSDAY, 18 NOVEMBER 1993, PAGE 12 (DEATHS)\nALLISON. On November 13 1993, peacefully at home after a short illness, Eliza Margaret aged 87 years of St Columba Road, Bridlington. Dearly loved wife of the late George. Dear mother of Mabel, Edith, Stanley, Gordon, Audrey, Margaret and Doreen, dear mother-in-law of Mickey, Clarry, Allan, Olive and the late Jim and a much loved grandma and great grandma. Service at Priory Church, Bridlington tomorrow Friday November 19 at 1pm followed by interment at Bridlington Cemetery.\n\nFAMILY TRIBUTES (18 NOV 1993, P.12) & ACKNOWLEDGEMENTS (25 NOV 1993, P.12)\n• 'Eliza Margaret (Maggie) Allison — Loving Mum of Mabel and late in-law Jim and Gran of Barry and Sylvia, in-laws Mike and Janet, Darling Great Gran of Rob and Andy...'\n• 'Eliza Margaret Allison — Our special Gran. You left a place no one can fill, we love you darling and always will. Loving grandsons Matthew, Mark and girl friends.'\n• 'Heartbroken daughter Doreen and Allan.'\n• 25 Nov 1993: Family acknowledgements thanking the Sons and Daughters and staff of Scarborough Hospital.",
+      "parsedModern": "Corrects Eliza Margaret's death date to 13 November 1993 aged 87, preserves her affectionate family name 'Maggie' and warm tribute from grandsons Matthew and Mark Wilson, and unites with GRO birth records and the 2014 London Gazette notice for brother George Stanley Allison (1929–2013) to verify all eight Allison–Woodhead children.",
+      "personIds": [
+        "p_eliza_woodhead",
+        "p_george_allison_jr",
+        "p_doreen_allison",
+        "p_allan_j_wilson"
+      ],
+      "topics": [
+        {
+          "label": "Exact Death Corrected",
+          "detail": "Proves 13 November 1993 aged 87 (fixing FreeBMD's post-1984 'Mar 1993' annual roll-up bug)."
+        },
+        {
+          "label": "All Eight Children Locked",
+          "detail": "Names Mabel, Edith, Stanley (1929–2013), Gordon, Audrey, Margaret (Norfolk), and Doreen in exact birth order alongside infant-loss eldest son Fred (1923)."
+        },
+        {
+          "label": "Bridlington Priory",
+          "detail": "Funeral service at Bridlington Priory on 19 November 1993 followed by interment at Bridlington Cemetery."
+        }
+      ],
+      "compareIds": [
+        "art_1906_eliza_woodhead_reighton_bap",
+        "art_1965_buckrose_convergence",
+        "art_photo_bridlington_priory"
       ]
     }
   ],
@@ -34582,9 +35262,9 @@ window.FAMILY_DATA = {
     {
       "year": "1918",
       "era": "Generation 4 · The Great War",
-      "place": "14 Windsor Crescent, Bridlington & Kassel, Germany",
+      "place": "14 Windsor Crescent, Bridlington · Quedlinburg POW Camp & Kassel, Germany",
       "title": "'Greater Love Hath No Man': Three Brothers from Windsor Crescent",
-      "body": "During the First World War, Bridlington decorator John Thomas Siddall and Leonora Wilson watched three sons march away from 14 Windsor Crescent: William Henry (clerk for four years in the Bridlington Town Clerk's office, 4th Bn Yorkshire Regt), Oscar (Yorkshire Regt), and Ernest (Royal Engineers). Oscar and Ernest returned home — Oscar later living right next door to sister Lenora Jarvis at 25 Wellington Road — but eldest brother William Henry was captured and died as a prisoner of war in Germany on 13 October 1918, aged 27, just twenty-nine days before the Armistice. He lies in Niederzwehren Cemetery, Kassel beneath the words his parents chose: 'GREATER LOVE HATH NO MAN.'",
+      "body": "During the First World War, Bridlington decorator John Thomas Siddall and Leonora Wilson watched three sons march away from 14 Windsor Crescent: William Henry (clerk for four years in the Bridlington Town Clerk's office, 4th Bn Yorkshire Regt, #235021), Oscar (Yorkshire Regt), and Ernest (Royal Engineers). Oscar and Ernest returned home — Oscar later dying at 25 Wellington Road immediately next door to sister Lenora Jarvis — but eldest brother William Henry endured France from April 1915, was twice wounded and twice invalided home, was captured on 20 May 1918, and died in captivity at Quedlinburg German POW camp on 12 October 1918, aged 27 (interred 16 October; CWGC records 13 October 1918), just twenty-nine days before the Armistice. He was subsequently reinterred in Niederzwehren CWGC Cemetery, Kassel (Plot VIII.D.2) beneath the words his parents chose: 'GREATER LOVE HATH NO MAN.'",
       "personIds": [
         "p_m_william_henry_siddall",
         "p_m_oscar_siddall",
@@ -34704,7 +35384,7 @@ window.FAMILY_DATA = {
       "era": "Generations 3–4 · Wartime Bridlington",
       "place": "Bridlington & Buckrose, East Riding of Yorkshire",
       "title": "A Seaside Home & Restored Name: Ralph Canale & Dorothy Foster",
-      "body": "By early 1937 Ralph Canale had settled on the Yorkshire coast in Bridlington, where his path crossed with fellow Hull native Dorothy Lillian Rose Foster. Welcoming son Ralph Malcolm ('Malcolm') in early 1942 and younger brother David in 1947, Ralph and Dorothy wed in Buckrose in spring 1945 under the restored Italian spelling 'Canale'. Nearly half a century later they were laid to rest side by side in Bridlington Cemetery beneath the inscription: 'God is good, the Lord will provide.'",
+      "body": "By early 1937 Ralph Canale had settled on the Yorkshire coast in Bridlington, where his path crossed with fellow Hull native Dorothy Lillian Rose ('Fairy') Foster. Welcoming son Ralph Malcolm ('Malcolm') in early 1942 and younger brother David in 1947, Ralph and Dorothy wed in Buckrose in spring 1945 under the restored Italian spelling 'Canale'. Nearly half a century later both were cremated at Woodlands Crematorium, Scarborough (Ralph following his death on 27 April 1985 aged 81; Dorothy on 10 September 1993) and are commemorated together in Bridlington Cemetery beneath Headstone #5016: 'God is good, the Lord will provide.'",
       "personIds": [
         "p_m_ralph_canale",
         "p_m_dorothy_foster",
@@ -34909,7 +35589,11 @@ window.FAMILY_DATA = {
         "art_m_1944_canale_york_assizes_divorce",
         "art_1902_joseph_fletcher_obituary_press",
         "art_m_1986_three_brothers_brickwork_press",
-        "art_1921_1939_brigham_marshall_ave_reserve"
+        "art_1921_1939_brigham_marshall_ave_reserve",
+        "art_1964_1991_webb_bridlington_notices",
+        "art_1985_1993_canale_bridlington_notices",
+        "art_1989_2002_jarvis_bruce_notices",
+        "art_1993_allison_woodhead_bridlington_notices"
       ],
       "side": "both"
     },
@@ -34978,7 +35662,8 @@ window.FAMILY_DATA = {
         "p_william_welburn",
         "p_john_jackson_hull",
         "p_m_robert_jarvis_1780",
-        "p_m_ann_richardson"
+        "p_m_ann_richardson",
+        "p_colin_thomas"
       ],
       "artifactIds": [
         "art_1871_hull_horn",
@@ -35060,7 +35745,8 @@ window.FAMILY_DATA = {
         "p_joyce_webb",
         "p_samantha_thomas",
         "p_mark_wilson",
-        "p_nigel_thomas"
+        "p_nigel_thomas",
+        "p_colin_thomas"
       ],
       "artifactIds": [
         "art_photo_driffield",
@@ -35229,7 +35915,9 @@ window.FAMILY_DATA = {
       ],
       "artifactIds": [
         "art_photo_scarborough",
-        "art_m_1815_thomas_siddall"
+        "art_m_1815_thomas_siddall",
+        "art_1985_1993_canale_bridlington_notices",
+        "art_1989_2002_jarvis_bruce_notices"
       ],
       "side": "both"
     },
@@ -35571,7 +36259,8 @@ window.FAMILY_DATA = {
       "artifactIds": [
         "art_m_1936_1937_dual_marriages",
         "art_m_1959_2009_loz_sonia_jazz",
-        "art_m_photo_chichester"
+        "art_m_photo_chichester",
+        "art_1936_garfield_hatt_portfield_wedding"
       ],
       "image": "images/m_chichester.jpg",
       "recordCount": 12
@@ -35596,7 +36285,9 @@ window.FAMILY_DATA = {
       "artifactIds": [
         "art_m_1912_1919_garfield_births",
         "art_m_1995_2020_probates",
-        "art_m_photo_bosham"
+        "art_m_photo_bosham",
+        "art_1936_garfield_hatt_portfield_wedding",
+        "art_1959_garfield_clarke_bosham_wedding"
       ],
       "image": "images/m_bosham.jpg",
       "recordCount": 7
@@ -37667,7 +38358,7 @@ window.FAMILY_DATA = {
       "color": "#6B4249",
       "bend": 0.2,
       "side": "megan",
-      "detail": "Private William Henry Siddall (#235021, 4th Bn Yorkshire Regt) marched off from 14 Windsor Crescent, Bridlington, was captured in action, and died as a prisoner of war in Germany on 13 October 1918 — buried at Niederzwehren Cemetery, Kassel."
+      "detail": "Private William Henry Siddall (#235021, 4th Bn Yorkshire Regt) marched off from 14 Windsor Crescent, Bridlington, served in France from April 1915, was twice wounded and captured on 20 May 1918, and died in captivity at Quedlinburg German POW camp on 12 October 1918 (interred 16 Oct; CWGC 13 Oct) — subsequently reinterred at CWGC Niederzwehren Cemetery, Kassel (Plot VIII.D.2)."
     },
     {
       "id": "mig_cranswick_bridlington",
