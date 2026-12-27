@@ -1444,10 +1444,10 @@
 1 NAME Anne /Powell/
 1 SEX F
 1 BURI
-2 DATE AUG 1777
+2 DATE 17 AUG 1777
 2 PLAC Llantilio Pertholey, Monmouthshire
 1 FAMS @F90@
-1 NOTE Parishioner of Llanddewi Rhydderch, Monmouthshire, who married Thomas Gwenlan by banns on 22 September 1759, signing the register 'Anne x Powell'. Buried at neighbouring Llantilio Pertholey in August 1777.
+1 NOTE Parishioner of Llanddewi Rhydderch, Monmouthshire, who married Thomas Gwenlan by banns on 22 September 1759 (original scan GBPRS/WAL/4393194/00020, witnesses Waltr Jones & Thomas Watkins). Original burial scan GBPRS/WAL/4393895/00449 at Llantilio Pertholey reads 'Buried August 17th [1777] Anne Gwenland Widow.'
 0 @I130@ INDI
 1 NAME William /Norman/
 1 SEX M
@@ -3410,8 +3410,11 @@
 1 NAME Mary Ann /Garfield/
 1 SEX F
 1 OCCU Nailer (1851 Census)
+1 BIRT
+2 DATE C.1794–1795
+2 PLAC Bromsgrove, Worcestershire
 1 FAMS @F175@
-1 NOTE Married Bromsgrove nailer Samuel Garfield at Clent, Worcestershire on 25 July 1825, baptised son David Garfield in Bromsgrove on 22 February 1829, and worked alongside her husband and children as a nailer at Bournheath Flats, Catshill on the 1851 Census (aged 57).
+1 NOTE Born in Bromsgrove, Worcestershire around 1794–1795 (exact birthplace confirmed on 1851 Census HO107/2047 f.392 p.18), Mary Ann Spilsbury married Bromsgrove nailer Samuel Garfield at Clent on 25 July 1825, baptised son David Garfield in Bromsgrove on 22 February 1829, and worked as a nailer at Bournheath Flats, Catshill on the 1841 and 1851 Censuses.
 0 @I334@ INDI
 1 NAME Ralph /Garfield/
 1 SEX M
@@ -3459,16 +3462,23 @@
 1 SEX M
 1 OCCU Tin Man / Plumber
 1 BIRT
-2 DATE C.1796
-2 PLAC Haverfordwest, Pembrokeshire
+2 DATE BEF 16 MAY 1795
+2 PLAC St Mary, Haverfordwest, Pembrokeshire
+1 CHR
+2 DATE 16 MAY 1795
+2 PLAC St Mary, Haverfordwest, Pembrokeshire
+1 BURI
+2 DATE 6 MAY 1860
+2 PLAC St Mary, Haverfordwest, Pembrokeshire
+1 FAMC @F181@
 1 FAMS @F82@
-1 NOTE Born in Haverfordwest, Pembrokeshire around 1796, John Beynon married fellow Haverfordwest native Martha Phillips at St Martin's Church on 28 October 1823 (HPR-25-9 p.38, witnesses John Edwards & William Lewis). Recorded as a Plumber on son William Beynon's 1874 marriage and as a 55-year-old Tin Man on City Road in St Martin's parish on the 1851 Census (HO107/2478 f.152 p.31) alongside wife Martha and children James (shoemaker), Martha, William (bap. 16 July 1837 at St Mary's), and Elinor.
+1 NOTE Baptised at St Mary, Haverfordwest on 16 May 1795 (son of James Beynon & Ann Lewis; original scan GBPRS/WAL/4234772/00075 — sole Haverfordwest John Beynon baptism 1790–1800, 0 childhood burials 1795–1823), married Martha Phillips at St Martin's Church on 28 October 1823 (HPR-25-9 p.38 No. 113, witnesses John Edwards & William Lewis), raised seven children on Shut Street (1841) and City Road (1851, Tin Man, b. St Mary), and was buried at St Mary's on 6 May 1860 aged 66, abode 'City Road, St Martins' (GBPRS/WAL/4234746/00153 p. 152 No. 1216; GRO Q2 1860 Haverfordwest 11A/457).
 0 @I342@ INDI
 1 NAME Martha /Beynon/
 1 SEX F
-1 OCCU Innkeeper (1871 Census)
+1 OCCU Publican, The Turk's Head (1861); Innkeeper (1871)
 1 FAMS @F82@
-1 NOTE Born in Haverfordwest around 1795, Martha Phillips married tin man and plumber John Beynon at St Martin's Church on 28 October 1823. After John's death, seventy-six-year-old widowed Martha ran a Haverfordwest inn in St Martin's parish on the 1871 Census (RG10/5527 f.41 p.20) with unmarried son William Beynon working as a domestic groom.
+1 NOTE Born in St Martin's parish, Haverfordwest around 1794–1795, Martha Phillips married tin man and plumber John Beynon at St Martin's Church on 28 October 1823 (both signing). Raising seven children on Shut Street (1841) and City Road (1851), widowed Martha ran The Turk's Head pub on City Road, St Martin's across the 1861 (RG09/4164 f.13 p.19) and 1871 (RG10/5527 f.41 p.20) Censuses alongside unmarried son William Beynon.
 0 @I343@ INDI
 1 NAME John /Davies/
 1 SEX M
@@ -3478,14 +3488,20 @@
 0 @I344@ INDI
 1 NAME John /Powell/
 1 SEX M
-1 OCCU Farmer of 20 Acres (1861 Census)
+1 OCCU Farmer of 40 Acres (1851); Farmer of 20 Acres (1861)
+1 BIRT
+2 DATE C.1807–1811
+2 PLAC Llanbedr, Crickhowell, Breconshire
 1 FAMS @F81@
-1 NOTE Black Mountains smallholder farming 20 acres in Llanbedr, Crickhowell on the 1861 Census (RG09/4222 f.65 p.8 sch.43) alongside wife Ann Powell and daughter Margaret Powell — mere months before Margaret married John Gwenlan in Q4 1861.
+1 NOTE Black Mountains smallholder born in Llanbedr, Breconshire around 1807–1811 — verified as the sole John & Ann Powell couple in Llanbedr across the 1841 (Penhoel Merk, HO107/1366/3 f.5 p.2), 1851 (Lower Lowey, 40 acres, HO107/2490 f.713 p.6), and 1861 (Tryfillip, 20 acres, RG09/4222 f.65 p.8) Censuses alongside wife Ann and daughter Margaret Powell (m. John Gwenlan Q4 1861).
 0 @I345@ INDI
 1 NAME Ann /Powell/
 1 SEX F
+1 BIRT
+2 DATE C.1801
+2 PLAC Llanspyddid / Llanbedr, Breconshire
 1 FAMS @F81@
-1 NOTE Wife of 20-acre Llanbedr farmer John Powell and mother of Margaret Powell (wife of John Gwenlan) on the 1861 Llanbedr, Crickhowell Census (RG09/4222 f.65 p.8 sch.43).
+1 NOTE Born around 1801 in Breconshire (Llanbedr in 1851; Llanspyddid in 1861), wife of Llanbedr smallholder John Powell and mother of Elizabeth (1836), Ann (1838), Margaret (1842, wife of John Gwenlan), and John (1844) across the 1841–1861 Llanbedr Censuses.
 0 @I346@ INDI
 1 NAME John /Ashbridge/
 1 SEX M
@@ -3547,6 +3563,16 @@
 2 PLAC All Saints, East Meon, Hampshire
 1 FAMS @F180@
 1 NOTE Married John Chace (Chase) at All Saints, East Meon on 23 May 1737 (MAR #942, PR2 5 of 5) and bore five daughters in the parish over twelve years: Sarah (1737/8), Hannah (8 February 1739/40 — wife of James Rodgers), Olive (1744), Rebeccah (1746), and Susannah (7 May 1749). Tragically, Hannah died in childbed just two days after baptising newborn Susannah, buried at All Saints on 9 May 1749 (BUR #3066, PR3 1 of 3), with baby Susannah buried beside her five days later on 14 May 1749 (BUR #3067). (Although the Lillewhite family appeared in East Meon from 1709 [Francis Lillywhite], Hannah's own baptism is absent from East Meon registers — likely in nearby Hawkley, Priors Dean, or Buriton.)
+0 @I355@ INDI
+1 NAME James /Beynon/
+1 SEX M
+1 FAMS @F181@
+1 NOTE Georgian parishioner of St Mary's, Haverfordwest who pushes Megan's Pembrokeshire Beynon line into Generation 8 (1791). Married Ann Lewis by banns at St Mary, Haverfordwest on 23 August 1791 (p. 87; sole Haverfordwest James Beynon marriage 1770–1795) and baptised son John Beynon at St Mary's on 16 May 1795 (original scan GBPRS/WAL/4234772/00075 — sole Haverfordwest John Beynon baptism 1790–1800).
+0 @I356@ INDI
+1 NAME Ann /Beynon/
+1 SEX F
+1 FAMS @F181@
+1 NOTE Ann Lewis of St Mary's, Haverfordwest who married James Beynon (Baynon) by banns at St Mary, Haverfordwest on 23 August 1791 (p. 87) and baptised son John Beynon there on 16 May 1795 (GBPRS/WAL/4234772/00075).
 0 @F1@ FAM
 1 HUSB @I3@
 1 WIFE @I5@
@@ -4723,4 +4749,11 @@
 2 DATE 23 MAY 1737
 2 PLAC All Saints, East Meon, Hampshire
 1 CHIL @I255@
+0 @F181@ FAM
+1 HUSB @I355@
+1 WIFE @I356@
+1 MARR
+2 DATE 23 AUG 1791
+2 PLAC St Mary, Haverfordwest, Pembrokeshire
+1 CHIL @I341@
 0 TRLR

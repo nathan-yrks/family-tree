@@ -19,21 +19,21 @@
     "generations": 14,
     "generatedDate": "2026-12-27",
     "stats": {
-      "totalPeople": 354,
+      "totalPeople": 356,
       "nathanPeople": 156,
-      "meganPeople": 198,
+      "meganPeople": 200,
       "maxGenerations": 14,
       "nathanGenerations": 14,
       "meganGenerations": 12,
-      "totalArtifacts": 227,
+      "totalArtifacts": 228,
       "nathanArtifacts": 84,
-      "meganArtifacts": 143,
+      "meganArtifacts": 144,
       "totalStories": 76,
       "totalPlaces": 98,
       "totalMigrations": 39,
       "totalHighlights": 37,
       "totalChapters": 14,
-      "researchFrontierCount": 21
+      "researchFrontierCount": 23
     }
   },
   "rootPersonId": "p_nathan",
@@ -10250,6 +10250,11 @@
           "title": "St Teilo, Llantilio Pertholey Burial Register",
           "status": "Verified",
           "citation": "St Teilo, Llantilio Pertholey Burial Register (FreeREG #42, 13 Jun 1816, Bettws)"
+        },
+        {
+          "title": "NLW Pre-1858 Llantilio Pertholey Price Wills (Scoped Negative)",
+          "status": "Verified",
+          "citation": "NLW Pre-1858 Probate Archive · All 8 Llandeilo Bertholau Price items inspected (LL/1634/42, 1729/145, 1807/57, 1818/48, 1823/42, 1826/55, 1831/51, 1849/95 — zero Gwenlan links; LL/1818/48 & 1823/42 unsurnamed sister Ann explicitly rejected)"
         }
       ],
       "residences": [
@@ -10459,6 +10464,11 @@
           "title": "Registrum Antiquum de Llanddewi Rhydderch (Bradney, 1919)",
           "status": "Verified",
           "citation": "Sir J. A. Bradney, Registrum antiquum de Llanddewi Rhydderch, 1670–1783 (London, 1919; IA cu31924029785346) · 22 Sept. 1759 marriage verbatim"
+        },
+        {
+          "title": "Llanddewi Rhydderch Original Marriage Scan (22 Sep 1759)",
+          "status": "Verified",
+          "citation": "Gwent Archives / Findmypast original scan GBPRS/WAL/4393194/00020 · Thomas Gwenlan & Anne Powell by Banns, Curate Tho. Vaughan, witnesses Waltr Jones & Thomas Watkins"
         }
       ],
       "researchNotes": "The Llanddewi Rhydderch parish register has surviving transcription gaps in 1698–1703 and 1733–1734; linking Thomas (m. 1759) as son of Thomas & Mary Charles (m. 1725) follows the Gwenlan One-Name Study parish reconstruction for this exceptionally rare single-parish surname."
@@ -10492,10 +10502,10 @@
         },
         {
           "year": "1777",
-          "date": "Aug 1777",
+          "date": "17 Aug 1777",
           "type": "Burial",
           "place": "Llantilio Pertholey, Monmouthshire",
-          "detail": "Buried at Llantilio Pertholey, Monmouthshire."
+          "detail": "Original parish scan (GBPRS/WAL/4393895/00449): 'Buried August 17th Anne Gwenland Widow.' (if Anne Powell, places husband Thomas Gwenlan's death before Aug 1777 — cf. candidate burial Thomas Gwenlwn, 29 Apr 1769, Abergavenny)."
         }
       ],
       "sources": [
@@ -10503,6 +10513,16 @@
           "title": "Registrum Antiquum de Llanddewi Rhydderch (Bradney, 1919)",
           "status": "Verified",
           "citation": "Bradney (1919; IA cu31924029785346) · 22 Sept. 1759; Llantilio Pertholey burial Aug 1777 (Gwenlan One-Name Study @P15294@)"
+        },
+        {
+          "title": "Llanddewi Rhydderch Marriage (1759) & Llantilio Pertholey Burial (1777) Original Scans",
+          "status": "Verified",
+          "citation": "Gwent Archives / Findmypast scans GBPRS/WAL/4393194/00020 (22 Sep 1759, witnesses Waltr Jones & Thomas Watkins) & GBPRS/WAL/4393895/00449 (17 Aug 1777, 'Anne Gwenland Widow.')"
+        },
+        {
+          "title": "NLW Pre-1858 Llanddewi Rhydderch Powell Wills (Scoped Negative)",
+          "status": "Verified",
+          "citation": "NLW Pre-1858 Probate Archive · All 4 Llanddewi Rhydderch Powell items inspected (LL/1697/78, LL/1749/54, LL/1762/61, LL/1817/51 — none name Anne Gwenlan)"
         }
       ]
     },
@@ -10668,6 +10688,11 @@
           "title": "Registrum Antiquum de Llanddewi Rhydderch (Bradney, 1919)",
           "status": "Verified",
           "citation": "Bradney (1919; IA cu31924029785346) · 29 May 1725 Latin marriage entry verbatim"
+        },
+        {
+          "title": "Llanddewi Rhydderch Original Marriage Scan (29 May 1725)",
+          "status": "Verified",
+          "citation": "Gwent Archives / Findmypast original scan GBPRS/WAL/4393194/00017 (folio XXIV, under Anno 1725to) · 'Maij 29no Matrimonio conjuncti fuere Thomas Gwenlan & Maria Charles' (confirms Bradney 1725; refutes Findmypast's false 1724 index)"
         }
       ],
       "researchNotes": "Because Llanddewi Rhydderch parish entries are missing for 1698–1703, Thomas's parentage from Thomas (bur. 1723) & Anna (bur. 1724) rests on the Gwenlan One-Name Study reconstruction of the sole Gwenlan family present in that tiny parish."
@@ -10712,8 +10737,20 @@
           "title": "Registrum Antiquum de Llanddewi Rhydderch (Bradney, 1919)",
           "status": "Verified",
           "citation": "Bradney (1919; IA cu31924029785346) · Marr. 29 May 1725; Bur. Jan 1757 (Gwenlan One-Name Study @P15260@)"
+        },
+        {
+          "title": "Llanddewi Rhydderch Original Marriage Scan (29 May 1725) & NLW Llangattock Charles Wills",
+          "status": "Verified",
+          "citation": "Original scan GBPRS/WAL/4393194/00017 (folio XXIV, Anno 1725to) confirming 29 May 1725; NLW Llangattock Juxta Usk wills LL/1706/81 (Llanddewi Rhydderch leases) & LL/1708/118 (John & Alice Charles naming unmarried dau Mary)"
         }
-      ]
+      ],
+      "researchNotes": "Original manuscript scan GBPRS/WAL/4393194/00017 (folio XXIV) confirms marriage on 29 May 1725 (under 'Anno 1725to', refuting Findmypast's mis-indexed 1724). Prime pre-1700 candidate parents (HOLD per Dec 2026 Cold-Skeptic Audit): John & Alice Charles of adjacent Llangattock Juxta Usk (NLW will LL/1706/81 proves Llangattock Charles leasehold tenements in Llanddewi Rhydderch; NLW will LL/1708/118 dated 7 Feb 1707/8 names wife Alice & unmarried daughters Mary and Jane, matching Maria Charles bap. 21 May 1694 Llangattock Juxta Usk, with 0 disqualifying Llangattock marriages/burials 1708–1725). Held unattached because Llanddewi Rhydderch had competing resident Charles families (William Charles 1697; John & Margaret Charles burying a daughter Maria on 4 May 1725) and a 1698–1703 baptism gap.",
+      "researchNextStep": {
+        "badge": "NLW Pre-1858 Wills",
+        "headline": "Test Mary Charles’s Llangattock Juxta Usk Parents (1694–1708)",
+        "citation": "NLW Wills LL/1706/81 & LL/1708/118 (John & Alice Charles, Llangattock Juxta Usk) · Check 1725–1780 wills of widow Alice & siblings John/William/Josiah/David/Jane Charles",
+        "unlocks": "Tests whether Maria Charles (m. 29 May 1725 Llanddewi Rhydderch) was the Maria Charles bap. 21 May 1694 in Llangattock Juxta Usk (dau of John & Alice, LL/1708/118) vs a local Llanddewi Rhydderch Charles daughter."
+      }
     },
     {
       "id": "p_m_william_norman_1665",
@@ -10909,6 +10946,11 @@
           "status": "Candidate",
           "citation": "FreeREG St Sannan, Bedwellty, Monmouthshire records nine early 'Wenlan' baptisms before and during Thomas Gwenlan's era: Eustace (1642), Jane (1642/43), Rowland (1643/44), Thomas (1647), Thomas son of Henry (20 Apr 1650), Mary (1670), Richard (1671/72), Henry (1674), Thomas son of Rowland (15 Nov 1677). Separately, NLW holds Marriage Bond 5 Jan 1746 (alma99146785902419) for John Williams (yeoman, Llanvetherine) & Mary Gwenlan (widow, Llanvetherine), to marry at Abergavenny, Llanvetherine, or Llandeilo Bertholau. NLW pre-1858 wills also catalogued for Powell (Llanddewi Rhydderch 1697–1817; Llanbedr 1622–1854), Price (Llandeilo Bertholau 1634–1849), and Beynon (Haverfordwest 1752–1830).",
           "detail": "Next verification: Once G8/G9 Powell and Price parents are proven by parish registers, pull the free digitized NLW will images at discover.library.wales."
+        },
+        {
+          "title": "Llanddewi Rhydderch Original Parish Scans (1697 & 1704)",
+          "status": "Verified",
+          "citation": "Gwent Archives / Findmypast original scans GBPRS/WAL/4393194/00053 ('Lewis ye Son of Thomas Wenlan was baptiz:d nov: 2d 97'; folio XI confirms 1700–Sep 1701 register gap) & GBPRS/WAL/4393194/00012 ('Gulielmus, filius Thomae Gwenlan ultimo die Nov: Anno Dom: 1704' — refuting Findmypast's mis-indexed 31 Nov 1703)"
         }
       ],
       "researchNotes": "Exhaustive sweep of National Library of Wales (NLW) Pre-1858 Welsh Probate Records (Diocese of Llandaff & Archdeaconry of Brecon) returned zero wills for Gwenlan/Wenlan/Gwenllan, confirming rural smallholder/labourer status below probate threshold. NLW holds a 5 Jan 1746 Marriage Bond (alma99146785902419) for widow Mary Gwenlan of Llanvetherine, and FreeREG records pre-1670 'Wenlan' baptisms (1642–1677) at St Sannan, Bedwellty — both documented in candidate_leads.",
@@ -10952,6 +10994,11 @@
           "title": "Registrum Antiquum de Llanddewi Rhydderch (Bradney, 1919)",
           "status": "Verified",
           "citation": "Sir J. A. Bradney (1919; IA cu31924029785346) · 6 Apr 1724 Latin burial entry ('Vidua') verbatim"
+        },
+        {
+          "title": "Llanddewi Rhydderch Original Burial Scan (6 Apr 1724)",
+          "status": "Verified",
+          "citation": "Gwent Archives / Findmypast original scan GBPRS/WAL/4393194/00017 (folio XXIV, under Anno 1724) · 'Aprilis 6to Sepulta fuit Anna Gwenlan Vidua'"
         }
       ]
     },
@@ -24456,7 +24503,7 @@
       "side": "megan",
       "relationToRoot": "Wife's Paternal 4× Great-Grandfather",
       "relationToMegan": "Paternal 4× Great-Grandfather",
-      "lifespan": "1783 – aft. 1855",
+      "lifespan": "1783 – aft. 1861",
       "primaryPlace": "Bournheath Flats, Catshill, Bromsgrove, Worcestershire",
       "occupation": "Nailer (Hand-Forged Nail Maker)",
       "fatherId": "p_m_ralph_garfield_1734",
@@ -24500,6 +24547,13 @@
           "type": "Census",
           "place": "Bournheath Flats, Catshill, Bromsgrove",
           "detail": "Age 67, b. Bromsgrove, Nailer, with Mary (57, Nailer), David (22, Nailer), George (18) & Ann (15, Nailer) (HO107/2047 f.392 p.18)."
+        },
+        {
+          "year": "1861",
+          "date": "7 Apr 1861",
+          "type": "Census",
+          "place": "8 Bournheath, Catshill, Bromsgrove",
+          "detail": "Age 79, Married, Nailer, b. Bromsgrove, enumerated without wife Mary (RG09/2114 f.63 p.4 sch.18)."
         }
       ],
       "sources": [
@@ -24512,6 +24566,11 @@
           "title": "1841 & 1851 Censuses — Bournheath, Bromsgrove",
           "status": "Verified",
           "citation": "TNA HO107/1195/5 f.29 p.11 & HO107/2047 f.392 p.18 sch.71"
+        },
+        {
+          "title": "1861 Census — 8 Bournheath, Catshill, Bromsgrove",
+          "status": "Verified",
+          "citation": "TNA RG09/2114 f.63 p.4 sch.18 · Samuel Garfield (79, Nailer, b. Bromsgrove)"
         }
       ]
     },
@@ -24525,7 +24584,7 @@
       "relationToRoot": "Wife's Paternal 4× Great-Grandmother",
       "relationToMegan": "Paternal 4× Great-Grandmother",
       "lifespan": "c.1794 – aft. 1851",
-      "primaryPlace": "Clent & Bournheath Flats, Bromsgrove, Worcestershire",
+      "primaryPlace": "Bromsgrove, Clent & Bournheath Flats (Catshill), Worcestershire",
       "occupation": "Nailer (1851 Census)",
       "fatherId": null,
       "motherId": null,
@@ -24536,8 +24595,15 @@
           "place": "Clent, Worcestershire"
         }
       ],
-      "bio": "Married Bromsgrove nailer Samuel Garfield at Clent, Worcestershire on 25 July 1825, baptised son David Garfield in Bromsgrove on 22 February 1829, and worked alongside her husband and children as a nailer at Bournheath Flats, Catshill on the 1851 Census (aged 57).",
+      "bio": "Born in Bromsgrove, Worcestershire around 1794 (exact birthplace 'Bromsgrove, Worcestershire' confirmed on the 1851 Census, correcting an earlier Clent assumption), Mary Ann Spilsbury married Bromsgrove nailer Samuel Garfield in neighbouring Clent on 25 July 1825, baptised son David Garfield in Bromsgrove on 22 February 1829, and worked alongside her husband and children as a nailer at Bournheath Flats, Catshill across the 1841 and 1851 Censuses (absent from Samuel's 1861 household; candidate Bromsgrove deaths Q2 1857 or Q1 1859).",
       "events": [
+        {
+          "year": "1794",
+          "date": "c.1794–1795",
+          "type": "Birth",
+          "place": "Bromsgrove, Worcestershire",
+          "detail": "Born in Bromsgrove, Worcestershire per 1851 Census (age 57) & 1841 Census (age 45, Born in County = Yes)."
+        },
         {
           "year": "1825",
           "date": "25 Jul 1825",
@@ -24546,11 +24612,18 @@
           "detail": "Married Samuel Garfield."
         },
         {
+          "year": "1841",
+          "date": "6 Jun 1841",
+          "type": "Census",
+          "place": "Bournheath, Bromsgrove, Worcestershire",
+          "detail": "Age 45, Born in Worcestershire, with Samuel & children (HO107/1195/5 f.29 p.11 sch.1520)."
+        },
+        {
           "year": "1851",
           "date": "30 Mar 1851",
           "type": "Census",
           "place": "Bournheath Flats, Catshill, Bromsgrove",
-          "detail": "Aged 57, Nailer, with Samuel & children (HO107/2047 f.392 p.18)."
+          "detail": "Aged 57, Nailer, exact birthplace Bromsgrove, Worcestershire, with Samuel & children (HO107/2047 f.392 p.18 sch.71)."
         }
       ],
       "sources": [
@@ -24559,7 +24632,14 @@
           "status": "Verified",
           "citation": "Worcestershire Marriages (25 Jul 1825) & TNA HO107/2047 f.392 p.18"
         }
-      ]
+      ],
+      "researchNotes": "Cold-Skeptic Kill Check (Dec 2026): 1851 Census confirms exact birthplace Bromsgrove, Worcs (0 Clent baptisms exist). Sole Worcestershire baptism match is Mary Ann Spilsburg, bap. 29 Mar 1795 Bromsgrove (parents John Spilsbury & Mary Lilley, m. 9 May 1793 Bromsgrove). HOWEVER, Bromsgrove NBI records a burial of 'Mary Spilsbury' on 22 Nov 1797 (no age/relationship), while mother Mary survived to baptise Ann Spilsbury on 26 Oct 1806 — meaning the 1797 burial may have killed off the 1795 infant. Held unattached pending original WAAS Bromsgrove burial scan (22 Nov 1797) and 25 Jul 1825 Clent marriage witnesses.",
+      "researchNextStep": {
+        "badge": "WAAS Parish Register",
+        "headline": "Verify Bromsgrove 1797 Spilsbury Burial & 1825 Clent Marriage Witnesses",
+        "citation": "Worcestershire Archives (The Hive) · Bromsgrove Burial (22 Nov 1797, Mary Spilsbury) & Clent Marriage (25 Jul 1825, Samuel Garfield & Mary Ann Spilsbury)",
+        "unlocks": "Tests whether the 22 Nov 1797 Bromsgrove burial was an older relative rather than infant Mary Ann Spilsburg (bap. 29 Mar 1795), which would lock John Spilsbury & Mary Lilley (m. 9 May 1793) as Generation 8."
+      }
     },
     {
       "id": "p_m_ralph_garfield_1734",
@@ -24594,28 +24674,49 @@
           "year": "1734",
           "date": "c.1734",
           "type": "Birth",
-          "place": "Bromsgrove, Worcestershire",
-          "detail": "Aged 80 at burial on 13 Dec 1814."
+          "place": "Worcestershire / Midlands (unproven parish)",
+          "detail": "Aged 80 at burial on 13 Dec 1814 (note: no Garfield entries appear in Bromsgrove on Findmypast before 26 Jun 1766)."
         },
         {
           "year": "1780",
           "date": "20 Mar 1780",
           "type": "Marriage",
           "place": "Bromsgrove, Worcestershire",
-          "detail": "Married Mary Brewer (England Marriages 1538–1973, indexed 'Ralf Garfield')."
+          "detail": "Married Mary Brewer (England Marriages 1538–1973, FamilySearch IRI R_849766256, indexed 'Ralf Garfield')."
+        },
+        {
+          "year": "1780",
+          "date": "25 Oct 1780",
+          "type": "Baptism of Child",
+          "place": "Bromsgrove, Worcestershire",
+          "detail": "Baptism of son Henry Garfield (parents Ralph & Mary)."
         },
         {
           "year": "1783",
           "date": "9 Feb 1783",
           "type": "Baptism of Child",
           "place": "Bromsgrove, Worcestershire",
-          "detail": "Baptism of son Samuel Garfield (between Henry 1780 & George 1785)."
+          "detail": "Baptism of son Samuel Garfield ('Saml. Garfield', father Ralph; mother indexed 'Ann')."
+        },
+        {
+          "year": "1785",
+          "date": "9 Jan 1785",
+          "type": "Burial of Child",
+          "place": "St John the Baptist, Bromsgrove, Worcestershire",
+          "detail": "Burial of infant daughter Mary Garfield ('dau of Ralf', National Burial Index)."
+        },
+        {
+          "year": "1785",
+          "date": "28 Dec 1785",
+          "type": "Baptism of Child",
+          "place": "Bromsgrove, Worcestershire",
+          "detail": "Baptism of son George Garfield (parents Ralph & Mary)."
         },
         {
           "year": "1814",
           "date": "13 Dec 1814",
           "type": "Burial",
-          "place": "Bromsgrove, Worcestershire",
+          "place": "St John the Baptist, Bromsgrove, Worcestershire",
           "detail": "Buried aged 80 (National Burial Index & England Deaths & Burials)."
         }
       ],
@@ -24630,7 +24731,8 @@
           "status": "Verified",
           "citation": "Henry (1780), Saml (9 Feb 1783), George (1785)"
         }
-      ]
+      ],
+      "researchNotes": "Findmypast & Worcestershire Probate Index Audit (Dec 2026): Zero Garfield entries exist in Bromsgrove on Findmypast before 26 Jun 1766 (Betty Garfield burial), zero Ralph/Ralf/Raph Garf* baptisms appear on Findmypast across 1588–1763, and no Ralph/William/Samuel Garfield will appears in Worcestershire Probate Index 1600–1858. Earlier Midlands Garfields cluster in Spernall (Worcs/Warwicks border wills 1722, 1746, 1761), Inkberrow, Tardebigge (John m. Elizabeth Hollis 11 Jun 1758), and Bradley (William m. Sarah Fisher 29 Dec 1760), plus Diocese of Worcester will of Henry Garfield proved 19 May 1801. Next offline step: inspect original WAAS Bromsgrove register scans for 20 Mar 1780 marriage (status/witnesses) and 13 Dec 1814 burial abode, and search broader WAAS/Warwickshire registers (including Latin 'Radulphus'/variant spellings)."
     },
     {
       "id": "p_m_mary_brewer",
@@ -24669,7 +24771,8 @@
           "status": "Verified",
           "citation": "England Marriages 1538–1973 · Ralf Garfield & Mary Brewer"
         }
-      ]
+      ],
+      "researchNotes": "HOLD candidate burial (Dec 2026 Cold-Skeptic Audit): Bromsgrove NBI lists Mary Garfield bur. 3 Nov 1820 aged 81 (b. c.1739), while Mary Garfield bur. 20 Mar 1840 aged 72 (b. 1768) is too young for a 1780 bride (fits Mary Duffield m. John Garfield 18 Jan 1790). However, b. c.1739 forces four births at ages 41–47 (1780–85) and overlaps earlier 1766+ Bromsgrove Garfields — held unattached pending WAAS original burial abode check against Ralph's 1814 burial."
     },
     {
       "id": "p_m_william_dixon",
@@ -24869,11 +24972,11 @@
       "side": "megan",
       "relationToRoot": "Wife's Paternal 4× Great-Grandfather",
       "relationToMegan": "Paternal 4× Great-Grandfather",
-      "lifespan": "c.1796 – bef. 1871",
-      "primaryPlace": "City Road, St Martin, Haverfordwest, Pembrokeshire",
+      "lifespan": "bap. 16 May 1795 – bur. 6 May 1860",
+      "primaryPlace": "Shut Street (St Mary) & City Road (St Martin), Haverfordwest, Pembrokeshire",
       "occupation": "Tin Man / Plumber",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "p_m_james_beynon",
+      "motherId": "p_m_ann_lewis_beynon",
       "marriages": [
         {
           "spouseId": "p_m_martha_phillips",
@@ -24882,23 +24985,25 @@
         }
       ],
       "residences": [
-        "City Road, St Martin, Haverfordwest, Pembrokeshire (1851 Census)"
+        "St Mary, Haverfordwest (bap. 16 May 1795)",
+        "Shut Street, St Mary, Haverfordwest (1841 Census)",
+        "City Road, St Martin, Haverfordwest (1851 Census – bur. 6 May 1860)"
       ],
-      "bio": "Born in Haverfordwest, Pembrokeshire around 1796, John Beynon married fellow Haverfordwest native Martha Phillips at St Martin's Church on 28 October 1823 (HPR-25-9 p.38, witnesses John Edwards & William Lewis). Recorded as a Plumber on son William Beynon's 1874 marriage and as a 55-year-old Tin Man on City Road in St Martin's parish on the 1851 Census (HO107/2478 f.152 p.31) alongside wife Martha and children James (shoemaker), Martha, William (bap. 16 July 1837 at St Mary's), and Elinor.",
+      "bio": "Baptised at St Mary, Haverfordwest on 16 May 1795 (son of James Beynon and Ann Lewis — the sole John Beynon baptised anywhere in Haverfordwest across 1790–1800, matching his exact St Mary birthplace and age 55y 10m on the 1851 Census), John Beynon married Martha Phillips at St Martin's Church on 28 October 1823 (original scan HPR-25-9 p.38, both signing, witnesses John Edwards & William Lewis). Raising seven children on Shut Street in St Mary's parish (1841 Census) before moving to City Road in St Martin's parish as a Tin Man and Plumber (1851 Census), John was brought back to his baptismal parish of St Mary's for burial on 6 May 1860 aged 66 (original burial register explicitly recording abode 'City Road, St Martins').",
       "events": [
         {
-          "year": "1796",
-          "date": "c.1796",
-          "type": "Birth",
-          "place": "Haverfordwest, Pembrokeshire",
-          "detail": "Aged 55, born Haverfordwest, on 1851 Census."
+          "year": "1795",
+          "date": "16 May 1795",
+          "type": "Baptism",
+          "place": "St Mary, Haverfordwest, Pembrokeshire",
+          "detail": "Original scan (GBPRS/WAL/4234772/00075): 'John Son of James & Ann baptized May 16th (mislaid)' — sole Haverfordwest John Beynon baptism 1790–1800 (0 childhood burials 1795–1823)."
         },
         {
           "year": "1823",
           "date": "28 Oct 1823",
           "type": "Marriage",
           "place": "St Martin, Haverfordwest, Pembrokeshire",
-          "detail": "Married Martha Phillips (HPR-25-9 p.38)."
+          "detail": "Married Martha Phillips by banns; both signed; witnesses John Edwards & William Lewis (original scan GBPRS/WAL/4235015/00040, HPR-25-9 p.38 No. 113)."
         },
         {
           "year": "1837",
@@ -24908,23 +25013,47 @@
           "detail": "Baptism of son William Beynon."
         },
         {
+          "year": "1841",
+          "date": "6 Jun 1841",
+          "type": "Census",
+          "place": "Shut Street, St Mary, Haverfordwest",
+          "detail": "Age 44, with Martha (44) and seven children: Ann, John, James, Elizabeth, Rachael, Martha & William (HO107/1450/2a f.39 p.13 sch.578)."
+        },
+        {
           "year": "1851",
           "date": "30 Mar 1851",
           "type": "Census",
           "place": "City Road, St Martin, Haverfordwest",
-          "detail": "Age 55, Tin man, with wife Martha (56), James (22, Shoemaker) & wife Ann, Martha (16), William (13) & Elinor (8) (HO107/2478 f.152 p.31)."
+          "detail": "Age 55, Tin man, born St Mary Haverfordwest, with wife Martha (56, b. St Martins), James (22, Shoemaker) & wife Ann, Martha (16), William (13) & Elinor (8) (HO107/2478 f.152 p.31 sch.130)."
+        },
+        {
+          "year": "1860",
+          "date": "6 May 1860",
+          "type": "Burial",
+          "place": "St Mary, Haverfordwest, Pembrokeshire",
+          "detail": "Buried aged 66, abode explicitly 'City Road, St Martins' (original scan GBPRS/WAL/4234746/00153, p. 152 No. 1216; GRO Deaths Q2 1860 Haverfordwest Vol 11A p.457)."
         }
       ],
       "sources": [
         {
-          "title": "St Martin, Haverfordwest Marriage Register (28 Oct 1823)",
+          "title": "St Mary, Haverfordwest Baptism Register (16 May 1795)",
           "status": "Verified",
-          "citation": "Pembrokeshire Archives HPR-25-9 p.38 · John Beynon & Martha Phillips"
+          "citation": "Pembrokeshire Archives / Findmypast original scan GBPRS/WAL/4234772/00075 · 'John Son of James & Ann baptized May 16th (mislaid)' (sole Haverfordwest match 1790–1800)"
         },
         {
-          "title": "1851 Census — City Road, St Martin, Haverfordwest",
+          "title": "St Martin, Haverfordwest Marriage Register (28 Oct 1823)",
           "status": "Verified",
-          "citation": "TNA HO107/2478 f.152 p.31 · John Beynon (55, Tin man) & Martha (56)"
+          "citation": "Pembrokeshire Archives HPR-25-9 p.38 No. 113 (original scan GBPRS/WAL/4235015/00040) · John Beynon & Martha Phillips (witnesses John Edwards & William Lewis)"
+        },
+        {
+          "title": "1841 & 1851 Censuses — Shut Street & City Road, Haverfordwest",
+          "status": "Verified",
+          "citation": "TNA HO107/1450/2a f.39 p.13 sch.578 (1841 Shut Street, St Mary) & HO107/2478 f.152 p.31 sch.130 (1851 City Road, St Martin — John 55, Tin man, b. St Mary)"
+        },
+        {
+          "title": "St Mary, Haverfordwest Burial Register (6 May 1860) & GRO Death Index",
+          "status": "Verified",
+          "citation": "Pembrokeshire Archives original scan GBPRS/WAL/4234746/00153 (p. 152 No. 1216) · John Beynon, City Road St Martins, bur. 6 May 1860 aged 66; GRO Deaths Q2 1860 Haverfordwest Vol 11A p.457"
         },
         {
           "title": "St Mary's Haverfordwest Baptism (1837) & Marriage (1874)",
@@ -24944,7 +25073,7 @@
       "relationToMegan": "Paternal 4× Great-Grandmother",
       "lifespan": "c.1795 – aft. 1871",
       "primaryPlace": "St Martin, Haverfordwest, Pembrokeshire",
-      "occupation": "Innkeeper (1871 Census)",
+      "occupation": "Publican, The Turk's Head (1861); Innkeeper (1871)",
       "fatherId": null,
       "motherId": null,
       "marriages": [
@@ -24954,37 +25083,57 @@
           "place": "St Martin, Haverfordwest, Pembrokeshire"
         }
       ],
-      "bio": "Born in Haverfordwest around 1795, Martha Phillips married tin man and plumber John Beynon at St Martin's Church on 28 October 1823. After John's death, seventy-six-year-old widowed Martha ran a Haverfordwest inn in St Martin's parish on the 1871 Census (RG10/5527 f.41 p.20) with unmarried son William Beynon working as a domestic groom.",
+      "bio": "Born in St Martin's parish, Haverfordwest around 1794–1795, Martha Phillips married tin man and plumber John Beynon at St Martin's Church on 28 October 1823 (both signing the register). Raising seven children on Shut Street (1841) and City Road (1851), widowed Martha took the helm as publican and innkeeper of The Turk's Head on City Road, St Martin's across the 1861 and 1871 Censuses alongside unmarried son William Beynon.",
       "events": [
         {
           "year": "1823",
           "date": "28 Oct 1823",
           "type": "Marriage",
           "place": "St Martin, Haverfordwest",
-          "detail": "Married John Beynon (HPR-25-9 p.38)."
+          "detail": "Married John Beynon by banns; both signed; witnesses John Edwards & William Lewis (GBPRS/WAL/4235015/00040, HPR-25-9 p.38 No. 113)."
+        },
+        {
+          "year": "1841",
+          "date": "6 Jun 1841",
+          "type": "Census",
+          "place": "Shut Street, St Mary, Haverfordwest",
+          "detail": "Age 44, with John Beynon (44) & 7 children (HO107/1450/2a f.39 p.13 sch.578)."
         },
         {
           "year": "1851",
           "date": "30 Mar 1851",
           "type": "Census",
           "place": "City Road, St Martin, Haverfordwest",
-          "detail": "Aged 56, born Haverfordwest (HO107/2478 f.152 p.31)."
+          "detail": "Aged 56, born St Martins, Haverfordwest (HO107/2478 f.152 p.31 sch.130)."
+        },
+        {
+          "year": "1861",
+          "date": "7 Apr 1861",
+          "type": "Census",
+          "place": "The Turk's Head, City Road, St Martin, Haverfordwest",
+          "detail": "Aged 66, Widow, Publican, born Haverfordwest St Martins (RG09/4164 f.13 p.19 sch.110)."
         },
         {
           "year": "1871",
           "date": "2 Apr 1871",
           "type": "Census",
           "place": "St Martin, Haverfordwest",
-          "detail": "Widowed Innkeeper, with son William Beynon (domestic Groom) (RG10/5527 f.41 p.20)."
+          "detail": "Aged 76, Widowed Innkeeper, with son William Beynon (domestic Groom) (RG10/5527 f.41 p.20)."
         }
       ],
       "sources": [
         {
-          "title": "St Martin, Haverfordwest Marriage (1823) & 1851/1871 Censuses",
+          "title": "St Martin, Haverfordwest Marriage (1823) & 1841–1871 Censuses",
           "status": "Verified",
-          "citation": "HPR-25-9 p.38; TNA HO107/2478 f.152 p.31; RG10/5527 f.41 p.20"
+          "citation": "HPR-25-9 p.38 No. 113 (GBPRS/WAL/4235015/00040); TNA HO107/1450/2a f.39 p.13; HO107/2478 f.152 p.31; RG09/4164 f.13 p.19 (Turk's Head, City Road); RG10/5527 f.41 p.20"
         }
-      ]
+      ],
+      "residences": [
+        "Shut Street, St Mary, Haverfordwest (1841 Census)",
+        "City Road, St Martin, Haverfordwest (1851 Census)",
+        "The Turk's Head, City Road, St Martin, Haverfordwest (1861–1871 Censuses)"
+      ],
+      "researchNotes": "HOLD candidate baptism (Dec 2026 Cold-Skeptic Audit): Martha Phillips (b. 29 Sep 1796, bap. 8 May 1797, St Martin, Haverfordwest, p. 9, parents William & Ann Phillips) matches Martha's exact St Martin birthplace, but 1851 (56), 1861 (66), and 1871 (76) Censuses all consistently point to birth c.1794–1795 (with active St Martin baptisms in 1794–1795 and no register gap). Kept unattached pending an NLW Haverfordwest Phillips will check or post-1871 burial age check."
     },
     {
       "id": "p_m_john_davies",
@@ -25028,9 +25177,9 @@
       "side": "megan",
       "relationToRoot": "Wife's Paternal 4× Great-Grandfather",
       "relationToMegan": "Paternal 4× Great-Grandfather",
-      "lifespan": "fl. 1842 – 1861",
+      "lifespan": "c.1807–1811 – aft. 1861",
       "primaryPlace": "Llanbedr, Crickhowell, Breconshire",
-      "occupation": "Farmer of 20 Acres (1861 Census)",
+      "occupation": "Farmer of 40 Acres (1851); Farmer of 20 Acres (1861)",
       "fatherId": null,
       "motherId": null,
       "marriages": [
@@ -25040,22 +25189,41 @@
           "place": "Breconshire"
         }
       ],
-      "bio": "Black Mountains smallholder farming 20 acres in Llanbedr, Crickhowell on the 1861 Census (RG09/4222 f.65 p.8 sch.43) alongside wife Ann Powell and daughter Margaret Powell — mere months before Margaret married John Gwenlan in Q4 1861.",
+      "bio": "Black Mountains smallholder born in Llanbedr, Breconshire around 1807–1811 — verified as the sole John & Ann Powell couple in Llanbedr across the 1841 (Penhoel Merk), 1851 (Lower Lowey, farming 40 acres with unmarried dressmaker sister Margaret Powell and children Elizabeth, Ann, Margaret, and John), and 1861 (Tryfillip, farming 20 acres) Censuses, months before daughter Margaret Powell married John Gwenlan in Q4 1861.",
       "events": [
+        {
+          "year": "1841",
+          "date": "6 Jun 1841",
+          "type": "Census",
+          "place": "Penhoel Merk, Llanbedr, Crickhowell, Breconshire",
+          "detail": "Age 30 (rounded), b. Breconshire, with Ann (35), children Elizabeth (4) & Ann (3), and adult Mary Powell (30) (HO107/1366/3 f.5 p.2 sch.319)."
+        },
+        {
+          "year": "1851",
+          "date": "30 Mar 1851",
+          "type": "Census",
+          "place": "Lower Lowey, Llanbedr Graig Wen, Crickhowell",
+          "detail": "Age 44, b. Llanbedr, Farmer of 40 acres, with wife Ann (50), children Elizabeth (15), Ann (13), Margaret (9, b. Llanbedr), John (7), and unmarried sister Margaret Powell (30, Dressmaker) (HO107/2490 f.713 p.6 sch.12)."
+        },
         {
           "year": "1861",
           "date": "7 Apr 1861",
           "type": "Census",
-          "place": "Llanbedr, Crickhowell, Breconshire",
-          "detail": "Farmer of 20 acres, with wife Ann & daughter Margaret Powell (RG09/4222 f.65 p.8 sch.43)."
+          "place": "Tryfillip, Llanbedr, Crickhowell, Breconshire",
+          "detail": "Age 50, b. Llanbedr, Farmer of 20 acres, with wife Ann (60, b. Llanspyddid), daughters Ann (23) & Margaret (19), and infant Llewellyn (0 — illegitimate grandson per GRO Births Q3 1860 Crickhowell 11B/144 with blank MMN) (RG09/4222 f.65 p.8 sch.43)."
         }
       ],
       "sources": [
         {
-          "title": "1861 Wales Census — Llanbedr, Crickhowell",
+          "title": "1841, 1851 & 1861 Wales Censuses — Llanbedr, Crickhowell",
           "status": "Verified",
-          "citation": "TNA RG09/4222 f.65 p.8 sch.43 · John Powell (Farmer of 20 acres), Ann Powell & Margaret Powell"
+          "citation": "TNA HO107/1366/3 f.5 p.2 sch.319 (1841); HO107/2490 f.713 p.6 sch.12 (1851 Lower Lowey, sole John & Ann Powell in Llanbedr); RG09/4222 f.65 p.8 sch.43 (1861 Tryfillip); GRO Births Q3 1860 Crickhowell 11B/144 (Llewellyn Powell, MMN blank)"
         }
+      ],
+      "residences": [
+        "Penhoel Merk, Llanbedr, Crickhowell (1841 Census)",
+        "Lower Lowey, Llanbedr Graig Wen, Crickhowell (1851 Census — 40 acres)",
+        "Tryfillip, Llanbedr, Crickhowell (1861 Census — 20 acres)"
       ]
     },
     {
@@ -25067,8 +25235,8 @@
       "side": "megan",
       "relationToRoot": "Wife's Paternal 4× Great-Grandmother",
       "relationToMegan": "Paternal 4× Great-Grandmother",
-      "lifespan": "fl. 1842 – 1861",
-      "primaryPlace": "Llanbedr, Crickhowell, Breconshire",
+      "lifespan": "c.1801 – aft. 1861",
+      "primaryPlace": "Llanspyddid & Llanbedr, Crickhowell, Breconshire",
       "occupation": "",
       "fatherId": null,
       "motherId": null,
@@ -25079,21 +25247,35 @@
           "place": "Breconshire"
         }
       ],
-      "bio": "Wife of 20-acre Llanbedr farmer John Powell and mother of Margaret Powell (wife of John Gwenlan) on the 1861 Llanbedr, Crickhowell Census (RG09/4222 f.65 p.8 sch.43).",
+      "bio": "Born around 1801 in Breconshire (listed as Llanbedr in 1851 and Llanspyddid in 1861), wife of Llanbedr smallholder John Powell and mother of Elizabeth (1836), Ann (1838), Margaret (1842, who married John Gwenlan in Q4 1861), and John (1844) across the 1841, 1851, and 1861 Llanbedr Censuses.",
       "events": [
+        {
+          "year": "1841",
+          "date": "6 Jun 1841",
+          "type": "Census",
+          "place": "Penhoel Merk, Llanbedr, Crickhowell",
+          "detail": "Age 35 (rounded), with John Powell & daughters Elizabeth (4) & Ann (3) (HO107/1366/3 f.5 p.2 sch.319)."
+        },
+        {
+          "year": "1851",
+          "date": "30 Mar 1851",
+          "type": "Census",
+          "place": "Lower Lowey, Llanbedr, Crickhowell",
+          "detail": "Age 50, b. Llanbedr, with husband John (44, Farmer 40a) & children Elizabeth (15), Ann (13), Margaret (9), John (7) (HO107/2490 f.713 p.6 sch.12)."
+        },
         {
           "year": "1861",
           "date": "7 Apr 1861",
           "type": "Census",
-          "place": "Llanbedr, Crickhowell, Breconshire",
-          "detail": "With husband John Powell & daughter Margaret (RG09/4222 f.65 p.8 sch.43)."
+          "place": "Tryfillip, Llanbedr, Crickhowell",
+          "detail": "Age 60, b. Llanspyddid, with husband John (50, Farmer 20a), Ann (23), Margaret (19) & infant grandson Llewellyn (0, GRO Q3 1860 Crickhowell 11B/144 blank MMN) (RG09/4222 f.65 p.8 sch.43)."
         }
       ],
       "sources": [
         {
-          "title": "1861 Wales Census — Llanbedr, Crickhowell",
+          "title": "1841, 1851 & 1861 Wales Censuses — Llanbedr, Crickhowell",
           "status": "Verified",
-          "citation": "TNA RG09/4222 f.65 p.8 sch.43"
+          "citation": "TNA HO107/1366/3 f.5 p.2; HO107/2490 f.713 p.6; RG09/4222 f.65 p.8 (sole John & Ann Powell couple in Llanbedr)"
         }
       ]
     },
@@ -25465,6 +25647,113 @@
           "title": "All Saints, East Meon Parish Registers (1560–1997)",
           "status": "Verified",
           "citation": "All Saints, East Meon PR2 5 of 5 & PR3 1 of 3 · MAR #942 (23 May 1737); BAP #4432 (8 Feb 1739/40) & BAP #4674 (7 May 1749); BUR #3066 (9 May 1749) & BUR #3067 (14 May 1749)"
+        }
+      ]
+    },
+    {
+      "id": "p_m_james_beynon",
+      "name": "James Beynon (Baynon)",
+      "sex": "M",
+      "generation": 8,
+      "branch": "clarke",
+      "side": "megan",
+      "relationToRoot": "Wife's Paternal 5× Great-Grandfather",
+      "relationToMegan": "Paternal 5× Great-Grandfather",
+      "lifespan": "fl. 1791 – 1795",
+      "primaryPlace": "St Mary, Haverfordwest, Pembrokeshire",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_m_ann_lewis_beynon",
+          "date": "23 Aug 1791",
+          "place": "St Mary, Haverfordwest, Pembrokeshire"
+        }
+      ],
+      "residences": [
+        "St Mary, Haverfordwest, Pembrokeshire (1791–1795)"
+      ],
+      "bio": "Georgian parishioner of St Mary's, Haverfordwest who pushes Megan's Pembrokeshire Beynon line into Generation 8 (1791)! Married fellow St Mary's parishioner Ann Lewis by banns at St Mary, Haverfordwest on 23 August 1791 (sole Haverfordwest James Beynon marriage across 1770–1795) and baptised son John Beynon at St Mary's on 16 May 1795 (original manuscript noting 'John Son of James & Ann baptized May 16th (mislaid)' — the sole John Beynon baptised in any Haverfordwest parish or Nonconformist register across 1790–1800).",
+      "events": [
+        {
+          "year": "1791",
+          "date": "23 Aug 1791",
+          "type": "Marriage",
+          "place": "St Mary, Haverfordwest, Pembrokeshire",
+          "detail": "Married Ann Lewis (both of St Mary, Haverfordwest) by Banns (indexed 'James Baynon'; Pembrokeshire Marriages And Banns p. 87)."
+        },
+        {
+          "year": "1795",
+          "date": "16 May 1795",
+          "type": "Baptism of Child",
+          "place": "St Mary, Haverfordwest, Pembrokeshire",
+          "detail": "Original parish scan (GBPRS/WAL/4234772/00075): 'John Son of James & Ann baptized May 16th (mislaid)' (Chas. Ayleway Vicar)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "St Mary, Haverfordwest Marriage Register (23 Aug 1791)",
+          "status": "Verified",
+          "citation": "Pembrokeshire Marriages And Banns (Findmypast) · St Mary, Haverfordwest, p. 87 · James Baynon & Ann Lewis (both of St Mary), 23 Aug 1791"
+        },
+        {
+          "title": "St Mary, Haverfordwest Baptism Register (16 May 1795)",
+          "status": "Verified",
+          "citation": "Pembrokeshire Archives / Findmypast original scan GBPRS/WAL/4234772/00075 · 'Beynon — John Son of James & Ann baptized May 16th (mislaid)', 1795"
+        },
+        {
+          "title": "National Library of Wales Pre-1858 Haverfordwest Beynon Wills (Negative)",
+          "status": "Verified",
+          "citation": "NLW Pre-1858 Probate Archive · All 5 Haverfordwest Beynon wills inspected (SD/1752/46, SD/1790/41, SD/1797/54, SD/1830/89, SD/1830/94 — none name James or son John)"
+        }
+      ],
+      "researchNotes": "Sole Haverfordwest James Beynon marriage (1770–1795) and sole John Beynon baptism across all 4 Haverfordwest Anglican parishes + Nonconformist registers (1790–1800, with 0 childhood burials 1795–1823). Note that on St Mary's 1860 burial register (p. 152, No. 1211), David Beynon of Shut Street (aged 86, b. c.1774) was buried on 8 Jan 1860 just four lines above John Beynon (No. 1216) — a prime Shut Street kinsman lead for pushing James Beynon back into mid-1700s Pembrokeshire."
+    },
+    {
+      "id": "p_m_ann_lewis_beynon",
+      "name": "Ann Beynon (née Lewis)",
+      "sex": "F",
+      "generation": 8,
+      "branch": "clarke",
+      "side": "megan",
+      "relationToRoot": "Wife's Paternal 5× Great-Grandmother",
+      "relationToMegan": "Paternal 5× Great-Grandmother",
+      "lifespan": "fl. 1791 – 1795",
+      "primaryPlace": "St Mary, Haverfordwest, Pembrokeshire",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_m_james_beynon",
+          "date": "23 Aug 1791",
+          "place": "St Mary, Haverfordwest, Pembrokeshire"
+        }
+      ],
+      "residences": [
+        "St Mary, Haverfordwest, Pembrokeshire (1791–1795)"
+      ],
+      "bio": "Parishioner of St Mary's, Haverfordwest who married James Beynon (Baynon) by banns at St Mary, Haverfordwest on 23 August 1791 and baptised son John Beynon there on 16 May 1795 (after whom John and Martha Beynon named their own eldest daughter Ann).",
+      "events": [
+        {
+          "year": "1791",
+          "date": "23 Aug 1791",
+          "type": "Marriage",
+          "place": "St Mary, Haverfordwest, Pembrokeshire",
+          "detail": "Married James Baynon (both of St Mary, Haverfordwest) by Banns (p. 87)."
+        },
+        {
+          "year": "1795",
+          "date": "16 May 1795",
+          "type": "Baptism of Child",
+          "place": "St Mary, Haverfordwest, Pembrokeshire",
+          "detail": "Named with husband James at baptism of son John Beynon (GBPRS/WAL/4234772/00075)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "St Mary, Haverfordwest Marriage (1791) & Baptism (1795) Registers",
+          "status": "Verified",
+          "citation": "Pembrokeshire Marriages p. 87 (23 Aug 1791) & original scan GBPRS/WAL/4234772/00075 (16 May 1795)"
         }
       ]
     }
@@ -34785,6 +35074,51 @@
       "compareIds": [
         "art_1858_1939_thomas_clipson_turner_hull",
         "art_1983_1995_thomas_driffield_notices"
+      ]
+    },
+    {
+      "id": "art_m_1697_1860_wales_parish_scans_haverfordwest_beynon",
+      "title": "1697–1860 Original Welsh Parish Manuscripts & NLW Will Audit: Llanddewi Rhydderch, Llantilio Pertholey & St Mary, Haverfordwest",
+      "date": "2 Nov 1697 – 6 May 1860",
+      "recordType": "Parish Registers & Probate Audit",
+      "category": "parish",
+      "branch": "clarke",
+      "side": "megan",
+      "place": "Llanddewi Rhydderch & Llantilio Pertholey (Monmouthshire); St Mary & St Martin, Haverfordwest (Pembrokeshire)",
+      "plateHeading": "Original Welsh Parish Manuscripts (1697–1860) — Gwenlan & Beynon",
+      "plateExcerpt": "2 Nov 1697: Lewis son of Thomas Wenlan · 6 Apr 1724: Anna Gwenlan Vidua · 29 May 1725: Thomas Gwenlan & Maria Charles · 16 May 1795: John son of James & Ann Beynon · 6 May 1860: John Beynon, City Road St Martins (66).",
+      "summary": "Direct visual inspection of six original Welsh parish register manuscripts locks Megan's Generation 8 Haverfordwest ancestors James Beynon and Ann Lewis (m. 23 Aug 1791), proves tin man John Beynon's 6 May 1860 burial at St Mary's with exact abode 'City Road, St Martins' (linking directly to widow Martha's pub The Turk's Head), and verifies Llanddewi Rhydderch's 1697–1777 Gwenlan entries directly from the manuscripts while auditing 17 pre-1858 National Library of Wales wills.",
+      "citation": "Gwent Archives scans GBPRS/WAL/4393194/00053, 00012, 00017, 00020 & GBPRS/WAL/4393895/00449; Pembrokeshire Archives scans GBPRS/WAL/4234772/00075 (1795), GBPRS/WAL/4235015/00040 (1823) & GBPRS/WAL/4234746/00153 (1860); NLW Wills LL/1706/81 & LL/1708/118",
+      "parsedOriginal": "ST MARY, HAVERFORDWEST — BEYNON LINE (GEN 7–8)\n• 23 Aug 1791 (Marriage, p. 87): James Baynon & Ann Lewis, both of St Mary, Haverfordwest, by Banns (sole Haverfordwest match 1770–1795)\n• 16 May 1795 (Baptism, GBPRS/WAL/4234772/00075): 'Beynon — John Son of James & Ann baptized May 16th (mislaid)' [sole Haverfordwest John Beynon bap. 1790–1800; 0 childhood burials 1795–1823]\n• 6 May 1860 (Burial, GBPRS/WAL/4234746/00153 p. 152 No. 1216): 'John Beynon | City Road, St Martins | May 6 | 66 Years | H. C. D. Chandler Curate'\n\nLLANDDEWI RHYDDERCH & LLANTILIO PERTHOLEY — GWENLAN MANUSCRIPTS (1697–1777)\n• 2 Nov 1697 (GBPRS/WAL/4393194/00053): 'Lewis ye Son of Thomas Wenlan was baptiz:d nov: 2d 97' [folio XI also visually proves 1700–Sep 1701 register gap]\n• 30 Nov 1704 (GBPRS/WAL/4393194/00012): 'Baptizatus fuit Gulielmus, filius Thomae Gwenlan ultimo die Nov: Anno Dom: 1704' [refutes FMP index '31 Nov 1703']\n• 6 Apr 1724 (GBPRS/WAL/4393194/00017 fol. XXIV, Anno 1724): 'Aprilis 6to Sepulta fuit Anna Gwenlan Vidua'\n• 29 May 1725 (GBPRS/WAL/4393194/00017 fol. XXIV, Anno 1725to): '29no Matrimonio conjuncti fuere Thomas Gwenlan & Maria Charles' [confirms Bradney 1725; refutes FMP index '1724']\n• 22 Sep 1759 (GBPRS/WAL/4393194/00020): 'Thomas Gwenlan & Anne Powell' by Banns, witnesses Waltr Jones & Thomas Watkins\n• 17 Aug 1777 (GBPRS/WAL/4393895/00449, Llantilio Pertholey): 'Buried August 17th Anne Gwenland Widow.'",
+      "parsedModern": "Adds +2 verified Generation 8 ancestors (James Beynon & Ann Lewis) in Haverfordwest, locks John Beynon's 1860 burial and Martha's Turk's Head pub, preserves primary-manuscript readings across five generations of Welsh Gwenlan entries, and documents the NLW pre-1858 Llangattock Juxta Usk Charles will frontier (LL/1708/118).",
+      "personIds": [
+        "p_m_james_beynon",
+        "p_m_ann_lewis_beynon",
+        "p_m_john_beynon",
+        "p_m_martha_phillips",
+        "p_m_thomas_gwenlan_1670",
+        "p_m_anna_gwenlan",
+        "p_m_thomas_gwenlan_1700",
+        "p_m_mary_charles",
+        "p_m_thomas_gwenlan_1729",
+        "p_m_anne_powell"
+      ],
+      "topics": [
+        {
+          "label": "Gen 8 Haverfordwest Unlocked",
+          "detail": "Sole 1790–1800 Haverfordwest baptism (16 May 1795) and sole St Mary marriage (23 Aug 1791) lock James Beynon & Ann Lewis."
+        },
+        {
+          "label": "Two Findmypast Index Bugs Caught",
+          "detail": "Direct manuscript inspection proves 30 Nov 1704 (not '31 Nov 1703') and 29 May 1725 under 'Anno 1725to' (not 1724)."
+        },
+        {
+          "label": "17 NLW Pre-1858 Wills Audited",
+          "detail": "Ruled out 4 Powell, 8 Price, and 5 Beynon wills while opening a verified Llangattock Juxta Usk Charles frontier (LL/1706/81 & LL/1708/118)."
+        }
+      ],
+      "compareIds": [
+        "art_m_1697_1788_llanddewi_gwenlan"
       ]
     }
   ],
