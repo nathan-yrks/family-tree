@@ -15,6 +15,7 @@ window.ResearchView = (function () {
   const CACHE_KEY = "ft_research_live_cache_v1";
   const VOTED_KEY = "ft_research_votes_v1";
   const MINE_KEY = "ft_research_my_submissions_v1";
+  const PASSCODE_KEY = "ft_family_passcode_v1";
   const CACHE_TTL_MS = 5 * 60 * 1000; // 5 minutes
 
   const STATUS_ORDER = ["all", "pending", "processing", "waiting", "finished", "on_hold"];
@@ -115,7 +116,7 @@ window.ResearchView = (function () {
     placesById: {},
     highlightsById: {},
     callbacks: {},
-    config: { apiUrl: "", moderationEnabled: true },
+    config: { apiUrl: "", moderationEnabled: false, passcodeRequired: false },
     requests: [],
     frontierVotes: {},
     frontierClues: {},
@@ -228,6 +229,23 @@ window.ResearchView = (function () {
     });
     if (remaining.length !== list.length) {
       saveMySubmissions(remaining);
+    }
+  }
+
+  function loadSavedPasscode() {
+    try {
+      return String(localStorage.getItem(PASSCODE_KEY) || "").trim();
+    } catch {
+      return "";
+    }
+  }
+
+  function savePasscode(code) {
+    try {
+      const clean = String(code || "").trim();
+      if (clean) localStorage.setItem(PASSCODE_KEY, clean);
+    } catch {
+      // ignore
     }
   }
 
@@ -537,14 +555,20 @@ window.ResearchView = (function () {
   function renderLocalReceiptsBanner() {
     const mine = loadMySubmissions();
     if (!mine.length) return "";
+    const heldLabel = state.config?.moderationEnabled
+      ? "Your Recent Submissions · Awaiting Nathan’s Review"
+      : "Your Recent Submissions · Held for Quick Privacy Check";
+    const heldHint = state.config?.moderationEnabled
+      ? "Only visible on this device until approved"
+      : "Held privately until Nathan checks personal details";
     return `
       <section class="rd-pending-banner" aria-label="Your recently submitted items awaiting review">
         <div class="rd-pending-banner-head">
           <div class="rd-pending-eyebrow">
             <span class="rd-pending-dot"></span>
-            <span>Your Recent Submissions · Awaiting Nathan’s Review</span>
+            <span>${esc(heldLabel)}</span>
           </div>
-          <span class="rd-pending-hint">Only visible on this device until approved</span>
+          <span class="rd-pending-hint">${esc(heldHint)}</span>
         </div>
         <div class="rd-pending-list">
           ${mine
@@ -1228,17 +1252,22 @@ window.ResearchView = (function () {
               <label for="rd-email-input">Your Email <span class="rd-private-tag">🔒 Private to Nathan</span></label>
               <input id="rd-email-input" name="requesterEmail" type="email" maxlength="140" placeholder="Optional — never shown publicly" />
             </div>
+
+            <div class="form-field full" id="rd-passcode-field" style="${state.config?.passcodeRequired ? "" : "display:none;"}">
+              <label for="rd-passcode-input">Family Passcode * <span class="rd-opt-tag">${loadSavedPasscode() ? "(Saved on this device)" : "(Remembered after first use)"}</span></label>
+              <input id="rd-passcode-input" name="passcode" type="text" maxlength="60" autocomplete="off" placeholder="Enter the family codeword (ask Nathan if needed)" value="${esc(loadSavedPasscode())}" />
+            </div>
           </div>
 
           <div class="rd-privacy-note">
-            <strong>Privacy reminder:</strong> Please don’t include home addresses, phone numbers, or full birthdates of living people. New requests are briefly reviewed by Nathan before appearing publicly.
+            <strong>Privacy reminder:</strong> Please don’t include home addresses, phone numbers, or full birthdates of living people — clean requests appear live on the Research Desk straight away (items with personal contact details are held automatically for privacy).
           </div>
 
           <div id="rd-form-error" class="rd-form-error" style="display:none;"></div>
 
           <div class="rd-modal-footer">
             <button type="button" class="btn-light-pill" id="rd-modal-cancel">Cancel</button>
-            <button type="submit" class="btn-dark-pill" id="rd-submit-btn">Send Request to Nathan</button>
+            <button type="submit" class="btn-dark-pill" id="rd-submit-btn">Submit Research Request</button>
           </div>
         </form>
       </div>
@@ -1394,9 +1423,11 @@ window.ResearchView = (function () {
       errBox.style.display = "none";
 
       const att = state.modalFormState?.attached;
+      const enteredPasscode = String(fd.get("passcode") || "").trim();
       const payload = {
         action: "submit_request",
         website_url: String(fd.get("website_url") || ""),
+        passcode: enteredPasscode || loadSavedPasscode(),
         category: String(fd.get("category") || "person"),
         familySide: String(fd.get("familySide") || "unsure"),
         title,
@@ -1414,7 +1445,47 @@ window.ResearchView = (function () {
       const res = await postToApi(payload);
 
       if (res.ok) {
+        if (payload.passcode) savePasscode(payload.passcode);
         const assignedId = res.id || `LOCAL-${Date.now().toString().slice(-4)}`;
+        const isLiveNow = res.moderated === false;
+        if (isLiveNow) {
+          const liveReq = res.request || {
+            id: assignedId,
+            status: "pending",
+            familySide: payload.familySide,
+            category: payload.category,
+            title: payload.title,
+            details: payload.details,
+            knownClues: payload.knownClues,
+            targetType: payload.targetType,
+            targetId: payload.targetId,
+            targetLabel: payload.targetLabel,
+            requesterName: payload.requesterName,
+            votes: 1,
+            nathanNote: "",
+            resolvedLinkType: "",
+            resolvedLinkId: "",
+            resolvedLinkLabel: "",
+            submittedAt: res.submittedAt || new Date().toISOString(),
+            updatedAt: res.submittedAt || new Date().toISOString(),
+            clues: [],
+          };
+          state.requests = [liveReq, ...state.requests.filter((r) => r.id !== liveReq.id)];
+          render();
+          fetchLive(true);
+          renderModalSuccess(modal, {
+            eyebrow: `Queued Live · ${assignedId}`,
+            headline: "Added to the Research Queue",
+            body: "Your request is now live on the Research Desk and queued for automatic primary-source research.",
+            onViewBoard: () => {
+              closeModal();
+              state.subView = "requests";
+              state.callbacks?.switchView?.("research");
+              focusRequest(assignedId);
+            },
+          });
+          return;
+        }
         addMySubmission({
           kind: "request",
           id: assignedId,
@@ -1424,9 +1495,9 @@ window.ResearchView = (function () {
         });
         render();
         renderModalSuccess(modal, {
-          eyebrow: `Request Received · ${assignedId}`,
-          headline: "Sent to Nathan’s Research Desk",
-          body: "Your request is safely logged for Nathan and will appear publicly on the board once he gives it a quick check (you can already see it under Your Recent Submissions on this device).",
+          eyebrow: `Held for Quick Privacy Check · ${assignedId}`,
+          headline: "Safely Logged for Nathan",
+          body: "Your request was safely received and held privately for a quick privacy check before appearing publicly (you can already see it under Your Recent Submissions on this device).",
           onViewBoard: () => {
             closeModal();
             state.subView = "requests";
@@ -1437,9 +1508,21 @@ window.ResearchView = (function () {
         return;
       }
 
+      if (res.code === "passcode_required") {
+        state.config.passcodeRequired = true;
+        const pField = modal.querySelector("#rd-passcode-field");
+        if (pField) pField.style.display = "";
+        btn.disabled = false;
+        btn.textContent = "Submit Research Request";
+        errBox.textContent = res.error || "Please enter the family passcode to submit (ask Nathan if needed).";
+        errBox.style.display = "block";
+        modal.querySelector("#rd-passcode-input")?.focus();
+        return;
+      }
+
       // Offline or not-yet-configured graceful fallback
       btn.disabled = false;
-      btn.textContent = "Send Request to Nathan";
+      btn.textContent = "Submit Research Request";
       const copyBlob = [
         `Family Tree Research Request`,
         `Category: ${CATEGORY_META[payload.category]?.label || payload.category}`,
@@ -1514,10 +1597,14 @@ window.ResearchView = (function () {
               <label for="rd-clue-email">Your Email <span class="rd-private-tag">🔒 Private</span></label>
               <input id="rd-clue-email" name="authorEmail" type="email" maxlength="140" placeholder="Optional — never shown" />
             </div>
+            <div class="form-field full" id="rd-clue-passcode-field" style="${state.config?.passcodeRequired ? "" : "display:none;"}">
+              <label for="rd-clue-passcode-input">Family Passcode * <span class="rd-opt-tag">${loadSavedPasscode() ? "(Saved on this device)" : "(Remembered after first use)"}</span></label>
+              <input id="rd-clue-passcode-input" name="passcode" type="text" maxlength="60" autocomplete="off" placeholder="Enter the family codeword (ask Nathan if needed)" value="${esc(loadSavedPasscode())}" />
+            </div>
           </div>
 
           <div class="rd-privacy-note">
-            Please avoid home addresses, phone numbers, or full birthdates of living people. Clues are reviewed by Nathan before appearing publicly.
+            Please avoid home addresses, phone numbers, or full birthdates of living people — clean clues appear on the research card straight away (items with personal details are held automatically for privacy).
           </div>
 
           <div id="rd-form-error" class="rd-form-error" style="display:none;"></div>
@@ -1546,9 +1633,11 @@ window.ResearchView = (function () {
       }
       errBox.style.display = "none";
 
+      const enteredPasscode = String(fd.get("passcode") || "").trim();
       const payload = {
         action: "submit_clue",
         website_url: String(fd.get("website_url") || ""),
+        passcode: enteredPasscode || loadSavedPasscode(),
         parentType,
         parentId,
         parentTitle: parentTitle || parentId,
@@ -1561,23 +1650,67 @@ window.ResearchView = (function () {
       btn.textContent = "Sending…";
       const res = await postToApi(payload);
       if (res.ok) {
+        if (payload.passcode) savePasscode(payload.passcode);
+        const clueId = res.id || `CLUE-${Date.now().toString().slice(-4)}`;
+        const isLiveNow = res.moderated === false;
+        if (isLiveNow) {
+          const liveClue = res.clue || {
+            id: clueId,
+            authorName: payload.authorName,
+            text: payload.clueText,
+            submittedAt: res.submittedAt || new Date().toISOString(),
+          };
+          if (parentType === "request") {
+            const targetReq = state.requests.find((r) => r.id === parentId);
+            if (targetReq) {
+              targetReq.clues = [...(targetReq.clues || []).filter((c) => c.id !== liveClue.id), liveClue];
+            }
+          } else if (parentType === "frontier") {
+            const existing = state.frontierClues[parentId] || [];
+            state.frontierClues[parentId] = [...existing.filter((c) => c.id !== liveClue.id), liveClue];
+          }
+          render();
+          fetchLive(true);
+          renderModalSuccess(modal, {
+            eyebrow: "Clue Added Live",
+            headline: "Thank you for sharing!",
+            body: "Your clue is now live on the research card for everyone to see.",
+            onViewBoard: () => {
+              closeModal();
+              state.callbacks?.switchView?.("research");
+            },
+          });
+          return;
+        }
         addMySubmission({
           kind: "clue",
-          id: res.id || `CLUE-${Date.now().toString().slice(-4)}`,
+          id: clueId,
           parentId,
           parentTitle: parentTitle || parentId,
           submittedAt: res.submittedAt || new Date().toISOString(),
         });
         render();
         renderModalSuccess(modal, {
-          eyebrow: "Clue Received",
+          eyebrow: "Held for Quick Privacy Check",
           headline: "Thank you for sharing!",
-          body: "Your clue has been logged for Nathan and will appear on the research card once he gives it a quick check.",
+          body: "Your clue was safely logged for Nathan and held privately for a quick privacy check before appearing publicly.",
           onViewBoard: () => {
             closeModal();
             state.callbacks?.switchView?.("research");
           },
         });
+        return;
+      }
+
+      if (res.code === "passcode_required") {
+        state.config.passcodeRequired = true;
+        const pField = modal.querySelector("#rd-clue-passcode-field");
+        if (pField) pField.style.display = "";
+        btn.disabled = false;
+        btn.textContent = "Send Clue";
+        errBox.textContent = res.error || "Please enter the family passcode to submit (ask Nathan if needed).";
+        errBox.style.display = "block";
+        modal.querySelector("#rd-clue-passcode-input")?.focus();
         return;
       }
 

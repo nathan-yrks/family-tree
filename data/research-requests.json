@@ -1,9 +1,10 @@
 {
   "config": {
     "apiUrl": "https://script.google.com/macros/s/AKfycby0P_ROpCH7D1kqdReDAe48GjrHsV1jEZMc70bdK1o5y_c34y06Gg9oCv5vNkZT9IYQ/exec",
-    "moderationEnabled": true
+    "moderationEnabled": false,
+    "passcodeRequired": false
   },
-  "syncedAt": "2026-12-26T15:00:52Z",
+  "syncedAt": "2026-12-27T15:27:24Z",
   "requests": [
     {
       "id": "REQ-001",
@@ -17,13 +18,76 @@
       "targetId": "p_henry_thomas",
       "targetLabel": "Henry Thomas (8 Mar 1910 – 18 Aug 1983)",
       "requesterName": "Sam",
-      "votes": 1,
+      "votes": 3,
       "nathanNote": "Great clue, Mum! Primary records prove Harry was a Motor Driver (Heavy Worker) at Barnsley Street, East Hull on the 1939 Register — and that his older sisters already worked at Whites Sugar Mill Ltd in East Hull on the 1921 Census. Yorkshire newspapers show White's Sugar Mills Ltd operated ~½ mile away on Williamson Street, Hull before moving to Driffield in the 1940s (Anderson Street from 1947, merging into Charles Southwell & Co. in 1969 until closing in Dec 1970), fitting the family's Hull-to-Driffield move! Because Driffield Times 1951–1985 isn't online yet, this stays on Waiting on Record until we check Driffield electoral rolls and the 1936/1960/1983 certificates to confirm each job and the Driffield house directly on paper.",
       "resolvedLinkType": "person",
       "resolvedLinkId": "p_henry_thomas",
       "resolvedLinkLabel": "View Henry Thomas in Archive",
       "submittedAt": "2026-12-26T14:09:57.013Z",
       "updatedAt": "2026-12-26T15:00:49Z",
+      "clues": []
+    },
+    {
+      "id": "REQ-002",
+      "status": "pending",
+      "familySide": "nathan",
+      "category": "person",
+      "title": "Move",
+      "details": "When did they move to Driffield how old",
+      "knownClues": "",
+      "targetType": "person",
+      "targetId": "p_henry_thomas",
+      "targetLabel": "Henry Thomas (8 Mar 1910 – 18 Aug 1983)",
+      "requesterName": "Sam",
+      "votes": 1,
+      "nathanNote": "",
+      "resolvedLinkType": "",
+      "resolvedLinkId": "",
+      "resolvedLinkLabel": "",
+      "submittedAt": "2026-12-26T15:07:41.979Z",
+      "updatedAt": "2026-12-27T15:27:15Z",
+      "clues": []
+    },
+    {
+      "id": "REQ-003",
+      "status": "pending",
+      "familySide": "nathan",
+      "category": "person",
+      "title": "Maiden name",
+      "details": "Edith Mary's maiden name was And to see if she was his mother",
+      "knownClues": "",
+      "targetType": "person",
+      "targetId": "p_thomas_webb",
+      "targetLabel": "Thomas Webb (10 Jun 1904 – 17 Jan 1991)",
+      "requesterName": "Sam",
+      "votes": 1,
+      "nathanNote": "",
+      "resolvedLinkType": "",
+      "resolvedLinkId": "",
+      "resolvedLinkLabel": "",
+      "submittedAt": "2026-12-27T08:53:35.027Z",
+      "updatedAt": "2026-12-27T15:27:18Z",
+      "clues": []
+    },
+    {
+      "id": "REQ-004",
+      "status": "pending",
+      "familySide": "nathan",
+      "category": "person",
+      "title": "Death",
+      "details": "Can you find when died?",
+      "knownClues": "",
+      "targetType": "person",
+      "targetId": "p_alice_clipson",
+      "targetLabel": "Alice Thomas (née Clipson) (c.1880 – aft. 1921)",
+      "requesterName": "Sam",
+      "votes": 1,
+      "nathanNote": "",
+      "resolvedLinkType": "",
+      "resolvedLinkId": "",
+      "resolvedLinkLabel": "",
+      "submittedAt": "2026-12-27T11:24:41.364Z",
+      "updatedAt": "2026-12-27T15:27:20Z",
       "clues": []
     }
   ],
@@ -45,7 +109,10 @@
     "p_m_antonio_canale": 0,
     "p_m_evangelista_galante": 0,
     "p_m_pasqua_di_ponio": 0,
-    "p_m_ralph_garfield_1734": 0
+    "p_m_ralph_garfield_1734": 0,
+    "p_m_ann_woolfe": 0,
+    "p_elizabeth_philo_1724": 0,
+    "p_m_john_chace_1737": 0
   },
   "frontierClues": {}
 }
