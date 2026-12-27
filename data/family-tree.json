@@ -17,7 +17,7 @@
     "migrationsIntro": "Tracing ancestral journeys across Britain, Europe, and the North Atlantic — from Isola del Liri & Cervaro (Italy) via Hull and Felling-on-Tyne to New York & Detroit (1923), Bromsgrove nailers via India & Fort Southwick to Bosham, Epping Forest north to Fridaythorpe, Monmouthshire's Black Mountains, Hampshire's Meon Valley, and rural Norfolk to Bridlington Bay.",
     "colophon": "Compiled from Italy’s Portale Antenati (Archivi di Stato di Frosinone & Caserta, 1809–1877), UK Censuses (1841–1921) & 1939 Register, TNA WO 363 British Army & ADM 188 Royal Navy Service Records, TNA BT 27 & NARA T715 SS Carmania Passenger Manifests, St Patrick’s RC Hull Latin Baptisms, British Newspaper Archive (1882–2002), Yorkshire, Pembrokeshire, Worcestershire, Hampshire & Norfolk Parish Registers, PCY & HMCTS National Probate Calendars, National Library of Wales Peace Petition, and Commonwealth War Graves Commission Records.",
     "generations": 14,
-    "generatedDate": "2026-12-26",
+    "generatedDate": "2026-12-27",
     "stats": {
       "totalPeople": 354,
       "nathanPeople": 156,
@@ -25,8 +25,8 @@
       "maxGenerations": 14,
       "nathanGenerations": 14,
       "meganGenerations": 12,
-      "totalArtifacts": 226,
-      "nathanArtifacts": 83,
+      "totalArtifacts": 227,
+      "nathanArtifacts": 84,
       "meganArtifacts": 143,
       "totalStories": 76,
       "totalPlaces": 98,
@@ -1226,7 +1226,7 @@
       "branch": "thomas",
       "relationToRoot": "Maternal Great-Grandfather",
       "lifespan": "8 Mar 1910 – 18 Aug 1983",
-      "primaryPlace": "Garforth (Tadcaster), 82 Victor St & Barnsley St, Hull",
+      "primaryPlace": "Garforth (Tadcaster), 82 Victor St & 6 Alaska Villas, Barnsley St, Hull → Driffield",
       "marriages": [
         {
           "spouseId": "p_eveline_turner",
@@ -1234,7 +1234,7 @@
           "place": "Sculcoates, Kingston upon Hull"
         }
       ],
-      "bio": "Born on 8 March 1910 in Garforth (GRO Q2 1910 Tadcaster 9c/1019, MMN Clipson) to Elvington-born shipyard worker Herbert Charles Thomas and Barton-upon-Humber-born Alice Clipson, and known to family as 'Harry'. He grew up at 82 Victor Street, Hull (1921 Census, where older sisters already worked at Whites Sugar Mill Ltd), married Hull-born Eveline Turner in Sculcoates in early 1936, and lived at Alaska Villas, Barnsley Street, Hull on the 1939 Register (RG101/3161G/005/3) as a Heavy Motor Driver alongside Eveline and brother-in-law Frederick D Turner. After welcoming sons Allan Charles (1936) and Colin (1939), the couple settled in East Yorkshire — where family recollection remembers Harry obtaining a house through work at Driffield's historic 'Sugar Mills' (White's Sugar Mills Ltd, which relocated from East Hull to Driffield in the 1940s) — and Harry passed away at East Riding General Hospital, Driffield on 18 August 1983 aged 73.",
+      "bio": "Born on 8 March 1910 in Garforth (GRO Q2 1910 Tadcaster 9c/1019, MMN Clipson) to Elvington-born shipyard worker Herbert Charles Thomas and Barton-upon-Humber-born Alice Clipson, and known to family as 'Harry'. He grew up at 82 Victor Street, Hull (1921 Census, where older sisters Doris Elizabeth Thomas and Edith Clipson already worked as Sugar Workers at Whites Sugar Mill Ltd on Williamson Street), married Hull-born Eveline Turner in Sculcoates in early 1936, and lived at 6 Alaska Villas, Barnsley Street, Hull on the 1939 Register (RG101/3161G/005/3 Sch 46) as a Heavy Motor Driver alongside Eveline, young sons Allan Charles (1936) and Colin (1939), and brother-in-law Frederick D Turner. Family recollection remembers Harry obtaining a house through work at Driffield's historic 'Sugar Mills' (White's Sugar Mills Ltd, which Hull Daily Mail confirms relocated from Hull to Driffield after the September 1941 Blitz), and Harry and Eveline lived out their lives in Driffield, where Harry passed away at East Riding General Hospital on 18 August 1983 aged 73.",
       "events": [
         {
           "year": "1910",
@@ -1248,7 +1248,7 @@
           "date": "19 Jun 1921",
           "type": "Census",
           "place": "82 Victor Street, Sculcoates, Hull",
-          "detail": "Age 11y 3m, b. Garforth, with parents Herbert Charles & Alice Thomas (RG15/23667 Sch 131)."
+          "detail": "Age 11y 3m, b. Garforth, whole-time education, with parents Herbert Charles & Alice Thomas and siblings including elder sisters Doris Elizabeth Thomas (indexed 'Davis Elizabeth') & Edith Clipson working as Sugar Workers at Whites Sugar Mill Ltd, Williamson St, Hull (RG15/23667 Sch 131)."
         },
         {
           "year": "1936",
@@ -1261,8 +1261,8 @@
           "year": "1939",
           "date": "29 Sep 1939",
           "type": "Register",
-          "place": "Alaska Villas, Barnsley Street, Hull",
-          "detail": "DOB 08 Mar 1910, Motor Driver Heavy Worker, with Eveline & brother-in-law Frederick D Turner (RG101/3161G/005/3)."
+          "place": "6 Alaska Villas, Barnsley Street, Kingston upon Hull",
+          "detail": "DOB 08 Mar 1910, Motor Driver Heavy Worker, at 6 Alaska Villas (exact house # verified on original image TNA/R39/3161/3161G/005/3 Sch 46), with Eveline (Unpaid Household Duties), Alan Charles (annotated 'GW ALLAN'), 1 closed child (Colin), & brother-in-law Frederick D Turner; zero NHS margin transfer codes."
         },
         {
           "year": "1983",
@@ -1286,7 +1286,7 @@
         {
           "title": "1921 Hull Census & 1939 Register",
           "status": "Verified",
-          "citation": "TNA RG15/23667 Sch 131 (82 Victor St, Hull — parents Herbert Charles & Alice Thomas) & RG101/3161G/005/3 Sch 46 (Alaska Villas, Barnsley St — Motor Driver Heavy Worker, with Eveline, Allan, 1 closed child [Colin] & brother-in-law Frederick D Turner)"
+          "citation": "TNA RG15/23667 Sch 131 (82 Victor St, Hull — parents Herbert Charles & Alice Thomas; sisters Doris Elizabeth & Edith Clipson at Whites Sugar Mill Ltd, Williamson St) & RG101/3161G/005/3–7 Sch 46 (6 Alaska Villas, Barnsley St — Motor Driver Heavy Worker, with Eveline, Alan Charles [annotated 'GW ALLAN'], 1 closed child [Colin] & brother-in-law Frederick D Turner; original image verified)"
         },
         {
           "title": "England & Wales Death Index",
@@ -1299,7 +1299,7 @@
           "citation": "Hull Daily Mail, 20 Aug 1983, p.2 — Harry Thomas (73), d. 18 Aug 1983 East Riding General Hospital; names wife Eveline, sons Colin & Allan, in-law Joyce, and brother Stan & Win"
         }
       ],
-      "researchNotes": "Parents Herbert Charles Thomas & Alice Clipson and 1939 occupation (Motor Driver, Heavy Worker) are verified across GRO Births Q2 1910 Tadcaster (9c/1019), 1911 Garforth (RG14/28345), 1921 Hull (RG15/23667 Sch 131), and 1939 Register (RG101/3161G/005/3 Sch 46). Exhaustive GRO sweep confirms exactly two children with Eveline Turner: Allan Charles (1936) and Colin (1939); 1983–84 National Probate Calendars show zero probate grant. OCCUPATION & SUGAR MILLS DOSSIER (REQ-001, Cold-Skeptic Audited Dec 2026): Granddaughter Sam recalls Harry obtaining a house through work at Driffield's 'Sugar Mills'. Primary context strongly frames the Hull-to-Driffield move: (1) on the 1921 Census (RG15/23667 Sch 131, 82 Victor St, Hull), Harry's older sisters were already employed at Whites Sugar Mill Ltd; (2) Yorkshire press (BNA text index, pending full scan review after FMP daily limit reset) documents White's Sugar Mills Ltd operating on Williamson Street, East Hull (1933–1941 — same East Hull/Drypool neighbourhood, ~½ mile from both Victor St and Barnsley St, running motor lorries) before relocating to Driffield (Albion St by May 1943; former Driffield Pure Linseed Cake Co. mill on Eastgate South / Anderson St from Aug 1947; merged with Charles Southwell & Co. Ltd in Mar 1969; closed 4 Dec 1970, when Harry was 60 — four years shy of state pension age). STRICTLY UNPROVEN / EXCLUDED HOMONYMS: No primary record yet names Henry as a White's employee or confirms a tied company house (Driffield Times 1951–1985 is not digitized on Findmypast). Excluded as homonyms/unconfirmed: 1926–27 NUR register 'Harry Thomas, Hull 8' (MSS127_NU_OR_2_95/00290 — matches Hull British Railways homonym Harry Thomas, b. ~1902, 49 Ashby Rd) and 26 Jul 1958 Hull & East Yorkshire Times p.10 'Mr Thomas' (surname-only White's Sugar Mills tennis match). NEXT DECISIVE RECORDS: (1) East Riding Archives Driffield Electoral Registers & rate/valuation lists (1945–1983 — pins arrival year & housing tenure); (2) 1960 son Allan's GRO Marriage Cert (Buckrose 2a/63 — mid-career occupation); (3) 1983 GRO Death Cert (Bridlington 7/273 — retired occupation & Driffield address; or Eveline's 1986 cert Bridlington 7/304); (4) 1936 GRO Marriage Cert (Sculcoates 9d/300 — pre-war occupation); (5) visual re-check of 1921 & 1939 original scans on Findmypast.",
+      "researchNotes": "Parents Herbert Charles Thomas & Alice Clipson and 1939 occupation (Motor Driver, Heavy Worker) are verified across GRO Births Q2 1910 Tadcaster (9c/1019), 1911 Garforth (RG14/28345), 1921 Hull (RG15/23667 Sch 131), and 1939 Register original image (TNA/R39/3161/3161G/005/3 Sch 46: 6 Alaska Villas, Barnsley St, Hull; zero NHS margin relocation dates). Exhaustive GRO sweep confirms exactly two children with Eveline Turner: Allan Charles (1936) and Colin (1939); 1983–84 National Probate Calendars show zero probate grant. OCCUPATION & DRIFFIELD MOVE DOSSIER (REQ-001 & REQ-002, Findmypast/BNA & Cold-Skeptic Audited Dec 2026): Granddaughter Sam recalls Harry obtaining a house through work at Driffield's 'Sugar Mills'. Verified online endpoints for Harry himself are 29 Sep 1939 at 6 Alaska Villas, Hull (age 29) and his death in Driffield on 18 Aug 1983 (age 73) — note that son Allan married Bridlington-born Joyce Webb in Buckrose in Q1 1960 (Joyce's home district, so that marriage alone does not prove Harry's arrival date). Primary historical context framing the Hull-to-Driffield move: (1) 1921 Census (RG15/23667 Sch 131, 82 Victor St, Hull) confirms elder sisters Doris Elizabeth Thomas (indexed 'Davis Elizabeth') and Edith Clipson both worked as Sugar Workers at Whites Sugar Mill Ltd, Williamson St, Hull (~½ mile from Victor St and Barnsley St); (2) Hull Daily Mail (Fri 30 Oct 1970, p.6, BL/0000324/19701030 art. 006, original scan verified) explicitly states White's Sugar Mill Co. Ltd. 'moved to Driffield from Hull after the blitz September 1941 because alternative premises could not be found in the city' (BNA index dates track Albion St by 15 May 1943 [Harry 33, Eveline 30, Allan 6, Colin 3] and Eastgate South / Anderson St by Aug 1947–48 [Harry 37–38], taken over by Charles Southwell & Co. Ltd. Mar 1969, closing Dec 1970 when Harry was 60). COMPLETE ONLINE EXHAUSTION & EXCLUDED HOMONYMS: Findmypast Electoral Registers end in 1932; Driffield Times has 0 BNA issues for 1951–1985; original scans of Harry's 20 Aug 1983 (Hull Daily Mail p.2) and Eveline's 21/23 Jan 1986 notices name no Driffield street address or employer; Fred Turner's 18 Nov 1948 Hull notice names 'Eveline, in-law Harry' without a Driffield address. Excluded homonyms: 1926–27 NUR 'Harry Thomas, Hull 8' (British Railways Harry Thomas, b. ~1902, 49 Ashby Rd) and 26 Jul 1958 'Mr Thomas' White's Sugar Mills tennis mention (surname-only). NEXT DECISIVE RECORDS: (1) Paid £12.50 GRO certificates — 1936 Marriage (Sculcoates 9d/300), 1960 son Allan's Marriage (Buckrose 2a/63), and/or 1983 Death (Bridlington 7/273) — to read Harry's written occupations and Driffield street address; (2) Offline 1945–1960 Driffield & Hull Electoral Registers at East Riding Archives (Beverley) to pin the exact move year.",
       "side": "nathan",
       "occupation": "Motor Driver (Heavy Worker, 1939 Register)",
       "fatherId": "p_herbert_charles_thomas",
@@ -1307,12 +1307,33 @@
       "residences": [
         "Garforth, Tadcaster (1910–1911)",
         "82 Victor Street, Sculcoates, Hull (1921 Census)",
-        "Alaska Villas, Barnsley Street, Hull (1939 Register)"
+        "6 Alaska Villas, Barnsley Street, Kingston upon Hull (1939 Register)",
+        "Driffield, East Riding of Yorkshire (settled post-1939; d. 18 Aug 1983)"
       ],
       "siblingNotes": [
         {
+          "name": "Doris Elizabeth Thomas",
+          "detail": "Half-sister (by Herbert's 1st wife Mary H Smith); b. Q2 1900 Hunslet (Vol 9B p.304, MMN Smith; Woodlesford); age 21y 1m, Sugar Worker at Whites Sugar Mill Ltd, Hull on 1921 Census (RG15/23667 Sch 131, indexed 'Davis Elizabeth')."
+        },
+        {
+          "name": "Edith Sanderson (née Clipson)",
+          "detail": "Elder sister / Alice's daughter; b. 3 Feb 1904 Garforth; age 17y 4m, Sugar Worker at Whites Sugar Mill Ltd, Williamson St, Hull on 1921 Census; m. Thomas B Sanderson Q3 1926 Sculcoates (Vol 9D p.289); residing with widowed Herbert at 82 Victor St on 1939 Register."
+        },
+        {
+          "name": "William ('Bill') Thomas",
+          "detail": "Elder brother; b. c.1905–06 Garforth; age 15y 6m, North Eastern Railway Lad Porter (Southcoates) on 1921 Census; remembered as 'the late Bill' (in-law Gery and family) in Harry's 20 Aug 1983 Hull Daily Mail death notice."
+        },
+        {
+          "name": "Ethel Turner (née Thomas)",
+          "detail": "Younger sister; b. c.1913 Hull; age 7y 10m on 1921 Census; m. Stanley Turner Q2 1936 Sculcoates (Vol 9D p.372); named 'brother of Ethel and the late Stanley' in Harry's 20 Aug 1983 Hull Daily Mail notice."
+        },
+        {
+          "name": "Charles Herbert Thomas",
+          "detail": "Younger brother; b. 19 Dec 1919 Hull (GRO Q4 1919 Sculcoates Vol 9D p.388, MMN Clipson); age 1y 6m on 1921 Census; Apprentice Boiler Maker at 82 Victor St on 1939 Register."
+        },
+        {
           "name": "Stanley ('Stan') Thomas",
-          "detail": "Named as brother Stan (with wife Win and children Ken, Sylvia, Tricia, Joe, Paul & Hazel) in Henry & Eveline's 1983 & 1986 Hull Daily Mail death notices"
+          "detail": "Younger brother; b. 7 Dec 1921 Hull (GRO Q4 1921 Sculcoates Vol 9D p.377, MMN Clipson); Prop Yard Worker at 82 Victor St on 1939 Register; m. Winifred M Fortnum Q4 1944 Hull (Vol 9D p.363) — matching 'brother of Stan, in-law Win', 'Mrs Fortnum and family', and children Ken, Sylvia, Tricia, Joe, Paul & Hazel in Harry's 1983 & Eveline's 1986 Hull Daily Mail notices."
         }
       ]
     },
@@ -1427,7 +1448,7 @@
           "place": "Bridlington, East Riding of Yorkshire"
         }
       ],
-      "bio": "Married Driffield-born Mary Amelia Turner in Bridlington at the end of 1933. Together they raised a lively family of seven verified children — David, Rosemary ('Rose'), June, Joyce, Nancy, Jean, and Dorothy — spanning the Bridlington and Buckrose district boundary change of 1937. The 1939 Register at 54a High Street, Bridlington (RG101/3175E/017/22 Sch 181) locks his exact birth date to 10 June 1904 and occupation to General Labourer alongside wife Mary A Webb and children David (20 Feb 1934), June A (18 Jun 1937), Joyce (9 Jul 1939), and one closed child line (Rosemary, b. Q1 1936). Outliving Mary Amelia by twenty-six years, Thomas died peacefully in hospital in Bridlington on 17 January 1991 aged 86 (of Lombrand, Tennyson Avenue, Bridlington) and was interred at Bridlington Cemetery on 22 January 1991. A 1911 Census candidate appears right in Bridlington at Anchor Yard, Quay Road (RG14/28893 SN 171): six-year-old boarder 'Tom Webb' (b. c.1905 Hull) lodging with Henry & Edith Mary Coulson (unattached pending the Q4 1933 marriage certificate, as the 1921 Coulson household RG15/23865 Sch 152 no longer included Tom Webb).",
+      "bio": "Married Driffield-born Mary Amelia Turner in Bridlington at the end of 1933. Together they raised a lively family of seven verified children — David, Rosemary ('Rose'), June, Joyce, Nancy, Jean, and Dorothy — spanning the Bridlington and Buckrose district boundary change of 1937. The 1939 Register at 54a High Street, Bridlington (RG101/3175E/017/22 Sch 181) locks his exact birth date to 10 June 1904 and occupation to General Labourer alongside wife Mary A Webb and children David (20 Feb 1934), June A (18 Jun 1937), Joyce (9 Jul 1939), and one closed child line (Rosemary, b. Q1 1936). Outliving Mary Amelia by twenty-six years, Thomas died peacefully in hospital in Bridlington on 17 January 1991 aged 86 (of Lombrand, Tennyson Avenue, Bridlington) and was interred at Bridlington Cemetery on 22 January 1991. A 1911 Census candidate appears right in Bridlington at Anchor Yard, Quay Road (RG14/28893 SN 171): six-year-old boarder 'Tom Webb' (b. c.1905 Hull) lodging with Henry & Edith Mary Coulson (née German, m. Q1 1897 Bridlington 9D/501 — proven NOT to be Tom's biological mother, as Edith bore son Harry Coulson in Q1 1904 Bridlington 9D/369, making a 10 June 1904 birth biologically impossible; Tom had also left the Coulsons by 1921). Ordering Thomas's Q4 1933 marriage certificate remains the sole key to identifying his father.",
       "events": [
         {
           "year": "1904",
@@ -1489,16 +1510,16 @@
         {
           "title": "1911 Census Candidate — Anchor Yard, Bridlington",
           "status": "Candidate",
-          "citation": "TNA RG14/28893 SN 171 · Tom Webb, age 6, Boarder, b. 1905 Hull (with Henry & Edith Mary Coulson; absent from Coulsons' 1921 household RG15/23865 Sch 152)"
+          "citation": "TNA RG14/28893 SN 171 (original schedule GBC/1911/RG14/28893/0343 verified) · Tom Webb, age 6, Boarder, b. Hull (with Henry & Edith Mary Coulson [née German, m. Q1 1897 Bridlington 9D/501; 7 born / 5 living = exact 5 Bridlington Coulson children incl. Harry Coulson b. Q1 1904 Bridlington 9D/369 MMN German, biologically ruling Edith out as mother of 10 Jun 1904 Thomas Webb]; absent from Coulsons' 1921 household RG15/23865 Sch 152)"
         }
       ],
-      "researchNotes": "Verified Archive Correction (Dec 2026): Retired stale pre-1939 candidate death (GRO Jun 1975 Scarborough Vol 2 p.2399, DOB 3 Mar 1909) and Q1 1909 Rotherham birth — disproved by exact 10 Jun 1904 DOB match on GRO Deaths Q1 1991 Bridlington Vol 7 p.227 Reg 191 and the 24 Jan 1991 Bridlington Free Press obituary (also disproving a tentative 16 Feb 1996 Leeds admin lead; zero 1991 probate grant). Exhaustive YorkshireBMD sweep (1902–1906, 100% of Hull & East Riding sub-districts) proved ZERO Thomas/Tom Webb civil births; 1921 Census of Anchor Yard Coulsons (RG15/23865 Sch 152) lacked Tom Webb, and 1904 Hull Thomas M Coulson was ruled out. Ordering the £12.50 Q4 1933 Bridlington marriage certificate (Vol 9d p.811) is now the sole decisive key to Thomas Webb's father.",
+      "researchNotes": "Verified Archive Correction (Dec 2026): Retired stale pre-1939 candidate death (GRO Jun 1975 Scarborough Vol 2 p.2399, DOB 3 Mar 1909) and Q1 1909 Rotherham birth — disproved by exact 10 Jun 1904 DOB match on GRO Deaths Q1 1991 Bridlington Vol 7 p.227 Reg 191 and the 24 Jan 1991 Bridlington Free Press obituary (also disproving a tentative 16 Feb 1996 Leeds admin lead; zero 1991 probate grant). EDITH MARY COULSON AUDIT (REQ-003, Findmypast & Cold-Skeptic Audited Dec 2026): Proven that Edith Mary Coulson's maiden surname was GERMAN (GRO Marriages Q1 1897 Bridlington Vol 9D p.501 to Henry Coulson; cross-checked by daughters Adelaide Mary Coulson Q2 1910 Bridlington 9D/364 & Lilian Coulson Q4 1919 Bridlington 9D/670, both MMN German). Primary records decisively rule Edith Mary out as Thomas/Tom Webb's biological mother: (1) she gave birth to son Harry Coulson registered in Q1 1904 (Bridlington Vol 9D p.369, MMN German), making it biologically impossible for her to also give birth on 10 June 1904; (2) she married Henry Coulson 7+ years earlier (1897) and lived continuously with him at Anchor Yard (1901–1921); (3) her original 1911 schedule fertility count (14 yrs married, 7 born alive, 5 living, 2 died) matches their exact 5 Bridlington-born Coulson children on lines 3–7, while Hull-born Tom Webb is cleanly recorded on line 8 as 'Boarder' with no edits and is absent by 1921. Exhaustive YorkshireBMD & Findmypast sweeps (1902–1906 Hull/Sculcoates/Bridlington births under Webb/Webbe/German/Coulson, 1903–1911 Yorkshire Baptisms, 1921 Census Tom/Thomas Webb, and 1933–34 BNA wedding notices) found zero matching records. Ordering the £12.50 Q4 1933 Bridlington marriage certificate (Vol 9d p.811) is now the sole decisive key to Thomas Webb's father.",
       "side": "nathan",
       "researchNextStep": {
         "badge": "£12.50 GRO Marriage",
-        "headline": "Unlock Thomas Webb’s Father (10 Jun 1904 – 17 Jan 1991 · Zero 1902–06 ERY Births)",
+        "headline": "Unlock Thomas Webb’s Father (10 Jun 1904 – 17 Jan 1991 · Edith Coulson Ruled Out)",
         "citation": "GRO Marriages Q4 1933 · WEBB Thomas & TURNER Mary A · Bridlington · Vol 9d, p.811",
-        "unlocks": "Exact life span (10 Jun 1904 – 17 Jan 1991) and all 7 children are locked, while exhaustive 1902–1906 Hull/East Riding birth checks found zero Thomas Webb births and 1921 Anchor Yard Coulsons lacked Tom Webb — this marriage cert is now the sole key to his father!"
+        "unlocks": "Exact life span (10 Jun 1904 – 17 Jan 1991), all 7 children, and the 1911 Anchor Yard check are locked (Edith Mary Coulson née German is biologically ruled out via son Harry Coulson b. Q1 1904, and zero 1902–06 Hull/ERY Webb births exist) — this £12.50 marriage cert is the sole key to his father!"
       },
       "occupation": "General Labourer (1939 Register)",
       "residences": [
@@ -2186,8 +2207,8 @@
       "generation": 5,
       "branch": "thomas",
       "relationToRoot": "Maternal 2× Great-Grandfather",
-      "lifespan": "c.1887 – aft. 1921",
-      "primaryPlace": "Waltham Terrace, Porter St, St Pauls Ave & 10 Emily St, Hull",
+      "lifespan": "c.1887–1888 – 16 Nov 1948",
+      "primaryPlace": "Waltham Terrace, Porter St, St Pauls Ave, 10 Emily St & 95 Wingfield Rd, Hull",
       "marriages": [
         {
           "spouseId": "p_alice_mears",
@@ -2195,7 +2216,7 @@
           "place": "Holy Trinity (Hull Minster), Kingston upon Hull"
         }
       ],
-      "bio": "Married Sculcoates-born Alice M Mears in Kingston upon Hull in the summer of 1910 — a union verified mathematically from GRO page 511 (where the only other couple on the register page, Charles N Plumpton and Olive M Gratrix, went on to register a child with MMN Gratrix in 1911). Fred and Alice had Eveline (1912) and Stanley (1913) in Hull. Cracked through two Holy Trinity, Hull church marriage registers! Born in Hull c.1887–88 to fisherman George William ('Harry') Turner (son of chimney sweep William Turner) and Eliza Jane Wilson (daughter of dock labourer William Edward Wilson), Fred grew up fatherless at 10 Waltham Terrace (1891) and with stepfather Henry Atkinson at 1 Porter Street (1901). Working as a coal clerk at 2 Christies Entry, Mytongate, he married Alice Maud Mears at Holy Trinity on 28 August 1910 (PE158/71 p.143). After Alice died aged just 26 in late 1913, widowed Fred worked for Hull Corporation while living with his mother and stepfather at 10 Emily Street (1921) to raise Frederick, Stanley, and Evelyn.",
+      "bio": "Born in Hull c.1887–88 to fisherman George William ('Harry') Turner (son of chimney sweep William Turner) and Eliza Jane Wilson (daughter of dock labourer William Edward Wilson), Fred grew up fatherless at 10 Waltham Terrace (1891) and with stepfather Henry Atkinson at 1 Porter Street (1901). Working as a coal clerk at 2 Christies Entry, Mytongate, he married Sculcoates-born Alice Maud Mears at Holy Trinity (Hull Minster) on 28 August 1910 (PE158/71 p.143; witnesses James Eigan and Fred's sister Lily Atkinson), welcoming Frederick Dennis (1910), Eveline (1912), and Stanley (1913). After Alice died aged just 26 in late 1913, widowed Fred worked as a Hull Corporation labourer while living with his mother and stepfather at 10 Emily Street (1921) to raise all three children. He later remarried (widow Elsie named in 1948) and died on 16 November 1948 aged 60 (of 95 Wingfield Road, Hull), with interment at Eastern Cemetery, Hull — commemorated in the Hull Daily Mail by widow Elsie, sister Lil, and daughter Eveline, son-in-law Harry, and grandchildren.",
       "events": [
         {
           "year": "1910",
@@ -2238,6 +2259,13 @@
           "type": "Census",
           "place": "10 Emily Street, Sculcoates, Hull",
           "detail": "Widower, 33, General Labourer (Hull Corp.), with Frederick (10), Stanley (7) & Evelyn (8y 11m) in Henry & Eliza Atkinson's home (RG15/23683 Sch 297)."
+        },
+        {
+          "year": "1948",
+          "date": "16 Nov 1948",
+          "type": "Death",
+          "place": "of 95 Wingfield Road, Kingston upon Hull",
+          "detail": "Died aged 60; interred at Eastern Cemetery, Hull. Five-way lock via GRO Deaths Q4 1948 Hull Vol 2A p.285 and Hull Daily Mail (18 Nov 1948, p.2, BL/0000324/19481118 art. 073) naming widow Elsie (remarriage not yet sourced), late mother Mrs Atkinson, sister Lil (cf. 1910 witness Lily Atkinson), and daughter Eveline, in-law Harry & grandchildren."
         }
       ],
       "sources": [
@@ -2255,9 +2283,19 @@
           "title": "Holy Trinity Marriage (28 Aug 1910) & 1891–1921 Hull Censuses",
           "status": "Verified",
           "citation": "PE158/71 p.143; TNA RG12/3941; RG13/4499; RG14/28679 SN 110; RG15/23683 Sch 297"
+        },
+        {
+          "title": "England & Wales Death Index",
+          "status": "Verified",
+          "citation": "GRO Deaths Q4 1948 · TURNER Fred (age 60) · Hull · Vol 2A, p.285"
+        },
+        {
+          "title": "Hull Daily Mail Death Notices (18 Nov 1948)",
+          "status": "Verified",
+          "citation": "Hull Daily Mail, Thu 18 Nov 1948, p.2 (BL/0000324/19481118, art. 073, original scan verified) — Frederick Turner (60), d. 16 Nov 1948, of 95 Wingfield-rd., husband of Elsie, son of late Mrs Atkinson, brother of Lil, 'dear dad of Eveline, in-law Harry and grandchildren'; interred Eastern Cemetery"
         }
       ],
-      "likelyTrade": "Married Alice M Mears in Kingston upon Hull in 1910 — right in the heart of Sculcoates/Hull's maritime, dockland, railway, and industrial workshops. Ordering the 1910 Hull marriage PDF (Vol 9d p.511) will confirm his exact occupation and father.",
+      "likelyTrade": "Verified across primary Hull records as a Coal Clerk (1910 Holy Trinity marriage PE158/71 p.143 & 1911 Sculcoates Census) and later a General Labourer for Hull Corporation (1921 Sculcoates Census, RG15/23683 Sch 297).",
       "side": "nathan",
       "occupation": "Coal Clerk (1910–1911); General Labourer, Hull Corporation (1921)",
       "fatherId": "p_george_william_turner",
@@ -2266,7 +2304,8 @@
         "10 Waltham Terrace, Hull (1891)",
         "1 Porter Street, Hull (1901)",
         "2 St Pauls Avenue, Sculcoates (1911)",
-        "10 Emily Street, Sculcoates (1921)"
+        "10 Emily Street, Sculcoates (1921)",
+        "95 Wingfield Road, Kingston upon Hull (d. 16 Nov 1948)"
       ]
     },
     {
@@ -23001,9 +23040,9 @@
       "branch": "thomas",
       "side": "nathan",
       "relationToRoot": "Maternal 2× Great-Grandfather",
-      "lifespan": "c.1870 – aft. 1921",
+      "lifespan": "25 Jun 1870 – aft. 1939",
       "primaryPlace": "Elvington, Swillington, Garforth & 82 Victor Street, Hull",
-      "occupation": "Railway Labourer (1891); Colliery Stoker (1901); Shipyard Worker, Earles Ship Building & Engineering Co. Hull (1921)",
+      "occupation": "Railway Labourer (1891); Colliery Stoker (1901); Shipyard Worker, Earles Ship Building & Engineering Co. Hull (1921); Fireman Engineer, Heavy Worker (1939)",
       "fatherId": "p_william_thomas_1833",
       "motherId": "p_elizabeth_brown",
       "marriages": [
@@ -23015,10 +23054,10 @@
       ],
       "otherMarriages": [
         {
-          "spouse": "Mary H (b. c.1875 Kippax, Yorks)",
+          "spouse": "Mary H Smith (b. c.1875 Kippax, Yorks)",
           "date": "bef. 1901",
           "place": "West Riding of Yorkshire",
-          "note": "First marriage recorded on 1901 Census at Hawthorn Terrace, Swillington (RG13/4432 f.138 p.23) with infant daughter Doris E (b. Woodlesford)."
+          "note": "First marriage recorded on 1901 Census at Hawthorn Terrace, Swillington (RG13/4432 f.138 p.23) with infant daughter Doris Elizabeth Thomas (b. Q2 1900 Hunslet Vol 9B p.304, MMN Smith; b. Woodlesford)."
         }
       ],
       "residences": [
@@ -23026,16 +23065,16 @@
         "10 Thomas Street, West Leeds (1891 Census — with sister Eliza & brother-in-law Fred Rotherforth)",
         "Hawthorn Terrace, Swillington, Tadcaster (1901 Census — Colliery Stoker)",
         "Garforth, Tadcaster (1910–1911 Census)",
-        "82 Victor Street, Sculcoates, Kingston upon Hull (1921 Census)"
+        "82 Victor Street, Sculcoates, Kingston upon Hull (1921 Census – 1939 Register)"
       ],
-      "bio": "Cracking Nathan's maternal Thomas surname brick wall! Born in Elvington east of York around 1870–71 to house waggoner William Thomas and dressmaker Elizabeth Brown, Herbert Charles Thomas followed Yorkshire's industrial arteries from the railways of West Leeds (1891) to the coalmines of Swillington and Garforth (where he married Lincolnshire-born Alice Clipson in Q2 1905 and welcomed son Henry Thomas on 8 March 1910) before moving to 82 Victor Street, Hull, where the 1921 Census finds him employed at the great Earles Ship Building & Engineering Co.",
+      "bio": "Cracking Nathan's maternal Thomas surname brick wall! Born on 25 June 1870 in Elvington east of York to house waggoner William Thomas and dressmaker Elizabeth Brown, Herbert Charles Thomas followed Yorkshire's industrial arteries from the railways of West Leeds (1891) to the coalmines of Swillington and Garforth (where he married Lincolnshire-born Alice Clipson in Q2 1905 and welcomed son Henry Thomas on 8 March 1910) before settling at 82 Victor Street, Hull. Employed at Earles Ship Building & Engineering Co. in 1921 and widowed on Alice's death on 17 June 1928, the 1939 Register (RG101/3166J/012/38–44) captures 69-year-old Herbert still at 82 Victor Street working as a Fireman Engineer (Heavy Worker) alongside younger sons Charles Herbert (b. 19 Dec 1919) and Stanley (b. 7 Dec 1921) and married step-daughter Edith Sanderson (née Clipson, b. 3 Feb 1904).",
       "events": [
         {
           "year": "1870",
-          "date": "c.1870–1871",
+          "date": "25 Jun 1870",
           "type": "Birth",
           "place": "Elvington, Yorkshire",
-          "detail": "Aged 0 on 1871 Elvington Census (RG10/4755 f.43 p.3), youngest son of William & Elizabeth Thomas."
+          "detail": "Exact DOB 25 Jun 1870 locked on 1939 Register (RG101/3166J/012/38), matching to the exact month across 1871 (age 0, RG10/4755 f.43 p.3) and 1921 (age 50y 11m on 19 Jun 1921)."
         },
         {
           "year": "1891",
@@ -23049,7 +23088,7 @@
           "date": "31 Mar 1901",
           "type": "Census",
           "place": "Hawthorn Terrace, Swillington, Tadcaster",
-          "detail": "Colliery stoker above ground, age 30, with 1st wife Mary H & dau Doris E (RG13/4432 f.138 p.23)."
+          "detail": "Colliery stoker above ground, age 30, with 1st wife Mary H & dau Doris Elizabeth (b. Woodlesford, GRO Q2 1900 Hunslet 9B/304 MMN Smith) (RG13/4432 f.138 p.23)."
         },
         {
           "year": "1905",
@@ -23070,14 +23109,26 @@
           "date": "19 Jun 1921",
           "type": "Census",
           "place": "82 Victor Street, Sculcoates, Hull",
-          "detail": "Age 50, b. Elvington, employed at Earles Ship Building & Engineering Co. Hull, with Alice, Henry (11y 3m) & family (RG15/23667 Sch 131)."
+          "detail": "Age 50y 11m, b. Elvington, employed at Earles Ship Building & Engineering Co. Hull (out of work), with Alice, Doris Elizabeth (21y 1m), Edith Clipson (17y 4m), William (15y 6m), Henry (11y 3m), Ethel (7y 10m) & Charles Herbert (1y 6m) (RG15/23667 Sch 131)."
+        },
+        {
+          "year": "1939",
+          "date": "29 Sep 1939",
+          "type": "Register",
+          "place": "82 Victor Street, Kingston upon Hull",
+          "detail": "DOB 25 Jun 1870, Widowed (following Alice's death 17 Jun 1928), Fireman Engineer (Heavy Worker), with sons Charles H (19 Dec 1919, Apprentice Boiler Maker) & Stanley (7 Dec 1921, Prop Yard Worker) and married step-daughter Edith Sanderson (3 Feb 1904) & Thomas B Sanderson (RG101/3166J/012/38–44 Sch 114)."
         }
       ],
       "sources": [
         {
           "title": "1921 England Census — 82 Victor Street, Hull",
           "status": "Verified",
-          "citation": "TNA RG15/23667 Sch 131 · Herbert Charles Thomas (50, b. Elvington, Earles Ship Building), Alice (41, b. Barton), Henry (11y 3m, b. Garforth)"
+          "citation": "TNA RG15/23667 Sch 131 · Herbert Charles Thomas (50y 11m, b. Elvington, Earles Ship Building), Alice (41y 6m, b. Barton), Henry (11y 3m, b. Garforth)"
+        },
+        {
+          "title": "1939 Register — 82 Victor Street, Hull",
+          "status": "Verified",
+          "citation": "TNA RG101/3166J/012/38–44 Sch 114 · Herbert C Thomas (DOB 25 Jun 1870, Widowed, Fireman Engineer Hw), with sons Charles H (GRO Q4 1919 Sculcoates 9D/388 MMN Clipson) & Stanley (GRO Q4 1921 Sculcoates 9D/377 MMN Clipson) and married step-daughter Edith Sanderson (née Clipson, m. Thomas B Sanderson Q3 1926 Sculcoates 9D/289)"
         },
         {
           "title": "GRO Birth Index of Son Henry Thomas (1910)",
@@ -23099,7 +23150,7 @@
       "branch": "thomas",
       "side": "nathan",
       "relationToRoot": "Maternal 2× Great-Grandmother",
-      "lifespan": "c.1880 – aft. 1921",
+      "lifespan": "c.1879–1880 – 17 Jun 1928",
       "primaryPlace": "Barton-upon-Humber (Lincs), Garforth & 82 Victor Street, Hull",
       "occupation": "",
       "fatherId": "p_paul_clipson",
@@ -23117,14 +23168,14 @@
         "Garforth, Tadcaster (1911 Census)",
         "82 Victor Street, Sculcoates, Hull (1921 Census)"
       ],
-      "bio": "Born in Barton-upon-Humber on the south bank of the Humber around 1880, daughter of Market Rasen-born iron driller Paul Clipson and Eliza. Crossing the Humber to Drypool, Hull as a child (1891), Alice married Elvington-born Herbert Charles Thomas in Tadcaster in Q2 1905, bore Henry Thomas in Garforth on 8 March 1910 (MMN Clipson), and raised a large family at 82 Victor Street, Hull (1921) — including daughters working at Whites Sugar Mill Ltd and son William as a North Eastern Railway lad porter.",
+      "bio": "Born in Barton-upon-Humber on the south bank of the Humber around 1879–1880 (aged 41y 6m on 19 June 1921), daughter of Market Rasen-born iron driller Paul Clipson and Eliza. Crossing the Humber to Drypool, Hull as a child (1891), Alice married Elvington-born Herbert Charles Thomas in Tadcaster in Q2 1905, bore Henry ('Harry') Thomas in Garforth on 8 March 1910 (MMN Clipson), and raised a large family at 82 Victor Street, Sculcoates, Hull — including daughters Doris Elizabeth Thomas and Edith Clipson working at Whites Sugar Mill Ltd (Williamson Street, Hull), son William as a North Eastern Railway lad porter, and younger Hull-born children Ethel (c.1913), Charles Herbert (1919), and Stanley (1921). Alice passed away peacefully on 17 June 1928 aged 48 (of 82 Victor Street, Hull) after a long and painful illness and was interred at Hedon Road Cemetery, Hull on Thursday, 21 June 1928.",
       "events": [
         {
           "year": "1880",
-          "date": "c.1880",
+          "date": "c.1879–1880",
           "type": "Birth",
           "place": "Barton-upon-Humber, Lincolnshire",
-          "detail": "Aged 41, born Barton, Lincs, on 1921 Hull Census."
+          "detail": "Aged 41y 6m (implying late 1879), born Barton, Lincs, on 1921 Hull Census; aged 48 at death in June 1928."
         },
         {
           "year": "1905",
@@ -23138,19 +23189,36 @@
           "date": "19 Jun 1921",
           "type": "Census",
           "place": "82 Victor Street, Sculcoates, Hull",
-          "detail": "Aged 41, with husband Herbert Charles Thomas, step-daughter Edith Clipson (17), Henry (11y 3m) & children (RG15/23667 Sch 131)."
+          "detail": "Aged 41y 6m, with husband Herbert Charles Thomas, step-daughter Doris Elizabeth Thomas (21y 1m), daughter Edith Clipson (17y 4m), William (15y 6m), Henry (11y 3m), Ethel (7y 10m), and Charles Herbert (1y 6m) (RG15/23667 Sch 131)."
+        },
+        {
+          "year": "1928",
+          "date": "17 Jun 1928",
+          "type": "Death",
+          "place": "of 82 Victor Street, Sculcoates, Kingston upon Hull",
+          "detail": "Died aged 48 after a long and painful illness; interred at Hedon Road Cemetery, Hull on Thursday, 21 June 1928 (cortege leaving 82 Victor Street at 2 p.m.). Confirmed by GRO Deaths Q2 1928 Sculcoates Vol 9D p.202, Hull Daily Mail (18 Jun 1928, p.10), and Herbert Charles Thomas recorded as Widowed at 82 Victor Street on the 1939 Register."
         }
       ],
       "sources": [
         {
           "title": "1921 England Census — 82 Victor Street, Hull",
           "status": "Verified",
-          "citation": "TNA RG15/23667 Sch 131 · Alice Thomas (41, b. Barton, Lincs)"
+          "citation": "TNA RG15/23667 Sch 131 · Alice Thomas (41y 6m, b. Barton, Lincs)"
         },
         {
           "title": "1881 & 1891 Censuses — Barton-upon-Humber & Drypool, Hull",
           "status": "Verified",
           "citation": "TNA RG11/3291 f.17 p.29 & RG12/3922 f.90 p.3 sch.16 · Paul & Eliza Clipson household"
+        },
+        {
+          "title": "England & Wales Death Index",
+          "status": "Verified",
+          "citation": "GRO Deaths Q2 1928 · THOMAS Alice (age 48) · Sculcoates · Vol 9D, p.202"
+        },
+        {
+          "title": "Hull Daily Mail Death Notice (18 Jun 1928) & 1939 Widower Confirmation",
+          "status": "Verified",
+          "citation": "Hull Daily Mail, Mon 18 Jun 1928, p.10 (BL/0000324/19280618, art. 090, original scan verified) — Alice (48), wife of Herbert Charles Thomas, 82 Victor-street, d. 17 Jun 1928, interred Hedon Road Cemetery 21 Jun 1928; confirmed by Herbert C Thomas listed as Widowed at 82 Victor Street on 1939 Register (RG101/3166J/012/38)"
         }
       ]
     },
@@ -23606,7 +23674,7 @@
       "branch": "thomas",
       "side": "nathan",
       "relationToRoot": "Maternal 3× Great-Grandmother",
-      "lifespan": "c.1863 – aft. 1921",
+      "lifespan": "c.1863 – bet. 1921 & Nov 1948",
       "primaryPlace": "Passage St, Waltham Terrace, Porter St & 10 Emily St, Hull",
       "occupation": "Net Worker (1891 Census)",
       "fatherId": "p_william_edward_wilson",
@@ -23632,7 +23700,7 @@
         "1 Porter Street, Sarah Anns Place, Hull (1901 Census)",
         "10 Emily Street, Sculcoates, Hull (1921 Census)"
       ],
-      "bio": "Resilient Hull dockland matriarch who stepped in across two generations of bereavement. Daughter of Hull store keeper and dock labourer William Edward Wilson and Jane E Wilson, Eliza Jane married fisherman George William ('Harry') Turner at Holy Trinity on 19 December 1883 (signing with her mark X). Widowed by age 27, she worked as a net worker while living with her parents at 10 Waltham Terrace (1891) before remarrying Hull lighterman Henry Atkinson. When her son Fred Turner was himself left widowed after Alice Maud Mears died aged 26 in 1913, Eliza and Henry took Fred and all three motherless grandchildren — Frederick, Stanley, and eight-year-old Evelyn — into their home at 10 Emily Street, Sculcoates (1921).",
+      "bio": "Resilient Hull dockland matriarch who stepped in across two generations of bereavement. Daughter of Hull store keeper and dock labourer William Edward Wilson and Jane E Wilson, Eliza Jane married fisherman George William ('Harry') Turner at Holy Trinity on 19 December 1883 (signing with her mark X). Widowed by age 27, she worked as a net worker while living with her parents at 10 Waltham Terrace (1891) before remarrying Hull lighterman Henry Atkinson. When her son Fred Turner was himself left widowed after Alice Maud Mears died aged 26 in 1913, Eliza and Henry took Fred and all three motherless grandchildren — Frederick, Stanley, and eight-year-old Evelyn — into their home at 10 Emily Street, Sculcoates (1921). Son Fred Turner's 18 November 1948 Hull Daily Mail death notice describes him as 'son of the late Mrs Atkinson', placing Eliza Jane's death between June 1921 and November 1948.",
       "events": [
         {
           "year": "1883",
@@ -23668,6 +23736,11 @@
           "title": "Holy Trinity Marriage (1883) & 1891/1901/1921 Hull Censuses",
           "status": "Verified",
           "citation": "PE158/65 p.191; TNA RG12/3941 f.123 p.5; RG13/4499 f.149 p.7; RG15/23683 Sch 297"
+        },
+        {
+          "title": "Son Fred Turner's Hull Daily Mail Notice (18 Nov 1948)",
+          "status": "Verified",
+          "citation": "Hull Daily Mail, Thu 18 Nov 1948, p.2 (BL/0000324/19481118, art. 073) — names Fred Turner as 'son of late Mrs Atkinson' (proving death before Nov 1948)"
         }
       ]
     },
@@ -34670,6 +34743,48 @@
         "art_m_1751_1804_east_meon_norgate_rogers",
         "art_m_1661_east_meon_silvester_norman",
         "art_m_photo_east_meon"
+      ]
+    },
+    {
+      "id": "art_1928_1948_alice_thomas_fred_turner_hull_notices",
+      "title": "1928–1948 Hull Daily Mail Death Notices & 1939 Register: Alice Thomas (née Clipson), Herbert C. Thomas & Fred Turner",
+      "date": "18 Jun 1928 – 18 Nov 1948",
+      "recordType": "Newspaper Death Notices & 1939 Register",
+      "category": "newspaper",
+      "branch": "thomas",
+      "side": "nathan",
+      "place": "82 Victor Street, Hedon Road Cemetery, 95 Wingfield Road & Eastern Cemetery, Kingston upon Hull",
+      "plateHeading": "Hull Daily Mail (18 Jun 1928 & 18 Nov 1948) & 1939 Register (82 Victor St)",
+      "plateExcerpt": "18 Jun 1928: Alice Thomas (48), wife of Herbert Charles Thomas, 82 Victor-street, interred Hedon-road 21 Jun · 29 Sep 1939: Herbert C Thomas (25 Jun 1870, Widowed) · 18 Nov 1948: Frederick Turner (60), of 95 Wingfield-rd., dear dad of Eveline & in-law Harry.",
+      "summary": "Original Hull Daily Mail death notices and the 1939 Register unlock both maternal 2× great-grandparent Hull death arcs: Alice Thomas (née Clipson) dying on 17 June 1928 aged 48 (of 82 Victor Street, interred Hedon Road Cemetery on 21 June 1928), widower Herbert Charles Thomas (exact DOB 25 June 1870) remaining at 82 Victor Street in 1939 with sons Charles Herbert and Stanley, and Eveline's father Fred Turner dying on 16 November 1948 aged 60 (of 95 Wingfield Road, interred Eastern Cemetery).",
+      "citation": "Hull Daily Mail, Mon 18 Jun 1928 p.10 (BL/0000324/19280618 art. 090) & Thu 18 Nov 1948 p.2 (BL/0000324/19481118 art. 073); GRO Deaths Q2 1928 Sculcoates 9D/202 & Q4 1948 Hull 2A/285; 1939 Register TNA RG101/3166J/012/38–44 Sch 114 (82 Victor St, Hull)",
+      "parsedOriginal": "HULL DAILY MAIL — MONDAY 18 JUNE 1928, PAGE 10 (BL/0000324/19280618, ART. 090)\n• 'THOMAS.—June 17th, Alice, aged 48, dearly loved wife of Herbert Charles Thomas, 82, Victor-street, who passed away peacefully after a long and painful illness patiently borne. Interred Hedon-road; cortege leaves the house at 2 p.m., Thursday.' [Buried Thu 21 Jun 1928; GRO Deaths Q2 1928 Sculcoates Vol 9D p.202]\n\n1939 REGISTER — 82 VICTOR STREET, HULL (TNA RG101/3166J/012/38–44, SCH. 114)\n• Herbert C Thomas — DOB 25 Jun 1870 · Widowed · Fireman Engineer (Heavy Worker)\n• Charles H Thomas — DOB 19 Dec 1919 · Single · Apprentice Boiler Maker [GRO Q4 1919 Sculcoates 9D/388, MMN Clipson]\n• Stanley Thomas — DOB 07 Dec 1921 · Single · Prop Yard Worker (Hw) [GRO Q4 1921 Sculcoates 9D/377, MMN Clipson; m. Winifred M Fortnum Q4 1944 Hull 9D/363]\n• Edith Sanderson — DOB 03 Feb 1904 · Married [née Clipson; m. Thomas B Sanderson Q3 1926 Sculcoates 9D/289] & Thomas B Sanderson\n\nHULL DAILY MAIL — THURSDAY 18 NOVEMBER 1948, PAGE 2 (BL/0000324/19481118, ART. 073)\n• Frederick ('Fred') Turner (aged 60) — died 16 Nov 1948, of 95 Wingfield-rd., husband of Elsie, son of late Mrs Atkinson, brother of Lil [cf. 28 Aug 1910 marriage witness Lily Atkinson], interment Eastern Cemetery [GRO Deaths Q4 1948 Hull Vol 2A p.285]\n• Eveline & Harry's tribute: 'TURNER.—Frederick, Nov. 16th, 1948, dear dad of Eveline, in-law Harry and grandchildren. Peace after suffering.'",
+      "parsedModern": "Resolves family Research Request REQ-004 (Alice Clipson's exact death date & Hedon Road burial), locks Herbert Charles Thomas's exact DOB (25 June 1870) and full sibling constellation at 82 Victor Street (including White's Sugar Mill sisters Doris & Edith and younger brothers Charles & Stanley), and confirms Fred Turner's 16 November 1948 death and Eastern Cemetery burial.",
+      "personIds": [
+        "p_alice_clipson",
+        "p_herbert_charles_thomas",
+        "p_henry_thomas",
+        "p_fred_turner",
+        "p_eveline_turner",
+        "p_eliza_jane_wilson"
+      ],
+      "topics": [
+        {
+          "label": "Alice Clipson's Exact Death (1928)",
+          "detail": "Died 17 June 1928 aged 48 (of 82 Victor Street, Hull); interred Hedon Road Cemetery on Thursday, 21 June 1928."
+        },
+        {
+          "label": "Herbert C. Thomas & 82 Victor St (1939)",
+          "detail": "Locks exact DOB 25 June 1870, widower status, Fireman Engineer trade, and verified Clipson-MMN younger sons Charles (1919) & Stanley (1921)."
+        },
+        {
+          "label": "Fred Turner's 5-Way Death Lock (1948)",
+          "detail": "Died 16 November 1948 aged 60 (of 95 Wingfield Road), linking mother late Mrs Atkinson, 1910 witness sister Lily, and daughter Eveline & son-in-law Harry."
+        }
+      ],
+      "compareIds": [
+        "art_1858_1939_thomas_clipson_turner_hull",
+        "art_1983_1995_thomas_driffield_notices"
       ]
     }
   ],
