@@ -6,7 +6,7 @@ window.RESEARCH_REQUESTS_DATA = {
     "moderationEnabled": false,
     "passcodeRequired": true
   },
-  "syncedAt": "2026-12-27T16:38:51Z",
+  "syncedAt": "2026-12-30T21:46:25Z",
   "requests": [
     {
       "id": "REQ-001",
@@ -91,6 +91,69 @@ window.RESEARCH_REQUESTS_DATA = {
       "submittedAt": "2026-12-27T11:24:41.364Z",
       "updatedAt": "2026-12-27T16:38:44Z",
       "clues": []
+    },
+    {
+      "id": "REQ-005",
+      "status": "waiting",
+      "familySide": "nathan",
+      "category": "person",
+      "title": "Do we know who his mother was",
+      "details": "Who is mother was",
+      "knownClues": "",
+      "targetType": "person",
+      "targetId": "p_thomas_webb",
+      "targetLabel": "Thomas Webb (10 Jun 1904 – 17 Jan 1991)",
+      "requesterName": "Sam",
+      "votes": 1,
+      "nathanNote": "Not yet, Mum — and we just swept the online civil birth and marriage indexes to see why his mother hasn't surfaced! Across FreeBMD (and available YorkshireBMD registers), there are no Thomas or Tom Webb births anywhere in Yorkshire or Lincolnshire in Q2–Q3 1904 (the registration window for his recorded 10 June 1904 birthday), and only four plain Thomas Webb births in the whole of England & Wales in those two quarters (none in Yorkshire). That means he was likely either born outside Yorkshire, registered under his mother's maiden surname, or recorded under a slightly different name/date. Because English marriage certificates don't list mothers, unlocking who his mother was genuinely needs paid records: first ordering his £12.50 Q4 1933 Bridlington marriage certificate (GRO Vol 9d, p.811) for his father's name (or blank line), address, church, and witnesses, then matching and ordering his £3.00 GRO 1904 digital birth image — which always names the mother and her maiden surname. Nathan also has a quick free GRO birth-index and school-register check lined up first!",
+      "resolvedLinkType": "person",
+      "resolvedLinkId": "p_thomas_webb",
+      "resolvedLinkLabel": "View Thomas Webb in Archive",
+      "submittedAt": "2026-12-28T18:05:05.657Z",
+      "updatedAt": "2026-12-28T18:42:40Z",
+      "clues": []
+    },
+    {
+      "id": "REQ-006",
+      "status": "finished",
+      "familySide": "nathan",
+      "category": "person",
+      "title": "Where is Son Luke?",
+      "details": "Where son Luke?",
+      "knownClues": "",
+      "targetType": "person",
+      "targetId": "p_samantha_thomas",
+      "targetLabel": "Samantha Jane Thomas (b. 1971)",
+      "requesterName": "Sam",
+      "votes": 1,
+      "nathanNote": "Good spot, Mum! Right now Generation 1 on the public tree only shows the starter living profiles (Nathan, Sophie, Megan, and Jack) because the website is currently open online — so our privacy rules keep living family members minimal by default and never auto-add a living relative from a web request without Nathan's direct say-so (and everyone's okay). No historical records are needed here: Nathan has your note and can add a simple name-and-relationship entry for Luke — with zero exact birthdates or private details — as soon as he checks in with you and Luke directly.",
+      "resolvedLinkType": "person",
+      "resolvedLinkId": "p_samantha_thomas",
+      "resolvedLinkLabel": "View Samantha Jane Thomas",
+      "submittedAt": "2026-12-30T20:54:43.705Z",
+      "updatedAt": "2026-12-30T21:01:49Z",
+      "clues": []
+    },
+    {
+      "id": "REQ-007",
+      "status": "finished",
+      "familySide": "nathan",
+      "category": "person",
+      "title": "Can you find all her siblings",
+      "details": "Find all her siblings",
+      "knownClues": "",
+      "targetType": "person",
+      "targetId": "p_mary_amelia_turner",
+      "targetLabel": "Mary Amelia Turner (29 Jun 1906 – 30 Aug 1964)",
+      "requesterName": "Sam",
+      "votes": 1,
+      "nathanNote": "Hi Mum — we checked all the free East Yorkshire parish and civil birth registers (St Peter's Hutton Cranswick, FreeBMD, YorkshireBMD, and the 1891–1911 censuses) for Mary Amelia Turner's brothers and sisters. On the 1911 Hutton Cranswick Census, 4-year-old Mary Amelia was the youngest of six children living with Charles Turner and Elizabeth Ann Bewell (meaning five older siblings), and there were no further Turner or Bewell births registered in Driffield in 1911–1913 before Elizabeth Ann passed away in August 1913. So far, free online registers fully confirm her older brother Charles Turner (born 6 February 1903 in Cranswick, baptised 11 March 1903 at St Peter's, Hutton Cranswick; GRO Driffield 9d/338 & YorkshireBMD DRI/36/160). They also uncovered four very strong older-sibling leads matching the family's exact move from Hutton Cranswick to Beverley and back — though we are holding them out of the permanent confirmed list until Nathan makes one quick free cross-check on the 1901/1911 census household pages and the GRO mother's-maiden-name index: Henry Edward Bewell (born early 1898, baptised 18 March 1898 at St Peter's as infant son of Elizabeth Bewell, seven months before her Oct",
+      "resolvedLinkType": "person",
+      "resolvedLinkId": "p_mary_amelia_turner",
+      "resolvedLinkLabel": "View Mary Amelia Turner",
+      "submittedAt": "2026-12-30T20:57:09.761Z",
+      "updatedAt": "2026-12-30T21:46:21Z",
+      "clues": []
     }
   ],
   "frontierVotes": {
@@ -113,7 +176,9 @@ window.RESEARCH_REQUESTS_DATA = {
     "p_m_pasqua_di_ponio": 0,
     "p_m_ralph_garfield_1734": 0,
     "p_m_ann_woolfe": 0,
+    "p_m_mary_charles": 0,
     "p_elizabeth_philo_1724": 0,
+    "p_m_mary_ann_spilsbury": 0,
     "p_m_john_chace_1737": 0
   },
   "frontierClues": {}

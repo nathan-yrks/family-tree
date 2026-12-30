@@ -17,7 +17,7 @@
     "migrationsIntro": "Tracing ancestral journeys across Britain, Europe, and the North Atlantic — from Isola del Liri & Cervaro (Italy) via Hull and Felling-on-Tyne to New York & Detroit (1923), Bromsgrove nailers via India & Fort Southwick to Bosham, Epping Forest north to Fridaythorpe, Monmouthshire's Black Mountains, Hampshire's Meon Valley, and rural Norfolk to Bridlington Bay.",
     "colophon": "Compiled from Italy’s Portale Antenati (Archivi di Stato di Frosinone & Caserta, 1809–1877), UK Censuses (1841–1921) & 1939 Register, TNA WO 363 British Army & ADM 188 Royal Navy Service Records, TNA BT 27 & NARA T715 SS Carmania Passenger Manifests, St Patrick’s RC Hull Latin Baptisms, British Newspaper Archive (1882–2002), Yorkshire, Pembrokeshire, Worcestershire, Hampshire & Norfolk Parish Registers, PCY & HMCTS National Probate Calendars, National Library of Wales Peace Petition, and Commonwealth War Graves Commission Records.",
     "generations": 14,
-    "generatedDate": "2026-12-27",
+    "generatedDate": "2026-12-30",
     "stats": {
       "totalPeople": 356,
       "nathanPeople": 156,
@@ -1646,7 +1646,7 @@
       "siblingNotes": [
         {
           "name": "Charles Turner",
-          "detail": "b. 6 Feb 1903, Cranswick; bap. 11 Mar 1903, St Peter, Hutton Cranswick (FreeREG File line 2849; GRO Births Mar 1903 Driffield Vol 9d p.338)"
+          "detail": "b. 6 Feb 1903, Cranswick; bap. 11 Mar 1903, St Peter, Hutton Cranswick (FreeREG File line 2849; GRO Births Mar 1903 Driffield Vol 9d p.338; YorkshireBMD East Riding Ref DRI/36/160 — sole 1903 Driffield Charles Turner birth)."
         }
       ],
       "occupation": "Domestic Day Girl (1921 Kilham, age 14)",
@@ -1655,7 +1655,8 @@
         "Kilham, Lowthorpe, Driffield (1921 Census — Domestic Day Girl)",
         "54a High Street, Bridlington (1939 Register)",
         "7 Jameson Road, Bridlington (d. 30 Aug 1964)"
-      ]
+      ],
+      "researchNotes": "1911 Hutton Cranswick Census (TNA RG14/28856 SN 59) records Mary Amelia (age 4) with parents Charles & Elizabeth Ann Turner and 5 elder siblings (6 children total); zero Turner or Bewell/Bowell/Bewill births occurred in Driffield district in 1911 and zero Turner births with MMN Bewell appear in FreeBMD Q3 1911–1920. Elder brother Charles Turner (b. 6 Feb 1903) is confirmed by primary parish baptism and civil indexes. Four unconfirmed elder-sibling leads are held out of verified siblings pending direct inspection of the 1911 (RG14/28856 SN 59) & 1901 (RG13/4461) census schedules and free GRO Online Birth Index (MMN: BEWELL): (1) Henry Edward Bewell (GRO Mar 1898 Driffield 9d/352; YorkshireBMD DRI/34/102; bap. 18 Mar 1898 St Peter, Hutton Cranswick FreeREG File line 2778 as illegitimate son of Elizabeth Bewell, Cranswick — 7 months before Elizabeth Ann's Oct 1898 marriage); (2) Fanny Bewell Turner (GRO Sep 1901 Beverley 9d/114; YorkshireBMD BEV/58/249 — sole Bewell+Turner marriage 1837–1930 and sole *Bewell* Turner birth nationwide, registered in Beverley right after the 1901 Beverley St Mary census); (3) Betsy Ann D Turner (GRO Sep 1899 Beverley 9d/110; YorkshireBMD BEV/56/350); and (4) William [Edward?] Turner (candidate William Edward Turner, GRO Sep 1904 Driffield 9d/371; YorkshireBMD DRI/36/459, requiring 1911 schedule & GRO MMN verification to separate from competing East Riding William Turners)."
     },
     {
       "id": "p_thomas_brigham",
@@ -17179,7 +17180,7 @@
         },
         {
           "name": "Henry Edward Bewell",
-          "detail": "b. ~1865, Cranswick (1871 Census age 6); adult baptism 18 Mar 1898 St Peter, Hutton Cranswick"
+          "detail": "b. ~1865, Cranswick (1871 Census age 6). Note: the 18 Mar 1898 St Peter, Hutton Cranswick baptism of a Henry Edward Bewell (FreeREG File line 2778) explicitly records \"Mother: Elizabeth BEWELL, Cranswick — Illegitimate son\" matching GRO Births Mar 1898 Driffield Vol 9d p.352 (DRI/34/102), NOT an adult baptism of this 1865 brother."
         }
       ],
       "events": [
