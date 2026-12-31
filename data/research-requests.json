@@ -15,11 +15,11 @@
     "acceptingRequests": true,
     "pauseReason": ""
   },
-  "syncedAt": "2026-12-31T10:30:37Z",
+  "syncedAt": "2026-12-31T11:08:55Z",
   "requests": [
     {
       "id": "REQ-001",
-      "status": "waiting",
+      "status": "finished",
       "familySide": "nathan",
       "category": "person",
       "title": "Occupation throughout his life",
@@ -30,12 +30,12 @@
       "targetLabel": "Henry Thomas (8 Mar 1910 – 18 Aug 1983)",
       "requesterName": "Sam",
       "votes": 3,
-      "nathanNote": "Great clue, Mum — and we just swept Findmypast and the Yorkshire newspaper archives as far as online records go! Confirmed on primary records: on 29 September 1939 (1939 Register original scan) Harry was a Motor Driver (Heavy Worker) living at 6 Alaska Villas, Barnsley Street, East Hull, and on the 1921 Census his older sisters Doris Elizabeth Thomas and Edith Clipson were already Sugar Workers at Whites Sugar Mill Ltd on nearby Williamson Street (~½ mile away). The Hull Daily Mail (30 October 1970) confirms White's Sugar Mills relocated from Hull to Driffield after the September 1941 Blitz (Albion Street by May 1943, Eastgate South by 1947–48, taken over by Charles Southwell & Co. in March 1969, closing in December 1970 when Harry was 60) — matching the family's memory closely! Because Driffield Times 1951–1985 isn't online, Findmypast electoral rolls stop in 1932, and Harry's 1983 / Eveline's 1986 death notices don't print his trade or street address, proving his exact jobs across his life and the Driffield house now needs paid £12.50 GRO certificates: his 1936 Hull marriage cert (Sculcoates 9d/300, pre-war job), Allan's 1960 marriage cert (Buckrose 2a/63, mid-career job), and/or",
+      "nathanNote": "Closing this one with everything primary online records can prove, Mum! On the 1939 Register (original scan), Harry was a Motor Driver (Heavy Worker) at 6 Alaska Villas, Barnsley Street, East Hull, and the 1921 Census shows his older sisters Doris and Edith already worked at White’s Sugar Mill Ltd on nearby Williamson Street. The Hull Daily Mail (30 Oct 1970) confirms White’s moved from Hull to Driffield after the Sept 1941 Blitz (Albion St by 1943, Eastgate South by 1947–48, closing Dec 1970 when Harry was 60) — fitting your memory of the job and house in Driffield! We have now swept all free archives, Findmypast, and Yorkshire newspapers; because 1951–85 Driffield Times and post-1932 electoral rolls aren’t online, going any further would require ordering paid £12.50 GRO certificates (1936 marriage, 1960 Allan’s marriage, or 1983 death cert), which stay noted on Harry’s profile.",
       "resolvedLinkType": "person",
       "resolvedLinkId": "p_henry_thomas",
       "resolvedLinkLabel": "View Henry Thomas",
       "submittedAt": "2026-12-26T14:09:57.013Z",
-      "updatedAt": "2026-12-27T16:38:48Z",
+      "updatedAt": "2026-12-31T11:08:49Z",
       "clues": []
     },
     {
@@ -103,7 +103,7 @@
     },
     {
       "id": "REQ-005",
-      "status": "waiting",
+      "status": "finished",
       "familySide": "nathan",
       "category": "person",
       "title": "Do we know who his mother was",
@@ -114,12 +114,12 @@
       "targetLabel": "Thomas Webb (10 Jun 1904 – 17 Jan 1991)",
       "requesterName": "Sam",
       "votes": 1,
-      "nathanNote": "Not yet, Mum — and we just swept the online civil birth and marriage indexes to see why his mother hasn't surfaced! Across FreeBMD (and available YorkshireBMD registers), there are no Thomas or Tom Webb births anywhere in Yorkshire or Lincolnshire in Q2–Q3 1904 (the registration window for his recorded 10 June 1904 birthday), and only four plain Thomas Webb births in the whole of England & Wales in those two quarters (none in Yorkshire). That means he was likely either born outside Yorkshire, registered under his mother's maiden surname, or recorded under a slightly different name/date. Because English marriage certificates don't list mothers, unlocking who his mother was genuinely needs paid records: first ordering his £12.50 Q4 1933 Bridlington marriage certificate (GRO Vol 9d, p.811) for his father's name (or blank line), address, church, and witnesses, then matching and ordering his £3.00 GRO 1904 digital birth image — which always names the mother and her maiden surname. Nathan also has a quick free GRO birth-index and school-register check lined up first!",
+      "nathanNote": "We have now checked every free and Findmypast record available, Mum, and hit the exact point where only paid GRO certificates can unlock his parents. Across FreeBMD, YorkshireBMD, Findmypast GRO Births (1903–05), Yorkshire Baptisms, National School Admission Registers, and the 1921 Census nationwide, there are zero Webb births in Hull, Sculcoates, or Bridlington around his 10 June 1904 birthday, no surviving Bridlington school registers online, and no 1921 Hull/East Riding match for Thomas/Tom Webb (we also ruled out a separate 1904 Hull Thomas William Coulson). That means he was likely born outside Yorkshire or registered under his mother’s maiden surname. Closing this for now — the exact paid unlock path stays pinned on Thomas’s profile: his £12.50 Q4 1933 Bridlington marriage certificate (Vol 9d p.811) followed by matching his £3.00 1904 GRO birth image, which names his mother directly.",
       "resolvedLinkType": "person",
       "resolvedLinkId": "p_thomas_webb",
-      "resolvedLinkLabel": "View Thomas Webb in Archive",
+      "resolvedLinkLabel": "View Thomas Webb",
       "submittedAt": "2026-12-28T18:05:05.657Z",
-      "updatedAt": "2026-12-28T18:42:40Z",
+      "updatedAt": "2026-12-31T11:08:52Z",
       "clues": []
     },
     {
@@ -135,12 +135,12 @@
       "targetLabel": "Samantha Jane Thomas (b. 1971)",
       "requesterName": "Sam",
       "votes": 1,
-      "nathanNote": "Good spot, Mum! Right now Generation 1 on the public tree only shows the starter living profiles (Nathan, Sophie, Megan, and Jack) because the website is currently open online — so our privacy rules keep living family members minimal by default and never auto-add a living relative from a web request without Nathan's direct say-so (and everyone's okay). No historical records are needed here: Nathan has your note and can add a simple name-and-relationship entry for Luke — with zero exact birthdates or private details — as soon as he checks in with you and Luke directly.",
+      "nathanNote": "Added him, Mum! Luke Wilson is now live on the family tree in Generation 1 right alongside Nathan and Sophie as son of Mark Anthony Wilson and Samantha Jane Thomas. To keep living family members safe on the public website, his profile shows his name and family links only (no exact birthdate or private details). Click below to see him on the tree!",
       "resolvedLinkType": "person",
-      "resolvedLinkId": "p_samantha_thomas",
-      "resolvedLinkLabel": "View Samantha Jane Thomas",
+      "resolvedLinkId": "p_luke_wilson",
+      "resolvedLinkLabel": "View Luke Wilson",
       "submittedAt": "2026-12-30T20:54:43.705Z",
-      "updatedAt": "2026-12-30T21:01:49Z",
+      "updatedAt": "2026-12-31T11:08:45Z",
       "clues": []
     },
     {
@@ -156,12 +156,12 @@
       "targetLabel": "Mary Amelia Turner (29 Jun 1906 – 30 Aug 1964)",
       "requesterName": "Sam",
       "votes": 1,
-      "nathanNote": "Hi Mum — we checked all the free East Yorkshire parish and civil birth registers (St Peter's Hutton Cranswick, FreeBMD, YorkshireBMD, and the 1891–1911 censuses) for Mary Amelia Turner's brothers and sisters. On the 1911 Hutton Cranswick Census, 4-year-old Mary Amelia was the youngest of six children living with Charles Turner and Elizabeth Ann Bewell (meaning five older siblings), and there were no further Turner or Bewell births registered in Driffield in 1911–1913 before Elizabeth Ann passed away in August 1913. So far, free online registers fully confirm her older brother Charles Turner (born 6 February 1903 in Cranswick, baptised 11 March 1903 at St Peter's, Hutton Cranswick; GRO Driffield 9d/338 & YorkshireBMD DRI/36/160). They also uncovered four very strong older-sibling leads matching the family's exact move from Hutton Cranswick to Beverley and back — though we are holding them out of the permanent confirmed list until Nathan makes one quick free cross-check on the 1901/1911 census household pages and the GRO mother's-maiden-name index: Henry Edward Bewell (born early 1898, baptised 18 March 1898 at St Peter's as infant son of Elizabeth Bewell, seven months before her Oct",
+      "nathanNote": "Found them all, Mum — and the original 1911 Census image held a surprise! Elizabeth Ann signed it declaring 7 children born alive and all 7 still living, proving Mary Amelia was the youngest of SEVEN (six older brothers and sisters): (1) Elizabeth Davison Bewell (b. 8 Apr 1896 Cranswick, raised partly with her Bewell grandparents, m. Mark Jordan 1921, lived in Carnaby, d. 1987); (2) Henry Edward Bewell (b. early 1898, bap. 18 Mar 1898 Cranswick; with the family in 1901 & 1911); (3) Betsy Ann Dorothy \"Dorothy\" Turner (b. 10 Aug 1899 Beverley, m. Arthur Edmond 1921, lived in Bempton, d. 1974); (4) Fanny Bewell Turner (b. 19 Jul 1901 Beverley, domestic servant in Bridlington 1921); (5) Charles \"Charles Harry\" Turner (b. 6 Feb 1903 Cranswick, horseman in Bempton 1939, d. 1976); and (6) William Edward Turner (b. 1 Jun 1904 Cranswick, m. Lucy Pudsey 1937, farm labourer in Bempton 1939, d. 1985). After being orphaned in 1911–13, Dorothy, Charles & William all settled together in Bempton right beside Bridlington — all six verified siblings are now on Mary Amelia’s profile!",
       "resolvedLinkType": "person",
       "resolvedLinkId": "p_mary_amelia_turner",
       "resolvedLinkLabel": "View Mary Amelia Turner",
       "submittedAt": "2026-12-30T20:57:09.761Z",
-      "updatedAt": "2026-12-30T21:46:21Z",
+      "updatedAt": "2026-12-31T11:08:47Z",
       "clues": []
     }
   ],

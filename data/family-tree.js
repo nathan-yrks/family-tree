@@ -18,10 +18,10 @@ window.FAMILY_DATA = {
     "migrationsIntro": "Tracing ancestral journeys across Britain, Europe, and the North Atlantic — from Isola del Liri & Cervaro (Italy) via Hull and Felling-on-Tyne to New York & Detroit (1923), Bromsgrove nailers via India & Fort Southwick to Bosham, Epping Forest north to Fridaythorpe, Monmouthshire's Black Mountains, Hampshire's Meon Valley, and rural Norfolk to Bridlington Bay.",
     "colophon": "Compiled from Italy’s Portale Antenati (Archivi di Stato di Frosinone & Caserta, 1809–1877), UK Censuses (1841–1921) & 1939 Register, TNA WO 363 British Army & ADM 188 Royal Navy Service Records, TNA BT 27 & NARA T715 SS Carmania Passenger Manifests, St Patrick’s RC Hull Latin Baptisms, British Newspaper Archive (1882–2002), Yorkshire, Pembrokeshire, Worcestershire, Hampshire & Norfolk Parish Registers, PCY & HMCTS National Probate Calendars, National Library of Wales Peace Petition, and Commonwealth War Graves Commission Records.",
     "generations": 14,
-    "generatedDate": "2026-12-30",
+    "generatedDate": "2026-12-31",
     "stats": {
-      "totalPeople": 356,
-      "nathanPeople": 156,
+      "totalPeople": 357,
+      "nathanPeople": 157,
       "meganPeople": 200,
       "maxGenerations": 14,
       "nathanGenerations": 14,
@@ -241,6 +241,28 @@ window.FAMILY_DATA = {
           "title": "Family Record",
           "status": "Verified",
           "citation": "Immediate family record"
+        }
+      ],
+      "side": "nathan"
+    },
+    {
+      "id": "p_luke_wilson",
+      "name": "Luke Wilson",
+      "sex": "M",
+      "generation": 1,
+      "branch": "root",
+      "relationToRoot": "Brother",
+      "lifespan": "Living",
+      "primaryPlace": "Yorkshire",
+      "fatherId": "p_mark_wilson",
+      "motherId": "p_samantha_thomas",
+      "bio": "Brother of Nathan Mark Wilson and Sophie Wilson, son of Mark Anthony Wilson and Samantha Jane Thomas, sharing the same four Buckrose, East Yorkshire, and Norfolk ancestral branches.",
+      "events": [],
+      "sources": [
+        {
+          "title": "Family Record",
+          "status": "Verified",
+          "citation": "Immediate family record (living relative — private details omitted)"
         }
       ],
       "side": "nathan"
@@ -1514,7 +1536,7 @@ window.FAMILY_DATA = {
           "citation": "TNA RG14/28893 SN 171 (original schedule GBC/1911/RG14/28893/0343 verified) · Tom Webb, age 6, Boarder, b. Hull (with Henry & Edith Mary Coulson [née German, m. Q1 1897 Bridlington 9D/501; 7 born / 5 living = exact 5 Bridlington Coulson children incl. Harry Coulson b. Q1 1904 Bridlington 9D/369 MMN German, biologically ruling Edith out as mother of 10 Jun 1904 Thomas Webb]; absent from Coulsons' 1921 household RG15/23865 Sch 152)"
         }
       ],
-      "researchNotes": "Verified Archive Correction (Dec 2026): Retired stale pre-1939 candidate death (GRO Jun 1975 Scarborough Vol 2 p.2399, DOB 3 Mar 1909) and Q1 1909 Rotherham birth — disproved by exact 10 Jun 1904 DOB match on GRO Deaths Q1 1991 Bridlington Vol 7 p.227 Reg 191 and the 24 Jan 1991 Bridlington Free Press obituary (also disproving a tentative 16 Feb 1996 Leeds admin lead; zero 1991 probate grant). EDITH MARY COULSON AUDIT (REQ-003, Findmypast & Cold-Skeptic Audited Dec 2026): Proven that Edith Mary Coulson's maiden surname was GERMAN (GRO Marriages Q1 1897 Bridlington Vol 9D p.501 to Henry Coulson; cross-checked by daughters Adelaide Mary Coulson Q2 1910 Bridlington 9D/364 & Lilian Coulson Q4 1919 Bridlington 9D/670, both MMN German). Primary records decisively rule Edith Mary out as Thomas/Tom Webb's biological mother: (1) she gave birth to son Harry Coulson registered in Q1 1904 (Bridlington Vol 9D p.369, MMN German), making it biologically impossible for her to also give birth on 10 June 1904; (2) she married Henry Coulson 7+ years earlier (1897) and lived continuously with him at Anchor Yard (1901–1921); (3) her original 1911 schedule fertility count (14 yrs married, 7 born alive, 5 living, 2 died) matches their exact 5 Bridlington-born Coulson children on lines 3–7, while Hull-born Tom Webb is cleanly recorded on line 8 as 'Boarder' with no edits and is absent by 1921. Exhaustive YorkshireBMD & Findmypast sweeps (1902–1906 Hull/Sculcoates/Bridlington births under Webb/Webbe/German/Coulson, 1903–1911 Yorkshire Baptisms, 1921 Census Tom/Thomas Webb, and 1933–34 BNA wedding notices) found zero matching records. Ordering the £12.50 Q4 1933 Bridlington marriage certificate (Vol 9d p.811) is now the sole decisive key to Thomas Webb's father.",
+      "researchNotes": "Verified Archive Correction (Dec 2026): Retired stale pre-1939 candidate death (GRO Jun 1975 Scarborough Vol 2 p.2399, DOB 3 Mar 1909) and Q1 1909 Rotherham birth — disproved by exact 10 Jun 1904 DOB match on GRO Deaths Q1 1991 Bridlington Vol 7 p.227 Reg 191 and the 24 Jan 1991 Bridlington Free Press obituary (also disproving a tentative 16 Feb 1996 Leeds admin lead; zero 1991 probate grant). EDITH MARY COULSON AUDIT (REQ-003, Findmypast & Cold-Skeptic Audited Dec 2026): Proven that Edith Mary Coulson's maiden surname was GERMAN (GRO Marriages Q1 1897 Bridlington Vol 9D p.501 to Henry Coulson; cross-checked by daughters Adelaide Mary Coulson Q2 1910 Bridlington 9D/364 & Lilian Coulson Q4 1919 Bridlington 9D/670, both MMN German). Primary records decisively rule Edith Mary out as Thomas/Tom Webb's biological mother: (1) she gave birth to son Harry Coulson registered in Q1 1904 (Bridlington Vol 9D p.369, MMN German), making it biologically impossible for her to also give birth on 10 June 1904; (2) she married Henry Coulson 7+ years earlier (1897) and lived continuously with him at Anchor Yard (1901–1921); (3) her original 1911 schedule fertility count (14 yrs married, 7 born alive, 5 living, 2 died) matches their exact 5 Bridlington-born Coulson children on lines 3–7, while Hull-born Tom Webb is cleanly recorded on line 8 as 'Boarder' with no edits and is absent by 1921. Exhaustive YorkshireBMD & Findmypast sweeps (1902–1906 Hull/Sculcoates/Bridlington births under Webb/Webbe/German/Coulson, 1903–1911 Yorkshire Baptisms, 1921 Census Tom/Thomas Webb, and 1933–34 BNA wedding notices) found zero matching records. Ordering the £12.50 Q4 1933 Bridlington marriage certificate (Vol 9d p.811) is now the sole decisive key to Thomas Webb's father. FINDMYPAST FULL EXHAUSTION SWEEP (REQ-005, 31 Dec 2026): National School Admission Registers & Log-Books 1870–1914 returned 0 matches for Thomas/Tom Webb in Hull or Bridlington (Bridlington schools un-digitised online); 1921 Census returned 0 matches for Thomas/Tom Webb (b. ~1904) in East Riding, Yorkshire, or born Hull nationwide; GRO Births 1837–2006 returned 0 Webb births (any first name, 1903–1905) in Hull, Sculcoates, or Bridlington; and Q1 1904 Hull Thomas William Coulson was confirmed a distinct boy living with parents Thomas William & Ada Coulson at 14/19 Wassand St, Hull on both the 1911 (RG14/28795 SN 5) and 1921 (RG15/23807 SN 393) Censuses. All free & Findmypast online avenues are now fully exhausted; unlocking his mother requires the £12.50 Q4 1933 Bridlington marriage certificate (Vol 9d p.811) followed by matching his £3.00 1904 GRO digital birth image.",
       "side": "nathan",
       "researchNextStep": {
         "badge": "£12.50 GRO Marriage",
@@ -1545,7 +1567,7 @@ window.FAMILY_DATA = {
           "place": "Bridlington, East Riding of Yorkshire"
         }
       ],
-      "bio": "Born on 29 June 1906 in Hutton (Hutton Cranswick, Driffield district) and baptised on 12 August 1906 at St Peter's, Hutton Cranswick, daughter of labourer Charles Turner and Cranswick native Elizabeth Ann Bewell (who wed at St Peter's on 16 October 1898). Her childhood was marked by stark tragedy: her father Charles was buried on 8 October 1911 aged 44 when Mary Amelia was five, her mother Elizabeth Ann was buried on 29 August 1913 aged 41 when she was seven, and her maternal grandmother Elizabeth Davison Bewell died eight months later in April 1914. Enumerated aged 4 with parents and five siblings on the 1911 Hutton Cranswick Census (RG14/28856 SN 59) and at age 14y 3m as a 'Domestic Day Girl' in Kilham (1921 Census, RG15/23860 Sch 8), she married Thomas Webb in Bridlington in late 1933 and built a devoted seven-child family of her own (David, Rosemary, June, Joyce, Nancy, Jean, and Dorothy). She passed away on 30 August 1964 aged 58 (of 7 Jameson Road, Bridlington), resting at Brigham's Chapel of Repose prior to her funeral service at Bridlington Priory Church on 2 September 1964.",
+      "bio": "Born on 29 June 1906 in Hutton (Hutton Cranswick, Driffield district) and baptised on 12 August 1906 at St Peter's, Hutton Cranswick — the youngest of seven children (six older brothers and sisters) declared living by mother Elizabeth Ann Bewell on the signed 1911 Census return (with labourer Charles Turner, whom Elizabeth Ann wed at St Peter's on 16 October 1898). Her childhood was marked by stark tragedy: Charles (recorded with a 'Weak heart' in April 1911) was buried on 8 October 1911 aged 44 when Mary Amelia was five, her mother Elizabeth Ann was buried on 29 August 1913 aged 41 when she was seven, and her maternal grandmother Elizabeth Davison Bewell died eight months later in April 1914. Enumerated aged 4 with parents and five siblings at Hutton Cranswick on the 1911 Census (RG14/28856 SN 59) and aged 14y 3m as a 'Domestic Day Girl' in Kilham (1921 Census, RG15/23860 Sch 8), she settled near her siblings who clustered around Bempton, Carnaby, and Bridlington. She married Thomas Webb in Bridlington in late 1933 and built a devoted seven-child family of her own (David, Rosemary, June, Joyce, Nancy, Jean, and Dorothy), passing away on 30 August 1964 aged 58 (of 7 Jameson Road, Bridlington) before her funeral service at Bridlington Priory Church on 2 September 1964.",
       "events": [
         {
           "year": "1906",
@@ -1639,6 +1661,21 @@ window.FAMILY_DATA = {
           "title": "Hull Daily Mail Death Notices (31 Aug 1964, p.2)",
           "status": "Verified",
           "citation": "Hull Daily Mail, 31 Aug 1964, p.2 (BL/0000324/19640831) — Mary Amelia Webb, d. 30 Aug 1964, 7 Jameson Road, Bridlington, service Bridlington Priory; names husband Thomas & all 7 children (David, Rosemary, June, Joyce, Nancy, Jean, Dorothy)"
+        },
+        {
+          "title": "1901 Beverley St Mary & Hutton Cranswick Censuses",
+          "status": "Verified",
+          "citation": "TNA RG13/4461 f.50 p.9 & late enumerator addendum f.54 p.17 sch.64 (Duncunn Yard, Walkergate, Beverley — Charles & Elizabeth Ann Turner + Elizabeth 5, Henry Edward 3, Betsey Ann Dorothy 1); TNA RG13/4518 f.23 p.11 sch.87 (Main St, Hutton Cranswick — Henry & Elizabeth Davey Bewell + grandchild Elizabeth Davison Bewell 4)"
+        },
+        {
+          "title": "St Mary, Beverley & St Peter, Hutton Cranswick Sibling Baptisms",
+          "status": "Verified",
+          "citation": "St Peter, Hutton Cranswick PE 72/8 p.48 (Henry Edward Bewell, 18 Mar 1898) & p.56 (Charles Turner, 11 Mar 1903); St Mary, Beverley E-PE1-11 p.190 (Betsy Ann Dorothy Turner, b. 10 Aug / bap. 11 Oct 1899) & p.210 ('Annie Bewell Turner' [Fanny], b. 19 Jul / bap. 22 Aug 1901)"
+        },
+        {
+          "title": "1939 Register — Bempton & Carnaby Sibling Cluster",
+          "status": "Verified",
+          "citation": "TNA RG101/3191J/011/29 (Elizabeth D Jordan, Carnaby, DOB 8 Apr 1896); RG101/3191G/007/8 (Dorothy [Betsy Ann] Edmond, Bempton, DOB 10 Aug 1899); RG101/3191G/009/1 (Charles H Turner, Bempton, DOB 6 Feb 1903); RG101/3191G/013/9 (William E Turner, Bempton, DOB 1 Jun 1904)"
         }
       ],
       "side": "nathan",
@@ -1646,8 +1683,28 @@ window.FAMILY_DATA = {
       "motherId": "p_elizabeth_ann_bewell",
       "siblingNotes": [
         {
-          "name": "Charles Turner",
-          "detail": "b. 6 Feb 1903, Cranswick; bap. 11 Mar 1903, St Peter, Hutton Cranswick (FreeREG File line 2849; GRO Births Mar 1903 Driffield Vol 9d p.338; YorkshireBMD East Riding Ref DRI/36/160 — sole 1903 Driffield Charles Turner birth)."
+          "name": "Elizabeth Davison Bewell (later Jordan)",
+          "detail": "b. 8 Apr 1896, Hutton Cranswick (GRO Births Q2 1896 Driffield Vol 9d p.343, MMN blank); eldest child of Elizabeth Ann Bewell (born before her Oct 1898 wedding; biological paternity unrecorded). Double-enumerated in 1901 with maternal grandparents Henry & Elizabeth Davison Bewell in Hutton Cranswick (RG13/4518 f.23 p.11 sch.87) and on Charles Turner's late Beverley St Mary addendum (RG13/4461 f.54 p.17 sch.64, age 5), accounting for the 7th living child on Elizabeth Ann's 1911 return (RG14/28856 SN 59). Married Mark Jordan Q4 1921 (Bridlington Vol 9d p.780); 1939 Register at Ford Brigg Cottages, Carnaby (RG101/3191J/011/29, DOB 8 Apr 1896); d. Q3 1987, Bridlington (Vol 7 p.240, indexed as Elizabeth Davidson Jordan with 1-yr DOB slip 8 Apr 1897)."
+        },
+        {
+          "name": "Henry Edward Bewell",
+          "detail": "b. early 1898, Cranswick (GRO Births Q1 1898 Driffield Vol 9d p.352, MMN blank; YorkshireBMD DRI/34/102); bap. 18 Mar 1898, St Peter, Hutton Cranswick (PE 72/8 p.48; FreeREG line 2778 — Mother: Elizabeth Bewell, Father blank; born 7 months before Elizabeth Ann's Oct 1898 wedding, biological paternity unrecorded). Raised in Charles & Elizabeth Ann Turner's household on both the 1901 Beverley St Mary addendum (RG13/4461 f.54 p.17, age 3) and 1911 Hutton Cranswick Census (RG14/28856 SN 59, age 13, b. Driffield). Post-1911 fate open (distinct from his 1904 Leeds first cousin Henry Edward Bewell, b. 19 Jun 1904, d. 1975)."
+        },
+        {
+          "name": "Betsy Ann Dorothy ('Dorothy') Turner (later Edmond)",
+          "detail": "b. 10 Aug 1899, Beverley; bap. 11 Oct 1899, St Mary, Beverley (E-PE1-11 p.190, parents Charles & Elizabeth Ann; GRO Births Q3 1899 Beverley Vol 9d p.110; YorkshireBMD BEV/56/350). Enumerated on 1901 Beverley addendum (age 1) and 1911 Hutton Cranswick Census (age 11). Married cowman Arthur Ernest Edmond Q3 1921 (Bridlington Vol 9d p.857); 1939 Register at 12 School Lane, Bempton (RG101/3191G/007/8, 'Dorothy (Betsy Ann) Edmond', DOB 10 Aug 1899 — in the same village as brothers Charles & William); d. Q1 1974, Buckrose (Vol 2a p.27, DOB 10 Aug 1899)."
+        },
+        {
+          "name": "Fanny Bewell Turner",
+          "detail": "b. 19 Jul 1901, Beverley (GRO Births Q3 1901 Beverley Vol 9d p.114, MMN Bewell; YorkshireBMD BEV/58/249); bap. 22 Aug 1901, St Mary, Beverley under clerk variant 'Annie Bewell Turner' (E-PE1-11 p.210, parents Charles & Elizabeth Ann). Enumerated 1911 Hutton Cranswick (age 9) and 1921 Census as general domestic servant at 17 Pembroke Terrace, Bridlington (RG15/23872 SN 332, age 19y 11m to the exact day). (Probable Q3 1922 Bridlington marriage to Thomas Tunnicliffe [9d/775] held in Research Notes pending marriage register check.)"
+        },
+        {
+          "name": "Charles ('Charles Harry') Turner",
+          "detail": "b. 6 Feb 1903, Cranswick; bap. 11 Mar 1903, St Peter, Hutton Cranswick (PE 72/8 p.56; FreeREG line 2849; GRO Births Q1 1903 Driffield Vol 9d p.338, MMN Bewell; YorkshireBMD DRI/36/160). Enumerated 1911 Hutton Cranswick (age 8); 1939 Register single Horseman at Wandale, Bempton (RG101/3191G/009/1, 'Charles H Turner', DOB 6 Feb 1903 — right beside sister Dorothy & brother William); d. Q1 1976, Bridlington (Vol 7 p.0306, 'Charles Harry Turner', DOB 6 Feb 1903)."
+        },
+        {
+          "name": "William Edward ('Edward') Turner",
+          "detail": "b. 1 Jun 1904, Hutton Cranswick (GRO Births Q3 1904 Driffield Vol 9d p.371, MMN Bewell; YorkshireBMD DRI/36/459 — June birth registered in Q3 within the 42-day window). Enumerated 1911 Hutton Cranswick (age 6) and 1921 Census as 'Edward Turner', Horseman at Ruston Parva (RG15/23848 SN 174, age 17y 1m, b. H Cranswick). Married Lucy M Pudsey Q4 1937 (Buckrose Vol 9d p.220); 1939 Register farm labourer at Bempton Barn, Bempton (RG101/3191G/013/9, DOB 1 Jun 1904); d. Q1 1985, Bridlington (Vol 7 p.245, DOB 1 Jun 1904)."
         }
       ],
       "occupation": "Domestic Day Girl (1921 Kilham, age 14)",
@@ -1657,7 +1714,7 @@ window.FAMILY_DATA = {
         "54a High Street, Bridlington (1939 Register)",
         "7 Jameson Road, Bridlington (d. 30 Aug 1964)"
       ],
-      "researchNotes": "1911 Hutton Cranswick Census (TNA RG14/28856 SN 59) records Mary Amelia (age 4) with parents Charles & Elizabeth Ann Turner and 5 elder siblings (6 children total); zero Turner or Bewell/Bowell/Bewill births occurred in Driffield district in 1911 and zero Turner births with MMN Bewell appear in FreeBMD Q3 1911–1920. Elder brother Charles Turner (b. 6 Feb 1903) is confirmed by primary parish baptism and civil indexes. Four unconfirmed elder-sibling leads are held out of verified siblings pending direct inspection of the 1911 (RG14/28856 SN 59) & 1901 (RG13/4461) census schedules and free GRO Online Birth Index (MMN: BEWELL): (1) Henry Edward Bewell (GRO Mar 1898 Driffield 9d/352; YorkshireBMD DRI/34/102; bap. 18 Mar 1898 St Peter, Hutton Cranswick FreeREG File line 2778 as illegitimate son of Elizabeth Bewell, Cranswick — 7 months before Elizabeth Ann's Oct 1898 marriage); (2) Fanny Bewell Turner (GRO Sep 1901 Beverley 9d/114; YorkshireBMD BEV/58/249 — sole Bewell+Turner marriage 1837–1930 and sole *Bewell* Turner birth nationwide, registered in Beverley right after the 1901 Beverley St Mary census); (3) Betsy Ann D Turner (GRO Sep 1899 Beverley 9d/110; YorkshireBMD BEV/56/350); and (4) William [Edward?] Turner (candidate William Edward Turner, GRO Sep 1904 Driffield 9d/371; YorkshireBMD DRI/36/459, requiring 1911 schedule & GRO MMN verification to separate from competing East Riding William Turners)."
+      "researchNotes": "Findmypast Primary Sweep & Cold-Skeptic Audit (31 Dec 2026 — REQ-007): Original 1911 Hutton Cranswick Census image (TNA RG14/28856 SN 59, signed by Elizabeth Ann Turner) proves 7 children born alive, 7 still living, 0 died through 2 Apr 1911 (and FreeBMD/YorkshireBMD confirm 0 Driffield Turner/Bewell/Bowell/Bewill births 1911–1913). All 6 older siblings are now PROVEN and archived in siblingNotes (with biological paternity of pre-marital children Elizabeth Davison Bewell [1896] and Henry Edward Bewell [1898] strictly noted as unrecorded). Three secondary leads remain HELD out of verified fields per Cold-Skeptic audit: (1) Fanny Bewell Turner -> Q3 1922 Bridlington marriage to Thomas Tunnicliffe (9d/775), 1939 48 Marton Rd Bridlington (RG101/3174G/017/32, mis-transcribed DOB 10 Jul 1923), and Q1 1977 Beverley death (7/0007, DOB 19 Jul 1900 — 1-yr slip) await marriage register verification for father Charles Turner; (2) Charles Turner 1921 Wetwang cowman candidate (RG15/23857 SN 51, age 18y 2m, b. Nafferton) held for age/parish check; (3) Henry Edward Bewell (b. 1898) post-1911 fate remains open (cleanly separated from 1904 Leeds cousin Henry Edward Bewell)."
     },
     {
       "id": "p_thomas_brigham",
@@ -17060,7 +17117,7 @@ window.FAMILY_DATA = {
           "place": "St Peter, Hutton Cranswick, East Riding of Yorkshire"
         }
       ],
-      "bio": "Agricultural labourer of Hutton Cranswick on the edge of the Yorkshire Wolds, son of labourer William Turner. On 16 October 1898 he married Cranswick native Elizabeth Ann Bewell at St Peter's Church, Hutton Cranswick (recorded aged 28, bachelor). Together they had at least two children baptised at St Peter's — Charles (born 6 February 1903, Cranswick) and Mary Amelia (born 29 June 1906, Hutton). Tragically, Charles died young and was buried at St Peter's on 8 October 1911 aged 44 (abode: Hutton), leaving five-year-old Mary Amelia fatherless; his widow Elizabeth Ann followed less than two years later. Original Fridaythorpe church records lock his exact baptism to 18 November 1868 (PE 49/3 p.81) as son of Epping, Essex-born agricultural labourer William Turner and Fridaythorpe native Mary Lakes (married 13 July 1863) — confirmed across the 1871/1881 Sellers Row, Fridaythorpe, 1901 Beverley St Mary, and 1911 Hutton Cranswick Censuses.",
+      "bio": "Agricultural labourer of Hutton Cranswick on the edge of the Yorkshire Wolds, son of Epping, Essex-born labourer William Turner and Fridaythorpe native Mary Lakes (married 13 July 1863; Charles baptised 18 November 1868 at Fridaythorpe, PE 49/3 p.81). On 16 October 1898 he married Cranswick native Elizabeth Ann Bewell at St Peter's Church, Hutton Cranswick (recorded aged 28, bachelor). After a spell in Beverley St Mary (Duncunn Yard, Walkergate on the 1901 Census, where daughters Betsy Ann Dorothy [1899] and Fanny Bewell [1901] were baptised at St Mary's), they returned to Hutton Cranswick, where Charles (1903), William Edward (1904), and Mary Amelia (1906) were born alongside Elizabeth Ann's two older children Elizabeth Davison Bewell (1896) and Henry Edward Bewell (1898). On the original 2 April 1911 Hutton Cranswick Census schedule (RG14/28856 SN 59), Charles was recorded aged 44, 'Not working' with the infirmity note 'Weak heart'. Six months later he died young and was buried at St Peter's on 8 October 1911 aged 44 (abode: Hutton), leaving five-year-old Mary Amelia fatherless; his widow Elizabeth Ann followed less than two years later.",
       "siblingNotes": [],
       "events": [
         {
@@ -17110,7 +17167,14 @@ window.FAMILY_DATA = {
           "date": "2 Apr 1911",
           "type": "Census",
           "place": "Hutton Cranswick, Driffield",
-          "detail": "Age 44, Farm worker, b. Fridaythorpe, with Elizabeth Ann & 6 children (RG14/28856 SN 59)."
+          "detail": "Age 44, Farm Worker ('Not working'), Infirmity: 'Weak heart', b. Fridaythorpe, with wife Elizabeth Ann and 6 children at home (RG14/28856 SN 59; 7 children living declared)."
+        },
+        {
+          "year": "1901",
+          "date": "31 Mar 1901",
+          "type": "Census",
+          "place": "Duncunn Yard, Walkergate, Beverley St Mary",
+          "detail": "Age 33, Farm labourer, b. Fridaythorpe, with wife Elizabeth Ann (29) and 3 children added on the enumerator's late addendum (Elizabeth 5, Henry Edward 3, Betsey Ann Dorothy 1; RG13/4461 f.50 p.9 & f.54 p.17 sch.64)."
         }
       ],
       "sources": [
@@ -17169,7 +17233,7 @@ window.FAMILY_DATA = {
           "place": "St Peter, Hutton Cranswick, East Riding of Yorkshire"
         }
       ],
-      "bio": "Born in the summer of 1872 in Hutton Cranswick (Driffield registration district), youngest daughter of Bridlington-born farm labourer Henry (John Henry) Bewell and Tibthorpe-born Elizabeth Davison. After her marriage to labourer Charles Turner at St Peter's, Hutton Cranswick on 16 October 1898, she raised Charles (1903) and Mary Amelia (1906) between Cranswick and Hutton. Widowed in October 1911, Elizabeth Ann herself died less than two years later and was buried at St Peter's on 29 August 1913 aged just 41 — leaving seven-year-old Mary Amelia an orphan.",
+      "bio": "Born in the summer of 1872 in Hutton Cranswick (Driffield registration district), youngest daughter of Bridlington-born farm labourer Henry (John Henry) Bewell and Tibthorpe-born Elizabeth Davison. Before her marriage to labourer Charles Turner at St Peter's, Hutton Cranswick on 16 October 1898, she bore Elizabeth Davison Bewell (8 April 1896) and Henry Edward Bewell (baptised 18 March 1898); after the wedding, she and Charles raised all seven children between Beverley St Mary (1901) and Hutton Cranswick — adding Betsy Ann Dorothy (1899), Fanny Bewell (1901), Charles (1903), William Edward (1904), and Mary Amelia (1906). On the signed 2 April 1911 Census return (RG14/28856 SN 59), Elizabeth Ann declared 7 children born alive and all 7 still living. Widowed in October 1911, she died less than two years later and was buried at St Peter's on 29 August 1913 aged just 41 — leaving seven-year-old Mary Amelia an orphan.",
       "siblingNotes": [
         {
           "name": "Mary Jane Bewell",
@@ -17212,6 +17276,13 @@ window.FAMILY_DATA = {
           "type": "Burial",
           "place": "St Peter, Hutton Cranswick, East Riding of Yorkshire",
           "detail": "Buried aged 41, abode Cranswick, less than two years after husband Charles Turner."
+        },
+        {
+          "year": "1911",
+          "date": "2 Apr 1911",
+          "type": "Census",
+          "place": "Hutton Cranswick, Driffield",
+          "detail": "Age 38, signed schedule declaring 12 years married, 7 children born alive, 7 still living, 0 died (6 children at home + eldest daughter Elizabeth Davison Bewell; RG14/28856 SN 59)."
         }
       ],
       "sources": [

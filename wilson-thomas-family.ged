@@ -3573,6 +3573,11 @@
 1 SEX F
 1 FAMS @F181@
 1 NOTE Ann Lewis of St Mary's, Haverfordwest who married James Beynon (Baynon) by banns at St Mary, Haverfordwest on 23 August 1791 (p. 87) and baptised son John Beynon there on 16 May 1795 (GBPRS/WAL/4234772/00075).
+0 @I357@ INDI
+1 NAME Luke /Wilson/
+1 SEX M
+1 FAMC @F1@
+1 NOTE Brother of Nathan Mark Wilson and Sophie Wilson, son of Mark Anthony Wilson and Samantha Jane Thomas, sharing the same four Buckrose, East Yorkshire, and Norfolk ancestral branches.
 0 @F1@ FAM
 1 HUSB @I3@
 1 WIFE @I5@
@@ -3581,6 +3586,7 @@
 2 PLAC All Saints Church, Driffield, East Riding of Yorkshire
 1 CHIL @I1@
 1 CHIL @I2@
+1 CHIL @I357@
 0 @F2@ FAM
 1 HUSB @I6@
 1 WIFE @I7@
