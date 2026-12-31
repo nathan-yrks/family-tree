@@ -2,33 +2,33 @@
   "meta": {
     "title": "The Wilson & Garfield Family Archive",
     "bookTitle": "The Wilson & Garfield Family Archive",
-    "subtitle": "Fourteen verified generations uniting Nathan Mark Wilson's East Yorkshire, Epping Essex, North Sea & 1680 Norfolk heritage with Megan Rose Wilson (née Garfield)'s 1661 Hampshire, 1670 Welsh, 1734 Worcestershire, 1725 Italian Lazio & Yorkshire roots (1661 – Present)",
-    "bookSubtitle": "Fourteen verified generations uniting Nathan Mark Wilson’s East Yorkshire, Elvington, Epping Essex, North Sea & 1680 Norfolk heritage with Megan Rose Wilson (née Garfield)’s 1661 Hampshire, 1734 Worcestershire, 1670 Welsh, 1725 Italian Lazio & Bridlington roots across Britain, Europe, and America (1661 – Present).",
+    "subtitle": "Thirteen verified generations uniting Nathan Mark Wilson's East Yorkshire, Epping Essex, North Sea & 1695 Norfolk heritage with Megan Rose Wilson (née Garfield)'s 1661 Hampshire, 1670 Welsh, 1734 Worcestershire, 1725 Italian Lazio & Yorkshire roots (1661 – Present)",
+    "bookSubtitle": "Thirteen verified generations uniting Nathan Mark Wilson’s East Yorkshire, Elvington, Epping Essex, North Sea & 1695 Norfolk heritage with Megan Rose Wilson (née Garfield)’s 1661 Hampshire, 1734 Worcestershire, 1670 Welsh, 1725 Italian Lazio & Bridlington roots across Britain, Europe, and America (1661 – Present).",
     "eyebrow": "Verified Dual-Family Archival Chronicle · 1661 – Present",
-    "nathanEyebrow": "Verified Archival Chronicle · 1680 – Present",
+    "nathanEyebrow": "Verified Archival Chronicle · 1695 – Present",
     "nathanBookTitle": "The Wilson & Thomas Family",
-    "nathanBookSubtitle": "Fourteen verified generations spanning 560- & 347-acre Nunburnholme Wolds farms, Epping Essex & Elvington roots, Bridlington’s master tradesmen, the docks & Newland Orphan Homes of Hull, and two seventeenth-century lineages inside St Nicholas, East Dereham (1680 – Present).",
+    "nathanBookSubtitle": "Thirteen verified generations spanning 560- & 347-acre Nunburnholme Wolds farms, Epping Essex & Elvington roots, Bridlington’s master tradesmen, the railways & docks of Hull, and a Georgian clockmaker & sievemaker alliance inside St Nicholas, East Dereham (1695 – Present).",
     "meganEyebrow": "Verified Archival Chronicle · 1661 – Present",
     "meganBookTitle": "The Garfield, Canale & Jarvis Family",
     "meganBookSubtitle": "Twelve verified generations uniting Chichester jazz, 21-year Royal Garrison Artillery service & 1734 Bromsgrove nailers, 1661 East Meon, 1670 Monmouthshire & Haverfordwest, 26 verified Italian ancestors back to c.1725 in Isola del Liri, Castelliri, Arpino & Cervaro, Royal Navy J.5724, and Bridlington coble-builders back to Boxing Day 1751.",
     "timelineSubtitle": "Primary-source parish registers, census returns, probate grants, and Welsh newspapers uniting the Wilson–Thomas and Garfield–Canale archives (1661 – Present).",
-    "nathanTimelineSubtitle": "Primary-source parish registers, probate calendars, Victorian censuses, and civil indexes across Nathan’s East Yorkshire, North Sea, and 1680 Norfolk lines.",
+    "nathanTimelineSubtitle": "Primary-source parish registers, marriage bonds, probate calendars, Victorian censuses, and civil indexes across Nathan’s East Yorkshire, North Sea, and 1695 Norfolk lines.",
     "meganTimelineSubtitle": "Primary-source Hampshire, Welsh, Lincolnshire, and Yorkshire parish registers, probate wills, and newspapers tracing Megan’s Garfield, Clarke, Canale & Jarvis lines (1661 – Present).",
     "migrationsIntro": "Tracing ancestral journeys across Britain, Europe, and the North Atlantic — from Isola del Liri & Cervaro (Italy) via Hull and Felling-on-Tyne to New York & Detroit (1923), Bromsgrove nailers via India & Fort Southwick to Bosham, Epping Forest north to Fridaythorpe, Monmouthshire's Black Mountains, Hampshire's Meon Valley, and rural Norfolk to Bridlington Bay.",
     "colophon": "Compiled from Italy’s Portale Antenati (Archivi di Stato di Frosinone & Caserta, 1809–1877), UK Censuses (1841–1921) & 1939 Register, TNA WO 363 British Army & ADM 188 Royal Navy Service Records, TNA BT 27 & NARA T715 SS Carmania Passenger Manifests, St Patrick’s RC Hull Latin Baptisms, British Newspaper Archive (1882–2002), Yorkshire, Pembrokeshire, Worcestershire, Hampshire & Norfolk Parish Registers, PCY & HMCTS National Probate Calendars, National Library of Wales Peace Petition, and Commonwealth War Graves Commission Records.",
-    "generations": 14,
+    "generations": 13,
     "generatedDate": "2026-12-31",
     "stats": {
-      "totalPeople": 356,
-      "nathanPeople": 156,
+      "totalPeople": 350,
+      "nathanPeople": 150,
       "meganPeople": 200,
-      "maxGenerations": 14,
-      "nathanGenerations": 14,
+      "maxGenerations": 13,
+      "nathanGenerations": 13,
       "meganGenerations": 12,
-      "totalArtifacts": 223,
-      "nathanArtifacts": 78,
+      "totalArtifacts": 222,
+      "nathanArtifacts": 77,
       "meganArtifacts": 145,
-      "totalStories": 76,
+      "totalStories": 75,
       "totalPlaces": 96,
       "totalMigrations": 39,
       "totalHighlights": 36,
@@ -195,7 +195,7 @@
       "primaryPlace": "Yorkshire",
       "fatherId": "p_mark_wilson",
       "motherId": "p_samantha_thomas",
-      "bio": "Focal point of the Wilson & Thomas archive, born in July 1997. Nathan sits at the convergence of four deep East Yorkshire lines centered around Buckrose and Bridlington — carrying paternal roots across the Yorkshire Wolds villages of Flixton, Reighton, Hunmanby, and Sewerby, and a remarkable fourteen-generation maternal trail through Victorian Hull all the way back to the medieval parish churches of 1680 Norfolk.",
+      "bio": "Focal point of the Wilson & Thomas archive, born in July 1997. Nathan sits at the convergence of four deep East Yorkshire lines centered around Buckrose and Bridlington — carrying paternal roots across the Yorkshire Wolds villages of Flixton, Reighton, Hunmanby, and Sewerby, and a remarkable thirteen-generation maternal trail through Victorian Hull all the way back to the medieval parish churches of 1695 Norfolk.",
       "events": [
         {
           "year": "1997",
@@ -2384,7 +2384,7 @@
           "place": "Holy Trinity (Hull Minster), Kingston upon Hull"
         }
       ],
-      "bio": "Born in Sculcoates (Hessle sub-district), Hull in early 1887 (Q1 1887 Vol 9d p.145, MMN Blakey), eldest child of Hull railway engine driver Samuel ('Sam') Mears and Elizabeth Blakey — carrying Nathan's fourteen-generation Norfolk line back to 1680 through Sam's Foulsham-born father Fergus Mears Sr. (1841–1933). Enumerated aged 4 with her maternal Blakey grandparents at 15 Anne Street, Hull (1891) while her parents worked in Manchester, and aged 14 as a dressmaker's apprentice living with her mother Elizabeth at 1 Whiters Alley (1901), Alice Maud married Hull coal clerk Fred Turner at Holy Trinity (Hull Minster) on 28 August 1910 (PE158/71 p.143 #286, residing at 1 Belt's Place, Humber Street; father explicitly named 'Sam Mears, Engine-driver'). Living at 2 St Paul's Avenue in 1911 (aged 24) with Fred and baby Frederick Dennis, she bore daughter Eveline (July 1912) and Stanley (1913) before dying tragically young in Q4 1913 aged just 26 (GRO Hull Vol 9d p.306).",
+      "bio": "Born in Sculcoates (Hessle sub-district), Hull in early 1887 (Q1 1887 Vol 9d p.145, MMN Blakey), eldest child of Hull railway engine driver Samuel ('Sam') Mears and Elizabeth Blakey — carrying Nathan's thirteen-generation Norfolk line back to 1695 through Sam's Foulsham-born father Fergus Mears Sr. (1841–1933). Enumerated aged 4 with her maternal Blakey grandparents at 15 Anne Street, Hull (1891) while her parents worked in Manchester, and aged 14 as a dressmaker's apprentice living with her mother Elizabeth at 1 Whiters Alley (1901), Alice Maud married Hull coal clerk Fred Turner at Holy Trinity (Hull Minster) on 28 August 1910 (PE158/71 p.143 #286, residing at 1 Belt's Place, Humber Street; father explicitly named 'Sam Mears, Engine-driver'). Living at 2 St Paul's Avenue in 1911 (aged 24) with Fred and baby Frederick Dennis, she bore daughter Eveline (July 1912) and Stanley (1913) before dying tragically young in Q4 1913 aged just 26 (GRO Hull Vol 9d p.306).",
       "events": [
         {
           "year": "1887",
@@ -4152,7 +4152,7 @@
           "place": "Holy Innocents, Foulsham, Norfolk"
         }
       ],
-      "bio": "Born on 28 July 1808 in Foulsham, Norfolk and baptised four days later at Holy Innocents — where both the Parish Register and Archdeacon's Transcript boldly preserved his paternity: 'Reputed father Samuel SECKER', unlocking four more generations back to 1734! In 1827 Samuel married Sophia Dawson at the same altar where his own mother had witnessed Sophia's parents' wedding 25 years before. After Sophia died in 1868, Samuel shared a Foulsham cottage with his son Charles's widowed mother-in-law Rose Olley Long — and in his seventies, followed his children all the way north to Hull, dying in Sculcoates in 1888 at age 80!",
+      "bio": "Born on 28 July 1808 in Foulsham, Norfolk and baptised four days later at Holy Innocents — where both the Parish Register and Archdeacon's Transcript boldly preserved his paternity: 'Reputed father Samuel SECKER', unlocking five more verified East Dereham generations back to 1695! In 1827 Samuel married Sophia Dawson at the same altar where his own mother had witnessed Sophia's parents' wedding 25 years before. After Sophia died in 1868, Samuel shared a Foulsham cottage with his son Charles's widowed mother-in-law Rose Olley Long — and in his seventies, followed his children all the way north to Hull, dying in Sculcoates in 1888 at age 80!",
       "events": [
         {
           "year": "1808",
@@ -4281,7 +4281,7 @@
       "primaryPlace": "East Dereham & Foulsham, Norfolk",
       "fatherId": "p_john_secker_1758",
       "motherId": "p_mary_wenham",
-      "bio": "Born on 26 March 1785 and privately baptised on 6 April 1785 at St Nicholas, East Dereham, son of John Secker and Mary Wenham. Named explicitly as 'Reputed father Samuel SECKER' in the 1808 Foulsham baptism register and Archdeacon's Transcript of his son Samuel Secker Mears — connecting Nathan's family tree all the way back to his 1734 East Dereham ancestors.",
+      "bio": "Born on 26 March 1785 and privately baptised on 6 April 1785 at St Nicholas, East Dereham, son of Basket Maker John Secker and Mary Wenham (and grandson of Master Sievemaker Samuel Secker and Clockmaker John Wenham). Named explicitly as 'Reputed father Samuel SECKER' in the 1808 Foulsham parish register and Archdeacon's Transcript of his son Samuel Secker Mears — connecting Nathan's family tree all the way back to his 1695 East Dereham ancestors.",
       "events": [
         {
           "year": "1785",
@@ -4464,10 +4464,10 @@
       "generation": 10,
       "branch": "thomas",
       "relationToRoot": "Maternal 7× Great-Grandfather",
-      "lifespan": "c. 1756/58 – 1837",
-      "primaryPlace": "East Dereham, Norfolk",
-      "fatherId": "p_john_secker_1735",
-      "motherId": "p_elizabeth_secker",
+      "lifespan": "c. 1760/62 – 1837",
+      "primaryPlace": "Gressenhall → East Dereham, Norfolk",
+      "fatherId": "p_samuel_secker_1721",
+      "motherId": "p_susanna_secker_1748",
       "marriages": [
         {
           "spouseId": "p_mary_wenham",
@@ -4475,63 +4475,64 @@
           "place": "St Nicholas, East Dereham, Norfolk"
         }
       ],
-      "bio": "Third consecutive generation named John Secker in East Dereham! Baptised at St Nicholas, East Dereham on 26 March 1758 during the reign of King George II, he married Mary Wenham in the same medieval church on 5 July 1782.\n\nNow proven to have been a literate East Dereham Basket Maker who lived to age 79! On 5 July 1782 at St Nicholas, East Dereham (Entry #54), John Secker ('Single man') married Mary Wenham ('Single woman') by Licence — both signing their own names, with the bride's father, East Dereham clockmaker John Wenham, standing as Witness #1 alongside Charles Brightly. They baptised Samuel Secker (born 26 March, baptised 6 April 1785 — confirmed to have survived infancy; the Samuel Secker buried 26 Apr 1786 was aged 65) and Susannah Secker (born 10 March, baptised 13 March 1787). Tragically, Mary died just three months later (buried 14 June 1787, aged 26), and John remarried Mary Kenny (baptising Mary in June 1789; second wife Mary buried 2 Jan 1844 aged 84). John was buried at St Nicholas, East Dereham on 13 December 1837 (Entry #1519), aged 79, abode Dereham, explicitly recorded as 'Basket Maker'. [Parish Register Audit Note: Two contemporary John & Elizabeth Secker couples baptised sons named John in 1756 and 26 Mar 1758, with an infant John buried 13 Apr 1758; original NRO images should confirm whether Basket Maker John (b. c.1758 per age 79) was the 1756 or 1758 infant.]",
+      "bio": "Literate East Dereham Basket Maker and sworn son of Master Sievemaker Samuel Secker (and wife Susanna). Original Archdeaconry of Norfolk Marriage Bond and annexed sworn Affidavit (ANF 12/33/89, imgs 182–183, dated 5 July 1782) prove John Secker ('Basket Maker', 'Batchelor aged 19 Years & upwards & a Minor') married Mary Wenham ('aged 21 Years & upwards', eldest daughter of East Dereham clockmaker John Wenham, who stood as bondsman and Witness #1) by Licence with the sworn oath and signature of his father Samuel Secker — disproving an earlier misattribution to the 26 March 1758 infant of John & Elizabeth Secker (who died 18 days later on 13 April 1758, PD 86/21 p.119). With Mary Wenham, John raised children honouring his parents — Susanna (bur. 2 Mar 1784), Samuel (b. 26 Mar, bap. 6 Apr 1785, also a basketmaker), and Susannah (b. 10 Mar 1787) — before Mary died three months later (bur. 14 Jun 1787 aged 26). Widower John remarried Mary Kenny by Licence on 24 September 1788 at East Dereham (children Mary 1789, Jane 1791, John 1793, John 1796; second wife bur. 2 Jan 1844 aged 84) and was buried at St Nicholas, East Dereham on 13 December 1837 (PD 86/22 Entry #1519, Trade: 'Basket Maker', stated age 79, officiated by Curate L. A. Norgate).",
       "events": [
         {
-          "year": "1758",
-          "date": "26 Mar 1758",
-          "type": "Baptism",
-          "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Baptised son of John and Elizabeth Secker."
+          "year": "1760",
+          "date": "c. 1760–1762",
+          "type": "Birth",
+          "place": "Gressenhall / East Dereham, Norfolk",
+          "detail": "Candidate baptism 7 Dec 1760 at Gressenhall ('John Son of Samuel & Susan[na Secker]', PD 715/4 p.9) vs sworn minor age '19 Years & upwards' on 5 Jul 1782 (ANF 12/33/89) and burial age 79 in Dec 1837."
         },
         {
           "year": "1782",
           "date": "5 Jul 1782",
           "type": "Marriage",
           "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Married Mary Wenham."
+          "detail": "Married Mary Wenham by Licence (Entry #54; Bond & Sworn Affidavit ANF 12/33/89 imgs 182–183): 'John Secker, Basket Maker, Batchelor aged 19 Years & upwards & a Minor' with sworn consent & signature of father Samuel Secker beside Watch Maker John Wenham."
         },
         {
-          "year": "1782",
-          "date": "5 Jul 1782",
-          "type": "Marriage",
-          "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Married Mary Wenham by Licence (Entry #54); both signed. Witness 1: John Wenham (Clockmaker, bride's father); Witness 2: Charles Brightly; Curate: George Paley."
-        },
-        {
-          "year": "1787",
-          "date": "13 Mar 1787",
+          "year": "1785",
+          "date": "6 Apr 1785",
           "type": "Residence",
           "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Baptised daughter Susannah Secker (born 10 Mar 1787); wife Mary died three months later (bur. 14 Jun 1787 age 26)."
+          "detail": "Children with Mary Wenham: Susanna (bur. 2 Mar 1784), Samuel (b. 26 Mar, bap. 6 Apr 1785), and Susannah (b. 10 Mar 1787); wife Mary buried 14 Jun 1787 aged 26."
+        },
+        {
+          "year": "1788",
+          "date": "24 Sep 1788",
+          "type": "Second Marriage",
+          "place": "St Nicholas, East Dereham, Norfolk",
+          "detail": "Widower married Mary Kenny (Spinster) by Licence (AT EAST DEREHAM; witnesses Samuel Carr & Ann Cooper); children Mary (1789), Jane (1791), John (1793), John (1796)."
         },
         {
           "year": "1837",
           "date": "13 Dec 1837",
           "type": "Burial",
           "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Buried John Secker, aged 79, abode Dereham (Entry #1519), explicitly noted as 'Basket Maker'."
+          "detail": "Buried aged 79 (overstated vs 1782 minor oath), abode Dereham, Trade 'Basket Maker' (PD 86/22 Entry #1519; Curate L. A. Norgate)."
         }
       ],
       "sources": [
         {
-          "title": "East Dereham Parish Registers",
+          "title": "Archdeaconry of Norfolk Marriage Bond & Sworn Affidavit (1782)",
           "status": "Verified",
-          "citation": "FreeREG · St Nicholas, East Dereham · Bap 26 Mar 1758; Mar 5 Jul 1782"
+          "citation": "NRO ANF 12/33/89, imgs 182–183 (5 Jul 1782) · John Secker (Basket Maker, Minor 19+) & Mary Wenham (21+); co-obligor John Wenham (Watch Maker); sworn father's oath signed 'Samuel Secker'"
         },
         {
-          "title": "Norfolk Parish Registers (FreeREG)",
+          "title": "St Nicholas, East Dereham Registers & Archdeacon's Transcripts",
           "status": "Verified",
-          "citation": "St Nicholas, East Dereham · Marriage 5 Jul 1782 (Entry #54, Licence) · John SECKER & Mary WENHAM (Witness1: John WENHAM)"
+          "citation": "Marriage 5 Jul 1782 (#54, AT 411548500457); 2nd Marriage 24 Sep 1788 (Mary Kenny); Children 1784–1796 (PD 86/2, PD 86/21, PD 86/36); Burial 13 Dec 1837 (PD 86/22 #1519, 'Basket Maker', age 79)"
         },
         {
-          "title": "Norfolk Parish Registers (FreeREG)",
+          "title": "Gressenhall Candidate Baptism & 1758 Disproof Record",
           "status": "Verified",
-          "citation": "St Nicholas, East Dereham · Burial 13 Dec 1837 (Entry #1519) · John SECKER, age 79, Dereham, 'Basket Maker'"
+          "citation": "Gressenhall PD 715/4 p.9 (7 Dec 1760 candidate baptism, Samuel & Susanna); East Dereham PD 86/21 p.119 (13 Apr 1758 burial proving 26 Mar 1758 infant of John & Eliza died aged 18 days)"
         }
       ],
       "side": "nathan",
-      "occupation": "Basket Maker"
+      "occupation": "Basket Maker",
+      "researchNotes": "Verified Corrections Lock #6 (Cold-Skeptic Audited PROVEN, 31 Dec 2026): Original 5 Jul 1782 Marriage Bond & Sworn Affidavit (ANF 12/33/89 imgs 182–183) proves Basket Maker John Secker was natural & lawful son of Samuel Secker of East Dereham (and wife Susanna), NOT the 26 Mar 1758 infant of John & Elizabeth Secker (buried 18 days later on 13 Apr 1758, PD 86/21 p.119) — severing the attached John Secker (1735) → Ann Hastings → Judith Lock → 1680 Charles Lock & Ann Burrell chain. Exact 7 Dec 1760 Gressenhall baptism (PD 715/4 p.9) kept on HOLD (PROBABLE): on 5 Jul 1782 Mary Wenham (bap. 8 Jan 1761, 21y 6m) was recorded '21 & upwards' while John was sworn '19 & upwards & a Minor' (vs burial age 79 in Dec 1837); check the 24 Sep 1788 Mary Kenny Marriage Bond to see if John stated an exact age."
     },
     {
       "id": "p_mary_wenham",
@@ -4774,78 +4775,6 @@
           "title": "Foulsham Marriage Register",
           "status": "Verified",
           "citation": "FreeREG · Holy Innocents, Foulsham · 9 Nov 1767 · Entry 49"
-        }
-      ],
-      "side": "nathan"
-    },
-    {
-      "id": "p_john_secker_1735",
-      "name": "John Secker",
-      "sex": "M",
-      "generation": 11,
-      "branch": "thomas",
-      "relationToRoot": "Maternal 8× Great-Grandfather",
-      "lifespan": "b. 1735",
-      "primaryPlace": "East Dereham, Norfolk",
-      "fatherId": "p_john_secker_1712",
-      "motherId": "p_ann_hastings",
-      "marriages": [
-        {
-          "spouseId": "p_elizabeth_secker",
-          "date": "bef. 1758",
-          "place": "East Dereham, Norfolk"
-        }
-      ],
-      "bio": "Baptised on 12 April 1735 at St Nicholas, East Dereham — less than eleven months after his parents John Secker and Ann Hastings married at the same church! With wife Elizabeth he passed the John Secker name to a third generation in 1758.",
-      "events": [
-        {
-          "year": "1735",
-          "date": "12 Apr 1735",
-          "type": "Baptism",
-          "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Baptised son of John Secker and Ann Hastings."
-        }
-      ],
-      "sources": [
-        {
-          "title": "East Dereham Baptism Register",
-          "status": "Verified",
-          "citation": "FreeREG · St Nicholas, East Dereham, Norfolk · 12 Apr 1735"
-        }
-      ],
-      "side": "nathan"
-    },
-    {
-      "id": "p_elizabeth_secker",
-      "name": "Elizabeth (Secker)",
-      "sex": "F",
-      "generation": 11,
-      "branch": "thomas",
-      "relationToRoot": "Maternal 8× Great-Grandmother",
-      "lifespan": "fl. 1758",
-      "primaryPlace": "East Dereham, Norfolk",
-      "marriages": [
-        {
-          "spouseId": "p_john_secker_1735",
-          "date": "bef. 1758",
-          "place": "East Dereham, Norfolk"
-        }
-      ],
-      "bio": "Wife of John Secker of East Dereham; recorded as mother at their son John Secker's baptism at St Nicholas, East Dereham on 26 March 1758.",
-      "events": [
-        {
-          "year": "1758",
-          "date": "26 Mar 1758",
-          "type": "Child Baptised",
-          "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Named mother of John Secker."
-        }
-      ],
-      "sources": [
-        {
-          "title": "East Dereham Baptism Register",
-          "status": "Verified",
-          "citation": "FreeREG · St Nicholas, East Dereham · 26 Mar 1758"
         }
       ],
       "side": "nathan"
@@ -5150,165 +5079,6 @@
         }
       ],
       "side": "nathan"
-    },
-    {
-      "id": "p_john_secker_1712",
-      "name": "John Secker",
-      "sex": "M",
-      "generation": 12,
-      "branch": "thomas",
-      "relationToRoot": "Maternal 9× Great-Grandfather",
-      "lifespan": "fl. 1734 – 1779",
-      "primaryPlace": "East Dereham, Norfolk",
-      "marriages": [
-        {
-          "spouseId": "p_ann_hastings",
-          "date": "28 May 1734",
-          "place": "St Nicholas, East Dereham, Norfolk"
-        }
-      ],
-      "bio": "Twelfth-generation patriarch of East Dereham's Secker lineage (9× great-grandfather of Nathan)! John Secker of East Dereham married Ann Hastings at the medieval flint church of St Nicholas, East Dereham on 28 May 1734 (six years into the reign of George II, when George Washington was a two-year-old toddler in Virginia). Their son John was baptised in the same church eleven months later.\n\nWith first wife Ann Hastings (m. 28 May 1734), John baptised John (12 Apr 1735), James (31 Jul 1737), Charles (3 Apr 1740), William (31 Oct 1742), and Elizabeth (bur. 1 Nov 1747) at St Nicholas, East Dereham. Widowed when Ann was buried on 16 June 1750, John ('Widower, of this parish') remarried Elizabeth Church ('Spinster, of this parish') by Licence at St Nicholas on 28 October 1755 (Entry #36 — both signing their own names, proving literacy!). He was buried at St Nicholas, East Dereham on 31 October 1779, explicitly noted as 'Widower'. (Audit note: ZERO John Seckers were baptised in East Dereham 1695–1720; the 31 Jan 1712/13 Scarning baptism to John & Mary Secker 2 miles west remains the top candidate lead, kept in candidate_leads pending will proof.)",
-      "events": [
-        {
-          "year": "1734",
-          "date": "28 May 1734",
-          "type": "Marriage",
-          "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Married Ann Hastings, both of East Dereham."
-        },
-        {
-          "year": "1735",
-          "date": "12 Apr 1735",
-          "type": "Child Baptised",
-          "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Son John Secker baptised at St Nicholas."
-        },
-        {
-          "year": "1750",
-          "date": "16 Jun 1750",
-          "type": "Bereavement",
-          "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "First wife Ann (née Hastings) buried at St Nicholas, East Dereham."
-        },
-        {
-          "year": "1755",
-          "date": "28 Oct 1755",
-          "type": "Second Marriage",
-          "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "John Secker (Widower) married Elizabeth Church (Spinster) by Licence (Entry #36); both signed their names. Witnesses: E. Rix & Margaret Shittle."
-        },
-        {
-          "year": "1779",
-          "date": "31 Oct 1779",
-          "type": "Burial",
-          "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Buried John Secker, 'Widower' (both PR & AT)."
-        }
-      ],
-      "sources": [
-        {
-          "title": "East Dereham Parish Marriage Register",
-          "status": "Verified",
-          "citation": "FreeREG / NRO PD 86/9 img 00400 · St Nicholas, East Dereham, Norfolk · 28 May 1734 · John Secker & Ann Hastings"
-        },
-        {
-          "title": "Norfolk Parish Registers (FreeREG)",
-          "status": "Verified",
-          "citation": "St Nicholas, East Dereham · Baptisms of John (12 Apr 1735), James (31 Jul 1737), Charles (3 Apr 1740), William (31 Oct 1742) & Burial of Elizabeth (1 Nov 1747) to John & Ann SECKER"
-        },
-        {
-          "title": "Norfolk Parish Registers & Archdeaconry Marriage Bond",
-          "status": "Verified",
-          "citation": "St Nicholas, East Dereham · Marriage 28 Oct 1755 (Entry #36, Licence) & ANF Marriage Licence Bond ANF 12/17/2 (GBPRS/LICENCE/MAR/0098297/1) · John SECKER (Widower) & Elizabeth CHURCH (Spinster)"
-        },
-        {
-          "title": "Norfolk Parish Registers (FreeREG)",
-          "status": "Verified",
-          "citation": "St Nicholas, East Dereham · Burial 31 Oct 1779 · John SECKER, Widower"
-        },
-        {
-          "title": "Unproven Candidate Lead (High — Solvable via 1737 Thatcher Will)",
-          "status": "Candidate",
-          "citation": "NRO Will NCC Claxton 152 (1737): John Secker, thatcher, of East Dereham (matching Scarning's Thomas Secker, thatcher, Will ANW 1709) + FreeREG Scarning (PD 306/1) Baptism 31 Jan 1712/13 (John & Mary Secker) — continuous Scarning Secker line back to 2 Dec 1558 & wills to 1509!",
-          "detail": "Held strictly pending inspection of NCC Claxton 152 (1737 will) and ANF 12/17/2 (1755 bond text) to resolve three active traps: (1) 15 Feb 1714/15 Scarning burial of a John Secker (no age/parentage), (2) earlier 9 Oct 1697 Scarning namesake to John & Mary Secker, and (3) competing 30 Nov 1712 West Bradenham baptism (Robert Secker & Deborah Hall, zero infant burial). No 1779 East Dereham John Secker will survives in NRO."
-        }
-      ],
-      "researchNotes": "Remarkable 17th-century lead: Just two miles west of East Dereham in Scarning (St Peter & St Paul), FreeREG records a continuous multi-generation John Secker dynasty: bap. 31 Jan 1712/13 (age 21 at the 1734 Dereham marriage!), 9 Oct 1697, 14 Jan 1676/7, 4 Jan 1669/70, and 20 Apr 1656 (during Oliver Cromwell's Commonwealth!). Kept transparently as a research lead until Norfolk Record Office wills or Dereham/Scarning burial entries confirm the bridge.",
-      "side": "nathan",
-      "researchNextStep": {
-        "badge": "Parish / Archive Record",
-        "headline": "Read the 1737 Thatcher Will (Unlocking Scarning Back to 1558 & Wills to 1509!)",
-        "citation": "Norfolk Record Office (NRO) · Norwich Consistory Court Will NCC Claxton 152 (1737, John Secker, thatcher, of East Dereham) & ANF 12/17/2 (28 Oct 1755 Marriage Bond)",
-        "unlocks": "Matches East Dereham’s 1737 thatcher will against Scarning’s 1709 thatcher will (ANW) and resolves the 15 Feb 1714/15 Scarning burial & 1712 West Bradenham competitor — opening four Tudor/Stuart generations back to 2 Dec 1558 (PD 306/1) and NRO wills to 1509!"
-      }
-    },
-    {
-      "id": "p_ann_hastings",
-      "name": "Ann Hastings",
-      "sex": "F",
-      "generation": 12,
-      "branch": "thomas",
-      "relationToRoot": "Maternal 9× Great-Grandmother",
-      "lifespan": "1714/15 – 1750",
-      "primaryPlace": "East Dereham, Norfolk",
-      "marriages": [
-        {
-          "spouseId": "p_john_secker_1712",
-          "date": "28 May 1734",
-          "place": "St Nicholas, East Dereham, Norfolk"
-        }
-      ],
-      "bio": "Of East Dereham, Norfolk; married John Secker at St Nicholas, East Dereham on 28 May 1734 and gave birth to John Secker (baptised April 1735), standing alongside her husband as Nathan's earliest verified 12th-generation forebears.\n\nBaptised Ann Hastons at St Nicholas, East Dereham on 14 January 1714/15, daughter of John Hastings and Judith Lock (linking back to her grandparents Charles Lock & Ann Burrell, married there 13 April 1680). She married John Secker at St Nicholas on 28 May 1734 aged 19 and bore at least five children there — John (1735), James (1737), Charles (1740 — honouring her grandfather Charles Lock!), William (1742), and Elizabeth (buried 1 Nov 1747) — before her burial at St Nicholas on 16 June 1750 as 'Ann, wife of John Secker', aged 35.",
-      "events": [
-        {
-          "year": "1734",
-          "date": "28 May 1734",
-          "type": "Marriage",
-          "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Married John Secker."
-        },
-        {
-          "year": "1715",
-          "date": "14 Jan 1714/15",
-          "type": "Baptism",
-          "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Baptised Ann, daughter of Jno & Judith Hastons (Hastings)."
-        },
-        {
-          "year": "1740",
-          "date": "3 Apr 1740",
-          "type": "Residence",
-          "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Baptised son Charles Secker (honouring her grandfather Charles Lock), alongside John (1735), James (1737), William (1742), and Elizabeth (d. 1747)."
-        },
-        {
-          "year": "1750",
-          "date": "16 Jun 1750",
-          "type": "Burial",
-          "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Buried 'Ann, wife of John Secker', aged 35."
-        }
-      ],
-      "sources": [
-        {
-          "title": "East Dereham Parish Marriage Register",
-          "status": "Verified",
-          "citation": "FreeREG · St Nicholas, East Dereham, Norfolk · 28 May 1734"
-        },
-        {
-          "title": "Norfolk Parish Registers (FreeREG)",
-          "status": "Verified",
-          "citation": "St Nicholas, East Dereham · Baptism 14 Jan 1714/5 · Ann, dau of Jno & Judith HASTONS"
-        },
-        {
-          "title": "Norfolk Parish Registers (FreeREG)",
-          "status": "Verified",
-          "citation": "St Nicholas, East Dereham · Burial 16 Jun 1750 · Ann, wife of John SECKER"
-        }
-      ],
-      "side": "nathan",
-      "fatherId": "p_john_hastings_1707",
-      "motherId": "p_judith_lock_1684"
     },
     {
       "id": "p_william_brigham",
@@ -9978,11 +9748,11 @@
           "detail": "Fixes prior outdated transcript typo ('John 11 Jun 1681' → 11 Jun 1689) and locates Ann's previously missed double-L baptism ('Woollfe'). Held strictly pending two checks: (1) inspecting original PR2 2 of 5 / BT image for unlabelled BUR #2004 (30 Nov 1692, Ann Woolfe — mother Anne vs widow Ann Birrill m. 1669 vs 5-year-old Ann) + Buriton burials 1692–1735, and (2) reading HRO 1682P/22 (Michael Jay/Joy of Oxenbourne, 1682 — Available on Ancestry). Note: deeper 1580 Thomas Jaye link was audited and rejected due to two 1616/1618 Thomas Jay burials & Rothercombe gentry collision."
         }
       ],
-      "researchNotes": "Updated Dec 2026: Complete East Meon register sweep located the previously missed double-L baptism Ann Woollfe (10 Nov 1687, BAP #3098, age 20y 11m at Oct 1708 wedding) and corrected an earlier transcript typo on brother John (11 Jun 1689, not 1681). Father Arthur Woolfe served as East Meon Churchwarden (16 Jan 1698, HRO Q25/2/9/136) and wed Anne Joy (16 Nov 1686), whose father Michael Jay of Oxenbourne left Will HRO 1682P/22 ('Surname endorsed Joy'). Held pending original image check of BUR #2004 (30 Nov 1692, Ann Woolfe), Buriton burials (1692–1735), and reading HRO 1682P/22.",
+      "researchNotes": "Cold-Skeptic Audited HOLD (31 Dec 2026): Findmypast confirms the East Meon 30 Nov 1692 burial ('Ann Wolfe' / 'Ann Woolfe') is transcription-only with no image and no 'wife of' / 'daughter of' label, and East Meon Bishop's Transcripts do not begin until 1702 — making the original HRO/Ancestry Parish Register (PR2) the sole surviving parish copy. Findmypast also confirmed brother Arthur Woolfe Jr. (bap. 28 Jul 1690) became a Buriton husbandman marrying Martha Searle by Licence (7/8 Oct 1717, GBPRS/COA/MARRLICENCE/00192525/1). Father Arthur Woolfe served as East Meon Churchwarden (1698) and wed Anne Joy (16 Nov 1686), dau. of Michael Jay/Joy (Will HRO 1682P/22).",
       "researchNextStep": {
         "badge": "Parish / Archive Record",
         "headline": "Check the 1692 Ann Woolfe Burial & Read Michael Jay’s 1682 Oxenbourne Will!",
-        "citation": "Original East Meon PR2 2 of 5 / BT (BUR #2004, 30 Nov 1692) + Buriton Burials (1692–1735) & HRO Will 1682P/22 (Michael Jay [endorsed Joy] of Oxenbourne, 1682 — Available on Ancestry)",
+        "citation": "Original East Meon PR2 2 of 5 (HRO / Ancestry — BTs only start 1702; BUR #2004, 30 Nov 1692) & HRO Will 1682P/22 (Michael Jay [endorsed Joy] of Oxenbourne, 1682)",
         "unlocks": "Rules out the unlabelled 1692 Ann Woolfe burial as 5-year-old Ann Woollfe (bap. 10 Nov 1687) and reads Michael Jay/Joy’s 1682 will — potentially unlocking two full verified generations (Churchwarden Arthur Woolfe & Anne Joy → Michael Jay & Anne Penecod, m. 1658)!"
       }
     },
@@ -17314,261 +17084,6 @@
       "shortName": "Fanny Taylor"
     },
     {
-      "id": "p_charles_lock_1680",
-      "name": "Charles Lock",
-      "shortName": "Charles Lock",
-      "sex": "M",
-      "generation": 14,
-      "branch": "thomas",
-      "side": "nathan",
-      "relationToRoot": "11× Great-Grandfather",
-      "lifespan": "m. 1680 – 1740",
-      "primaryPlace": "East Dereham, Norfolk",
-      "fatherId": null,
-      "motherId": null,
-      "marriages": [
-        {
-          "spouseId": "p_ann_burrell_1680",
-          "date": "13 Apr 1680",
-          "place": "St Nicholas, East Dereham, Norfolk"
-        }
-      ],
-      "bio": "The earliest verified direct ancestor on Nathan's side of the tree — fourteen generations above Nathan (11× great-grandfather), 317 years before Nathan's birth! During the reign of King Charles II, original St Nicholas, East Dereham parish register PD 86/32 (image 16) records verbatim: 'Charles Lock singleman & Ann Burrell singlewoman Mari Aprill 13 1680' (Easter Tuesday, certified by Churchwardens John Mallett gent and Lionell Barber — fixing Findmypast's mis-indexed 1679 date). They baptised daughter Judith Lock on 30 January 1683/84 and son Charles Locke on 28 November 1686 at St Nicholas, launching five consecutive verified generations inside that church (with Charles's rare Stuart forename echoing in great-grandson Charles Secker, baptised 3 April 1740). Widowed when Ann was buried on 18 April 1726, Charles lived to a great age and was buried at St Nicholas on 26 May 1740 — entered verbatim as 'Old Charles LOCK From Ye Workhouse' (exhaustive 1680–1760 Dereham sweep confirms zero other Charles Lock burials or rival Charles & Ann couples).",
-      "events": [
-        {
-          "year": "1680",
-          "date": "13 Apr 1680",
-          "type": "Marriage",
-          "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Visually verified on NRO PD 86/32 img 16: 'Charles Lock singleman & Ann Burrell singlewoman Mari Aprill 13 1680' (Easter Tuesday, certified by Churchwardens John Mallett gent & Lionell Barber)."
-        },
-        {
-          "year": "1684",
-          "date": "30 Jan 1683/84",
-          "type": "Residence",
-          "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Baptised daughter Judith Lock (30 Jan 1683/84, PD 86/2 img 00105) and son Charles Locke (28 Nov 1686, PD 86/2 img 00107) with wife Ann."
-        },
-        {
-          "year": "1726",
-          "date": "18 Apr 1726",
-          "type": "Bereavement",
-          "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Wife Ann ('Ann, wife of Charles LOCK') buried at St Nicholas, East Dereham (PD 86/21 img 00101; FreeREG PR line 314 & AT line 42)."
-        },
-        {
-          "year": "1740",
-          "date": "26 May 1740",
-          "type": "Burial",
-          "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Buried as 'Old Charles LOCK From Ye Workhouse' (PD 86/21 img 00111; FreeREG PR line 1232 & AT line 444 'Described As old')."
-        }
-      ],
-      "sources": [
-        {
-          "title": "Norfolk Parish Registers (Original Image PD 86/32 & FreeREG)",
-          "status": "Verified",
-          "citation": "NRO PD 86/32 img 16 (St Nicholas, East Dereham) · Marriage 13 Apr 1680 · 'Charles Lock singleman & Ann Burrell singlewoman Mari Aprill 13 1680' (correcting FMP's mis-indexed 1679)"
-        },
-        {
-          "title": "Norfolk Parish Registers (NRO PD 86/2 & FreeREG)",
-          "status": "Verified",
-          "citation": "St Nicholas, East Dereham · Baptisms of Judith (30 Jan 1683/4, PD 86/2 img 00105) & Charles (28 Nov 1686, PD 86/2 img 00107), children of Charles & Ann LOCK(E)"
-        },
-        {
-          "title": "Norfolk Parish Registers (NRO PD 86/21, FreeREG PR & AT)",
-          "status": "Verified",
-          "citation": "St Nicholas, East Dereham · Burial 18 Apr 1726 · 'Ann, wife of Charles LOCK' (PR line 314, AT line 42) & Burial 26 May 1740 · 'Old Charles LOCK From Ye Workhouse' (PR line 1232, AT line 444)"
-        }
-      ],
-      "researchNextStep": {
-        "badge": "Parish / Archive Record",
-        "headline": "Bridge East Dereham’s Missing 1641–1678 Register Gap (Gen 14 Frontier)",
-        "citation": "Norfolk Record Office (NRO) · East Dereham Surviving Archdeacon’s Transcripts (1660–1678) & Manor Court Rolls · Native Dereham Locks (John Lock bur. 5 Feb 1679/80; Daniel Locke b. c.1653)",
-        "unlocks": "St Nicholas, East Dereham’s registers are missing 1641–1678 (and PD 86/1 1549–1596 was WWII-damaged), blocking Charles Lock & Ann Burrell’s baptisms. Native Dereham Locks run back to 25 Jan 1609/10 (William → John, PD 86/41); the 31 Mar 1647 Norwich St James Charles Locke baptism was independently audited and rejected."
-      }
-    },
-    {
-      "id": "p_ann_burrell_1680",
-      "name": "Ann Lock (née Burrell)",
-      "shortName": "Ann Burrell",
-      "sex": "F",
-      "generation": 14,
-      "branch": "thomas",
-      "side": "nathan",
-      "relationToRoot": "11× Great-Grandmother",
-      "lifespan": "m. 1680 – 1726",
-      "primaryPlace": "East Dereham, Norfolk",
-      "fatherId": null,
-      "motherId": null,
-      "marriages": [
-        {
-          "spouseId": "p_charles_lock_1680",
-          "date": "13 Apr 1680",
-          "place": "St Nicholas, East Dereham, Norfolk"
-        }
-      ],
-      "bio": "Co-holder with her husband Charles Lock of the deepest verified generation on Nathan's side (Generation 14 — Reign of King Charles II). Visually verified in original St Nicholas, East Dereham register PD 86/32 (image 16) as 'Ann Burrell singlewoman' when marrying 'Charles Lock singleman' on 13 April 1680 (likely sister of Mary Burrell who married Thomas Capps in East Dereham on 2 November 1682). Mother of Judith Lock (baptised 30 January 1683/84) and Charles Locke (baptised 28 November 1686), she passed her name Ann down to granddaughter Ann Hastings (1714/15) before her burial at St Nicholas on 18 April 1726 as 'Ann, wife of Charles LOCK' (exhaustive 1680–1760 sweep confirms no rival Charles & Ann couple in East Dereham).",
-      "events": [
-        {
-          "year": "1680",
-          "date": "13 Apr 1680",
-          "type": "Marriage",
-          "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Visually verified on NRO PD 86/32 img 16: 'Ann Burrell singlewoman' married 'Charles Lock singleman' on 13 April 1680 (Easter Tuesday)."
-        },
-        {
-          "year": "1684",
-          "date": "30 Jan 1683/84",
-          "type": "Residence",
-          "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Mother of Judith Lock (bap. 30 Jan 1683/84) and Charles Locke (bap. 28 Nov 1686) at St Nicholas, East Dereham."
-        },
-        {
-          "year": "1726",
-          "date": "18 Apr 1726",
-          "type": "Burial",
-          "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Buried as 'Ann, wife of Charles LOCK' at St Nicholas, East Dereham (NRO PD 86/21 img 00101; FreeREG PR line 314 & AT line 42)."
-        }
-      ],
-      "sources": [
-        {
-          "title": "Norfolk Parish Registers (Original Image PD 86/32 & FreeREG)",
-          "status": "Verified",
-          "citation": "NRO PD 86/32 img 16 (St Nicholas, East Dereham) · Marriage 13 Apr 1680 · Charles LOCK & Ann BURRELL"
-        },
-        {
-          "title": "Norfolk Parish Registers (NRO PD 86/2 & FreeREG)",
-          "status": "Verified",
-          "citation": "St Nicholas, East Dereham · Baptisms of Judith (30 Jan 1683/4) & Charles (28 Nov 1686), children of Charles & Ann LOCK(E)"
-        },
-        {
-          "title": "Norfolk Parish Registers (NRO PD 86/21, FreeREG PR & AT)",
-          "status": "Verified",
-          "citation": "St Nicholas, East Dereham · Burial 18 Apr 1726 · 'Ann, wife of Charles LOCK' (PR line 314, AT line 42)"
-        }
-      ]
-    },
-    {
-      "id": "p_john_hastings_1707",
-      "name": "John Hastings (Hasteing / Hastons)",
-      "shortName": "John Hastings",
-      "sex": "M",
-      "generation": 13,
-      "branch": "thomas",
-      "side": "nathan",
-      "relationToRoot": "10× Great-Grandfather",
-      "lifespan": "m. 1707/8 – aft. 1715",
-      "primaryPlace": "East Dereham, Norfolk",
-      "fatherId": null,
-      "motherId": null,
-      "marriages": [
-        {
-          "spouseId": "p_judith_lock_1684",
-          "date": "16 Feb 1707/08",
-          "place": "St Nicholas, East Dereham, Norfolk"
-        }
-      ],
-      "bio": "During the reign of Queen Anne, 'single man' John Hasteing (Hastings) married East Dereham native Judith Lock at St Nicholas, East Dereham on 16 February 1707/08. Seven years later, on 14 January 1714/15, he and Judith baptised daughter Ann Hastons (Hastings) at the same church — connecting the East Dereham Secker lineage back across two more verified generations to 1680. (A strong nearby candidate baptism exists two miles west in Scarning: John, son of Willyam Hastings, baptised 30 August 1685.)",
-      "events": [
-        {
-          "year": "1708",
-          "date": "16 Feb 1707/08",
-          "type": "Marriage",
-          "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "John Hasteing ('single man') married Judith Lock ('single woman') at St Nicholas, East Dereham."
-        },
-        {
-          "year": "1715",
-          "date": "14 Jan 1714/15",
-          "type": "Residence",
-          "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Recorded as 'Jno' alongside wife Judith at the baptism of daughter Ann Hastons (Hastings)."
-        }
-      ],
-      "sources": [
-        {
-          "title": "Norfolk Parish Registers (FreeREG)",
-          "status": "Verified",
-          "citation": "St Nicholas, East Dereham · Marriage 16 Feb 1707/8 · John HASTEING (single man) & Judith LOCK (single woman)"
-        },
-        {
-          "title": "Norfolk Parish Registers (FreeREG)",
-          "status": "Verified",
-          "citation": "St Nicholas, East Dereham · Baptism 14 Jan 1714/5 · Ann, daughter of Jno & Judith HASTONS"
-        },
-        {
-          "title": "Unproven Candidate Lead (High)",
-          "status": "Candidate",
-          "citation": "FreeREG Scarning Baptism 30 Aug 1685: John, son of Willyam HASTINGS (age 22 at Feb 1707/08 Dereham wedding; sole John Hastings baptism in Dereham/Scarning area 1665–1692).",
-          "detail": "Hypothesis (not attached to tree): John Hasteing/Hastings (m. Judith Lock 16 Feb 1707/08 East Dereham) = John Hastings bap. 30 Aug 1685, St Peter & St Paul, Scarning (2 miles west of East Dereham), son of Willyam Hastings. How to prove: Check Scarning burials/wills for Willyam Hastings to verify his son John moved to East Dereham."
-        }
-      ]
-    },
-    {
-      "id": "p_judith_lock_1684",
-      "name": "Judith Hastings (née Lock)",
-      "shortName": "Judith Lock",
-      "sex": "F",
-      "generation": 13,
-      "branch": "thomas",
-      "side": "nathan",
-      "relationToRoot": "10× Great-Grandmother",
-      "lifespan": "bap. 1683/84 – aft. 1715",
-      "primaryPlace": "East Dereham, Norfolk",
-      "fatherId": "p_charles_lock_1680",
-      "motherId": "p_ann_burrell_1680",
-      "marriages": [
-        {
-          "spouseId": "p_john_hastings_1707",
-          "date": "16 Feb 1707/08",
-          "place": "St Nicholas, East Dereham, Norfolk"
-        }
-      ],
-      "bio": "Baptised on 30 January 1683/84 at St Nicholas, East Dereham as the daughter of Charles and Ann Lock (née Burrell) during the final year of King Charles II's reign. At age 24 she married John Hasteing (Hastings) at the same altar on 16 February 1707/08 and bore daughter Ann Hastons (Hastings), baptised 14 January 1714/15 — linking Nathan's tree unbroken back to 1680 inside a single Norfolk parish church.",
-      "events": [
-        {
-          "year": "1684",
-          "date": "30 Jan 1683/84",
-          "type": "Baptism",
-          "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Baptised Judith, daughter of Charles & Ann Lock."
-        },
-        {
-          "year": "1708",
-          "date": "16 Feb 1707/08",
-          "type": "Marriage",
-          "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Married John Hasteing ('single man') at St Nicholas, East Dereham."
-        },
-        {
-          "year": "1715",
-          "date": "14 Jan 1714/15",
-          "type": "Residence",
-          "place": "St Nicholas, East Dereham, Norfolk",
-          "detail": "Mother of Ann Hastons (Hastings), baptised at St Nicholas, East Dereham."
-        }
-      ],
-      "sources": [
-        {
-          "title": "Norfolk Parish Registers (FreeREG)",
-          "status": "Verified",
-          "citation": "St Nicholas, East Dereham · Baptism 30 Jan 1683/4 · Judith, daughter of Charles & Ann LOCK"
-        },
-        {
-          "title": "Norfolk Parish Registers (FreeREG)",
-          "status": "Verified",
-          "citation": "St Nicholas, East Dereham · Marriage 16 Feb 1707/8 · John HASTEING & Judith LOCK"
-        },
-        {
-          "title": "Norfolk Parish Registers (FreeREG)",
-          "status": "Verified",
-          "citation": "St Nicholas, East Dereham · Baptism 14 Jan 1714/5 · Ann, daughter of Jno & Judith HASTONS"
-        }
-      ]
-    },
-    {
       "id": "p_john_wenham_1732",
       "name": "John Wenham",
       "shortName": "John Wenham (Clockmaker)",
@@ -17910,7 +17425,7 @@
           "place": "St Nicholas, East Dereham, Norfolk"
         }
       ],
-      "bio": "Nathan's second verified seventeenth-century ancestor inside St Nicholas, East Dereham — ten generations above Nathan! During the reign of King William III, original register PD 86/32 (image 22) records verbatim: 'December the 9th George Andrewes & Mary Sturmi [or Starmi] were Married' (1695). They baptised son Henry Andrews (5 February 1699/1700) and daughter Mary Andrews (21 September 1702) at St Nicholas, passing the name George Andrews down to his grandson (1729/30) and great-grandson George Wenham (1771). Still living when wife Mary was buried on 19 August 1727 ('wife of Geo: ANDREWS'). (Audit note: East Dereham's 1641–1678 register gap obscures his baptism, though native Dereham Andrews appear in PD 86/41 [George m. 1593–1640, Edward bap. 1637]; the 10 Dec 1671 Necton George Andrewes baptism was independently audited and rejected due to an unresolved 21 Mar 1678/79 Necton burial.)",
+      "bio": "Co-holder with his wife Mary Sturmy of the earliest verified generation on Nathan's entire family tree — Generation 13 (10× great-grandparents), 302 years before Nathan's birth! During the reign of King William III, original register PD 86/32 (image 22) records verbatim: 'December the 9th George Andrewes & Mary Sturmi [or Starmi] were Married' (1695). They baptised son Henry Andrews (5 February 1699/1700) and daughter Mary Andrews (21 September 1702) at St Nicholas, passing the name George Andrews down to his grandson (1729/30) and great-grandson George Wenham (1771). Still living when wife Mary was buried on 19 August 1727 ('wife of Geo: ANDREWS'). (Audit note: East Dereham's 1641–1678 register gap obscures his baptism, though native Dereham Andrews appear in PD 86/41 [George m. 1593–1640, Edward bap. 1637]; the 10 Dec 1671 Necton George Andrewes baptism was independently audited and rejected due to an unresolved 21 Mar 1678/79 Necton burial.)",
       "events": [
         {
           "year": "1695",
@@ -17972,7 +17487,7 @@
           "place": "St Nicholas, East Dereham, Norfolk"
         }
       ],
-      "bio": "Married George Andrews at St Nicholas, East Dereham on 9 December 1695 during the reign of King William III — visually verified in original register PD 86/32 (image 22) as 'Mary Sturmi [or Starmi]' (resolving Findmypast's misreading 'Mary Harny' from fair-copy register PD 86/9). Mother of Henry Andrews (baptised 5 February 1699/1700) and Mary Andrews (baptised 21 September 1702), anchoring the second seventeenth-century East Dereham line in Nathan's tree, she was buried at St Nicholas on 19 August 1727 as 'Mary ANDREWS, wife of Geo: ANDREWS' (distinct from infant granddaughter Mary, daughter of Henry Andrews, buried 1 November 1726).",
+      "bio": "Married George Andrews at St Nicholas, East Dereham on 9 December 1695 during the reign of King William III — visually verified in original register PD 86/32 (image 22) as 'Mary Sturmi [or Starmi]' (resolving Findmypast's misreading 'Mary Harny' from fair-copy register PD 86/9). Mother of Henry Andrews (baptised 5 February 1699/1700) and Mary Andrews (baptised 21 September 1702), co-anchoring Nathan's earliest verified seventeenth-century generation (Generation 13) inside St Nicholas, East Dereham, she was buried at St Nicholas on 19 August 1727 as 'Mary ANDREWS, wife of Geo: ANDREWS' (distinct from infant granddaughter Mary, daughter of Henry Andrews, buried 1 November 1726).",
       "events": [
         {
           "year": "1695",
@@ -19416,7 +18931,8 @@
         }
       ],
       "fatherId": null,
-      "motherId": null
+      "motherId": null,
+      "researchNotes": "Findmypast Audit (31 Dec 2026): Three East Meon burials exist (20 Feb 1801 no age; 13 Jun 1812 'lab' no age; 3 Apr 1817 aged 79 → b. c.1738), with zero James Rogers/Rodgers baptisms in East Meon or adjacent Meon Valley parishes (1726–1746; nearest Sussex lead Stedham 1732 ~10 mi east)."
     },
     {
       "id": "p_m_hannah_chace",
@@ -25182,7 +24698,8 @@
         "headline": "Read Two East Meon Chase Wills to Unlock the 1594 Elizabethan Line!",
         "citation": "Hampshire Record Office (Available on Ancestry) · Wills 1726P/17 (Nicholas Chase, sawyer, 1726) & 1673P/09 (Thomas Chase, tailor, 1673) + 25 Feb 1725 Ann Cole Marriage Licence",
         "unlocks": "Resolves the 1698 vs 1696 East Meon John Chase collision and overlapping Nicholas/Thomas generations — testing the continuous All Saints, East Meon Chase chain straight back to Edmond Chase (1594–1638)!"
-      }
+      },
+      "researchNotes": "Findmypast Audit (31 Dec 2026): Inspected original College of Arms Hampshire Marriage Licences Vol I p.139 (GBPRS/COA/MARRLICENCE/00172278/1): 'CHACE, John, of East Meon, b. [bachelor], & Ann Cole, of Holybourne, at Alton, H., or Froyle, 25 Feb., 1725' (confirms Bachelor & East Meon, no age/trade). Findmypast holds zero Hampshire probate datasets, so HRO Wills 1726P/17 (Nicholas Chase) & 1673P/09 (Thomas Chase) require HRO/Ancestry."
     },
     {
       "id": "p_m_hannah_lillewhite",
@@ -25205,7 +24722,7 @@
           "place": "All Saints, East Meon, Hampshire"
         }
       ],
-      "bio": "Married John Chace (Chase) at All Saints, East Meon on 23 May 1737 (MAR #942, PR2 5 of 5) and bore five daughters in the parish over twelve years: Sarah (1737/8), Hannah (8 February 1739/40 — wife of James Rodgers), Olive (1744), Rebeccah (1746), and Susannah (7 May 1749). Tragically, Hannah died in childbed just two days after baptising newborn Susannah, buried at All Saints on 9 May 1749 (BUR #3066, PR3 1 of 3), with baby Susannah buried beside her five days later on 14 May 1749 (BUR #3067). (Although the Lillewhite family appeared in East Meon from 1709 [Francis Lillywhite], Hannah's own baptism is absent from East Meon registers — likely in nearby Hawkley, Priors Dean, or Buriton.)",
+      "bio": "Married John Chace (Chase) at All Saints, East Meon on 23 May 1737 (MAR #942, PR2 5 of 5; indexed 'John Pace & Hannah Lillewhite' on FamilySearch) and bore five daughters in the parish over twelve years: Sarah (1737/8), Hannah (8 February 1739/40 — wife of James Rodgers), Olive (1744), Rebeccah (1746), and Susannah (7 May 1749). Tragically, Hannah died in childbed just two days after baptising newborn Susannah, buried at All Saints on 9 May 1749 (BUR #3066, PR3 1 of 3), with baby Susannah buried beside her five days later on 14 May 1749 (BUR #3067). A December 2026 Findmypast sweep located the sole Hampshire/Sussex candidate baptism — 'Hanna Lillywhite', baptised 11 April 1708 at East Meon to Francis Lillywhite — held pending original HRO register inspection of an unlabelled 21 April 1712 East Meon 'Hannah Lillywhite' burial.",
       "events": [
         {
           "year": "1737",
@@ -25235,7 +24752,14 @@
           "status": "Verified",
           "citation": "All Saints, East Meon PR2 5 of 5 & PR3 1 of 3 · MAR #942 (23 May 1737); BAP #4432 (8 Feb 1739/40) & BAP #4674 (7 May 1749); BUR #3066 (9 May 1749) & BUR #3067 (14 May 1749)"
         }
-      ]
+      ],
+      "researchNotes": "Cold-Skeptic Audited HOLD (31 Dec 2026): Sole Hampshire/Sussex candidate is Hanna Lillywhite (bap. 11 Apr 1708, East Meon, father Francis Lillywhite; siblings William 1705, John 1709, Francis 15 Apr 1712). Blocked by unlabelled burial of 'Hannah Lillywhite' on 21 Apr 1712 (6 days after baby Francis's baptism — plausibly mother Hannah [note derivative FS lead: Francis Lillywhite m. Hannah Redding 4 Apr 1705 East Meon], but Findmypast is transcription-only with no images). Do NOT attach Francis Lillywhite until original HRO/Ancestry PR image proves 21 Apr 1712 was 'wife of Francis' rather than the 4-year-old daughter.",
+      "researchNextStep": {
+        "badge": "HRO / Ancestry PR Image",
+        "headline": "Check the 21 April 1712 East Meon Burial to Test Francis Lillywhite (1708)",
+        "citation": "Original All Saints, East Meon Parish Register (HRO / Ancestry Winchester Diocese) · Burial 21 Apr 1712 ('Hannah Lillywhite'), Marriage 4 Apr 1705 lead ('Francis Lillywhite & Hannah Redding') & Baptism 11 Apr 1708",
+        "unlocks": "Proves whether the unlabelled 21 Apr 1712 burial (6 days after baby Francis's baptism) was mother Hannah dying in childbed or 4-year-old Hanna Lillywhite (bap. 11 Apr 1708, sole Hampshire/Sussex candidate)!"
+      }
     },
     {
       "id": "p_m_james_beynon",
@@ -25766,7 +25290,7 @@
           "place": "Patrington, East Riding of Yorkshire"
         }
       ],
-      "bio": "True direct bridge between Nathan's Hull ancestors and fourteen generations of Norfolk parish registers back to 1680! Privately baptised at Holy Innocents, Foulsham, Norfolk on 16 January 1841 (PD 674/4 p.86 #683), younger son of agricultural labourer Samuel Secker Mears and Sophia Dawson (and younger brother of Charles Mears, 1834). Starting out as a 10-year-old errand boy in Foulsham (1851), Fergus migrated north to Holderness in East Yorkshire ahead of his elder brother — marrying Ellerby-born Mary Moman by Banns at Patrington on New Year's Eve, 31 December 1862 (E-PE38-11 p.120, both signing with their mark X, naming father Samuel Mears, Labourer). Joining the Hull railway workforce as a Railway Labourer and Locomotive Fireman across Willerby, Albert Street, Junction Street, Railway Cottages (45 Hessle Road), and 9 Glencoe Avenue, Fergus outlived both his wife Mary (d. 1916) and his son Samuel (d. 1919), living to the remarkable age of 92 before dying in Sculcoates in Q1 1933.",
+      "bio": "True direct bridge between Nathan's Hull ancestors and thirteen generations of Norfolk parish registers back to 1695! Privately baptised at Holy Innocents, Foulsham, Norfolk on 16 January 1841 (PD 674/4 p.86 #683), younger son of agricultural labourer Samuel Secker Mears and Sophia Dawson (and younger brother of Charles Mears, 1834). Starting out as a 10-year-old errand boy in Foulsham (1851), Fergus migrated north to Holderness in East Yorkshire ahead of his elder brother — marrying Ellerby-born Mary Moman by Banns at Patrington on New Year's Eve, 31 December 1862 (E-PE38-11 p.120, both signing with their mark X, naming father Samuel Mears, Labourer). Joining the Hull railway workforce as a Railway Labourer and Locomotive Fireman across Willerby, Albert Street, Junction Street, Railway Cottages (45 Hessle Road), and 9 Glencoe Avenue, Fergus outlived both his wife Mary (d. 1916) and his son Samuel (d. 1919), living to the remarkable age of 92 before dying in Sculcoates in Q1 1933.",
       "events": [
         {
           "year": "1841",
@@ -26118,44 +25642,158 @@
           "citation": "East Riding Archives PE158/51 p.20 (14 Feb 1859) — Mary Kettlewell, father George Kettlewell, Labourer"
         }
       ]
+    },
+    {
+      "id": "p_samuel_secker_1721",
+      "name": "Samuel Secker",
+      "shortName": "Samuel Secker (Sievemaker)",
+      "sex": "M",
+      "generation": 11,
+      "branch": "thomas",
+      "side": "nathan",
+      "relationToRoot": "Maternal 8× Great-Grandfather",
+      "lifespan": "c. 1721 – Apr 1786",
+      "primaryPlace": "Gressenhall → East Dereham, Norfolk",
+      "occupation": "Master Sievemaker",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_susanna_secker_1748",
+          "date": "29 Sep 1748",
+          "place": "Gressenhall, Norfolk"
+        }
+      ],
+      "bio": "Sworn 'natural & lawful Father' of East Dereham basket maker John Secker — unlocked directly from the original 5 July 1782 Archdeaconry of Norfolk Marriage Bond and annexed sworn Affidavit (ANF 12/33/89, images 182–183), where Samuel personally appeared before Surrogate George Thomas and signed his own name in a clear hand beside clockmaker John Wenham! Married Susanna (maiden surname physically torn from the register leaf) as a 'Singleman' at Gressenhall, two miles northwest of East Dereham, on 29 September 1748 (PD 715/3 p.34), launching a documented mid-Norfolk wicker-and-wood craft dynasty: daughter Susanna (bap. 22 Jul 1749 Gressenhall; wed John Davey at East Dereham 10 Jan 1780), son Samuel (bap. 23 Jan 1752 Gressenhall; Master Basketmaker at Watton in 1784, TNA IR 1/63 f.108, will ANW 1802 fo.63 no.62), and son John (East Dereham Basket Maker; candidate baptism 7 Dec 1760 Gressenhall). Recorded as a Master Sievemaker of East Dereham taking apprentice James Farrer in 1779 (TNA IR 1/61 f.15 abstract), widowed when Susanna died on 29 December 1781, Samuel was buried at St Nicholas, East Dereham on 26 April 1786 aged 65 (AT EAST DEREHAM, img 411548500473).",
+      "events": [
+        {
+          "year": "1721",
+          "date": "c. 1720–1721",
+          "type": "Birth",
+          "place": "Norfolk",
+          "detail": "Implied birth c. 1720–1721 from burial age 'aged 65 Years' on 26 Apr 1786 (two uneliminated baptisms: 18 Oct 1721 Gressenhall & 3 Apr 1722 East Dereham)."
+        },
+        {
+          "year": "1748",
+          "date": "29 Sep 1748",
+          "type": "Marriage",
+          "place": "Gressenhall, Norfolk",
+          "detail": "Original PR PD 715/3 p.34: 'Samuel Secker Singleman [torn] / Single Woman [torn]' — bride's forename Susanna confirmed by 1749–1760 Gressenhall children; maiden surname physically torn away."
+        },
+        {
+          "year": "1752",
+          "date": "1749–1760",
+          "type": "Residence",
+          "place": "Gressenhall, Norfolk",
+          "detail": "With wife Susanna baptised Susanna (22 Jul 1749), Samuel (23 Jan 1752, later Master Basketmaker at Watton), and candidate son John (7 Dec 1760, PD 715/4 p.9)."
+        },
+        {
+          "year": "1779",
+          "date": "1779",
+          "type": "Occupation",
+          "place": "East Dereham, Norfolk",
+          "detail": "Recorded as Master Sievemaker of East Dereham taking apprentice James Farrer (Britain, Country Apprentices 1710–1808 abstract, TNA IR 1/61 f.15, Soc. of Gen. 202733)."
+        },
+        {
+          "year": "1782",
+          "date": "5 Jul 1782",
+          "type": "Legal Affidavit",
+          "place": "East Dereham, Norfolk",
+          "detail": "Sworn Marriage Allegation Affidavit (ANF 12/33/89 img 183): 'Samuel Secker of E Dereham did appear & made Oath that he is ye natural & lawful Father of the said John Secker [Basket Maker] & that he sd Saml Secker is consenting to ye said Marriage'; signed 'Samuel Secker'."
+        },
+        {
+          "year": "1786",
+          "date": "26 Apr 1786",
+          "type": "Burial",
+          "place": "St Nicholas, East Dereham, Norfolk",
+          "detail": "Archdeacon's Transcript (img 411548500473): '[Samue]l Secker, aged 65 Years, buried April 26th 1786' — sole adult Samuel Secker burial in East Dereham/Gressenhall 1780–1820."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Archdeaconry of Norfolk Marriage Bond & Sworn Affidavit (1782)",
+          "status": "Verified",
+          "citation": "NRO ANF 12/33/89, imgs 182–183 (5 Jul 1782) · Sworn oath & signature of Samuel Secker of East Dereham as 'natural & lawful Father' of minor Basket Maker John Secker"
+        },
+        {
+          "title": "Gressenhall Parish Registers (1748–1760)",
+          "status": "Verified",
+          "citation": "NRO PD 715/3 p.34 (29 Sep 1748 marriage, right edge torn) & PD 715/4 (baptisms: Susanna 22 Jul 1749, Samuel 23 Jan 1752, John 7 Dec 1760 p.9)"
+        },
+        {
+          "title": "Country Apprentices Abstract & East Dereham Archdeacon's Transcript",
+          "status": "Verified",
+          "citation": "TNA IR 1/61 f.15 (1779, Samuel Secker Master Sievemaker, East Dereham; Soc. of Gen. 202733); TNA IR 1/63 f.108 (son Samuel, Basketmaker, Watton 1784); AT EAST DEREHAM img 411548500473 (bur. 26 Apr 1786 aged 65)"
+        }
+      ],
+      "researchNotes": "Cold-Skeptic Audited PROVEN (31 Dec 2026): Direct paternity locked by original 5 Jul 1782 sworn affidavit (ANF 12/33/89 img 183) and Gressenhall → East Dereham craft/sibling cluster (Sievemaker/Basketmaker). Two minor housekeeping checks noted: (1) confirm undamaged forename 'Samuel' on original East Dereham Burial Register PD 86/21 (26 Apr 1786 — AT img 411548500473 reads '[Samue]l Secker'); (2) TNA IR 1/61 f.15 is an apprenticeship abstract rather than the original folio image. Parents held strictly on HOLD: BOTH Samuel fil. Thomae Secker (18 Oct 1721 Gressenhall PD 715/3 p.13; note 12m 21d gap between Thomas bur. 22 Apr 1726 and Ralph bap. 13 May 1727) AND uneliminated rival Samuel Sacker (3 Apr 1722 East Dereham PD 86/2 p.65, parents Thomas & Elizabeth [Jacob], zero Dereham burial 1716–1756) match age 65 in 1786.",
+      "researchNextStep": {
+        "badge": "NRO Settlement / Wills",
+        "headline": "Separate Samuel Secker’s Two 1721–1722 Norfolk Baptism Rivals",
+        "citation": "Gressenhall 18 Oct 1721 (PD 715/3 p.13, Thomae) vs East Dereham 3 Apr 1722 (PD 86/2 p.65, Thomas & Elizabeth) · NRO Settlement Exams, TNA IR 1 (c.1734–45) & Son Samuel’s Watton Will (ANW 1802 fo.63 no.62)",
+        "unlocks": "Settles whether Master Sievemaker Samuel Secker (c.1721–1786) was the 18 Oct 1721 Gressenhall boy or the uneliminated 3 Apr 1722 East Dereham Samuel Sacker (while confirming undamaged PD 86/21 burial wording and testing brother Samuel’s 1802 Watton will)."
+      }
+    },
+    {
+      "id": "p_susanna_secker_1748",
+      "name": "Susanna Secker (maiden name unknown)",
+      "shortName": "Susanna Secker",
+      "sex": "F",
+      "generation": 11,
+      "branch": "thomas",
+      "side": "nathan",
+      "relationToRoot": "Maternal 8× Great-Grandmother",
+      "lifespan": "m. 1748 – Dec 1781",
+      "primaryPlace": "Gressenhall → East Dereham, Norfolk",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_samuel_secker_1721",
+          "date": "29 Sep 1748",
+          "place": "Gressenhall, Norfolk"
+        }
+      ],
+      "bio": "Wife of Master Sievemaker Samuel Secker and mother of Nathan's Gressenhall-to-East Dereham basketmaking family. Married Samuel Secker at Gressenhall, Norfolk on 29 September 1748 (original PR PD 715/3 p.34, where the right edge of the leaf is physically torn away, permanently removing her maiden surname; no 1748 Gressenhall Archdeacon's Transcript survives). Recorded as Susanna/Susan on the Gressenhall baptisms of Susanna (22 Jul 1749, who married John Davey at East Dereham on 10 Jan 1780), Samuel (23 Jan 1752, Master Basketmaker of Watton), and John (candidate baptism 7 Dec 1760), she moved two miles southeast to East Dereham with her family — where her son John named both his infant firstborn (bur. 2 Mar 1784) and daughter Susannah (b. 10 Mar 1787) after her. Susanna died on 29 December 1781 and was buried at St Nicholas, East Dereham on 6 January 1782 (AT EAST DEREHAM, img 411548500454), six months before widower Samuel swore marriage consent alone for John.",
+      "events": [
+        {
+          "year": "1748",
+          "date": "29 Sep 1748",
+          "type": "Marriage",
+          "place": "Gressenhall, Norfolk",
+          "detail": "Married Samuel Secker (Singleman) as 'Single Woman [maiden surname torn away]' (PD 715/3 p.34)."
+        },
+        {
+          "year": "1749",
+          "date": "1749–1760",
+          "type": "Residence",
+          "place": "Gressenhall, Norfolk",
+          "detail": "Named mother of Susanna (22 Jul 1749), Samuel (23 Jan 1752), and candidate son John (7 Dec 1760, PD 715/4)."
+        },
+        {
+          "year": "1782",
+          "date": "6 Jan 1782",
+          "type": "Burial",
+          "place": "St Nicholas, East Dereham, Norfolk",
+          "detail": "Died 29 Dec 1781, buried 6 Jan 1782 as 'Susanna Secker' (AT EAST DEREHAM img 411548500454; Findmypast transcript mis-indexes date as 10 May 1781)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Gressenhall Parish Registers (1748–1760)",
+          "status": "Verified",
+          "citation": "NRO PD 715/3 p.34 (29 Sep 1748 marriage, right edge torn) & PD 715/4 (Susanna 1749, Samuel 1752, John 7 Dec 1760 p.9)"
+        },
+        {
+          "title": "East Dereham Archdeacon's Transcript (1781–1782 Burials)",
+          "status": "Verified",
+          "citation": "AT EAST DEREHAM img 411548500454: 'Susanna Secker | [died Dec] 29 | [buried] Jany 6 1782' (corrects Findmypast index '10 May 1781')"
+        }
+      ],
+      "researchNotes": "Cold-Skeptic Audited PROVEN (31 Dec 2026): Keep maiden surname strictly Unknown (torn right edge on PD 715/3 p.34; zero 1748 Gressenhall AT). Check original East Dereham PD 86/21 (6 Jan 1782) to see if 'wife of Samuel Secker' and an age are entered."
     }
   ],
   "artifacts": [
-    {
-      "id": "art_1734_secker_hastings",
-      "title": "1734 Marriage: John Secker & Ann Hastings",
-      "date": "28 May 1734",
-      "recordType": "Parish Register",
-      "category": "parish",
-      "branch": "thomas",
-      "place": "St Nicholas, East Dereham, Norfolk",
-      "plateHeading": "Marriage of John Secker & Ann Hastings",
-      "plateExcerpt": "May 28th, 1734 — John Secker & Ann Hastings, both of this Parish of East Dereham, married at St Nicholas.",
-      "summary": "The earliest verified milestone in the Wilson & Thomas archive — twelve generations above Nathan. Recorded at St Nicholas, East Dereham during the early reign of King George II, eleven months before the baptism of their son John (12 April 1735). Just two miles west in Scarning, a continuous John Secker line reaches even further back to 1656.",
-      "citation": "Norfolk Parish Registers (FreeREG) · St Nicholas, East Dereham · 28 May 1734",
-      "parsedOriginal": "PARISH OF EAST DEREHAM — ST NICHOLAS\nMarriages, Anno Domini 1734\n\n28 May 1734: John SECKER of East Dereham and Ann HASTINGS of East Dereham.\n\n[Follow-up Baptism, 12 Apr 1735]: John, son of John SECKER & Ann.",
-      "parsedModern": "On 28 May 1734, Nathan's 9× great-grandparents John Secker and Ann Hastings married at St Nicholas Church in the Norfolk market town of East Dereham. Eleven months later (12 April 1735), they baptised their son John Secker at the same font, launching three consecutive East Dereham generations of John Seckers.",
-      "personIds": [
-        "p_john_secker_1712",
-        "p_ann_hastings",
-        "p_john_secker_1735"
-      ],
-      "topics": [
-        {
-          "label": "12th Generation",
-          "detail": "This 1734 entry is the deepest fully verified record in the archive — 263 years before Nathan's birth."
-        },
-        {
-          "label": "Scarning 1656 Lead",
-          "detail": "In neighbouring Scarning (2 miles west), a John Secker was baptised 31 Jan 1712/13 (age 21 in 1734), with earlier John Seckers back to 20 Apr 1656."
-        }
-      ],
-      "compareIds": [
-        "art_1808_secker_mears_bap",
-        "art_photo_dereham"
-      ],
-      "side": "nathan"
-    },
     {
       "id": "art_1739_hewit_beal",
       "title": "1739 Banns Marriage: Thomas Hewit & Rachel Beal",
@@ -26266,7 +25904,7 @@
       "place": "Holy Innocents, Foulsham, Norfolk",
       "plateHeading": "Samuel Secker Mears — Baptism Entry 138",
       "plateExcerpt": "Baptised 1 Aug 1808 — Samuel Secker, son of Mary MEARS. Born 28th July. Note in Archdeacon's Transcript: 'Reputed father Samuel SECKER'.",
-      "summary": "Without this single handwritten marginal note in the Norfolk Archdeacon's Transcript, the trail would have stopped at Mary Mears. Instead, the Foulsham rector recorded 'Reputed father Samuel SECKER' — unlocking four further documented generations of the East Dereham Secker family straight back to 1734!",
+      "summary": "Without this single handwritten marginal note in the Norfolk Archdeacon's Transcript, the trail would have stopped at Mary Mears. Instead, the Foulsham rector recorded 'Reputed father Samuel SECKER' — unlocking five further documented East Dereham generations through Basket Maker John Secker, Master Sievemaker Samuel Secker, and Georgian Clockmaker John Wenham straight back to George Andrews & Mary Sturmy (9 December 1695)!",
       "citation": "FreeREG · Holy Innocents, Foulsham · Baptism Entry 138 & Archdeacon's Transcript Entry 73 · 1 Aug 1808",
       "parsedOriginal": "HOLY INNOCENTS, FOULSHAM — BAPTISMS 1808\nParish Register Entry 138 / Archdeacon's Transcript Entry 73\n\nBaptised: 1 August 1808 (Born 28th July)\nChild: Samuel Secker MEARS\nMother: Mary MEARS\nMarginal Note: 'Reputed father Samuel SECKER'",
       "parsedModern": "When unmarried 21-year-old Mary Mears brought her four-day-old newborn son to the font at Foulsham on 1 August 1808, she gave him his father's surname as a middle name — Samuel Secker Mears — and the parish clerk explicitly named East Dereham-born Samuel Secker as the boy's father in the official Archdeacon's copy sent to Norwich.",
@@ -26286,7 +25924,6 @@
         }
       ],
       "compareIds": [
-        "art_1734_secker_hastings",
         "art_1827_mears_dawson",
         "art_1802_boxing_day",
         "art_photo_foulsham",
@@ -26903,15 +26540,17 @@
       "branch": "thomas",
       "place": "East Dereham, Norfolk",
       "image": "images/dereham.jpg",
-      "summary": "Heart of Breckland Norfolk and ancestral home of four documented generations of the Secker family: John Secker & Ann Hastings (married 28 May 1734), John Secker (bap. 1735), John Secker (bap. 1758, m. Mary Wenham 1782), and Samuel Secker (bap. 1785).",
+      "summary": "Heart of Breckland Norfolk and ancestral home of five documented generations across Nathan's Wenham, Andrews, and Secker craft dynasties: George Andrews & Mary Sturmy (m. 9 Dec 1695), Henry Andrews & Elizabeth Philo (1724), Clockmaker John Wenham & Elizabeth Andrews (1758), Master Sievemaker Samuel Secker (d. 1786), Basket Maker John Secker & Mary Wenham (m. 5 Jul 1782), and Samuel Secker (bap. 1785).",
       "citation": "Photograph: Wikimedia Commons (Dereham Market Place)",
       "personIds": [
-        "p_john_secker_1712",
-        "p_ann_hastings",
-        "p_john_secker_1735",
         "p_john_secker_1758",
         "p_mary_wenham",
-        "p_samuel_secker"
+        "p_samuel_secker",
+        "p_samuel_secker_1721",
+        "p_susanna_secker_1748",
+        "p_john_wenham_1732",
+        "p_george_andrews_1695",
+        "p_mary_sturmy_1695"
       ],
       "topics": [
         {
@@ -26920,7 +26559,6 @@
         }
       ],
       "compareIds": [
-        "art_1734_secker_hastings",
         "art_1808_secker_mears_bap"
       ],
       "side": "nathan"
@@ -32274,41 +31912,6 @@
       "side": "nathan"
     },
     {
-      "id": "art_1680_lock_burrell_dereham",
-      "title": "1680–1740 East Dereham Chain: Charles Lock & Ann Burrell → John Hastings & Judith Lock",
-      "date": "13 Apr 1680",
-      "recordType": "Parish Register",
-      "category": "parish",
-      "branch": "thomas",
-      "side": "nathan",
-      "place": "St Nicholas, East Dereham, Norfolk",
-      "plateHeading": "Earliest Verified Marriage on Nathan's Tree (1680)",
-      "plateExcerpt": "13 Apr 1680 — Charles LOCK (Single man) & Ann BURRELL (Single woman) · St Nicholas, East Dereham (Reign of King Charles II).",
-      "summary": "A breathtaking 54-year deep-time leap on Nathan's maternal Norfolk tree! Inside the single medieval church of St Nicholas, East Dereham, three newly verified parish register entries — Charles Lock & Ann Burrell's marriage (13 Apr 1680), Judith Lock's baptism (30 Jan 1683/84), John Hasteing & Judith Lock's marriage (16 Feb 1707/08), and Ann Hastons's baptism (14 Jan 1714/15) — push Nathan's verified tree from 1734 all the way back to Generation 14 (11× great-grandparents) during the reign of King Charles II.",
-      "citation": "Norfolk Record Office (PD 86/32 img 16, PD 86/2, PD 86/21) & FreeREG · St Nicholas, East Dereham · 13 Apr 1680, 30 Jan 1683/4, 28 Nov 1686, 16 Feb 1707/8, 14 Jan 1714/5, 18 Apr 1726 & 26 May 1740",
-      "parsedOriginal": "PARISH OF EAST DEREHAM — ST NICHOLAS (NRO PD 86/32, PD 86/2 & PD 86/21)\nMarriages, Anno Domini 1680 (PD 86/32 img 16, right page):\n  13 Apr 1680: 'Charles Lock singleman & Ann Burrell singlewoman Mari Aprill 13 1680'\n  (Certified by John Mallett gent & Lionell Barber, Churchwardens)\nBaptisms:\n  30 Jan 1683/4: Judith, daughter of Charles & Ann LOCK (PD 86/2 img 00105).\n  28 Nov 1686: Charles, son of Charles & Ann LOCKE (PD 86/2 img 00107).\nMarriages & Baptisms (Next Generation):\n  16 Feb 1707/8: John HASTEING (single man) & Judith LOCK (single woman).\n  14 Jan 1714/5: Ann, daughter of Jno & Judith HASTONS.\nBurials (PD 86/21 & AT):\n  18 Apr 1726: Ann, wife of Charles LOCK (PR line 314, AT line 42).\n  26 May 1740: 'Old Charles LOCK From Ye Workhouse' (PR line 1232, AT line 444).",
-      "parsedModern": "On 13 April 1680 — five years before the death of King Charles II and 317 years before Nathan was born — Charles Lock and Ann Burrell married at St Nicholas, East Dereham. Their daughter Judith Lock (1684) wed John Hastings there in 1708, baptising Ann Hastings in 1715, who married John Secker at the same altar in 1734 and named their third son Charles Secker (1740) in honour of her grandfather Charles Lock.",
-      "personIds": [
-        "p_charles_lock_1680",
-        "p_ann_burrell_1680",
-        "p_judith_lock_1684",
-        "p_john_hastings_1707",
-        "p_ann_hastings",
-        "p_john_secker_1712"
-      ],
-      "topics": [
-        {
-          "label": "Generation 14 (1680)",
-          "detail": "New deepest verified generation on Nathan's side — 317 years before Nathan's birth."
-        },
-        {
-          "label": "Five Generations, One Church",
-          "detail": "Lock (1680) → Hastings (1708) → Secker (1734) → Secker–Wenham (1782) → Samuel Secker (1785), all at St Nicholas, East Dereham."
-        }
-      ],
-      "compareIds": []
-    },
-    {
       "id": "art_1758_1823_wenham_clockmaker",
       "title": "1758–1823 East Dereham Clockmaker John Wenham & Basket Maker John Secker",
       "date": "31 Oct 1758 – 13 Dec 1837",
@@ -32319,7 +31922,7 @@
       "place": "St Nicholas, East Dereham, Norfolk",
       "plateHeading": "Clockmaker John Wenham (d. 1823 age 91) & Basket Maker John Secker (d. 1837 age 79)",
       "plateExcerpt": "Entry #544 (6 May 1823): John WENHAM, age 91, Dereham — Notes: Clockmaker · Entry #1519 (13 Dec 1837): John SECKER, age 79, Dereham — Notes: Basket Maker.",
-      "summary": "Four interlocking St Nicholas, East Dereham parish entries reveal an extraordinary Georgian craft dynasty in Nathan's direct ancestry: celebrated East Dereham clockmaker John Wenham (c.1732–1823, whose signed longcase clocks still trade at Sotheby's and Bonhams) marrying literate Elizabeth Andrews (1734–1778) in 1758 with her brother George Andrews as witness, standing as Witness #1 when daughter Mary Wenham (1761–1787) married Basket Maker John Secker by Licence in 1782, and both craftsmen's trades inscribed verbatim in their St Nicholas burial entries!",
+      "summary": "Interlocking St Nicholas, East Dereham parish entries and the 5 July 1782 Marriage Bond (ANF 12/33/89) reveal an extraordinary Georgian craft alliance in Nathan's direct ancestry: celebrated East Dereham clockmaker John Wenham (c.1732–1823, whose signed longcase clocks still trade at Sotheby's and Bonhams) marrying literate Elizabeth Andrews (1734–1778) in 1758, then standing as bondsman and Witness #1 beside Master Sievemaker Samuel Secker when daughter Mary Wenham married Basket Maker John Secker in 1782!",
       "citation": "Norfolk Parish Registers (FreeREG PR & AT), Swanton Morley PR, Norwich Marriage Licence & TNA IR 1 Country Apprentices · 31 Oct 1758 (#102), 5 & 11 Apr 1778, 1781 Master Watchmaker, 14 Nov 1781, 5 Jul 1782 (#54), 6 May 1823 (#544), 3 Dec 1825 (#692), 13 Dec 1837 (#1519)",
       "parsedOriginal": "ST NICHOLAS, EAST DEREHAM & ALL SAINTS, SWANTON MORLEY\n31 Oct 1758 (Entry #102): John WENHAM (Bachelor) & Elizabeth ANDREWS (Spinster), both signed. Witnesses: George ANDREWS, Martha WEBSTER.\n8 Jan 1761: Baptism — Mary, dau of John & Elizabeth WINHAM (first of 9 children with Elizabeth, 1761–1773).\n5 Apr 1778 (PR line 1739 / AT 248): Burial — Elizabeth WENHAM, dau of John & Elizabeth WENHAM.\n11 Apr 1778 (PR line 1741 / AT 250): Burial — Elizabeth WENHAM, wife of John WENHAM.\n1781 (TNA IR 1 / GBOR/APPRENTICES/415708/2): John Wenham, East Dereham watchmaker, binding an apprentice.\n14 Nov 1781 (Swanton Morley PR line 107 / Licence GBPRS/LICENCE/MAR/0067622/1): John WENHAM (Widower, East Dereham) & Martha DAWDY (Spinster).\n5 Jul 1782 (Entry #54, Licence): John SECKER & Mary WENHAM, both signed. Witness1: John WENHAM; Witness2: Charles BRIGHTLY.\n14 Jun 1787: Burial — Mary SECKER, age 26.\n6 May 1823 (Entry #544): Burial — John WENHAM, age 91, Dereham. Notes: Clockmaker.\n3 Dec 1825 (Entry #692): Burial — Martha, widow of John WENHAM, age 78, Dereham. Notes: Watchmaker.\n13 Dec 1837 (Entry #1519): Burial — John SECKER, age 79, Dereham. Notes: Basket Maker.",
       "parsedModern": "Nathan's 8× great-grandfather John Wenham (c.1732–1823) was the renowned East Dereham clockmaker and watchmaker ('Jno. Wenham, Dereham'). His daughter Mary Wenham (1761–1787) married East Dereham basket maker John Secker (c.1758–1837) by licence in 1782 with her clockmaker father witnessing the register.",
@@ -32354,7 +31957,7 @@
       "place": "St Nicholas, East Dereham, Norfolk",
       "plateHeading": "Second Seventeenth-Century East Dereham Lineage (1695)",
       "plateExcerpt": "9 Dec 1695: George ANDREWS & Mary STURMY · 5 Feb 1699/1700: Henry son of George & Mary · 9 Apr 1724: Henry ANDREWS & Elizabeth PHILO.",
-      "summary": "Unlocking Elizabeth Andrews (wife of Clockmaker John Wenham) pushes a second independent East Dereham line straight back into the seventeenth century: George Andrews & Mary Sturmy married at St Nicholas on 9 December 1695 (reign of King William III), baptised Henry Andrews on 5 February 1699/1700, who married Elizabeth Philo on 9 April 1724 and baptised both wedding-witness George Andrews (1729/30) and Elizabeth Andrews (8 December 1734).",
+      "summary": "Nathan's earliest verified seventeenth-century line (Generation 13)! Unlocking Elizabeth Andrews (wife of Clockmaker John Wenham) traces straight back inside St Nicholas, East Dereham to George Andrews & Mary Sturmy (married 9 December 1695 during the reign of King William III, PD 86/9 p.6 & PD 86/32 img 22), their son Henry Andrews (bap. 5 February 1699/1700), who married Elizabeth Philo on 9 April 1724 and baptised both wedding-witness George Andrews (1729/30) and Elizabeth Andrews (8 December 1734).",
       "citation": "Norfolk Record Office (PD 86/32 img 22 & 37, PD 86/9 img 00397, PD 86/21 img 00102), Norwich Consistory Court Marriage Bond 1723 No. 228 & FreeREG · St Nicholas, East Dereham · 1695–1734",
       "parsedOriginal": "ST NICHOLAS, EAST DEREHAM (NRO PD 86/32, PD 86/9, PD 86/21 & CONSISTORY BOND)\n9 Dec 1695 (PD 86/32 img 22): 'December the 9th George Andrewes & Mary Sturmi [or Starmi] were Married.'\n5 Feb 1699/1700 (PD 86/32 img 27): Baptism — Henry, son of George & Mary ANDREWS.\n21 Sep 1702 (PD 86/32 img 37): Baptism — Mary, dau of George & Mary ANDREWS.\n28 Dec 1723 (Norwich Consistory Bond No. 228): Henry Andrews ('The mark of Henry Andrews') & Elizabeth Philo, both of East Dereham.\n9 Apr 1724 (PD 86/9 img 00397): '9. Henry Andrews & Elizabeth Philo both of Dereham.'\n19 Aug 1727 (PD 86/21 img 00102): Burial — 'Mary ANDREWS, wife of Geo: ANDREWS'.\n13 Feb 1729/30: Baptism — George, son of Henry & Elizabeth ANDREWS.\n8 Dec 1734: Baptism — Elizabeth, dau of Henry & Elizabeth ANDREWS.",
       "parsedModern": "Three consecutive verified generations of the Andrews family at St Nicholas, East Dereham connect Clockmaker John Wenham's wife Elizabeth Andrews back to William III's reign in 1695.",
@@ -35056,7 +34659,7 @@
       "place": "All Saints Church, East Meon, Hampshire",
       "plateHeading": "All Saints, East Meon — Chace & Lillewhite (PR2 & PR3, 1737–1749)",
       "plateExcerpt": "23 May 1737: John Chace & Hannah Lillewhite · 8 Feb 1739/40: Hannah, dau of John Chase (sole Hannah Chase 1560–1774) · 9 May 1749: Hannah Chase buried (2 days after newborn Susannah).",
-      "summary": "Complete 1560–1997 transcripts of All Saints, East Meon unlock Megan's Generation 10 ancestors John Chace and Hannah Lillewhite — proving that Hannah Chace (wife of James Rodgers) was the sole Hannah Chase baptised in East Meon across 214 years (8 February 1739/40) and resolving the 9 May 1749 Hannah Chase burial as mother Hannah's childbed death two days after baptising newborn Susannah.",
+      "summary": "Complete 1560–1997 transcripts of All Saints, East Meon unlock Megan's Generation 10 ancestors John Chace and Hannah Lillewhite — proving that Hannah Chace (wife of James Rodgers) was the sole Hannah Chase baptised in East Meon across 214 years (8 February 1739/40) and resolving the 9 May 1749 Hannah Chase burial as mother Hannah's childbed death two days after baptising newborn Susannah. A December 2026 Findmypast audit also inspected the original 25 Feb 1725 College of Arms licence for John Chace & Ann Cole (Vol I p.139, 'Bachelor, of East Meon') and located the sole Hampshire/Sussex candidate baptism for Hannah — 'Hanna Lillywhite' (11 Apr 1708, East Meon, father Francis Lillywhite) — held pending HRO inspection of an unlabelled 21 Apr 1712 burial.",
       "citation": "All Saints, East Meon Parish Registers (PR2 5 of 5: MAR #942, BAP #4432; PR3 1 of 3: BAP #4674, BUR #3066–3067)",
       "parsedOriginal": "ALL SAINTS, EAST MEON — CHACE / CHASE FAMILY (PR2 5 of 5 & PR3 1 of 3)\n\n• 23 May 1737 (MAR #942, ent 1): John Chace & Hannah Lillewhite married\n• 19 Feb 1737/8: Sarah, dau of John Chase baptised (m. Thomas Blackman 24 Jul 1763)\n• 8 Feb 1739/40 (BAP #4432, ent 29): Hannah, dau of John Chase baptised [sole Hannah Chase/Chace in East Meon 1560–1774; m. James Rodgers 17 Oct 1762]\n• 8 Jul 1744: Olive, dau of John Chase baptised (m. John Sparshatt 10 Apr 1769)\n• 10 Aug 1746: Rebeccah, dau of John Chase baptised (m. Richard Newland 6 Jul 1766)\n• 7 May 1749 (BAP #4674, ent 7): Susannah, dau of John Chase baptised\n• 9 May 1749 (BUR #3066, ent 6): Hannah Chase buried [mother dying in childbed 2 days post-baptism]\n• 14 May 1749 (BUR #3067, ent 7): Susannah Chase buried [newborn dying 5 days later]",
       "parsedModern": "Pushes Megan's Rogers–Chace line back to Generation 10 (1737) inside All Saints, East Meon while opening a documented probate frontier (HRO 1726P/17 & 1673P/09) toward East Meon's Elizabethan Chase family (1594).",
@@ -35228,10 +34831,10 @@
       "place": "Foulsham (Norfolk), Patrington, Kingston upon Hull & Glossop (Derbyshire)",
       "plateHeading": "The Great Mears Re-Route (1841–1933) — Sam Mears, Fergus Sr. & Elizabeth Blakey",
       "plateExcerpt": "16 Jan 1841: Fergus s/o Samuel & Sophia Mears, Foulsham · 14 Feb 1859: [Walter] James Blacker & Mary Kettlewell, Dixon's Entry · 31 Dec 1862: Fergus Mears & Mary Moman, Patrington · 28 Aug 1910: Alice Maud Mears, father 'Sam Mears, Engine-driver'.",
-      "summary": "Resolves Verified Corrections Lock #5: visual inspection of Alice Maud Mears's 28 Aug 1910 Holy Trinity marriage scan (PE158/71 p.143 #286) proved her father was living railway engine-driver Sam Mears (married Elizabeth Blakey Q2 1886, MMN Blakey on Alice Maud Q1 1887 9D/145), NOT drowned trawler mate Fergus Mears Jr. Original Foulsham (1841) and Patrington (1862) registers prove Sam was the son of Samuel Secker Mears's younger son Fergus Mears Sr. (1841–1933, lived to 92) and Mary Moman — preserving all 14 Norfolk generations back to 1680 while unlocking nine new direct ancestors across the Moman, Blakey/Blacker, and Kettlewell lines.",
+      "summary": "Resolves Verified Corrections Lock #5: visual inspection of Alice Maud Mears's 28 Aug 1910 Holy Trinity marriage scan (PE158/71 p.143 #286) proved her father was living railway engine-driver Sam Mears (married Elizabeth Blakey Q2 1886, MMN Blakey on Alice Maud Q1 1887 9D/145), NOT drowned trawler mate Fergus Mears Jr. Original Foulsham (1841) and Patrington (1862) registers prove Sam was the son of Samuel Secker Mears's younger son Fergus Mears Sr. (1841–1933, lived to 92) and Mary Moman — preserving all 13 Norfolk generations back to 1695 while unlocking nine new direct ancestors across the Moman, Blakey/Blacker, and Kettlewell lines.",
       "citation": "Foulsham PR PD 674/4 p.86 #683 (16 Jan 1841); Holy Trinity Hull PE158/51 p.20 (14 Feb 1859, Dixon's Entry) & PE158/71 p.143 #286 (28 Aug 1910); Patrington E-PE38-11 p.120 (31 Dec 1862); GRO Q3 1869 Hull 9D/179 (MMN Kettlewell), Q2 1886 Hull 9D/397, Q1 1887 Sculcoates 9D/145 (MMN Blakey), Q4 1890 Chorlton 8C/729, Q2 1919 Glossop 7B/825, Q1 1933 Sculcoates 9D/239; TNA HO107/763/8, RG10/4777, RG10/4788, RG11/4751, RG11/4775, RG12/3169, RG12/3179, RG12/3935, RG13/3275, RG13/4498, RG14/21270, RG14/28621, RG14/28750",
       "parsedOriginal": "FOULSHAM & PATRINGTON — FERGUS MEARS SR. (1841–1933) & MARY MOMAN\n• 16 Jan 1841 (Foulsham PD 674/4 p.86 #683): Private baptism of Fergus Mears, son of Samuel & Sophia Mears, Labourer, Foulsham (1841 Clay Holes age 0 beside brother Charles 7)\n• 31 Dec 1862 (Patrington E-PE38-11 p.120): Fergus Mears (Labourer, s/o Samuel Mears, Labourer) & Mary Moman (d/o William Moman, Labourer), both mark X\n• 1871 Willerby (RG10/4777) & 1881 Newington (RG11/4751): Fergus (Railway labourer / Loco fireman, b. Foulsham) & Mary (b. Ellerby) with son Samuel (4 & 14, b. Hull)\n\nHULL & GLOSSOP — SAM MEARS (1866–1919), ELIZABETH BLAKEY & ALICE MAUD\n• 14 Feb 1859 (Holy Trinity PE158/51 p.20): [Walter] James Blacker (22, Labourer, Dixon's Entry, s/o late Joseph Blacker, Mariner) & Mary Kettlewell (20, Dixon's Entry, d/o George Kettlewell, Labourer) -> exact Dixon's Entry bridge to 1871 RG10/4788 (Walter James Blakey & dau. Elizabeth age 1, GRO Q3 1869 Hull 9D/179 MMN Kettlewell)\n• Q2 1886 (GRO Hull 9D/397): Samuel Mears & Elizabeth Blakey -> 3 MMN Blakey children: Alice Maud (Q1 1887 Sculcoates 9D/145), Bertie William (Q4 1890 Chorlton 8C/729), James Arthur (1892–1892)\n• 28 Aug 1910 (Holy Trinity PE158/71 p.143 #286): Alice Maud Mears (23, 1 Belt's Place) m. Fred Turner, naming father 'Sam Mears, Engine-driver' (1911 Glossop RG14/21270 SN 25, d. Q2 1919 Glossop 7B/825 age 52)",
-      "parsedModern": "Corrects Alice Maud Mears's parentage via the original 1910 scan, preserves Nathan's entire 14-generation Norfolk line back to 1680 through Samuel Secker Mears's younger son Fergus Mears Sr., reclassifies Charles, Fergus Jr. (S.T. Brough) and Alfred Welburn Mears (HMT Egret) as verified blood cousins, and adds nine proven direct ancestors across the Mears, Moman, Blakey/Blacker, and Kettlewell lines.",
+      "parsedModern": "Corrects Alice Maud Mears's parentage via the original 1910 scan, preserves Nathan's entire 13-generation Norfolk line back to 1695 through Samuel Secker Mears's younger son Fergus Mears Sr., reclassifies Charles, Fergus Jr. (S.T. Brough) and Alfred Welburn Mears (HMT Egret) as verified blood cousins, and adds nine proven direct ancestors across the Mears, Moman, Blakey/Blacker, and Kettlewell lines.",
       "personIds": [
         "p_alice_mears",
         "p_samuel_mears_1866",
@@ -35248,8 +34851,8 @@
       ],
       "topics": [
         {
-          "label": "1680 Norfolk Line Saved",
-          "detail": "Re-routes cleanly through Samuel Secker Mears's younger son Fergus Mears Sr. (1841–1933) at the exact same Generation 8–14."
+          "label": "1695 Norfolk Line Saved",
+          "detail": "Re-routes cleanly through Samuel Secker Mears's younger son Fergus Mears Sr. (1841–1933) at the exact same Generation 8–13."
         },
         {
           "label": "Original 1910 Scan Proof",
@@ -35299,6 +34902,45 @@
         }
       ],
       "compareIds": []
+    },
+    {
+      "id": "art_1748_1837_secker_sievemaker_re_route",
+      "title": "1748–1837 Gressenhall & East Dereham Secker Primary Audit: Sworn 1782 Bond & Sievemaker Dynasty",
+      "date": "29 Sep 1748 – 13 Dec 1837",
+      "recordType": "Marriage Bond, Parish Registers & Apprentices",
+      "category": "parish",
+      "branch": "thomas",
+      "side": "nathan",
+      "place": "Gressenhall, East Dereham & Watton, Norfolk",
+      "plateHeading": "The Great Secker Re-Route (1748–1837) — Sworn 1782 Paternity & Sievemaker Dynasty",
+      "plateExcerpt": "5 Jul 1782 (ANF 12/33/89): 'Samuel Secker of E Dereham did appear & made Oath that he is ye natural & lawful Father of the said John Secker [Basket Maker]' · Signed 'Jn° Secker' & 'Samuel Secker' beside Watch Maker John Wenham.",
+      "summary": "Resolves Verified Corrections Lock #6: visual inspection of the original 5 July 1782 Archdeaconry of Norfolk Marriage Bond and annexed sworn Affidavit (ANF 12/33/89, imgs 182–183) proved Basket Maker John Secker was a minor whose sworn 'natural & lawful Father' was Samuel Secker of East Dereham (Master Sievemaker, d. 26 Apr 1786 aged 65), NOT the 26 March 1758 infant of John & Elizabeth Secker (proved buried 18 days later on 13 Apr 1758, PD 86/21 p.119). Locks the Gressenhall-to-East Dereham sievemaker/basketmaker family of Samuel & Susanna Secker (m. 29 Sep 1748, PD 715/3 p.34) while pruning eight severed Lock/Hastings/Secker records.",
+      "citation": "NRO ANF 12/33/89 imgs 182–183 (5 Jul 1782 Marriage Bond & Affidavit); East Dereham PR PD 86/2 p.132 (26 Mar 1758), PD 86/21 p.119 (13 Apr 1758 infant burial) & PD 86/22 #1519 (13 Dec 1837 Basket Maker burial); Gressenhall PR PD 715/3 p.34 (29 Sep 1748) & PD 715/4 (1749–1760); AT EAST DEREHAM imgs 411548500454 (Susanna d. 29 Dec 1781 / bur. 6 Jan 1782) & 411548500473 (Samuel bur. 26 Apr 1786 aged 65); TNA IR 1/61 f.15 (1779 Sievemaker) & IR 1/63 f.108 (1784 son Samuel, Basketmaker, Watton)",
+      "parsedOriginal": "DISPROOF OF 1758 MISATTRIBUTION (EAST DEREHAM PR)\n• 26 Mar 1758 (PD 86/2 p.132): '26 John of John & Eliza: Secker'\n• 13 Apr 1758 (PD 86/21 p.119): 'John son of John & Eliza' buried 18 days later (parents later baptised another John in May 1765, bur. 21 Jul 1765)\n\nSWORN 1782 PATERNITY PROOF (ANF 12/33/89 IMGS 182–183)\n• 5 Jul 1782 Bond (img 182): John Secker of East Dereham, Basket Maker ('Batchelor aged 19 Years & upwards & a Minor') & John Wenham, Watch Maker, bound in £200 for marriage to Mary Wenham ('aged 21 Years & upwards')\n• 5 Jul 1782 Sworn Affidavit (img 183): '& also Samuel Secker of E Dereham did appear & made Oath that he is ye natural & lawful Father of the said John Secker & that he sd Saml Secker is consenting to ye said Marriage' — signed 'Jn° Secker' and 'Samuel Secker'\n\nGRESSENHALL → EAST DEREHAM CRAFT CLUSTER (1748–1786)\n• 29 Sep 1748 (Gressenhall PD 715/3 p.34): 'Samuel Secker Singleman [torn] / Single Woman [torn]' (wife Susanna)\n• Children in Gressenhall (PD 715/4): Susanna (22 Jul 1749 → m. John Davey 10 Jan 1780 East Dereham), Samuel (23 Jan 1752 → Master Basketmaker, Watton, TNA IR 1/63 f.108 & will ANW 1802 fo.63 no.62), candidate John (7 Dec 1760, PD 715/4 p.9)\n• 1779 (TNA IR 1/61 f.15 abstract): Samuel Secker, Master Sievemaker, East Dereham · Susanna d. 29 Dec 1781 / bur. 6 Jan 1782 (AT img 411548500454) · Samuel bur. 26 Apr 1786 aged 65 (AT img 411548500473)",
+      "parsedModern": "Original sworn 1782 marriage papers replace a debunked 1758 infant link with Basket Maker John Secker's true parents, Master Sievemaker Samuel Secker and Susanna of Gressenhall & East Dereham — establishing Verified Corrections Lock #6 while leaving Mary Wenham's 1695 East Dereham Andrews/Sturmy line completely intact.",
+      "personIds": [
+        "p_john_secker_1758",
+        "p_samuel_secker_1721",
+        "p_susanna_secker_1748",
+        "p_mary_wenham",
+        "p_john_wenham_1732",
+        "p_samuel_secker"
+      ],
+      "topics": [
+        {
+          "label": "Sworn 1782 Paternity",
+          "detail": "Original affidavit ANF 12/33/89 img 183 carries Samuel Secker's sworn oath and signature as John's natural & lawful father."
+        },
+        {
+          "label": "Sievemaker & Basketmaker Dynasty",
+          "detail": "Father Samuel (Sievemaker, Dereham 1779), son Samuel (Basketmaker, Watton 1784), son John (Basket Maker, Dereham), grandson Samuel (Basketmaker)."
+        },
+        {
+          "label": "1695 Anchor Preserved",
+          "detail": "Severing 1680 Charles Lock leaves Mary Wenham's direct Andrews/Sturmy line (9 Dec 1695, Gen 13) completely untouched."
+        }
+      ],
+      "compareIds": []
     }
   ],
   "stories": [
@@ -35317,23 +34959,6 @@
       ],
       "artifactId": "art_m_1661_east_meon_silvester_norman",
       "side": "megan"
-    },
-    {
-      "year": "1680",
-      "era": "Generation 14 · Reign of King Charles II",
-      "place": "East Dereham, Norfolk",
-      "title": "Five Generations Under One Flint Tower: Charles Lock & Ann Burrell (1680)",
-      "body": "Three hundred and seventeen years before Nathan was born — while King Charles II still sat on the English throne — single man Charles Lock and single woman Ann Burrell stood at the altar of St Nicholas Church in East Dereham on 13 April 1680. Over the next 105 years, five unbroken verified generations of Nathan's ancestors would be baptised and married inside that exact same Norfolk church: daughter Judith Lock (1684), granddaughter Ann Hastings (1715), great-grandson John Secker (1735) and his brother Charles Secker (1740, carrying Charles Lock's name forward), Basket Maker John Secker (1758), and Samuel Secker (1785).",
-      "personIds": [
-        "p_charles_lock_1680",
-        "p_ann_burrell_1680",
-        "p_judith_lock_1684",
-        "p_john_hastings_1707",
-        "p_ann_hastings",
-        "p_john_secker_1712"
-      ],
-      "artifactId": "art_1680_lock_burrell_dereham",
-      "side": "nathan"
     },
     {
       "year": "1682",
@@ -35376,20 +35001,6 @@
         "p_stephen_mears"
       ],
       "artifactId": "art_1726_meares_lemmon_tuddenham",
-      "side": "nathan"
-    },
-    {
-      "year": "1734",
-      "era": "Generation 12 · Georgian Norfolk",
-      "place": "East Dereham, Norfolk",
-      "title": "St Nicholas, East Dereham: John Secker & Ann Hastings (1734)",
-      "body": "Six years into the reign of King George II — when George Washington was a two-year-old boy in Virginia — John Secker and East Dereham native Ann Hastings (granddaughter of Charles Lock & Ann Burrell, wed here in 1680) stood inside St Nicholas Church on 28 May 1734 and exchanged marriage vows. Eleven months later they baptised son John (1735), followed by James (1737), Charles (1740, honouring Ann's grandfather Charles Lock), and William (1742).",
-      "personIds": [
-        "p_john_secker_1712",
-        "p_ann_hastings",
-        "p_john_secker_1735"
-      ],
-      "artifactId": "art_1734_secker_hastings",
       "side": "nathan"
     },
     {
@@ -35461,7 +35072,7 @@
       "era": "Generation 11 · Georgian Craftsmanship",
       "place": "East Dereham, Norfolk",
       "title": "The Clockmaker Whose Clocks Still Sell at Sotheby's: John Wenham of East Dereham",
-      "body": "When Basket Maker John Secker married Mary Wenham by licence at St Nicholas, East Dereham on 5 July 1782, the bride's father signed the register as Witness #1: John Wenham (c.1732–1823), explicitly inscribed as 'Clockmaker' upon his burial aged 91 (Entry #544, 6 May 1823) and 'Watchmaker' upon his widow Martha's burial in 1825. Celebrated by horologists as one of Georgian Norfolk's master clockmakers, 'Jno. Wenham, Dereham' crafted eight-foot inlaid mahogany and oak longcase clocks and gold-and-silver verge fusee pocket watches that still command international auctions at Sotheby's and Bonhams today — while his wife Elizabeth Andrews (1734–1778) anchors a second seventeenth-century East Dereham line back to George Andrews & Mary Sturmy's 9 December 1695 marriage!",
+      "body": "When Basket Maker John Secker married Mary Wenham by licence at St Nicholas, East Dereham on 5 July 1782, the bride's father signed the register as Witness #1: John Wenham (c.1732–1823), explicitly inscribed as 'Clockmaker' upon his burial aged 91 (Entry #544, 6 May 1823) and 'Watchmaker' upon his widow Martha's burial in 1825. Celebrated by horologists as one of Georgian Norfolk's master clockmakers, 'Jno. Wenham, Dereham' crafted eight-foot inlaid mahogany and oak longcase clocks and gold-and-silver verge fusee pocket watches that still command international auctions at Sotheby's and Bonhams today — while his wife Elizabeth Andrews (1734–1778) anchors Nathan's earliest verified seventeenth-century line (Generation 13) back to George Andrews & Mary Sturmy's 9 December 1695 marriage!",
       "personIds": [
         "p_john_wenham_1732",
         "p_elizabeth_andrews_1734",
@@ -35498,6 +35109,22 @@
         "p_ann_hewit"
       ],
       "artifactId": "art_1767_foulsham_dawson",
+      "side": "nathan"
+    },
+    {
+      "year": "1782",
+      "era": "Generation 11 · Georgian Craft Dynasty",
+      "place": "Gressenhall & East Dereham, Norfolk",
+      "title": "Sworn Under Oath in 1782: The Norfolk Sievemaker & Basketmaker Dynasty",
+      "body": "On 5 July 1782, two literate East Dereham master craftsmen stood before the Archdeaconry surrogate to sign a £200 marriage bond for their children: Clockmaker John Wenham for his 21-year-old daughter Mary, and Master Sievemaker Samuel Secker (d. 1786 aged 65), who swore under oath that he was the 'natural & lawful Father' of minor Basket Maker John Secker. With his wife Susanna (m. Gressenhall 1748; d. 29 Dec 1781), Samuel founded a three-generation mid-Norfolk wicker-and-woodworking dynasty stretching across Gressenhall, Watton, and East Dereham — while that single original manuscript saved the archive from a 1758 same-name trap.",
+      "personIds": [
+        "p_samuel_secker_1721",
+        "p_susanna_secker_1748",
+        "p_john_secker_1758",
+        "p_mary_wenham",
+        "p_john_wenham_1732"
+      ],
+      "artifactId": "art_1748_1837_secker_sievemaker_re_route",
       "side": "nathan"
     },
     {
@@ -35549,8 +35176,8 @@
       "year": "1808",
       "era": "Generation 8 · The Marginal Note",
       "place": "Holy Innocents, Foulsham, Norfolk",
-      "title": "'Reputed Father Samuel Secker' — The Line That Unlocked 1680",
-      "body": "When unmarried 21-year-old Mary Mears baptised her four-day-old baby boy Samuel Secker Mears on 1 August 1808, the Foulsham rector wrote four priceless words into the Archdeacon's Transcript: 'Reputed father Samuel SECKER'. That frank Georgian entry connected the Mears line to East Dereham's Basket Maker John Secker, Georgian Clockmaker John Wenham, and six additional documented generations reaching straight back to Charles Lock & Ann Burrell (13 April 1680)!",
+      "title": "'Reputed Father Samuel Secker' — The Line That Unlocked 1695",
+      "body": "When unmarried 21-year-old Mary Mears baptised her four-day-old baby boy Samuel Secker Mears on 1 August 1808, the Foulsham rector wrote four priceless words into the Archdeacon's Transcript: 'Reputed father Samuel SECKER'. That frank Georgian entry connected the Mears line to East Dereham's Basket Maker John Secker, his sworn father Master Sievemaker Samuel Secker, Georgian Clockmaker John Wenham, and five additional documented generations reaching straight back to George Andrews & Mary Sturmy (9 December 1695)!",
       "personIds": [
         "p_samuel_secker_mears",
         "p_samuel_secker",
@@ -36430,8 +36057,8 @@
       "year": "1997",
       "era": "Generation 1 · The Archive Center",
       "place": "Yorkshire, England",
-      "title": "Nathan Mark Wilson — Fourteen Generations Converge",
-      "body": "Born on 3 July 1997 — only months after his Bridlington great-grandmother Jean Brookes Brigham passed away at 76 — Nathan Mark Wilson unites four centuries of English regional history: Yorkshire Wolds labourers and fellmongers, Bridlington master butchers and joiners, a Victorian Hull horn shavings manufacturer, a Georgian Norfolk clockmaker, and fourteen verified generations reaching back to Charles Lock & Ann Burrell in 1680 East Dereham.",
+      "title": "Nathan Mark Wilson — Thirteen Generations Converge",
+      "body": "Born on 3 July 1997 — only months after his Bridlington great-grandmother Jean Brookes Brigham passed away at 76 — Nathan Mark Wilson unites four centuries of English regional history: Yorkshire Wolds labourers and fellmongers, Bridlington master butchers and joiners, Hull railway engine drivers, Norfolk sievemakers and basketmakers, a Georgian clockmaker, and thirteen verified generations reaching back to George Andrews & Mary Sturmy in 1695 East Dereham.",
       "personIds": [
         "p_nathan",
         "p_sophie_wilson",
@@ -36962,40 +36589,33 @@
     },
     {
       "id": "pl_dereham",
-      "name": "East Dereham",
+      "name": "East Dereham & Gressenhall",
       "county": "Norfolk",
       "region": "Norfolk",
-      "era": "1680 – 1837",
+      "era": "1695 – 1837",
       "lat": 52.6815,
       "lon": 0.9403,
-      "recordCount": 22,
+      "recordCount": 18,
       "image": "images/dereham.jpg",
-      "description": "Historic Norfolk market town whose flint church of St Nicholas anchors FOURTEEN verified generations of Nathan's tree across two independent seventeenth-century lines: Charles Lock & Ann Burrell (m. 13 April 1680, Gen 14) → John Hastings & Judith Lock → John Secker & Ann Hastings (1734) → Basket Maker John Secker (d. 1837), converging with celebrated Georgian Clockmaker John Wenham (c. 1732–1823, whose signed clocks still sell at Sotheby's & Bonhams) and George Andrews & Mary Sturmy (m. 9 Dec 1695, Gen 13)!",
+      "description": "Historic Norfolk market town and neighbouring village of Gressenhall (two miles NW) whose parish church of St Nicholas anchors THIRTEEN verified generations of Nathan's tree: George Andrews & Mary Sturmy (m. 9 December 1695, Gen 13) → Henry Andrews & Elizabeth Philo (1724) → Georgian Clockmaker John Wenham (c. 1732–1823, whose signed clocks still sell at Sotheby's & Bonhams), converging on 5 July 1782 with Master Sievemaker Samuel Secker (m. Gressenhall 1748, d. Dereham 1786) and his Basket Maker son John Secker (d. 1837)!",
       "personIds": [
         "p_samuel_secker",
         "p_john_secker_1758",
         "p_mary_wenham",
-        "p_john_secker_1735",
-        "p_elizabeth_secker",
-        "p_john_secker_1712",
-        "p_ann_hastings",
-        "p_charles_lock_1680",
-        "p_ann_burrell_1680",
-        "p_john_hastings_1707",
-        "p_judith_lock_1684",
         "p_john_wenham_1732",
         "p_elizabeth_andrews_1734",
         "p_henry_andrews_1700",
         "p_elizabeth_philo_1724",
         "p_george_andrews_1695",
-        "p_mary_sturmy_1695"
+        "p_mary_sturmy_1695",
+        "p_samuel_secker_1721",
+        "p_susanna_secker_1748"
       ],
       "artifactIds": [
-        "art_1734_secker_hastings",
         "art_photo_dereham",
-        "art_1680_lock_burrell_dereham",
         "art_1758_1823_wenham_clockmaker",
-        "art_1695_1724_andrews_sturmy_philo"
+        "art_1695_1724_andrews_sturmy_philo",
+        "art_1748_1837_secker_sievemaker_re_route"
       ],
       "side": "nathan"
     },
@@ -39588,8 +39208,8 @@
       "side": "nathan"
     },
     {
-      "kicker": "Chapter VII · Fourteen Generations Back (1680–1795)",
-      "title": "Clockmaker John Wenham, Foulsham & 1680 East Dereham",
+      "kicker": "Chapter VII · Thirteen Generations Back (1695–1795)",
+      "title": "Clockmaker John Wenham, Sievemaker Samuel Secker & 1695 East Dereham",
       "blocks": [
         {
           "type": "prose",
@@ -39604,13 +39224,13 @@
         },
         {
           "type": "prose",
-          "text": "And following that priceless 1808 'Reputed father Samuel SECKER' note westward to St Nicholas Church in East Dereham takes Nathan's archive fifty-four years deeper into the seventeenth century — all the way to Generation 14! [[p_samuel_secker|Samuel Secker]] (1785) was the son of literate East Dereham basket maker [[p_john_secker_1758|John Secker]] (d. 1837 aged 79) and [[p_mary_wenham|Mary Wenham]] (1761–1787), eldest daughter of celebrated Georgian horologist [[p_john_wenham_1732|John Wenham]] (c. 1732–1823, buried aged 91 as 'Clockmaker', whose signed longcase clocks still sell at Sotheby's and Bonhams) and [[p_elizabeth_andrews_1734|Elizabeth Andrews]] — pushing one Dereham line back through [[p_henry_andrews_1700|Henry Andrews]] & [[p_elizabeth_philo_1724|Elizabeth Philo]] to [[p_george_andrews_1695|George Andrews]] & [[p_mary_sturmy_1695|Mary Sturmy]] (married 9 December 1695, Gen 13). Right beside them inside the exact same church, [[p_john_secker_1712|John Secker]] and [[p_ann_hastings|Ann Hastings]] (wed 28 May 1734) connect through Ann's parents [[p_john_hastings_1707|John Hastings]] & [[p_judith_lock_1684|Judith Lock]] (wed 1707/8) straight back to [[p_charles_lock_1680|Charles Lock]] and [[p_ann_burrell_1680|Ann Burrell]], who spoke their vows at St Nicholas on 13 April 1680 during the reign of King Charles II — 317 years before Nathan was born! Meanwhile, in East Tuddenham, Archdeacon's Transcripts unlocked [[p_james_mears|James Meares]]'s 15 July 1726 marriage to [[p_mary_mears_sr|Mary Lemmon]]."
+          "text": "And following that priceless 1808 'Reputed father Samuel SECKER' note westward to St Nicholas Church in East Dereham takes Nathan's archive all the way back to Generation 13 in the reign of King William III! [[p_samuel_secker|Samuel Secker]] (1785) was the son of literate East Dereham basket maker [[p_john_secker_1758|John Secker]] (d. 1837) and [[p_mary_wenham|Mary Wenham]] (1761–1787). An original 5 July 1782 Archdeaconry Marriage Bond and sworn affidavit (ANF 12/33/89) catches both fathers signing side by side for their children: Mary's father, celebrated Georgian horologist [[p_john_wenham_1732|John Wenham]] (c. 1732–1823, buried aged 91 as 'Clockmaker', whose signed longcase clocks still sell at Sotheby's and Bonhams), and John's sworn father, East Dereham Master Sievemaker [[p_samuel_secker_1721|Samuel Secker]] (d. 1786 aged 65), who had wed [[p_susanna_secker_1748|Susanna]] in neighbouring Gressenhall in 1748 and launched a three-generation Norfolk wicker-and-basketmaking dynasty! Through Wenham's bride [[p_elizabeth_andrews_1734|Elizabeth Andrews]] (1734–1778), the Dereham trail climbs through [[p_henry_andrews_1700|Henry Andrews]] & [[p_elizabeth_philo_1724|Elizabeth Philo]] (wed 1724) straight back to [[p_george_andrews_1695|George Andrews]] and [[p_mary_sturmy_1695|Mary Sturmy]], married at St Nicholas on 9 December 1695 — 302 years before Nathan was born! Meanwhile, in East Tuddenham, Archdeacon's Transcripts unlocked [[p_james_mears|James Meares]]'s 15 July 1726 marriage to [[p_mary_mears_sr|Mary Lemmon]]."
         },
         {
           "type": "figure",
           "image": "images/dereham_st_nicholas.jpg",
-          "caption": "St Nicholas Church & detached bell tower, East Dereham, Norfolk — hosting five consecutive verified generations from Charles Lock & Ann Burrell (1680) through Clockmaker John Wenham (d. 1823).",
-          "artifactId": "art_1680_lock_burrell_dereham"
+          "caption": "St Nicholas Church & detached bell tower, East Dereham, Norfolk — hosting four consecutive verified generations from George Andrews & Mary Sturmy (9 Dec 1695) through Clockmaker John Wenham (d. 1823) and Master Sievemaker Samuel Secker (d. 1786).",
+          "artifactId": "art_1695_1724_andrews_sturmy_philo"
         }
       ],
       "side": "nathan"
@@ -40601,24 +40221,26 @@
       "featured": false,
       "side": "nathan",
       "theme": "coincidence",
-      "year": "1808 → 1680",
+      "year": "1808 → 1695",
       "kicker": "Archdeacon’s Transcript Breakthrough · Norfolk",
-      "title": "The Four Handwritten Words That Unlocked 1680 — ‘Reputed Father Samuel Secker’",
-      "summary": "In the parish register of Holy Innocents, Foulsham, Samuel Secker Mears’s 1 August 1808 baptism named only his unwed mother Mary Mears — a classic genealogical brick wall. Yet in the duplicate Norfolk Archdeacon’s Transcript sent to the bishop, the rector penned four tiny marginal words: “Reputed father Samuel Secker”. That single note unlocked six additional documented generations in nearby East Dereham — through Georgian Clockmaker John Wenham and Basket Maker John Secker straight back to Charles Lock & Ann Burrell (13 April 1680)!",
-      "callout": "1 Aug 1808 (AT Entry 73): “Samuel Secker, son of Mary Mears · Reputed father Samuel Secker” — opening six East Dereham generations back to Charles Lock & Ann Burrell (13 Apr 1680, Gen 14).",
-      "citation": "FreeREG · Holy Innocents, Foulsham · Archdeacon's Transcript Entry 73 (1 Aug 1808) & St Nicholas, East Dereham (1680–1785)",
+      "title": "The Four Handwritten Words That Unlocked 1695 — ‘Reputed Father Samuel Secker’",
+      "summary": "In the parish register of Holy Innocents, Foulsham, Samuel Secker Mears’s 1 August 1808 baptism named only his unwed mother Mary Mears — a classic genealogical brick wall. Yet in the duplicate Norfolk Archdeacon’s Transcript sent to the bishop, the rector penned four tiny marginal words: “Reputed father Samuel Secker”. That single note unlocked five additional documented generations in nearby East Dereham — through Basket Maker John Secker, Master Sievemaker Samuel Secker, and Georgian Clockmaker John Wenham straight back to George Andrews & Mary Sturmy (9 December 1695)!",
+      "callout": "1 Aug 1808 (AT Entry 73): “Samuel Secker, son of Mary Mears · Reputed father Samuel Secker” — opening five East Dereham generations back to George Andrews & Mary Sturmy (9 Dec 1695, Gen 13).",
+      "citation": "FreeREG · Holy Innocents, Foulsham · AT Entry 73 (1 Aug 1808) · NRO ANF 12/33/89 (5 Jul 1782) & St Nicholas, East Dereham (1695–1785)",
       "image": "images/dereham.jpg",
       "imageAlt": "East Dereham, Norfolk — historic market town and St Nicholas parish",
       "personIds": [
         "p_samuel_secker_mears",
         "p_mary_mears",
         "p_samuel_secker",
-        "p_john_secker_1712",
-        "p_charles_lock_1680"
+        "p_john_secker_1758",
+        "p_samuel_secker_1721",
+        "p_george_andrews_1695"
       ],
       "artifactId": "art_1808_secker_mears_bap",
       "secondaryArtifactIds": [
-        "art_1734_secker_hastings"
+        "art_1748_1837_secker_sievemaker_re_route",
+        "art_1695_1724_andrews_sturmy_philo"
       ],
       "placeId": "pl_dereham",
       "placeLabel": "East Dereham & Foulsham, Norfolk",
@@ -40769,40 +40391,40 @@
       "side": "both",
       "theme": "courage",
       "year": "1661–1751",
-      "kicker": "Earliest Primary-Source Anchors · 14 Generations",
-      "title": "Four Centuries Deep — 1661 Hampshire, 1670 Wales, 1680 Norfolk & 1748 Trentside",
-      "summary": "Every branch of this dual archive reaches deep into early modern Britain through ink-on-parchment parish registers: William Silvester baptising Margery at All Saints, East Meon on 31 March 1661 (Gen 12 Megan); Latin entries for Thomas (‘Thomae’) Gwenlan at Llanddewi Rhydderch (c. 1670) in Monmouthshire; Charles Lock & Ann Burrell marrying at St Nicholas, East Dereham on 13 April 1680 (Gen 14 Nathan); and John Drake & Ann Drinkal at Burton-upon-Stather (1748) beside John Locking & Elizabeth Andrew’s Boxing Day 1751 wedding at Keddington.",
-      "callout": "31 Mar 1661 East Meon (Gen 12 Megan) · 1670 Llanddewi Rhydderch (Latin) · 13 Apr 1680 East Dereham (Gen 14 Nathan) · 10 Nov 1748 Burton-upon-Stather.",
-      "citation": "Bradney's Llanddewi Rhydderch (1670–1783) · East Meon Register (1661) · FreeREG East Dereham (1680) & Keddington (1751)",
+      "kicker": "Earliest Primary-Source Anchors · 13 Generations",
+      "title": "Four Centuries Deep — 1661 Hampshire, 1670 Wales, 1695 Norfolk & 1748 Trentside",
+      "summary": "Every branch of this dual archive reaches deep into early modern Britain through ink-on-parchment parish registers: William Silvester baptising Margery at All Saints, East Meon on 31 March 1661 (Gen 12 Megan); Latin entries for Thomas (‘Thomae’) Gwenlan at Llanddewi Rhydderch (c. 1670) in Monmouthshire; George Andrews & Mary Sturmy marrying at St Nicholas, East Dereham on 9 December 1695 (Gen 13 Nathan); and John Drake & Ann Drinkal at Burton-upon-Stather (1748) beside John Locking & Elizabeth Andrew’s Boxing Day 1751 wedding at Keddington.",
+      "callout": "31 Mar 1661 East Meon (Gen 12 Megan) · 1670 Llanddewi Rhydderch (Latin) · 9 Dec 1695 East Dereham (Gen 13 Nathan) · 10 Nov 1748 Burton-upon-Stather.",
+      "citation": "Bradney's Llanddewi Rhydderch (1670–1783) · East Meon Register (1661) · NRO East Dereham PD 86/9 & PD 86/32 (1695) & Keddington (1751)",
       "image": "images/m_east_meon.jpg",
       "imageAlt": "All Saints Church, East Meon, Hampshire — Norman parish church of the 1682 wedding",
       "personIds": [
         "p_m_william_silvester_em",
         "p_m_thomas_gwenlan_1670",
-        "p_charles_lock_1680",
+        "p_george_andrews_1695",
         "p_m_john_drake_1748",
         "p_m_john_locking_1751"
       ],
       "artifactId": "art_m_1697_bradney_gwenlan",
       "secondaryArtifactIds": [
         "art_m_1682_east_meon_norman",
-        "art_1734_secker_hastings",
+        "art_1695_1724_andrews_sturmy_philo",
         "art_m_1751_locking_andrew"
       ],
       "placeId": "pl_m_llanddewi_rhydderch",
       "placeLabel": "Llanddewi Rhydderch, East Meon & Dereham",
       "keywords": [
+        "1661",
         "1670",
-        "1682",
-        "1734",
+        "1695",
+        "1748",
         "1751",
         "boxing day",
         "four centuries",
         "thomas gwenlan",
-        "william norman",
-        "margery silvester",
-        "john secker",
-        "ann hastings",
+        "william silvester",
+        "george andrews",
+        "mary sturmy",
         "john locking",
         "elizabeth andrew",
         "latin",
@@ -40984,46 +40606,50 @@
       ]
     },
     {
-      "id": "hl_dereham_1680_five_gen",
+      "id": "hl_dereham_1695_four_gen",
       "featured": false,
       "side": "nathan",
       "theme": "courage",
-      "year": "1680",
-      "kicker": "Generation 14 · King Charles II · 317 Years Before Nathan",
-      "title": "1680–1785 Inside One Medieval Church — Five Generations at St Nicholas, East Dereham",
-      "summary": "Deep-time parish excavation pushed Nathan's verified tree 54 years further back — from 1734 straight into the Stuart seventeenth century on TWO independent lines inside the exact same flint church of St Nicholas, East Dereham! On 13 April 1680, Charles Lock & Ann Burrell married there during the reign of King Charles II, launching five consecutive generations at one font (Judith Lock 1684 → Ann Hastings 1715 → John & Charles Secker 1735/1740 → Basket Maker John Secker 1758 → Samuel Secker 1785), while George Andrews & Mary Sturmy's 9 December 1695 marriage under King William III anchors a second 1600s Dereham lineage right beside them.",
-      "callout": "13 Apr 1680: Charles Lock & Ann Burrell (Gen 14) · 9 Dec 1695: George Andrews & Mary Sturmy (Gen 13) — two independent 1600s lines converging inside St Nicholas, East Dereham.",
-      "citation": "Norfolk Parish Registers (FreeREG) · St Nicholas, East Dereham · 13 Apr 1680, 30 Jan 1683/4, 9 Dec 1695, 5 Feb 1699/1700, 16 Feb 1707/8, 14 Jan 1714/5, 9 Apr 1724",
+      "year": "1695",
+      "kicker": "Generation 13 · King William III · 302 Years Before Nathan",
+      "title": "1695–1837 Inside One Medieval Church — Four Generations at St Nicholas, East Dereham",
+      "summary": "Inside the single medieval flint church of St Nicholas, East Dereham, four consecutive verified generations anchor Nathan’s deepest line straight back into the reign of King William III! On 9 December 1695, George Andrews & Mary Sturmy exchanged vows there (PD 86/9 p.6 & PD 86/32 img 22), baptising Henry Andrews (1700), who wed Elizabeth Philo (1724) and baptised Elizabeth Andrews (1734) — bride of Georgian Clockmaker John Wenham (1758). In July 1782, Wenham stood beside Master Sievemaker Samuel Secker on the sworn Marriage Bond (ANF 12/33/89) uniting their children Mary Wenham and Basket Maker John Secker!",
+      "callout": "9 Dec 1695 (PD 86/9 p.6): George Andrews & Mary Sturmy → Henry Andrews (1700) → Elizabeth Wenham (1734) → Mary Wenham & Basket Maker John Secker (sworn son of Master Sievemaker Samuel Secker, 5 Jul 1782).",
+      "citation": "NRO St Nicholas, East Dereham PD 86/9, PD 86/32, PD 86/2, PD 86/22 & Marriage Bond ANF 12/33/89 (1695–1837)",
       "image": "images/dereham_st_nicholas.jpg",
       "imageAlt": "Bell Tower and St Nicholas Church, East Dereham, Norfolk (1680–1785)",
       "personIds": [
-        "p_charles_lock_1680",
-        "p_ann_burrell_1680",
-        "p_judith_lock_1684",
-        "p_john_hastings_1707",
-        "p_ann_hastings",
         "p_george_andrews_1695",
-        "p_mary_sturmy_1695"
+        "p_mary_sturmy_1695",
+        "p_henry_andrews_1700",
+        "p_elizabeth_philo_1724",
+        "p_elizabeth_andrews_1734",
+        "p_john_wenham_1732",
+        "p_samuel_secker_1721",
+        "p_john_secker_1758"
       ],
-      "artifactId": "art_1680_lock_burrell_dereham",
+      "artifactId": "art_1695_1724_andrews_sturmy_philo",
       "secondaryArtifactIds": [
-        "art_1695_1724_andrews_sturmy_philo"
+        "art_1748_1837_secker_sievemaker_re_route",
+        "art_1758_1823_wenham_clockmaker"
       ],
       "placeId": "pl_dereham",
       "placeLabel": "East Dereham, Norfolk",
       "keywords": [
-        "1680",
         "1695",
-        "charles lock",
-        "ann burrell",
+        "george andrews",
+        "mary sturmy",
+        "henry andrews",
+        "elizabeth philo",
+        "john wenham",
+        "samuel secker",
+        "sievemaker",
+        "basket maker",
         "east dereham",
         "st nicholas",
-        "charles ii",
-        "generation 14",
-        "1600s",
-        "secker",
-        "hastings",
-        "andrews"
+        "generation 13",
+        "king william iii",
+        "norfolk"
       ],
       "imagePosition": "50% 22%"
     },

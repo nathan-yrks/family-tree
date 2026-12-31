@@ -1139,9 +1139,9 @@ window.FamilyApp = (function () {
         "p_thomas_brooks",
         "p_matthew_brigham",
         "p_john_willis",
-        "p_john_welburn",
         "p_samuel_secker_mears",
-        "p_john_secker_1712",
+        "p_samuel_secker_1721",
+        "p_john_wenham_1732",
       ];
       // Also surface Megan's parents/grandparents if present
       const meganTree = trees.find((t) => t.id === "megan");

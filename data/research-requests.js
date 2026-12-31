@@ -17,7 +17,7 @@ window.RESEARCH_REQUESTS_DATA = {
     "acceptingRequests": true,
     "pauseReason": ""
   },
-  "syncedAt": "2026-12-31T13:24:53Z",
+  "syncedAt": "2026-12-31T14:56:33Z",
   "requests": [
     {
       "id": "REQ-001",
@@ -191,7 +191,9 @@ window.RESEARCH_REQUESTS_DATA = {
     "p_elizabeth_philo_1724": 0,
     "p_m_mary_ann_spilsbury": 0,
     "p_m_robert_jarvis_1780": 0,
-    "p_m_john_chace_1737": 0
+    "p_m_john_chace_1737": 0,
+    "p_m_hannah_lillewhite": 0,
+    "p_samuel_secker_1721": 0
   },
   "frontierClues": {}
 };
