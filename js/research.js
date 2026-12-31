@@ -117,6 +117,7 @@ window.ResearchView = (function () {
     highlightsById: {},
     callbacks: {},
     config: { apiUrl: "", moderationEnabled: false, passcodeRequired: false },
+    limits: null,
     requests: [],
     frontierVotes: {},
     frontierClues: {},
@@ -166,6 +167,118 @@ window.ResearchView = (function () {
 
   function getApiUrl() {
     return String(state.config?.apiUrl || "").trim();
+  }
+
+  function getTodayLondonKey() {
+    try {
+      return new Intl.DateTimeFormat("en-CA", {
+        timeZone: "Europe/London",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit",
+      }).format(new Date());
+    } catch {
+      return new Date().toISOString().slice(0, 10);
+    }
+  }
+
+  function getEffectiveLimits() {
+    const raw = state.limits;
+    if (!raw || typeof raw !== "object") return null;
+
+    const maxOpen = Math.max(0, Number(raw.maxOpenRequests) || 0);
+    const maxDaily = Math.max(0, Number(raw.maxDailyRequests) || 0);
+    const paused = Boolean(raw.paused);
+    const todayKey = getTodayLondonKey();
+
+    const liveOpenFallback = (state.requests || []).filter(
+      (r) => r.status === "pending" || r.status === "processing"
+    ).length;
+    const openRequests =
+      typeof raw.openRequests === "number" && Number.isFinite(raw.openRequests)
+        ? Math.max(0, raw.openRequests)
+        : liveOpenFallback;
+
+    const sameDay = !raw.todayKey || String(raw.todayKey).slice(0, 10) === todayKey;
+    const dailyRequestsUsed = sameDay
+      ? Math.max(0, Number(raw.dailyRequestsUsed) || 0)
+      : 0;
+
+    let pauseReason = "";
+    if (paused) {
+      pauseReason = "submissions_paused";
+    } else if (maxOpen > 0 && openRequests >= maxOpen) {
+      pauseReason = "queue_full";
+    } else if (maxDaily > 0 && dailyRequestsUsed >= maxDaily) {
+      pauseReason = "daily_limit_reached";
+    }
+
+    return {
+      maxOpenRequests: maxOpen,
+      openRequests,
+      openRemaining: maxOpen > 0 ? Math.max(0, maxOpen - openRequests) : null,
+      maxDailyRequests: maxDaily,
+      dailyRequestsUsed,
+      dailyRemaining: maxDaily > 0 ? Math.max(0, maxDaily - dailyRequestsUsed) : null,
+      todayKey,
+      timezone: raw.timezone || "Europe/London",
+      paused,
+      acceptingRequests: !pauseReason,
+      pauseReason,
+    };
+  }
+
+  function buildQuotaPillHtml() {
+    const lim = getEffectiveLimits();
+    if (!lim || (!lim.paused && lim.maxOpenRequests === 0 && lim.maxDailyRequests === 0)) {
+      return "";
+    }
+
+    let tone = "is-open";
+    let label = "";
+    let title = "Live research queue availability";
+
+    if (!lim.acceptingRequests) {
+      tone = "is-full";
+      if (lim.pauseReason === "submissions_paused") {
+        label = "Requests briefly paused";
+        title = "Nathan is catching up on current research — upvoting and sharing clues stay open";
+      } else if (lim.pauseReason === "queue_full") {
+        label = `Queue full (${lim.openRequests}/${lim.maxOpenRequests} active)`;
+        title = `Maximum of ${lim.maxOpenRequests} active requests at once — a new slot opens as soon as one finishes`;
+      } else {
+        label = `Today’s slots full (${lim.dailyRequestsUsed}/${lim.maxDailyRequests})`;
+        title = `Up to ${lim.maxDailyRequests} new requests per day — fresh slots open at midnight UK time`;
+      }
+    } else {
+      const lowOpen = lim.openRemaining !== null && lim.openRemaining <= 1;
+      const lowDaily = lim.dailyRemaining !== null && lim.dailyRemaining <= 1;
+      if (lowOpen || lowDaily) tone = "is-low";
+      const parts = [];
+      if (lim.maxOpenRequests > 0) {
+        parts.push(`${lim.openRequests}/${lim.maxOpenRequests} active`);
+      }
+      if (lim.maxDailyRequests > 0) {
+        parts.push(`${lim.dailyRemaining} of ${lim.maxDailyRequests} left today`);
+      }
+      label = `Queue: ${parts.join(" · ")}`;
+      title = "Active requests in progress and remaining new request slots today (resets midnight UK time)";
+    }
+
+    return `<div id="research-quota-pill" class="rd-quota-pill ${tone}" title="${esc(title)}"><span class="rd-quota-dot"></span><span>${esc(label)}</span></div>`;
+  }
+
+  function buildModalQuotaBarHtml() {
+    const lim = getEffectiveLimits();
+    if (!lim || (!lim.maxOpenRequests && !lim.maxDailyRequests)) return "";
+    const parts = [];
+    if (lim.maxOpenRequests > 0) {
+      parts.push(`<strong>${lim.openRequests} of ${lim.maxOpenRequests}</strong> active in queue`);
+    }
+    if (lim.maxDailyRequests > 0) {
+      parts.push(`<strong>${lim.dailyRemaining} of ${lim.maxDailyRequests}</strong> new slots left today (resets midnight UK)`);
+    }
+    return `<div class="rd-modal-quota-bar">${parts.join(" · ")}</div>`;
   }
 
   // =========================================================================
@@ -298,6 +411,36 @@ window.ResearchView = (function () {
     }
     if (Array.isArray(snap.requests)) {
       state.requests = snap.requests;
+    }
+    if (snap.limits && typeof snap.limits === "object") {
+      state.limits = { ...snap.limits };
+    } else if (fromLive && state.limits && Array.isArray(snap.requests)) {
+      const todayKey = getTodayLondonKey();
+      const openCount = snap.requests.filter(
+        (r) => r.status === "pending" || r.status === "processing"
+      ).length;
+      const dailyCount = snap.requests.filter((r) => {
+        if (!r.submittedAt) return false;
+        try {
+          const d = new Date(r.submittedAt);
+          if (Number.isNaN(d.getTime())) return false;
+          const k = new Intl.DateTimeFormat("en-CA", {
+            timeZone: "Europe/London",
+            year: "numeric",
+            month: "2-digit",
+            day: "2-digit",
+          }).format(d);
+          return k === todayKey;
+        } catch {
+          return false;
+        }
+      }).length;
+      state.limits = {
+        ...state.limits,
+        openRequests: openCount,
+        dailyRequestsUsed: dailyCount,
+        todayKey,
+      };
     }
     if (snap.frontierVotes && typeof snap.frontierVotes === "object") {
       state.frontierVotes = { ...snap.frontierVotes };
@@ -970,18 +1113,32 @@ window.ResearchView = (function () {
         ? "These are the verified end-of-line brick walls across both family trees. Vote on which ancestor Nathan should tackle next, or drop a family clue if something rings a bell."
         : "Suggest an ancestor, village, wartime lead, or family rumour for Nathan to research using primary records — and follow live progress from Pending to Finished.";
 
+    const lim = getEffectiveLimits();
+    const isBlocked = Boolean(lim && !lim.acceptingRequests);
+    const ctaClass = isBlocked
+      ? "btn-light-pill rd-primary-cta rd-cta-paused"
+      : "btn-dark-pill rd-primary-cta";
+    const ctaLabel = !isBlocked
+      ? "+ Submit a Research Request"
+      : lim.pauseReason === "daily_limit_reached"
+      ? "Daily Limit Reached — Opens Tomorrow"
+      : lim.pauseReason === "submissions_paused"
+      ? "Requests Briefly Paused"
+      : "Queue Full — Check Back Soon";
+
     root.innerHTML = `
       <header class="hl-intro rd-intro">
         <div class="hl-eyebrow">Family Research Desk · Collaborative Queue</div>
         <h1>Research Requests &amp; Open Frontiers</h1>
         <p>${esc(introSub)}</p>
         <div class="rd-hero-actions">
-          <button type="button" class="btn-dark-pill rd-primary-cta" data-rd-open-modal="1">
-            <span>+ Submit a Research Request</span>
+          <button type="button" class="${ctaClass}" data-rd-open-modal="1">
+            <span>${esc(ctaLabel)}</span>
           </button>
           <button type="button" class="btn-light-pill" data-share-hash="request" title="Copy direct link to the submission form">
             <span>Copy Form Link</span>
           </button>
+          ${buildQuotaPillHtml()}
           <div id="research-sync-pill" class="rd-sync-pill">${buildSyncPillInner()}</div>
         </div>
       </header>
@@ -1157,9 +1314,91 @@ window.ResearchView = (function () {
       .slice(0, 2);
   }
 
+  function renderModalQuotaPaused(modal, lim, prefill = {}) {
+    let eyebrow = "Research Queue · Temporarily Full";
+    let headline = "The Research Queue Is Full Right Now";
+    let body =
+      "To keep every investigation thorough and checked against primary records, we keep up to " +
+      `${lim.maxOpenRequests} active requests in the queue at once. As soon as one finishes, a fresh slot opens automatically.`;
+
+    if (lim.pauseReason === "daily_limit_reached") {
+      eyebrow = "Daily Queue Limit Reached";
+      headline = "Today’s Research Slots Are Filled";
+      body =
+        `We accept up to ${lim.maxDailyRequests} new research requests per day so every question gets proper archival research. ` +
+        "Fresh slots open again automatically at midnight UK time.";
+    } else if (lim.pauseReason === "submissions_paused") {
+      eyebrow = "Research Desk Catching Up";
+      headline = "New Requests Are Briefly Paused";
+      body =
+        "Nathan is currently catching up on existing research requests. Please check back soon — fresh slots will reopen shortly.";
+    }
+
+    const stats = [];
+    if (lim.maxOpenRequests > 0) {
+      stats.push(`Active in queue: <strong>${lim.openRequests} / ${lim.maxOpenRequests}</strong>`);
+    }
+    if (lim.maxDailyRequests > 0) {
+      stats.push(`Submitted today (UK): <strong>${lim.dailyRequestsUsed} / ${lim.maxDailyRequests}</strong>`);
+    }
+
+    const prefillNote = prefill?.targetLabel
+      ? `<div class="rd-attached-pill" style="margin:0 auto 14px;justify-content:center;"><span>Saved interest: <strong>${esc(prefill.targetLabel)}</strong></span></div>`
+      : "";
+
+    modal.setAttribute("aria-label", headline);
+    modal.innerHTML = `
+      <div class="editor-box rd-modal-box rd-paused-box" style="max-width:460px;text-align:center;">
+        <div class="rd-paused-icon" aria-hidden="true">⏳</div>
+        <div class="rd-modal-eyebrow">${esc(eyebrow)}</div>
+        <h2 class="editor-title" style="margin:6px 0 10px;">${esc(headline)}</h2>
+        ${prefillNote}
+        <p style="font-size:13.5px;color:var(--ink-soft);margin:0 0 14px;line-height:1.6;">${esc(body)}</p>
+        ${stats.length ? `<div class="rd-paused-stats">${stats.join(" · ")}</div>` : ""}
+        <p style="font-size:12.5px;color:var(--ink-muted);margin:0 0 20px;line-height:1.55;">
+          In the meantime, you can still <strong>upvote existing requests (▲ Me too)</strong> or <strong>add a family clue</strong> on any open request or frontier.
+        </p>
+        <div style="display:flex;justify-content:center;gap:8px;flex-wrap:wrap;">
+          <button type="button" class="btn-light-pill" id="rd-paused-refresh">Check Again</button>
+          <button type="button" class="btn-dark-pill" id="rd-paused-board">Browse Open Queue</button>
+          <button type="button" class="btn-light-pill" id="rd-paused-close">Close</button>
+        </div>
+      </div>
+    `;
+
+    modal.querySelector("#rd-paused-close")?.addEventListener("click", closeModal);
+    modal.querySelector("#rd-paused-board")?.addEventListener("click", () => {
+      closeModal();
+      state.subView = "requests";
+      state.callbacks?.switchView?.("research");
+      render();
+    });
+    modal.querySelector("#rd-paused-refresh")?.addEventListener("click", async (e) => {
+      const btn = e.currentTarget;
+      btn.disabled = true;
+      btn.textContent = "Checking…";
+      await fetchLive(true);
+      const nextLim = getEffectiveLimits();
+      if (!nextLim || nextLim.acceptingRequests) {
+        openRequestModal(prefill);
+      } else {
+        renderModalQuotaPaused(modal, nextLim, prefill);
+        showToast("Still full for now — check back soon");
+      }
+    });
+    modal.classList.add("open");
+  }
+
   function openRequestModal(prefill = {}) {
     const modal = document.getElementById("research-modal");
     if (!modal) return;
+
+    const currentLimits = getEffectiveLimits();
+    if (currentLimits && !currentLimits.acceptingRequests) {
+      renderModalQuotaPaused(modal, currentLimits, prefill);
+      return;
+    }
+
     modal.setAttribute("aria-label", "Submit a Research Request");
 
     const category = CATEGORY_META[prefill.category] ? prefill.category : "person";
@@ -1262,6 +1501,8 @@ window.ResearchView = (function () {
           <div class="rd-privacy-note">
             <strong>Privacy reminder:</strong> Please don’t include home addresses, phone numbers, or full birthdates of living people — clean requests appear live on the Research Desk straight away (items with personal contact details are held automatically for privacy).
           </div>
+
+          ${buildModalQuotaBarHtml()}
 
           <div id="rd-form-error" class="rd-form-error" style="display:none;"></div>
 
@@ -1446,6 +1687,9 @@ window.ResearchView = (function () {
 
       if (res.ok) {
         if (payload.passcode) savePasscode(payload.passcode);
+        if (res.limits && typeof res.limits === "object") {
+          state.limits = { ...res.limits };
+        }
         const assignedId = res.id || `LOCAL-${Date.now().toString().slice(-4)}`;
         const isLiveNow = res.moderated === false;
         if (isLiveNow) {
@@ -1520,9 +1764,6 @@ window.ResearchView = (function () {
         return;
       }
 
-      // Offline or not-yet-configured graceful fallback
-      btn.disabled = false;
-      btn.textContent = "Submit Research Request";
       const copyBlob = [
         `Family Tree Research Request`,
         `Category: ${CATEGORY_META[payload.category]?.label || payload.category}`,
@@ -1535,6 +1776,39 @@ window.ResearchView = (function () {
       ]
         .filter(Boolean)
         .join("\n");
+
+      if (
+        res.code === "queue_full" ||
+        res.code === "daily_limit_reached" ||
+        res.code === "submissions_paused"
+      ) {
+        if (res.limits && typeof res.limits === "object") {
+          state.limits = { ...res.limits };
+        }
+        render();
+        btn.disabled = true;
+        btn.textContent =
+          res.code === "daily_limit_reached"
+            ? "Today’s Slots Full"
+            : res.code === "submissions_paused"
+            ? "Requests Paused"
+            : "Queue Currently Full";
+        errBox.innerHTML = `
+          <div>${esc(res.error || "New research request slots are currently full.")}</div>
+          <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" class="rd-mini-btn primary" id="rd-copy-draft-later">Copy Your Draft for Later</button>
+          </div>
+        `;
+        errBox.style.display = "block";
+        errBox.querySelector("#rd-copy-draft-later")?.addEventListener("click", () => {
+          fallbackCopy(copyBlob);
+        });
+        return;
+      }
+
+      // Offline or not-yet-configured graceful fallback
+      btn.disabled = false;
+      btn.textContent = "Submit Research Request";
 
       errBox.innerHTML = `
         <div>${esc(res.error || "Could not submit automatically right now.")}</div>
@@ -1871,6 +2145,7 @@ window.ResearchView = (function () {
     focusRequest,
     focusFrontier,
     getSearchableItems,
+    getQueueLimits: getEffectiveLimits,
     fetchLive,
   };
 })();

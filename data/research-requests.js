@@ -6,7 +6,18 @@ window.RESEARCH_REQUESTS_DATA = {
     "moderationEnabled": false,
     "passcodeRequired": true
   },
-  "syncedAt": "2026-12-30T21:46:25Z",
+  "limits": {
+    "maxOpenRequests": 5,
+    "openRequests": 0,
+    "maxDailyRequests": 3,
+    "dailyRequestsUsed": 0,
+    "todayKey": "2026-12-31",
+    "timezone": "Europe/London",
+    "paused": false,
+    "acceptingRequests": true,
+    "pauseReason": ""
+  },
+  "syncedAt": "2026-12-31T10:30:37Z",
   "requests": [
     {
       "id": "REQ-001",

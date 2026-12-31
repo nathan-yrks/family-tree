@@ -2867,6 +2867,58 @@ a { color: inherit; }
   box-shadow: var(--shadow-sm);
 }
 
+.rd-cta-paused {
+  border-color: rgba(166, 110, 118, 0.42);
+  background: #FAF2F3;
+  color: #6E3940;
+}
+
+.rd-cta-paused:hover {
+  background: #F4E6E8;
+  border-color: rgba(166, 110, 118, 0.65);
+}
+
+.rd-quota-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--paper-elevated);
+  border: 1px solid var(--border);
+  font-size: 11.5px;
+  color: var(--ink-soft);
+  font-variant-numeric: tabular-nums;
+}
+
+.rd-quota-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background: #6C9268;
+}
+
+.rd-quota-pill.is-low {
+  background: #FCF6EA;
+  border-color: rgba(181, 146, 104, 0.42);
+  color: #6B4D21;
+}
+
+.rd-quota-pill.is-low .rd-quota-dot {
+  background: #B59268;
+}
+
+.rd-quota-pill.is-full {
+  background: #FAF1F2;
+  border-color: rgba(166, 110, 118, 0.42);
+  color: #763C44;
+}
+
+.rd-quota-pill.is-full .rd-quota-dot {
+  background: #A66E76;
+}
+
 .rd-sync-pill {
   display: inline-flex;
   align-items: center;
@@ -3657,6 +3709,43 @@ a { color: inherit; }
   align-items: center;
   justify-content: center;
   margin: 0 auto 12px;
+}
+
+.rd-modal-quota-bar {
+  margin: 0 0 10px;
+  padding: 7px 12px;
+  border-radius: 10px;
+  background: #FAF5EA;
+  border: 1px solid rgba(181, 146, 104, 0.34);
+  font-size: 11.5px;
+  color: #6B4D21;
+  font-variant-numeric: tabular-nums;
+}
+
+.rd-paused-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #F7EFE0;
+  border: 1px solid rgba(181, 146, 104, 0.38);
+  color: #6B4D21;
+  font-size: 21px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 12px;
+}
+
+.rd-paused-stats {
+  display: inline-block;
+  margin: 0 auto 14px;
+  padding: 6px 13px;
+  border-radius: var(--radius-pill);
+  background: var(--paper-alt);
+  border: 1px solid var(--border);
+  font-size: 12px;
+  color: var(--ink-soft);
+  font-variant-numeric: tabular-nums;
 }
 
 /* Clarified '+' Chooser Modal & Local Notice */
