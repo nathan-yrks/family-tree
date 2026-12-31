@@ -19,19 +19,19 @@
     "generations": 14,
     "generatedDate": "2026-12-31",
     "stats": {
-      "totalPeople": 361,
-      "nathanPeople": 161,
+      "totalPeople": 356,
+      "nathanPeople": 156,
       "meganPeople": 200,
       "maxGenerations": 14,
       "nathanGenerations": 14,
       "meganGenerations": 12,
-      "totalArtifacts": 229,
-      "nathanArtifacts": 85,
-      "meganArtifacts": 144,
+      "totalArtifacts": 223,
+      "nathanArtifacts": 78,
+      "meganArtifacts": 145,
       "totalStories": 76,
-      "totalPlaces": 98,
+      "totalPlaces": 96,
       "totalMigrations": 39,
-      "totalHighlights": 37,
+      "totalHighlights": 36,
       "totalChapters": 14,
       "researchFrontierCount": 23
     }
@@ -2375,8 +2375,8 @@
       "relationToRoot": "Maternal 2× Great-Grandmother",
       "lifespan": "1887 – Q4 1913",
       "primaryPlace": "Sculcoates, Kingston upon Hull",
-      "fatherId": "p_fergus_mears",
-      "motherId": "p_maria_welburn",
+      "fatherId": "p_samuel_mears_1866",
+      "motherId": "p_elizabeth_blakey",
       "marriages": [
         {
           "spouseId": "p_fred_turner",
@@ -2384,67 +2384,81 @@
           "place": "Holy Trinity (Hull Minster), Kingston upon Hull"
         }
       ],
-      "bio": "Born in Sculcoates, Hull in 1887, one of nine children of Norfolk migrant Fergus Mears and Hull-born Maria Welburn (daughter of a Victorian horn shavings manufacturer). Alice married Fred Turner in Hull in 1910 and passed her remarkable Norfolk heritage down to her daughter Eveline. Her 28 August 1910 Holy Trinity marriage (residing at 1 Belt's Place, Humber Street; witnesses James Eigan & Lily Atkinson) and GRO Death entry (Q4 1913 Hull Vol 9d p.306, aged just 26) reveal that Alice Maud died barely a year after bearing daughter Eveline Turner (July 1912)!",
+      "bio": "Born in Sculcoates (Hessle sub-district), Hull in early 1887 (Q1 1887 Vol 9d p.145, MMN Blakey), eldest child of Hull railway engine driver Samuel ('Sam') Mears and Elizabeth Blakey — carrying Nathan's fourteen-generation Norfolk line back to 1680 through Sam's Foulsham-born father Fergus Mears Sr. (1841–1933). Enumerated aged 4 with her maternal Blakey grandparents at 15 Anne Street, Hull (1891) while her parents worked in Manchester, and aged 14 as a dressmaker's apprentice living with her mother Elizabeth at 1 Whiters Alley (1901), Alice Maud married Hull coal clerk Fred Turner at Holy Trinity (Hull Minster) on 28 August 1910 (PE158/71 p.143 #286, residing at 1 Belt's Place, Humber Street; father explicitly named 'Sam Mears, Engine-driver'). Living at 2 St Paul's Avenue in 1911 (aged 24) with Fred and baby Frederick Dennis, she bore daughter Eveline (July 1912) and Stanley (1913) before dying tragically young in Q4 1913 aged just 26 (GRO Hull Vol 9d p.306).",
       "events": [
         {
           "year": "1887",
-          "date": "1887",
+          "date": "Q1 (Jan–Mar) 1887",
           "type": "Birth",
-          "place": "Sculcoates, Kingston upon Hull",
-          "detail": "Born to Fergus Mears and Maria Welburn."
+          "place": "Sculcoates (Hessle sub-district), Kingston upon Hull",
+          "detail": "Registered Q1 1887 as Alice Maud Mears, MMN Blakey (GRO Sculcoates Vol 9d p.145; YorkshireBMD HES/19/404)."
+        },
+        {
+          "year": "1891",
+          "date": "5 Apr 1891",
+          "type": "Census",
+          "place": "15 Anne Street, Holy Trinity & St Mary, Hull",
+          "detail": "Aged 4, Granddaughter, living with maternal grandparents Walter (53, Corn porter) & Mary Blakey (52) (RG12/3935 f.33 p.1)."
         },
         {
           "year": "1901",
           "date": "31 Mar 1901",
           "type": "Census",
-          "place": "Sculcoates All Saints, Hull",
-          "detail": "Living in parents Fergus and Maria Mears's household."
-        },
-        {
-          "year": "1910",
-          "date": "Q3 1910",
-          "type": "Marriage",
-          "place": "Kingston upon Hull, Yorkshire",
-          "detail": "Married Fred Turner."
+          "place": "1 Whiters Alley, Holy Trinity & St Mary, Hull",
+          "detail": "Aged 14, Dressmaker's apprentice, living with mother Elizabeth Mears (31, Sack repairer) (RG13/4498 f.12 p.16)."
         },
         {
           "year": "1910",
           "date": "28 Aug 1910",
           "type": "Marriage",
-          "place": "Holy Trinity (Hull Minster), Hull",
-          "detail": "Married coal clerk Fred Turner (PE158/71 p.143; abode 1 Belt's Place, Humber St)."
+          "place": "Holy Trinity (Hull Minster), Kingston upon Hull",
+          "detail": "Aged 23, Spinster, 1 Belt's Place, Humber St (father 'Sam Mears, Engine-driver') married coal clerk Fred Turner; witnesses James Eigan & Lily Atkinson (PE158/71 p.143 #286; GRO Q3 1910 Hull 9D/511)."
+        },
+        {
+          "year": "1911",
+          "date": "2 Apr 1911",
+          "type": "Census",
+          "place": "2 St Paul's Avenue, Church Street, Sculcoates, Hull",
+          "detail": "Aged 24, wife of coal clerk Fred Turner (23) with infant son Frederick Dennis Turner (RG14/28679 SN 110)."
         },
         {
           "year": "1913",
           "date": "Q4 (Oct–Dec) 1913",
           "type": "Death",
           "place": "Kingston upon Hull",
-          "detail": "Died aged just 26 (GRO Deaths Dec 1913 Hull Vol 9d p.306)."
+          "detail": "Died aged 26 (GRO Deaths Q4 1913 Hull Vol 9d p.306)."
         }
       ],
       "sources": [
         {
-          "title": "1901 UK Census",
+          "title": "GRO Birth Index & YorkshireBMD (MMN Blakey)",
           "status": "Verified",
-          "citation": "Sculcoates All Saints, East Riding of Yorkshire (with parents Fergus & Maria Mears)"
+          "citation": "GRO Births Q1 1887 · MEARS Alice Maud (MMN: BLAKEY) · Sculcoates · Vol 9d, p.145 · YorkshireBMD HES/19/404"
         },
         {
-          "title": "England & Wales Marriage Index",
+          "title": "1891, 1901 & 1911 Hull Censuses",
           "status": "Verified",
-          "citation": "GRO Marriages Sep 1910 · MEARS Alice M & TURNER Fred · Hull · Vol 9d, p.511"
+          "citation": "TNA RG12/3935 f.33 p.1 (1891, 15 Anne St); RG13/4498 f.12 p.16 (1901, 1 Whiters Alley); RG14/28679 SN 110 (1911, 2 St Paul's Ave)"
         },
         {
-          "title": "YorkshireBMD Hull Birth & Marriage Indexes",
+          "title": "Holy Trinity Marriage (28 Aug 1910) & GRO Death Index (Q4 1913)",
           "status": "Verified",
-          "citation": "YorkshireBMD Hull · Birth 1887 MEARS Alice M (Hessle sub-district, HES/19/404); Marriage 1910 Holy Trinity, Hull (HD/39/286)"
-        },
-        {
-          "title": "Holy Trinity Marriage (1910) & GRO Death Index (Q4 1913)",
-          "status": "Verified",
-          "citation": "PE158/71 p.143 & GRO Deaths Dec 1913 Hull Vol 9d p.306 (age 26)"
+          "citation": "East Riding Archives PE158/71 p.143 #286 ('Alice Maud Mears, father Sam Mears, Engine-driver'); GRO Marriages Q3 1910 Hull 9D/511; GRO Deaths Q4 1913 Hull 9D/306 (age 26)"
         }
       ],
-      "side": "nathan"
+      "side": "nathan",
+      "occupation": "Dressmaker's Apprentice (1901)",
+      "siblingNotes": [
+        {
+          "name": "Bertie William Mears",
+          "detail": "b. Q4 1890, Chorlton, Lancashire (Vol 8c p.729, MMN Blakey); 1891 Ardwick with mother Elizabeth (RG12/3169); married Gertie Flitton 11 Apr 1914 at St Mary's, Hull (PE 185/25 p.116, abode 167 High St, father Samuel Mears; GRO Q2 1914 Hull 9D/569)."
+        },
+        {
+          "name": "James Arthur Mears (1892–1892)",
+          "detail": "b. Q2 1892, Hull (Vol 9d p.270, MMN Blakey); died in infancy Q2 1892, Hull (Vol 9d p.170, age 0) — the one deceased child on Elizabeth's 1911 return."
+        }
+      ],
+      "researchNotes": "Verified Corrections Lock #5 (31 Dec 2026): Original 28 Aug 1910 Holy Trinity marriage scan (PE158/71 p.143 #286) proves Alice Maud Mears (Q1 1887 Sculcoates 9D/145, MMN Blakey) was daughter of Samuel ('Sam') Mears, Engine-driver & Elizabeth Blakey (granddaughter of Fergus Mears Sr., 1841–1933) — NEVER Alice Mears (Q2 1887 Sculcoates 9D/166, MMN Welburn, daughter of first cousin Fergus Mears Jr. & Maria Welburn)."
     },
     {
       "id": "p_fred_fletcher",
@@ -3145,23 +3159,17 @@
     },
     {
       "id": "p_fergus_mears",
-      "name": "Fergus Mears",
+      "name": "Fergus Mears (Jr)",
       "sex": "M",
       "generation": 6,
       "branch": "thomas",
-      "relationToRoot": "Maternal 3× Great-Grandfather",
+      "relationToRoot": "Maternal 1st Cousin 3× Removed (Nephew of Fergus Mears Sr.)",
       "lifespan": "1866–1905",
       "primaryPlace": "Runhall, Norfolk → Hull → Lost off Iceland (1905)",
       "fatherId": "p_charles_mears",
-      "motherId": "p_sarah_ann_long",
-      "marriages": [
-        {
-          "spouseId": "p_maria_welburn",
-          "date": "16 Apr 1884",
-          "place": "Newington, Kingston upon Hull"
-        }
-      ],
-      "bio": "Born in the tiny Norfolk village of Runhall in 1866 to agricultural labourer Charles Mears and Sarah Ann Long, Fergus migrated 120 miles north to Victorian Hull as a boy and rose to become Second Hand (second-in-command!) aboard the Beverley-built Hull iron steam trawler 'Brough' (Official No. 110774). On 2 February 1905, 'Brough' sailed from Hull for the treacherous winter Icelandic fishing grounds under Skipper William Henry Harrison. Navigating toward Faxa Bay on 11–12 February 1905, she stranded near Cape Portland / Sandvik Bay on Iceland's south coast — Fergus Mears (aged ~38) and spare hand Arthur Mingay perished on the weather watch, leaving widow Maria with a large family in Hull (and a formal Board of Trade wreck inquiry suspended the skipper's certificate!). The 20 February 1905 Hull Daily Mail (p.3, 'HULL TRAWLER LOST WITH SIX HANDS') captured the raw grief along Hessle Road: 'Mears, the mate, has left nine children... There were some pathetic scenes when the sad news was broken to the wives and children,' while survivor cook Charles Carmichael described Brough striking at 7 a.m. in a blinding snow squall.",
+      "motherId": null,
+      "marriages": [],
+      "bio": "First cousin of Nathan's great-great-great-grandfather Sam Mears (both born in 1866 — grandsons of Foulsham's Samuel Secker Mears and Sophia Dawson via brothers Charles and Fergus Sr.). Born in Runhall, Norfolk in 1866 to Charles Mears and Sarah Ann Long, Fergus Jr. moved north to Victorian Hull as a boy, married Hull-born Maria Welburn at Newington in April 1884, and rose to Second Hand aboard the Hull iron steam trawler 'Brough' (No. 110774). On 11–12 February 1905, 'Brough' stranded off Cape Portland / Sandvik Bay, Iceland in a blinding snow squall — claiming Fergus (aged ~38) and leaving widow Maria with nine living children (ten born 1884–1903: Annie Maria, Alice, Fergus, Rose, Kate, Alfred Welburn, Minnie [later at Newland Sailors' Orphan Homes], Doris [d. 1902], Edith [d. 1909], and Samuel).",
       "events": [
         {
           "year": "1866",
@@ -3234,94 +3242,9 @@
         "Newington, Kingston upon Hull (1881 Census & 1884 Marriage)",
         "Sculcoates All Saints, Kingston upon Hull (1901 Census)"
       ],
-      "side": "nathan"
-    },
-    {
-      "id": "p_maria_welburn",
-      "name": "Maria Welburn",
-      "sex": "F",
-      "generation": 6,
-      "branch": "thomas",
-      "relationToRoot": "Maternal 3× Great-Grandmother",
-      "lifespan": "1867–1930",
-      "primaryPlace": "Myton & Sculcoates, Kingston upon Hull",
-      "fatherId": "p_john_welburn",
-      "motherId": "p_mary_ann_jackson",
-      "marriages": [
-        {
-          "spouseId": "p_fergus_mears",
-          "date": "16 Apr 1884",
-          "place": "Newington, Kingston upon Hull"
-        }
-      ],
-      "bio": "Born in Myton, Hull in 1867 alongside twin brother Alfred, daughter of horn shavings manufacturer John Welburn and Grimsby-born Mary Ann Jackson. Maria endured staggering maritime grief with quiet grit: in February 1905 she lost her husband Fergus Mears when Hull steam trawler 'Brough' wrecked off Iceland; thirteen years later on 1 June 1918 — while living at 3 Fern Grove, Harrow Street, Hull — she lost her 22-year-old son Alfred Welburn Mears when Hull steam trawler 'Egret' was torpedoed off Spurn Point in WWI. Maria passed away in Sculcoates in 1930 aged 63.",
-      "siblingNotes": [
-        {
-          "name": "Alfred Welburn (twin)",
-          "detail": "b. 1867, Myton, Hull (1871 Census age 3 alongside Maria)"
-        },
-        {
-          "name": "Charles Welburn",
-          "detail": "b. ~1865, Hull (1871 Census age 6)"
-        },
-        {
-          "name": "Joseph Welburn",
-          "detail": "b. ~1870, Hull (1871 Census age 1)"
-        }
-      ],
-      "events": [
-        {
-          "year": "1867",
-          "date": "1867",
-          "type": "Birth",
-          "place": "Myton, Kingston upon Hull",
-          "detail": "Born twin with brother Alfred Welburn."
-        },
-        {
-          "year": "1871",
-          "date": "2 Apr 1871",
-          "type": "Census",
-          "place": "29 Regent Street, Myton, Hull",
-          "detail": "Age 3, living with father John Welburn (Horn Shavings Manufacturer) and mother Mary Ann."
-        },
-        {
-          "year": "1884",
-          "date": "16 Apr 1884",
-          "type": "Marriage",
-          "place": "Newington, Kingston upon Hull",
-          "detail": "Married Fergus Mears."
-        },
-        {
-          "year": "1930",
-          "date": "Q2 (Apr–Jun) 1930",
-          "type": "Death",
-          "place": "Sculcoates, Kingston upon Hull",
-          "detail": "Died aged 63."
-        }
-      ],
-      "sources": [
-        {
-          "title": "1871 UK Census",
-          "status": "Verified",
-          "citation": "RG10/4796, Folio 48, Page 15 · 29 Regent Street, Myton, Hull"
-        },
-        {
-          "title": "England & Wales Death Index",
-          "status": "Verified",
-          "citation": "GRO Deaths Jun 1930 · MEARS Maria (age 63) · Sculcoates · Vol 9d, p.220"
-        },
-        {
-          "title": "YorkshireBMD Birth Index (Consecutive Twin Registration)",
-          "status": "Verified",
-          "citation": "YorkshireBMD Hull · 1867 Myton · WELBURN Alfred (MYT/66/209) & WELBURN Maria (MYT/66/210) — registered back-to-back as twins!"
-        }
-      ],
-      "residences": [
-        "29 Regent Street, Myton, Hull (1871 Census)",
-        "Sculcoates All Saints, Hull (1901 Census)",
-        "3 Fern Grove, Harrow Street, Hull (1911–1918 CWGC record)"
-      ],
-      "side": "nathan"
+      "side": "nathan",
+      "shortName": "Fergus Mears Jr.",
+      "researchNotes": "Verified Corrections Lock #5 (31 Dec 2026): Fergus Mears Jr. (1866–1905) and wife Maria Welburn are blood collaterals (1st cousin 3× removed), NOT parents of Nathan's direct ancestor Alice Maud Mears (Q1 1887 9D/145, MMN Blakey, dau. of Sam Mears & Elizabeth Blakey). Fergus Jr. & Maria's daughter Alice Mears was registered Q2 1887 Sculcoates 9D/166 (MMN Welburn)."
     },
     {
       "id": "p_joseph_fletcher",
@@ -4136,20 +4059,14 @@
       "sex": "M",
       "generation": 7,
       "branch": "thomas",
-      "relationToRoot": "Maternal 4× Great-Grandfather",
+      "relationToRoot": "Maternal 4× Great-Uncle (Elder Brother of Fergus Mears Sr.)",
       "lifespan": "1834–1883",
       "primaryPlace": "Foulsham & Runhall, Norfolk → Kingston upon Hull",
       "occupation": "Agricultural Labourer",
       "fatherId": "p_samuel_secker_mears",
       "motherId": "p_sophia_dawson",
-      "marriages": [
-        {
-          "spouseId": "p_sarah_ann_long",
-          "date": "22 Mar 1856",
-          "place": "All Saints, Runhall, Norfolk"
-        }
-      ],
-      "bio": "Baptised on 20 July 1834 at Holy Innocents, Foulsham, Norfolk (registered 'Charles Mares'). On 22 March 1856 at All Saints, Runhall, 21-year-old Charles married 16-year-old Sarah Ann Long — the parish clerk noting simply 'Both Sign X'. Just 39 days later, Sarah Ann's father Samuel Long was buried in the same churchyard. After twenty years labouring on Hall Green and High Green in Runhall, Charles led the historic family migration north to Newington, Hull before 1881, dying in Sculcoates in 1883.",
+      "marriages": [],
+      "bio": "Elder brother of Nathan's direct ancestor Fergus Mears Sr. (1841–1933), baptised on 20 July 1834 at Holy Innocents, Foulsham, Norfolk (registered 'Charles Mares') to Samuel Secker Mears and Sophia Dawson. On 22 March 1856 at All Saints, Runhall, 21-year-old Charles married 16-year-old Sarah Ann Long ('Both Sign X'), raising a large family on Hall Green and High Green in Runhall (including Samuel 1857, Charles W 1859, Ellen 1862, and future trawler Second Hand Fergus Mears Jr. 1866) before following his younger brother Fergus Sr. north to Newington, Hull by 1881 (94 Chiltern Street, RG11/4751) and dying in Sculcoates in 1883.",
       "events": [
         {
           "year": "1834",
@@ -4215,256 +4132,6 @@
         "Newington, Kingston upon Hull (1881 Census)"
       ],
       "side": "nathan"
-    },
-    {
-      "id": "p_sarah_ann_long",
-      "name": "Sarah Ann Long",
-      "sex": "F",
-      "generation": 7,
-      "branch": "thomas",
-      "relationToRoot": "Maternal 4× Great-Grandmother",
-      "lifespan": "c.1839–1924",
-      "primaryPlace": "Welborne & Runhall, Norfolk → Kingston upon Hull",
-      "fatherId": "p_samuel_long",
-      "motherId": "p_rose_olley",
-      "marriages": [
-        {
-          "spouseId": "p_charles_mears",
-          "date": "22 Mar 1856",
-          "place": "All Saints, Runhall, Norfolk"
-        }
-      ],
-      "bio": "Born around 1839 in the quiet Norfolk village of Welborne, daughter of Samuel Long and Rose Olley. She married Charles Mears at All Saints, Runhall at just 16 years old in March 1856 — five weeks before her father died aged 48. Widowed herself in Hull in 1883, Sarah Ann outlived Charles by 41 years, witnessing the Victorian era, Edwardian Britain, and World War I before dying in Sculcoates in 1924 aged 80.",
-      "events": [
-        {
-          "year": "1839",
-          "date": "c. 1839",
-          "type": "Birth",
-          "place": "Welborne, Norfolk",
-          "detail": "Birthplace recorded in 1861 & 1871 Runhall censuses."
-        },
-        {
-          "year": "1856",
-          "date": "22 Mar 1856",
-          "type": "Marriage",
-          "place": "All Saints, Runhall, Norfolk",
-          "detail": "Age 16, married Charles Mears ('Both Sign X')."
-        },
-        {
-          "year": "1924",
-          "date": "Q1 (Jan–Mar) 1924",
-          "type": "Death",
-          "place": "Sculcoates, Kingston upon Hull",
-          "detail": "Died aged 80, outliving Charles by 41 years."
-        }
-      ],
-      "sources": [
-        {
-          "title": "Runhall Parish Marriage Register",
-          "status": "Verified",
-          "citation": "FreeREG · All Saints, Runhall, Norfolk · 22 Mar 1856 · Entry 32"
-        },
-        {
-          "title": "1871 UK Census",
-          "status": "Verified",
-          "citation": "RG10/1823, Folio 98, Page 6 · High Green, Runhall, Norfolk"
-        },
-        {
-          "title": "England & Wales Death Index",
-          "status": "Verified",
-          "citation": "GRO Deaths Mar 1924 · MEARS Sarah A (age 80) · Sculcoates · Vol 9d, p.286"
-        }
-      ],
-      "side": "nathan"
-    },
-    {
-      "id": "p_john_welburn",
-      "name": "John Welburn",
-      "sex": "M",
-      "generation": 7,
-      "branch": "thomas",
-      "relationToRoot": "Maternal 4× Great-Grandfather",
-      "lifespan": "c.1821–1889",
-      "primaryPlace": "Scarborough & Myton (Hull), Yorkshire",
-      "occupation": "Mariner (1850) → Horn Shavings Manufacturer (1862–1871)",
-      "marriages": [
-        {
-          "spouseId": "p_mary_ann_jackson",
-          "date": "13 Oct 1862",
-          "place": "Holy Trinity (Hull Minster), Kingston upon Hull"
-        }
-      ],
-      "bio": "Holder of the most unforgettable Victorian trade in the archive! Born in Scarborough around 1821, John moved to Hull where both the 1861 (37 Union Street, widower with 4 children + Grimsby-born servant Mary Bulmer!) and 1871 (29 Regent Street, with Grimsby-born 2nd wife Mary Ann Jackson and 3-year-old twins Maria & Alfred) censuses list him as a 'Horn Shavings Manufacturer' — turning cattle horn from Hull's docks into shavings for Sheffield steel case-hardening, buttons, combs, and slow-release nitrogen fertilizer. Died in Hull in late 1889 aged 69.\n\nYorkshireBMD Hull records unlock John's entire first marriage and family before he wed Mary Ann Jackson: he married Elizabeth Garbutt at historic Holy Trinity Church, Hull (Hull Minster) in Q2 1850 (HD/12/7), naming their eldest son William Garbutt Welburn (b. 1853 Myton, MYT/27/383; enumerated aged 8 in 1861 at 37 Union Street alongside siblings Sarah E 10, John 4, and Eliza 2). Elizabeth died in Myton in early 1861 aged 40 (MYT/41/119) just weeks before the census, and in late 1862 John returned to the very same altar at Holy Trinity, Hull (HD/22/12) to marry Grimsby-born Mary Ann Jackson. Original Holy Trinity, Hull church marriage registers unlock both his Yorkshire farmer father William Welburn and his remarkable trade shift: on 18 April 1850 (PE158/44 p.4, Upper Union St) he was a Mariner marrying jockey's daughter Elizabeth Garbutt, and by his 13 October 1862 second marriage to Mary Ann Jackson (PE158/54 p.6) he had established himself as a Horn Shavings Manufacturer!",
-      "events": [
-        {
-          "year": "1822",
-          "date": "c. 1821–1822",
-          "type": "Birth",
-          "place": "Scarborough, North Riding of Yorkshire",
-          "detail": "Birthplace recorded in 1861 & 1871 Hull censuses."
-        },
-        {
-          "year": "1861",
-          "date": "7 Apr 1861",
-          "type": "Census",
-          "place": "37 Union Street, Myton, Hull",
-          "detail": "Widower, Horn Shavings Manufacturer."
-        },
-        {
-          "year": "1862",
-          "date": "Q4 (Oct–Dec) 1862",
-          "type": "Marriage",
-          "place": "Kingston upon Hull, Yorkshire",
-          "detail": "Married Mary Ann Jackson."
-        },
-        {
-          "year": "1871",
-          "date": "2 Apr 1871",
-          "type": "Census",
-          "place": "29 Regent Street, Myton, Hull",
-          "detail": "Age 49, Horn Shavings Manufacturer, with Mary Ann and twins Maria & Alfred (3)."
-        },
-        {
-          "year": "1889",
-          "date": "Q4 (Oct–Dec) 1889",
-          "type": "Death",
-          "place": "Kingston upon Hull, Yorkshire",
-          "detail": "Died aged 69."
-        },
-        {
-          "year": "1850",
-          "date": "Q2 (Apr–Jun) 1850",
-          "type": "Marriage",
-          "place": "Holy Trinity Church, Kingston upon Hull",
-          "detail": "First marriage to Elizabeth Garbutt (GRO Hull Jun 1850 Vol 22 p.324; YorkshireBMD HD/12/7); four Hull-born children including William Garbutt Welburn (1853)."
-        },
-        {
-          "year": "1861",
-          "date": "Early 1861",
-          "type": "Family Event",
-          "place": "Myton, Kingston upon Hull",
-          "detail": "First wife Elizabeth Welburn died aged 40 (YorkshireBMD MYT/41/119), leaving John a widower on census night 7 April 1861."
-        },
-        {
-          "year": "1862",
-          "date": "Q4 1862",
-          "type": "Marriage",
-          "place": "Holy Trinity Church, Kingston upon Hull",
-          "detail": "Second marriage to Mary Ann Jackson at Holy Trinity, Hull (YorkshireBMD HD/22/12)."
-        },
-        {
-          "year": "1850",
-          "date": "18 Apr 1850",
-          "type": "Marriage",
-          "place": "Holy Trinity (Hull Minster), Hull",
-          "detail": "First marriage (Mariner, Upper Union St; father William Welburn, Farmer) to Elizabeth Garbutt (PE158/44 p.4)."
-        },
-        {
-          "year": "1862",
-          "date": "13 Oct 1862",
-          "type": "Marriage",
-          "place": "Holy Trinity (Hull Minster), Hull",
-          "detail": "Widower, Horn Shavings Manufacturer (father William Welburn, Farmer) m. Mary Ann Jackson (PE158/54 p.6)."
-        }
-      ],
-      "sources": [
-        {
-          "title": "1861 UK Census",
-          "status": "Verified",
-          "citation": "RG9/3595, Folio 88, Page 27 · 37 Union Street, Myton, Hull"
-        },
-        {
-          "title": "England & Wales Marriage Index",
-          "status": "Verified",
-          "citation": "GRO Marriages Dec 1862 · WELBURN John & JACKSON Mary Ann · Hull · Vol 9d, p.364"
-        },
-        {
-          "title": "1871 UK Census",
-          "status": "Verified",
-          "citation": "RG10/4796, Folio 48, Page 15 · 29 Regent Street, Myton, Hull"
-        },
-        {
-          "title": "England & Wales Death Index",
-          "status": "Verified",
-          "citation": "GRO Deaths Dec 1889 · WELBURN John (age 69) · Hull · Vol 9d, p.210"
-        },
-        {
-          "title": "YorkshireBMD Hull Indexes (Marriages, Births & Deaths)",
-          "status": "Verified",
-          "citation": "YorkshireBMD Hull · 1st Marriage 1850 WELBURN John & GARBUTT Elizabeth (Holy Trinity, HD/12/7); Birth 1853 WELBURN William Garbutt (Myton, MYT/27/383); Death 1861 WELBURN Elizabeth age 40 (Myton, MYT/41/119); 2nd Marriage 1862 WELBURN John & JACKSON Mary A (Holy Trinity, HD/22/12)"
-        },
-        {
-          "title": "Holy Trinity Hull Marriages (1850 & 1862)",
-          "status": "Verified",
-          "citation": "East Riding Archives PE158/44 p.4 & PE158/54 p.6"
-        }
-      ],
-      "residences": [
-        "37 Union Street, Myton, Hull (1861 Census)",
-        "29 Regent Street, Myton, Hull (1871 Census)"
-      ],
-      "side": "nathan",
-      "fatherId": "p_william_welburn"
-    },
-    {
-      "id": "p_mary_ann_jackson",
-      "name": "Mary Ann Jackson",
-      "sex": "F",
-      "generation": 7,
-      "branch": "thomas",
-      "relationToRoot": "Maternal 4× Great-Grandmother",
-      "lifespan": "c.1833–1885",
-      "primaryPlace": "Great Grimsby, Lincolnshire & Hull, Yorkshire",
-      "marriages": [
-        {
-          "spouseId": "p_john_welburn",
-          "date": "13 Oct 1862",
-          "place": "Holy Trinity (Hull Minster), Kingston upon Hull"
-        }
-      ],
-      "bio": "Born around 1833 across the Humber estuary in the great fishing port of Great Grimsby, Lincolnshire. She crossed the Humber to marry John Welburn in Hull in late 1862, raised their children (including twins Maria and Alfred) on Regent Street in Myton, and died in Sculcoates in late 1885 aged 52. Her original 13 October 1862 Holy Trinity, Hull church marriage register (PE158/54 p.6) confirms her age as 30 and names her father as '(late) John Jackson, Labourer'.",
-      "events": [
-        {
-          "year": "1833",
-          "date": "c. 1833",
-          "type": "Birth",
-          "place": "Great Grimsby, Lincolnshire",
-          "detail": "Birthplace recorded in 1871 Hull census."
-        },
-        {
-          "year": "1862",
-          "date": "Q4 1862",
-          "type": "Marriage",
-          "place": "Kingston upon Hull, Yorkshire",
-          "detail": "Married John Welburn."
-        },
-        {
-          "year": "1885",
-          "date": "Q4 (Oct–Dec) 1885",
-          "type": "Death",
-          "place": "Sculcoates, Kingston upon Hull",
-          "detail": "Died aged 52."
-        }
-      ],
-      "sources": [
-        {
-          "title": "1871 UK Census",
-          "status": "Verified",
-          "citation": "RG10/4796, Folio 48, Page 15 · 29 Regent Street, Myton, Hull"
-        },
-        {
-          "title": "England & Wales Death Index",
-          "status": "Verified",
-          "citation": "GRO Deaths Dec 1885 · WELBURN Mary Ann (age 52) · Sculcoates · Vol 9d, p.89"
-        },
-        {
-          "title": "Holy Trinity Hull Marriage Register (13 Oct 1862)",
-          "status": "Verified",
-          "citation": "East Riding Archives PE158/54 p.6 · father (late) John Jackson, Labourer"
-        }
-      ],
-      "side": "nathan",
-      "fatherId": "p_john_jackson_hull"
     },
     {
       "id": "p_samuel_secker_mears",
@@ -4602,140 +4269,6 @@
         }
       ],
       "side": "nathan"
-    },
-    {
-      "id": "p_samuel_long",
-      "name": "Samuel Long",
-      "sex": "M",
-      "generation": 8,
-      "branch": "thomas",
-      "relationToRoot": "Maternal 5× Great-Grandfather",
-      "lifespan": "1807–1856",
-      "primaryPlace": "Wymondham, Welborne & Runhall, Norfolk",
-      "fatherId": "p_james_long",
-      "motherId": "p_alice_bush",
-      "marriages": [
-        {
-          "spouseId": "p_rose_olley",
-          "date": "19 Jan 1832",
-          "place": "All Saints, Runhall, Norfolk"
-        }
-      ],
-      "bio": "Born on 14 May 1807 and baptised under the twin medieval towers of Wymondham Abbey on 25 March 1808, son of James Long and Alice Bush. He married Rose Olley at All Saints, Runhall in January 1832 ('Both Sign X'). In one of the most poignant twists uncovered in the parish registers, Samuel lived just long enough to see his 16-year-old daughter Sarah Ann marry Charles Mears at All Saints, Runhall on 22 March 1856 — and was buried in that very same churchyard 39 days later, aged 48.",
-      "events": [
-        {
-          "year": "1807",
-          "date": "14 May 1807",
-          "type": "Birth & Baptism",
-          "place": "Wymondham Abbey, Norfolk",
-          "detail": "Baptised 25 Mar 1808 at Virgin Mary & St Thomas à Becket, Wymondham."
-        },
-        {
-          "year": "1832",
-          "date": "19 Jan 1832",
-          "type": "Marriage",
-          "place": "All Saints, Runhall, Norfolk",
-          "detail": "Married Rose Olley ('Both Sign X'; witnesses John Olley & Harriet Paine)."
-        },
-        {
-          "year": "1856",
-          "date": "30 Apr 1856",
-          "type": "Burial",
-          "place": "All Saints, Runhall, Norfolk",
-          "detail": "Buried aged 48 — just 39 days after daughter Sarah Ann's wedding in the same church."
-        }
-      ],
-      "sources": [
-        {
-          "title": "Wymondham Abbey Baptism Register",
-          "status": "Verified",
-          "citation": "FreeREG · Virgin Mary & St Thomas à Becket, Wymondham · 25 Mar 1808 · File line 145"
-        },
-        {
-          "title": "Runhall Parish Marriage Register",
-          "status": "Verified",
-          "citation": "FreeREG · All Saints, Runhall · 19 Jan 1832 · Entry 11"
-        },
-        {
-          "title": "Runhall Parish Burial Register",
-          "status": "Verified",
-          "citation": "FreeREG · All Saints, Runhall · 30 Apr 1856 · Entry 136 (age 48)"
-        }
-      ],
-      "occupation": "Labourer (Confirmed on 1856 Runhall Marriage Register)",
-      "side": "nathan"
-    },
-    {
-      "id": "p_rose_olley",
-      "name": "Rose Olley",
-      "sex": "F",
-      "generation": 8,
-      "branch": "thomas",
-      "relationToRoot": "Maternal 5× Great-Grandmother",
-      "lifespan": "b. c.1807",
-      "primaryPlace": "Hackford, Runhall & Foulsham, Norfolk",
-      "occupation": "Housekeeper",
-      "marriages": [
-        {
-          "spouseId": "p_samuel_long",
-          "date": "19 Jan 1832",
-          "place": "All Saints, Runhall, Norfolk"
-        }
-      ],
-      "bio": "Born around 1807 in Hackford, Norfolk, Rose married Samuel Long at All Saints, Runhall in 1832. Widowed in April 1856, Rose later moved to Foulsham where the 1871 census captures a heartwarming act of rural mutual support: 64-year-old widowed Rose acting as housekeeper for her son-in-law's widowed father, Samuel Secker Mears, while helping raise their shared grandson George Mears.\n\nFull Runhall marriage detail unlocked: at her 19 January 1832 marriage to Samuel Long at All Saints, Runhall (Entry #11, 'Both Sign X'), Witness #1 was John Olley alongside Harriet Paine — strongly pointing toward Runhall couple John Olley & Susannah Adcock (married 16 Aug 1790 Yaxham, baptising children in Runhall 1800–1810 with a 1805–1810 gap matching Rose's c.1807 birth in adjacent Hackford-by-Wymondham, 1.5 miles from Runhall; preserved in candidate_leads pending Hackford register check).",
-      "events": [
-        {
-          "year": "1807",
-          "date": "c. 1807",
-          "type": "Birth",
-          "place": "Hackford, Norfolk",
-          "detail": "Birthplace recorded in 1871 Foulsham census."
-        },
-        {
-          "year": "1832",
-          "date": "19 Jan 1832",
-          "type": "Marriage",
-          "place": "All Saints, Runhall, Norfolk",
-          "detail": "Married Samuel Long (witness John Olley)."
-        },
-        {
-          "year": "1871",
-          "date": "2 Apr 1871",
-          "type": "Census",
-          "place": "Foulsham, Norfolk",
-          "detail": "Age 64, Widow, Housekeeper in widower Samuel Secker Mears's home."
-        }
-      ],
-      "sources": [
-        {
-          "title": "Runhall Parish Marriage Register",
-          "status": "Verified",
-          "citation": "FreeREG · All Saints, Runhall · 19 Jan 1832 · Entry 11"
-        },
-        {
-          "title": "1871 UK Census",
-          "status": "Verified",
-          "citation": "RG10/1801, Folio 76, Page 36 · Foulsham, Norfolk"
-        },
-        {
-          "title": "Norfolk Parish Registers (FreeREG)",
-          "status": "Verified",
-          "citation": "All Saints, Runhall · Marriage 19 Jan 1832 (Entry #11) · Samuel LONG & Rose OLLEY (Witness1: John OLLEY, Witness2: Harriet PAINE; Both Sign X)"
-        },
-        {
-          "title": "Unproven Candidate Lead (Very High)",
-          "status": "Candidate",
-          "citation": "FreeREG All Saints Runhall Entry #11 (19 Jan 1832): Witness1 = John OLLEY. FreeREG All Saints Runhall baptisms to John & Susanna OLLEY: Charles (1800), Susannah (1801), Matthew (1803), Hester (1805), [GAP 1805–1810 right when Rose was born c.1807 in adjacent H",
-          "detail": "Hypothesis (not attached to tree): Rose Olley (b. c.1807 Hackford, m. Samuel Long 19 Jan 1832 All Saints Runhall, Witness #1: John Olley) = daughter of John Olley (of Runhall) & Susannah Adcock (m. 16 Aug 1790 St Peter, Yaxham; Witness2: Mary Bush). How to prove: Check original Norfolk Record Office parish registers for St Mary, Hackford-by-Wymondham (1805–1810, not transcribed on FreeREG) for Rose Olley's baptism to John & Susannah Olley."
-        }
-      ],
-      "side": "nathan",
-      "researchNextStep": {
-        "badge": "Parish / Archive Record",
-        "headline": "Confirm Rose Olley’s Hackford Baptism (John Olley & Susannah Adcock)",
-        "citation": "Norfolk Record Office · St Mary, Hackford-by-Wymondham Parish Baptisms (1805–1810)",
-        "unlocks": "Verifies whether Rose Olley (wed 1832 Runhall with Witness #1 John Olley) fills the exact 1805–1810 gap in John Olley & Susannah Adcock’s family, unlocking 2+ more Norfolk generations."
-      }
     },
     {
       "id": "p_samuel_secker",
@@ -4920,96 +4453,6 @@
           "title": "Foulsham Marriage Register",
           "status": "Verified",
           "citation": "FreeREG · Holy Innocents, Foulsham · 26 Dec 1802 · Entry 224"
-        }
-      ],
-      "side": "nathan"
-    },
-    {
-      "id": "p_james_long",
-      "name": "James Long",
-      "sex": "M",
-      "generation": 9,
-      "branch": "thomas",
-      "relationToRoot": "Maternal 6× Great-Grandfather",
-      "lifespan": "m. 1795",
-      "primaryPlace": "Wymondham, Norfolk",
-      "marriages": [
-        {
-          "spouseId": "p_alice_bush",
-          "date": "13 Jul 1795",
-          "place": "Wymondham Abbey, Norfolk"
-        }
-      ],
-      "bio": "Literate bachelor of the historic market town of Wymondham who married Alice (Hellen) Bush by Banns inside magnificent Wymondham Abbey on 13 July 1795 — the register noting 'both Signed'.\n\nWymondham Abbey burial sweep uncovered a strong burial match: James Long of Suton (a division of Wymondham), buried 14 June 1820 aged 52 (born c. 1768, age 27 at his 13 July 1795 Wymondham Abbey wedding; recorded in candidate_leads pending Suton/Wymondham baptism confirmation).",
-      "events": [
-        {
-          "year": "1795",
-          "date": "13 Jul 1795",
-          "type": "Marriage",
-          "place": "Wymondham Abbey, Norfolk",
-          "detail": "Married Alice Bush by Banns ('both Signed'; witnesses Sadditon Baley & James Forster)."
-        }
-      ],
-      "sources": [
-        {
-          "title": "Wymondham Abbey Marriage Register",
-          "status": "Verified",
-          "citation": "FreeREG · Virgin Mary & St Thomas à Becket, Wymondham · 13 Jul 1795"
-        },
-        {
-          "title": "Unproven Candidate Lead (Moderate-High)",
-          "status": "Candidate",
-          "citation": "FreeREG Wymondham Abbey Burial 14 Jun 1820: James LONG, age 52, abode Suton.",
-          "detail": "Hypothesis (not attached to tree): James Long (m. Alice Bush 13 Jul 1795 Wymondham Abbey) = James Long of Suton, Wymondham, buried 14 Jun 1820 at Wymondham Abbey aged 52 (born c.1768, age 27 at 1795 wedding). How to prove: Check 1841 Wymondham/Suton census for widow Alice Long and Wymondham/Forehoe baptisms 1766–1770."
-        }
-      ],
-      "side": "nathan"
-    },
-    {
-      "id": "p_alice_bush",
-      "name": "Hellen (Alice) Bush",
-      "sex": "F",
-      "generation": 9,
-      "branch": "thomas",
-      "relationToRoot": "Maternal 6× Great-Grandmother",
-      "lifespan": "b. 1773",
-      "primaryPlace": "Wymondham, Norfolk",
-      "fatherId": "p_robert_bush_1740",
-      "motherId": "p_hellen_doubleday",
-      "marriages": [
-        {
-          "spouseId": "p_james_long",
-          "date": "13 Jul 1795",
-          "place": "Wymondham Abbey, Norfolk"
-        }
-      ],
-      "bio": "Baptised on 5 May 1773 at Wymondham Abbey, daughter of Robert Bush and Hellen Doubleday. Known interchangeably as Hellen and Alice (matching her own mother's dual naming in Georgian Norfolk), she signed her own name when marrying James Long beneath Wymondham Abbey's soaring Norman nave in July 1795.",
-      "events": [
-        {
-          "year": "1773",
-          "date": "5 May 1773",
-          "type": "Baptism",
-          "place": "Wymondham Abbey, Norfolk",
-          "detail": "Baptised daughter of Robert Bush and Hellen Doubleday."
-        },
-        {
-          "year": "1795",
-          "date": "13 Jul 1795",
-          "type": "Marriage",
-          "place": "Wymondham Abbey, Norfolk",
-          "detail": "Married James Long ('both Signed')."
-        }
-      ],
-      "sources": [
-        {
-          "title": "Wymondham Abbey Baptism Register",
-          "status": "Verified",
-          "citation": "FreeREG · Virgin Mary & St Thomas à Becket, Wymondham · 5 May 1773"
-        },
-        {
-          "title": "Wymondham Abbey Marriage Register",
-          "status": "Verified",
-          "citation": "FreeREG · Virgin Mary & St Thomas à Becket, Wymondham · 13 Jul 1795"
         }
       ],
       "side": "nathan"
@@ -5331,102 +4774,6 @@
           "title": "Foulsham Marriage Register",
           "status": "Verified",
           "citation": "FreeREG · Holy Innocents, Foulsham · 9 Nov 1767 · Entry 49"
-        }
-      ],
-      "side": "nathan"
-    },
-    {
-      "id": "p_robert_bush_1740",
-      "name": "Robert (Robertus) Bush",
-      "sex": "M",
-      "generation": 10,
-      "branch": "thomas",
-      "relationToRoot": "Maternal 7× Great-Grandfather",
-      "lifespan": "b. 1740",
-      "primaryPlace": "Attleborough & Wymondham, Norfolk",
-      "fatherId": "p_robert_bush_sr",
-      "motherId": "p_mary_bush_sr",
-      "marriages": [
-        {
-          "spouseId": "p_hellen_doubleday",
-          "date": "23 Nov 1767",
-          "place": "Wymondham Abbey, Norfolk"
-        }
-      ],
-      "bio": "Immortalised in Latin calligraphy on 19 August 1740 in St Mary's parish register at Attleborough, Norfolk: 'Robertus Bush, filius Roberti & Mariae, abode Wymondham'. Twenty-seven years later he married Hellen (Alice) Doubleday inside Wymondham Abbey on 23 November 1767.",
-      "events": [
-        {
-          "year": "1740",
-          "date": "19 Aug 1740",
-          "type": "Baptism",
-          "place": "St Mary, Attleborough, Norfolk",
-          "detail": "Recorded in Latin as 'Robertus Bush, filius Roberti & Mariae' (abode Wymondham)."
-        },
-        {
-          "year": "1767",
-          "date": "23 Nov 1767",
-          "type": "Marriage",
-          "place": "Wymondham Abbey, Norfolk",
-          "detail": "Married Hellen (Alice) Doubleday (witnesses Elizabeth Bush & Jeremiah Forster)."
-        }
-      ],
-      "sources": [
-        {
-          "title": "Attleborough Latin Baptism Register",
-          "status": "Verified",
-          "citation": "FreeREG · St Mary, Attleborough, Norfolk · 19 Aug 1740 ('Robertus Bush, filius Roberti & Mariae, abode Wymondham')"
-        },
-        {
-          "title": "Wymondham Abbey Marriage Register",
-          "status": "Verified",
-          "citation": "FreeREG · Virgin Mary & St Thomas à Becket, Wymondham · 23 Nov 1767"
-        }
-      ],
-      "side": "nathan"
-    },
-    {
-      "id": "p_hellen_doubleday",
-      "name": "Hellen (Alice) Doubleday",
-      "sex": "F",
-      "generation": 10,
-      "branch": "thomas",
-      "relationToRoot": "Maternal 7× Great-Grandmother",
-      "lifespan": "m. 1767 – aft. 1781",
-      "primaryPlace": "Wymondham, Norfolk",
-      "marriages": [
-        {
-          "spouseId": "p_robert_bush_1740",
-          "date": "23 Nov 1767",
-          "place": "Wymondham Abbey, Norfolk"
-        }
-      ],
-      "bio": "Spinster who married Robert Bush at Wymondham Abbey on 23 November 1767 (witnesses Elizabeth Bush and Jeremiah Forster; AT spelling 'Hellen Dubbleday'). Recorded interchangeably in Wymondham Abbey baptisms as 'Alice', 'Hellen', and 'Nelly' across five children: Edward (10 July 1768), Robert (9 April 1770 — later of Besthorpe at his 1798 Wymondham marriage, witnessed by brother Edward), Thomas (31 October 1771), Hellen (5 May 1773), and Benjamin (9 December 1781). (Audit correction: Alice Dubbleday, baptised 16 November 1747 at Besthorpe to John & Susanna Doubleday, died six days later and was buried 22 November 1747 as an infant — permanently ruled out as Hellen, though John & Susanna's dual Besthorpe/Wymondham ties remain a close kin lead.)",
-      "events": [
-        {
-          "year": "1767",
-          "date": "23 Nov 1767",
-          "type": "Marriage",
-          "place": "Wymondham Abbey, Norfolk",
-          "detail": "Married Robert Bush (Bachelor) as Hellen Doubleday (Spinster); witnesses Elizabeth Bush & Jeremiah Forster (PR line 287 & AT)."
-        },
-        {
-          "year": "1768",
-          "date": "10 Jul 1768 – 9 Dec 1781",
-          "type": "Residence",
-          "place": "Wymondham Abbey, Norfolk",
-          "detail": "Mother of five Wymondham Abbey children proving Hellen = Alice = Nelly: Edward (1768, 'Alice'), Robert (1770, 'Alice'), Thomas (1771, 'Alice'), Hellen (1773, 'Hellen'), and Benjamin (1781, 'Nelly')."
-        }
-      ],
-      "sources": [
-        {
-          "title": "Wymondham Abbey Marriage Register",
-          "status": "Verified",
-          "citation": "FreeREG · Virgin Mary & St Thomas à Becket, Wymondham · 23 Nov 1767 (PR line 287 & AT 'Hellen Dubbleday')"
-        },
-        {
-          "title": "Wymondham Abbey Baptism Register (FreeREG)",
-          "status": "Verified",
-          "citation": "Wymondham PR lines 202 (Edward 10 Jul 1768), 435 (Robert 9 Apr 1770), 654 (Thomas 31 Oct 1771), 873 (Hellen 5 May 1773), 348 (Benjamin 9 Dec 1781); Besthorpe infant burial disproof PR line 138 (Alice Dubbleday bur. 22 Nov 1747)"
         }
       ],
       "side": "nathan"
@@ -5800,91 +5147,6 @@
           "title": "Bintree Parish Registers (FreeREG)",
           "status": "Verified",
           "citation": "St Swithin, Bintree · Marriage 28 Apr 1739 (PR line 341); Baptisms of Ann (1743), Mary (1743/44), Thomas (1745); Burial 16 Apr 1748 (PR line 875)"
-        }
-      ],
-      "side": "nathan"
-    },
-    {
-      "id": "p_robert_bush_sr",
-      "name": "Robert (Roberti) Bush",
-      "sex": "M",
-      "generation": 11,
-      "branch": "thomas",
-      "relationToRoot": "Maternal 8× Great-Grandfather",
-      "lifespan": "fl. 1740 – 1750",
-      "primaryPlace": "Wymondham, Norfolk",
-      "marriages": [
-        {
-          "spouseId": "p_mary_bush_sr",
-          "date": "bef. 1740",
-          "place": "Norfolk"
-        }
-      ],
-      "bio": "Parishioner of Wymondham, Norfolk, recorded in Latin ('Roberti & Mariae, abode Wymondham') when he and wife Mary baptised two sons together — Johanes and Robertus Bush — at St Mary, Attleborough on 19 August 1740, followed by son Edward Bush at Wymondham Abbey on 20 November 1750 (explaining why son Robert Jr. named his own firstborn Edward in 1768). (Audit note: the 20 Aug 1727 East Bradenham marriage of Robert Bush & Mary Sancroft is disproved, as that Mary died in Jan 1740/41 and her widower remarried Sarah Doubleday in Oct 1741; a strong burial lead exists at Wicklewood Forehoe House on 6 Dec 1782 for Robert Bush, aged 92, 'Late of Wymondham'.)",
-      "events": [
-        {
-          "year": "1740",
-          "date": "19 Aug 1740",
-          "type": "Child Baptised",
-          "place": "St Mary, Attleborough, Norfolk",
-          "detail": "Sons Johanes Bush (PR line 1405) and Robertus Bush (PR line 1406) baptised together in Latin ('abode Wymondham')."
-        },
-        {
-          "year": "1750",
-          "date": "20 Nov 1750",
-          "type": "Child Baptised",
-          "place": "Wymondham Abbey, Norfolk",
-          "detail": "Son Edward Bush baptised to Robert & Mary Bush at Wymondham Abbey (PR line 1022 & AT)."
-        }
-      ],
-      "sources": [
-        {
-          "title": "Attleborough & Wymondham Parish Registers (FreeREG)",
-          "status": "Verified",
-          "citation": "St Mary, Attleborough PR lines 1405–1406 (19 Aug 1740, Johanes & Robertus Bush, abode Wymondham) & Wymondham Abbey PR line 1022 (20 Nov 1750, Edward Bush)"
-        }
-      ],
-      "researchNotes": "Two strong nearby FreeREG baptism candidates exist in neighbouring parishes just 3–6 miles from Wymondham: Robt Bush bap. 14 Jan 1695/96 at All Saints, Wicklewood, and Robert Bush bap. 8 Nov 1702 at St Andrew, Hingham. Marriages of Robert Bush & Mary appear in Shimpling (1720) and East Bradenham (1727). Kept unattached until Wymondham parish probate/marriage evidence distinguishes them.",
-      "side": "nathan"
-    },
-    {
-      "id": "p_mary_bush_sr",
-      "name": "Mary (Maria) Bush",
-      "sex": "F",
-      "generation": 11,
-      "branch": "thomas",
-      "relationToRoot": "Maternal 8× Great-Grandmother",
-      "lifespan": "fl. 1740 – 1750",
-      "primaryPlace": "Wymondham, Norfolk",
-      "marriages": [
-        {
-          "spouseId": "p_robert_bush_sr",
-          "date": "bef. 1740",
-          "place": "Norfolk"
-        }
-      ],
-      "bio": "Named in Latin ('Mariae') alongside her husband Robert Bush of Wymondham at the joint Attleborough baptism of sons Johanes and Robertus Bush on 19 August 1740, and still living in Wymondham when they baptised son Edward Bush at Wymondham Abbey on 20 November 1750 (disproving the 1727 East Bradenham Mary Sancroft marriage, who was buried in January 1740/41).",
-      "events": [
-        {
-          "year": "1740",
-          "date": "19 Aug 1740",
-          "type": "Child Baptised",
-          "place": "St Mary, Attleborough, Norfolk",
-          "detail": "Named mother ('Mariae') of Johanes and Robertus Bush, baptised together (abode Wymondham)."
-        },
-        {
-          "year": "1750",
-          "date": "20 Nov 1750",
-          "type": "Child Baptised",
-          "place": "Wymondham Abbey, Norfolk",
-          "detail": "Named mother of Edward Bush, baptised at Wymondham Abbey (PR line 1022 & AT)."
-        }
-      ],
-      "sources": [
-        {
-          "title": "Attleborough & Wymondham Parish Registers (FreeREG)",
-          "status": "Verified",
-          "citation": "St Mary, Attleborough PR lines 1405–1406 (19 Aug 1740) & Wymondham Abbey PR line 1022 (20 Nov 1750)"
         }
       ],
       "side": "nathan"
@@ -6876,16 +6138,16 @@
       "sex": "M",
       "generation": 5,
       "branch": "thomas",
-      "relationToRoot": "Maternal 2× Great-Uncle (WWI Casualty)",
-      "lifespan": "c.1896–1918",
+      "relationToRoot": "Maternal 2nd Cousin 2× Removed",
+      "lifespan": "1895–1918",
       "primaryPlace": "Kingston upon Hull & North Sea (Tower Hill Memorial)",
       "occupation": "Third Hand, Steam Trawler 'Egret' (H.21) — Mercantile Marine",
       "residences": [
         "3 Fern Grove, Harrow Street, Kingston upon Hull (1911–1918)"
       ],
       "fatherId": "p_fergus_mears",
-      "motherId": "p_maria_welburn",
-      "bio": "Younger brother of Alice M Mears and named after his mother Maria Welburn's twin brother Alfred. Despite losing his own father Fergus Mears in the 1905 Iceland shipwreck of steam trawler 'Brough', young Alfred followed him to sea in Hull's fishing fleet, serving as Third Hand aboard the Hull steam trawler HMT 'Egret' (H.21). On 1 June 1918 — just five months before the Armistice — 'Egret' was torpedoed and sunk without warning two miles off Spurn Lightvessel, killing 11 crewmen including 22-year-old Alfred. He has no known grave but the North Sea and is commemorated on the Tower Hill Memorial in London. A poignant discovery from the 15 June 1918 Hull & East Yorkshire Times (p.5 — published with his portrait!) and 21 January 1919 Leeds Mercury (p.5) reveals that after his father drowned off Iceland in 1905, young Alfred grew up at Hull's Sailors' Orphan Homes at Newland (Newland Orphan Homes) before going to sea for four years and perishing when HMT 'Egret' was torpedoed by a German U-boat on 1 June 1918.",
+      "motherId": null,
+      "bio": "Second cousin of Alice Maud Mears (son of Fergus Mears Jr., lost off Iceland on S.T. 'Brough' in February 1905, and Maria Welburn; registered Q4 1895 Hull Vol 9d p.282, MMN Welburn). Raised in Hull's fishing community (working as a 16-year-old fishworker at 13 Gertrude Terrace, Eton Street on the 1911 Census, RG14/28798 SN 234, while younger sister Minnie lived at Newland Sailors' Orphan Homes), Alfred rose to Third Hand aboard Hull steam trawler HMT 'Egret'. On 1 June 1918, aged 22, he was lost at sea when 'Egret' was torpedoed off Spurn Point — commemorated permanently on the Tower Hill Memorial, London.",
       "events": [
         {
           "year": "1896",
@@ -15603,7 +14865,7 @@
           "place": "Holy Trinity (Hull Minster), Kingston upon Hull"
         }
       ],
-      "bio": "Born in Hull around 1814, Robert Jarvis Sr. was a successful Victorian decorative tradesman who built a thriving paper-hanging business on Waterloo Street in St Paul's, West Sculcoates — recorded as a Master Paper Hanger at 8 Waterloo Street in 1861 and elevated to 'Paper Hanging Merchant' next door at 9 Waterloo Street by 1871. Alongside his Gainsborough-born wife Harriett, he raised at least seven children including paper hangers William W (b. c.1836) and Robert Jr. (1839), servant Mary (c.1841), and pupil teacher Walsam Jarvis (1854). He lived to the eve of the twentieth century, dying in Hull in late 1899 aged 85.\n\nYorkshireBMD sub-district tracking precisely dates his family's relocation within Hull: five consecutive children — Robert (1839, MYT/2/197), Mary (1841, MYT/4/159), Henry (1847, MYT/14/47), Walsam (Sep 1854, GRO Hull Vol 9d p.185 / YBMD MYT/30/126), and Harriet (1856, MYT/34/223) — were born in Myton before youngest son Albert J (1858, WES/14/24) was registered in West Sculcoates, pinpointing the move to Waterloo Street to 1856–1858! Notably, pupil-teacher son 'Walsam' used the spelling 'Walsham Jarvis' throughout adulthood (married Q1 1879 Sculcoates Vol 9d p.193; died Q2 1937 Bedford Vol 3b p.349 aged 83), strengthening the Gainsborough 'Walsham' maiden-name hypothesis for Harriett — alongside a newly found 1892 Sculcoates death for 'Harriet Kirk Jarvis' (aged 73) requiring GRO verification. Robert Sr.'s death was registered in Myton (YBMD MYT/4A/498, aged 85, Q4 1899). HMCTS 1899–1900 probate calendars confirmed no will was proved for Robert Sr. Original Hull parish registers lock his exact birth to 16 March 1814 (baptised 4 May 1814 at Holy Trinity, abode Chariot Street, parents Robert Jarvis & Ann Richardson who married at All Saints Sculcoates on 26 July 1802) and his 1 June 1835 Holy Trinity wedding to Harriet Kirk Thompson (living on Garden Street in 1841 & 70 Spencer Street as a Paper Stainer in 1851).",
+      "bio": "Born in Kingston upon Hull on 16 March 1814 (baptised 4 May 1814 at Holy Trinity, Chariot Street, son of joiner Robert Jarvis Sr. and Ann, formerly Richardson), Robert rose from Paper Stainer (1835–1851) to Master Paper Hanger (8 Waterloo Street, 1861) and Paper Hanging Merchant / Decorator (9 Waterloo Street, 1871–1881, RG11/4764). Married Gainsborough-born Harriet Kirk Thompson at Holy Trinity on 1 June 1835 (BT 007587751/00591 p.245 #730; witnesses Wm Waite & Geo Craven), raising seven children across Garden Street, Spencer Street, and Waterloo Street (William W, Robert Jr., Mary, Henry, pupil teacher Walsam/Walsham, Harriet, and Albert Joseph — whose GRO birth registrations confirm Harriet's dual maiden names Kirk and Thompson). Spending their late seventies together at Hull's historic Charterhouse almshouse (Charter House Lane, East Sculcoates on the 1891 Census, RG12/3927 f.126 p.5), Robert outlived Harriet by seven years and died in Myton in Q4 1899 aged 85 (YBMD MYT/4A/498).",
       "events": [
         {
           "year": "1814",
@@ -15682,9 +14944,35 @@
           "citation": "Holy Trinity PRs (4 May 1814 & 1 Jun 1835); TNA HO107/1231/12 f.21 p.35 & 1851 70 Spencer St Hull"
         }
       ],
-      "researchNotes": "Because eldest son William W Jarvis was born c.1836 (before July 1837 civil registration), Robert and Harriett's marriage (~1835) sits in pre-1837 Hull or Gainsborough parish registers not yet indexed on FreeREG. Ordering son Robert (1839, Myton) or Walsam's (Sep 1854 Hull Vol 9d p.185) GRO birth certificate will confirm Harriett's exact maiden name.",
+      "researchNotes": "Cold-Skeptic Audited PROVEN (31 Dec 2026): Original 1 Jun 1835 Holy Trinity marriage (#730) & GRO Births MMNs (1839 Robert & 1854 Walsam = Kirk; 1858 Albert Joseph = Thompson) permanently retire the old 'Walsham maiden name' hypothesis; 1881 Waterloo St & 1891 Hull Charterhouse bridge cleanly to Harriet's Q3 1892 death and Robert's Q4 1899 death.",
       "fatherId": "p_m_robert_jarvis_1780",
-      "motherId": "p_m_ann_richardson"
+      "motherId": "p_m_ann_richardson",
+      "siblingNotes": [
+        {
+          "name": "Robert Jarvis (1804)",
+          "detail": "b. 20 May, bap. 9 Jun 1804, All Saints, Sculcoates (PE 46/4 p.64); died young before 1808 (candidate burial 16 Jun 1805 Hessle)."
+        },
+        {
+          "name": "Richard Jarvis (1806–1809)",
+          "detail": "bap. 5 Jul 1806, All Saints, Sculcoates (PE 46/4 p.77); buried 18 Oct 1809, Holy Trinity, Hull (PE 158/77) — three days after brother Robert."
+        },
+        {
+          "name": "Robert Jarvis (1808–1809)",
+          "detail": "b. 2 Nov, bap. 7 Dec 1808, Holy Trinity, Hull (PE 158/6); buried 15 Oct 1809, Holy Trinity, Hull (PE 158/77)."
+        },
+        {
+          "name": "Richard Jarvis (b. 1811)",
+          "detail": "b. 14 Sep, bap. 26 Oct 1811, Holy Trinity, Hull (PE 158/6)."
+        },
+        {
+          "name": "Benjamin Jarvis (b. 1816)",
+          "detail": "bap. 19 Aug 1816, All Saints, Sculcoates (PE 46/6 p.145 #1160; abode Ordovas Place, father Tidewaiter)."
+        },
+        {
+          "name": "Martha Jarvis (b. 1818)",
+          "detail": "b. 13 Dec 1818, bap. 10 Jan 1819, All Saints, Sculcoates (PE 46/6 p.231 #1845; abode Ordovas Place, father Joiner); enumerated aged 20 with parents on Canning St in 1841 (HO107/1231)."
+        }
+      ]
     },
     {
       "id": "p_m_harriett_jarvis",
@@ -15696,8 +14984,8 @@
       "side": "megan",
       "relationToRoot": "Wife's Maternal 4× Great-Grandmother",
       "relationToMegan": "Maternal 4× Great-Grandmother",
-      "lifespan": "c. 1819 – aft. 1871",
-      "primaryPlace": "Gainsborough, Lincolnshire & Sculcoates, Hull",
+      "lifespan": "c.1819 – Q3 1892",
+      "primaryPlace": "Gainsborough, Lincolnshire → Waterloo Street & Charterhouse, Kingston upon Hull",
       "marriages": [
         {
           "spouseId": "p_m_robert_jarvis_1814",
@@ -15705,59 +14993,71 @@
           "place": "Holy Trinity (Hull Minster), Kingston upon Hull"
         }
       ],
-      "bio": "Born in the Trentside market town of Gainsborough, Lincolnshire around 1819, Harriett married Hull master paper hanger Robert Jarvis Sr. before 1836 and raised a large household of seven children on Waterloo Street in West Sculcoates — including son Walsam Jarvis (b. 1854), who became a school pupil teacher by age sixteen.\n\nHer son Walsam (b. Q3 1854 Myton, Hull) consistently used the spelling 'Walsham Jarvis' in adulthood (m. Q1 1879 Sculcoates; d. Q2 1937 Bedford age 83), sharpening the Gainsborough 'Walsham' maiden-name hypothesis. Meanwhile, GRO/YBMD Deaths Q3 1892 Sculcoates (East Sculcoates EAS/33/357, Vol 9d p.122) records a 'Harriet Kirk Jarvis' aged 73 (born c.1819 — exact birth-year match!), making a £3 GRO PDF of Walsam Jarvis's 1854 birth certificate (Hull 9d/185) the single cleanest £3 unlock for Harriett's verified maiden surname. The 1 June 1835 Holy Trinity, Hull marriage register finally solves the mystery behind son Walsam Jarvis's Q3 1854 Hull birth (MMN 'Kirk'): she married Robert Jarvis under the full name Harriet Kirk Thompson!",
+      "bio": "Born in the Trentside market town of Gainsborough, Lincolnshire around 1819, Harriet Kirk Thompson married Hull paper stainer Robert Jarvis at Holy Trinity (Hull Minster) on 1 June 1835 (BT 007587751/00591 p.245 #730; signing with her mark X beside witnesses Wm Waite and Geo Craven). Across five decades on Garden Street, Spencer Street, and Waterloo Street in West Sculcoates, she raised seven children whose GRO birth entries confirm her dual Kirk/Thompson surname usage (Robert Q2 1839 Hull 22/431 MMN Kirk; Walsam Q3 1854 Hull 9D/185 MMN Kirk; Albert Joseph Q1 1858 Sculcoates 9D/159 MMN Thompson). Recorded with Robert at 9 Waterloo Street in 1881 (RG11/4764) and in Hull's historic Charterhouse almshouse in East Sculcoates in 1891 (RG12/3927 f.126 p.5, aged 71, born Gainsborough), she died in East Sculcoates in Q3 1892 aged 73 as 'Harriet Kirk Jarvis' (GRO Vol 9d p.122; YBMD EAS/33/357).",
       "events": [
         {
           "year": "1819",
           "date": "c. 1819",
           "type": "Birth",
           "place": "Gainsborough, Lincolnshire",
-          "detail": "Born in Gainsborough (aged 42 in 1861, born Gainsborough, Lincolnshire)."
+          "detail": "Consistent Gainsborough birthplace across 1851–1891 censuses; aged 73 at Q3 1892 death."
+        },
+        {
+          "year": "1835",
+          "date": "1 Jun 1835",
+          "type": "Marriage",
+          "place": "Holy Trinity (Hull Minster), Kingston upon Hull",
+          "detail": "Harriet Kirk Thompson (Spinster, mark X) married paper stainer Robert Jarvis by Banns; witnesses Wm Waite & Geo Craven (BT 007587751/00591 p.245 #730)."
         },
         {
           "year": "1861",
           "date": "7 Apr 1861",
           "type": "Census",
           "place": "8 Waterloo Street, West Sculcoates, Hull",
-          "detail": "Wife of Master Paper Hanger Robert Jarvis, aged 42 (RG9/3586)."
+          "detail": "Wife of Master Paper Hanger Robert Jarvis, aged 42, b. Gainsborough (RG9/3586)."
         },
         {
           "year": "1871",
           "date": "2 Apr 1871",
           "type": "Census",
           "place": "9 Waterloo Street, West Sculcoates, Hull",
-          "detail": "Wife of Paper Hanging Merchant Robert Jarvis, born Lincolnshire (RG10/4785)."
+          "detail": "Wife of Paper Hanging Merchant Robert Jarvis, b. Lincolnshire (RG10/4785)."
+        },
+        {
+          "year": "1881",
+          "date": "3 Apr 1881",
+          "type": "Census",
+          "place": "9 Waterloo Street, West Sculcoates, Hull",
+          "detail": "Aged 62, Decorator's wife, b. Gainsborough, with Robert (67), son Albert (22), granddaughter Harriet (12) & son-in-law Richard P Cook (RG11/4764 f.63 p.1)."
+        },
+        {
+          "year": "1891",
+          "date": "5 Apr 1891",
+          "type": "Census",
+          "place": "Charter House, Charter House Lane, East Sculcoates, Hull",
+          "detail": "Aged 71, b. Gainsborough, living with husband Robert Jarvis (b. ~1814) at Hull's historic Charterhouse almshouse (RG12/3927 f.126 p.5)."
+        },
+        {
+          "year": "1892",
+          "date": "Q3 (Jul–Sep) 1892",
+          "type": "Death",
+          "place": "East Sculcoates, Kingston upon Hull",
+          "detail": "Died aged 73 as 'Harriet Kirk Jarvis' (GRO Deaths Q3 1892 Sculcoates Vol 9d p.122; YorkshireBMD EAS/33/357)."
         }
       ],
       "sources": [
         {
-          "title": "1861 England Census",
+          "title": "Holy Trinity Hull Marriage BT & Dual GRO MMNs",
           "status": "Verified",
-          "citation": "RG9/3586, ED 20, Folio 71, Page 17, Schedule 108 · 8 Waterloo Street, St Paul's, West Sculcoates"
+          "citation": "Borthwick BT 007587751/00591 p.245 #730 (1 Jun 1835, Harriet Kirk Thompson); GRO Births Q2 1839 Hull 22/431 (MMN Kirk), Q3 1854 Hull 9D/185 (MMN Kirk), Q1 1858 Sculcoates 9D/159 (MMN Thompson)"
         },
         {
-          "title": "1871 England Census",
+          "title": "1861–1891 Hull Censuses & 1892 GRO Death Index",
           "status": "Verified",
-          "citation": "RG10/4785, ED 25, Folio 126, Page 16, Schedule 89 · 9 Waterloo Street, St Paul's, West Sculcoates"
-        },
-        {
-          "title": "GRO Births, Marriages & Deaths (FreeBMD)",
-          "status": "Verified",
-          "citation": "GRO Births Sep 1854 JARVIS Walsam (Hull 9d/185); Marriages Mar 1879 JARVIS Walsham (Sculcoates 9d/193); Deaths Jun 1937 JARVIS Walsham age 83 (Bedford 3b/349)"
-        },
-        {
-          "title": "Unproven Candidate Lead (High)",
-          "status": "Candidate",
-          "citation": "GRO Births Sep 1854 JARVIS Walsam (Hull 9d/185); Marriages Mar 1879 JARVIS Walsham (Sculcoates 9d/193); Deaths Jun 1937 JARVIS Walsham age 83 (Bedford 3b/349). GRO Deaths Sep 1892 JARVIS Harriet Kirk age 73 (Sculcoates 9d/122; YBMD East Sculcoates EAS/33/357).",
-          "detail": "Hypothesis (not attached to tree): Harriett Jarvis (b. c.1819 Gainsborough, Lincs, m. Robert Jarvis bef. 1836) had maiden surname 'Walsham' (proven by son Walsam using 'Walsham Jarvis' as an adult in 1879 marriage & 1937 death, plus eldest son William W Jarvis b. c.1836!) OR 'Kirk' (from GRO Deaths Sep 1892 Sculcoates Vol 9d p.122 / YBMD EAS/33/357: 'Harriet Kirk Jarvis', aged 73 -> b. c.1819). How to prove: Order £3 GRO PDF of Walsam Jarvis's Q3 1854 Hull birth (Vol 9d p.185) or Robert Jarvis Jr.'s 1839 Myton birth (YBMD MYT/2/197) — immediately states Harriett's maiden name."
-        },
-        {
-          "title": "Holy Trinity, Hull Marriage Register (1 Jun 1835)",
-          "status": "Verified",
-          "citation": "Yorkshire Marriages · Robert Jarvis & Harriet Kirk Thompson (solves Walsam Jarvis Q3 1854 MMN Kirk)"
+          "citation": "RG9/3586 (1861); RG10/4785 (1871); RG11/4764 (1881); RG12/3927 f.126 p.5 (1891 Charter House); GRO Deaths Q3 1892 Sculcoates 9D/122 (Harriet Kirk Jarvis, age 73)"
         }
       ],
-      "researchNotes": "Two compelling maiden-name clues await GRO birth certificate confirmation: (1) GRO Deaths Sep 1892 Sculcoates Vol 9d p.122 records 'Harriet Kirk Jarvis', aged 73 (exact birth year 1819!); and (2) her son born Q3 1854 Hull (Vol 9d p.185) was given the rare forename 'Walsam' (possibly Lincolnshire surname Walsham). Neither surname is asserted as her maiden name without the 1839/1854 birth certificate.",
+      "researchNotes": "Cold-Skeptic Audited PROVEN (31 Dec 2026): Dual GRO MMNs (Kirk & Thompson) + 1835 marriage + 1891 Charterhouse lock Harriet's identity and permanently retire the old 'Walsham maiden name' speculation. Gainsborough parentage lead held on HOLD (not attached): Edward Thompson & Sarah Kirk married at Gainsborough All Saints on 29 May 1796 (baptising Rachael Thompson 2 Apr 1819 — 0 Gainsborough Anglican baptisms for Harriet 1815–1823; check TNA RG4 Gainsborough Nonconformist registers & adjacent Notts/Lincs parishes).",
       "occupation": "Master Paper Hanger's Wife (1861–1871 Censuses)"
     },
     {
@@ -24202,77 +23502,6 @@
       ]
     },
     {
-      "id": "p_william_welburn",
-      "name": "William Welburn",
-      "sex": "M",
-      "generation": 8,
-      "branch": "thomas",
-      "side": "nathan",
-      "relationToRoot": "Maternal 5× Great-Grandfather",
-      "lifespan": "fl. 1821 – 1862",
-      "primaryPlace": "Scarborough District, Yorkshire",
-      "occupation": "Farmer",
-      "fatherId": null,
-      "motherId": null,
-      "marriages": [],
-      "bio": "Yorkshire farmer consistently named across BOTH of his son John Welburn's original Holy Trinity, Hull church marriage entries — first on 18 April 1850 (PE158/44 p.4, when John was a Mariner marrying jockey's daughter Elizabeth Garbutt) and again twelve years later on 13 October 1862 (PE158/54 p.6, when widowed John had become a Horn Shavings Manufacturer marrying Mary Ann Jackson).",
-      "events": [
-        {
-          "year": "1850",
-          "date": "18 Apr 1850",
-          "type": "Marriage of Child",
-          "place": "Holy Trinity, Hull",
-          "detail": "Named as Farmer & father of Mariner John Welburn (PE158/44 p.4)."
-        },
-        {
-          "year": "1862",
-          "date": "13 Oct 1862",
-          "type": "Marriage of Child",
-          "place": "Holy Trinity, Hull",
-          "detail": "Named again as Farmer & father of Horn Shavings Manufacturer John Welburn (PE158/54 p.6)."
-        }
-      ],
-      "sources": [
-        {
-          "title": "Holy Trinity (Hull Minster) Marriage Registers (1850 & 1862)",
-          "status": "Verified",
-          "citation": "East Riding Archives PE158/44 p.4 & PE158/54 p.6 · William Welburn, Farmer"
-        }
-      ]
-    },
-    {
-      "id": "p_john_jackson_hull",
-      "name": "John Jackson",
-      "sex": "M",
-      "generation": 8,
-      "branch": "thomas",
-      "side": "nathan",
-      "relationToRoot": "Maternal 5× Great-Grandfather",
-      "lifespan": "d. bef. Oct 1862",
-      "primaryPlace": "Grimsby (Lincs) / Kingston upon Hull",
-      "occupation": "Labourer",
-      "fatherId": null,
-      "motherId": null,
-      "marriages": [],
-      "bio": "Recorded as '(late) John Jackson, Labourer' on the 13 October 1862 Holy Trinity, Hull church marriage entry of his 30-year-old daughter Mary Ann Jackson to widower John Welburn (PE158/54 p.6).",
-      "events": [
-        {
-          "year": "1862",
-          "date": "bef. 13 Oct 1862",
-          "type": "Death",
-          "place": "Lincolnshire or Yorkshire",
-          "detail": "Recorded as deceased Labourer on daughter Mary Ann Jackson's 13 Oct 1862 marriage (PE158/54 p.6)."
-        }
-      ],
-      "sources": [
-        {
-          "title": "Holy Trinity (Hull Minster) Marriage Register (13 Oct 1862)",
-          "status": "Verified",
-          "citation": "East Riding Archives PE158/54 p.6 · Mary Ann Jackson (30), dau of (late) John Jackson, Labourer"
-        }
-      ]
-    },
-    {
       "id": "p_mary_lakes",
       "name": "Mary Ann Turner (née Lakes)",
       "sex": "F",
@@ -25684,93 +24913,156 @@
       "side": "megan",
       "relationToRoot": "Wife's Maternal 5× Great-Grandfather",
       "relationToMegan": "Maternal 5× Great-Grandfather",
-      "lifespan": "fl. 1802 – 1814",
-      "primaryPlace": "Sculcoates & Chariot Street, Kingston upon Hull",
-      "occupation": "",
+      "lifespan": "c.1768 – Aug 1845",
+      "primaryPlace": "Sculcoates, Chariot Street, Ordovas Place & Canning Street, Kingston upon Hull",
+      "occupation": "Joiner (1814, 1819) · Hull Customs Tidewaiter (1816) · Independent (1841)",
       "fatherId": null,
       "motherId": null,
       "marriages": [
         {
           "spouseId": "p_m_ann_richardson",
-          "date": "26 Jul 1802",
+          "date": "31 Aug 1802",
           "place": "All Saints, Sculcoates, Kingston upon Hull"
         }
       ],
-      "bio": "Earliest verified patriarch of Megan's Hull Jarvis dynasty! Married Ann Richardson at All Saints Church, Sculcoates on 26 July 1802 (GBPRS/YORKSHIRE/007588609/00220) and lived on Chariot Street, Hull when their son Robert Jarvis (later Hull Master Paper Hanger) was born on 16 March 1814 and baptised at Holy Trinity on 4 May 1814.",
+      "bio": "Earliest verified patriarch of Megan's Hull Jarvis dynasty. Recorded as a Widower when he married widow Ann Richardson by Banns at All Saints, Sculcoates on 31 August 1802 (original PR PE 46/18 p.52 #206, signing 'Robt. Jarvis' beside witnesses Nancy Forth and James Brooks — correcting the Bishop's Transcript index date '26 Jul 1802'). Robert worked as a Hull Joiner (Chariot Street 1814; Ordovas Place, Sculcoates 1819) with a notable 1816 stint as a Hull Customs Tidewaiter (Ordovas Place, PE 46/6 p.145), raising seven baptised children with Ann (1804–1818, losing infant sons Robert and Richard three days apart in October 1809). Retired as 'Ind.' (Independent, born in Yorkshire) on Canning Street in 1841 alongside Ann and youngest daughter Martha (HO107/1231 Book 13 f.40 p.20), he was buried at Holy Trinity, Hull from Myton on 28 August 1845 aged 77 (PE158/83 p.241).",
       "events": [
         {
+          "year": "1768",
+          "date": "c. 1768",
+          "type": "Birth",
+          "place": "Yorkshire",
+          "detail": "Born in Yorkshire ('Y' on 1841 Census); aged 73 in 1841 and 77 at Aug 1845 burial."
+        },
+        {
           "year": "1802",
-          "date": "26 Jul 1802",
+          "date": "31 Aug 1802",
           "type": "Marriage",
-          "place": "All Saints, Sculcoates, Hull",
-          "detail": "Married Ann Richardson (GBPRS/YORKSHIRE/007588609/00220)."
+          "place": "All Saints, Sculcoates, Kingston upon Hull",
+          "detail": "Widower of Sculcoates married Widow Ann Richardson by Banns; signed 'Robt. Jarvis'; witnesses Nancy Forth & James Brooks (PR PE 46/18 p.52 #206; BT mis-indexed 26 Jul 1802)."
         },
         {
           "year": "1814",
           "date": "4 May 1814",
-          "type": "Baptism of Child",
-          "place": "Holy Trinity (Hull Minster), Hull",
-          "detail": "Baptism of son Robert Jarvis (born 16 Mar 1814; abode Chariot Street)."
+          "type": "Child Baptised",
+          "place": "Holy Trinity (Hull Minster), Kingston upon Hull",
+          "detail": "Son Robert Jarvis (born 16 Mar 1814) baptised; abode Chariot Street, occupation Joiner (PE158/7 p.82)."
+        },
+        {
+          "year": "1816",
+          "date": "19 Aug 1816",
+          "type": "Child Baptised",
+          "place": "All Saints, Sculcoates, Kingston upon Hull",
+          "detail": "Son Benjamin Jarvis baptised; abode Ordovas Place, occupation Tidewaiter (PE 46/6 p.145 #1160)."
+        },
+        {
+          "year": "1819",
+          "date": "10 Jan 1819",
+          "type": "Child Baptised",
+          "place": "All Saints, Sculcoates, Kingston upon Hull",
+          "detail": "Daughter Martha Jarvis (born 13 Dec 1818) baptised; abode Ordovas Place, occupation Joiner (PE 46/6 p.231 #1845)."
+        },
+        {
+          "year": "1841",
+          "date": "6 Jun 1841",
+          "type": "Census",
+          "place": "Canning Street, Myton (Holy Trinity), Kingston upon Hull",
+          "detail": "Aged 73, 'Ind.' (Independent), Born in County: Y, with wife Ann (67), daughter Martha (20) & Ann (5) (HO107/1231 Book 13 f.40 p.20)."
+        },
+        {
+          "year": "1845",
+          "date": "28 Aug 1845",
+          "type": "Burial",
+          "place": "Holy Trinity (Hull Minster), Kingston upon Hull",
+          "detail": "Buried aged 77, Residence: Myton (PE158/83 p.241)."
         }
       ],
       "sources": [
         {
-          "title": "All Saints, Sculcoates Marriage Register (26 Jul 1802)",
+          "title": "All Saints Sculcoates Marriage Register (Original PR)",
           "status": "Verified",
-          "citation": "GBPRS/YORKSHIRE/007588609/00220 · Robert Jarvis & Ann Richardson"
+          "citation": "East Riding Archives PE 46/18 p.52 No. 206 (31 Aug 1802) — Robert Jarvis (Widower) & Ann Richardson (Widow); corrects BT 007588609/00220 '26 Jul 1802'"
         },
         {
-          "title": "Holy Trinity, Hull Baptism Register (4 May 1814)",
+          "title": "Holy Trinity & Sculcoates Baptisms (Joiner & Tidewaiter)",
           "status": "Verified",
-          "citation": "Yorkshire Baptisms · Robert Jarvis (b. 16 Mar 1814, bap. 4 May 1814, parents Robert & Ann Jarvis, Chariot St)"
+          "citation": "PE158/7 p.82 (4 May 1814, Joiner, Chariot St); PE 46/6 p.145 #1160 (19 Aug 1816, Tidewaiter, Ordovas Pl); PE 46/6 p.231 #1845 (10 Jan 1819, Joiner, Ordovas Pl)"
+        },
+        {
+          "title": "1841 Canning St Census & 1845 Holy Trinity Burial",
+          "status": "Verified",
+          "citation": "TNA HO107/1231 Book 13 f.40 p.20 (age 73, Ind., Y); East Riding Archives PE158/83 p.241 (28 Aug 1845, age 77, Myton)"
         }
-      ]
+      ],
+      "researchNotes": "Cold-Skeptic Audited PROVEN (31 Dec 2026): Strong HOLD lead (not attached) — sole pre-1800 East Riding Robert Jarvis baptism is 27 Feb 1769, Welton (~9 mi west of Hull, parents Richard & Martha Jarvis — echoing children Richard ×2 & Martha). Check Welton burials 1769–1802, Robert's pre-1802 first marriage, Hull Joiner freemen rolls, and TNA CUST 39 Hull Customs Tidewaiter books.",
+      "researchNextStep": {
+        "badge": "1769 Welton & CUST 39",
+        "headline": "Verify Robert Jarvis Sr.’s 1769 Welton Baptism & First Marriage",
+        "citation": "Welton BT (27 Feb 1769, Richard & Martha Jarvis) · Pre-1802 Hull Marriage · TNA CUST 39 (1816 Tidewaiter)",
+        "unlocks": "Tests whether the sole pre-1800 ERY Robert Jarvis baptism (27 Feb 1769, Welton — matching children Richard & Martha) is Hull joiner & 1816 Customs Tidewaiter Robert Jarvis Sr. (c.1768–1845), pushing Megan's Jarvis line into the 1730s–40s!"
+      }
     },
     {
       "id": "p_m_ann_richardson",
-      "name": "Ann Jarvis (née Richardson)",
+      "name": "Ann Jarvis (formerly Richardson)",
       "sex": "F",
       "generation": 8,
       "branch": "jarvis",
       "side": "megan",
       "relationToRoot": "Wife's Maternal 5× Great-Grandmother",
       "relationToMegan": "Maternal 5× Great-Grandmother",
-      "lifespan": "fl. 1802 – 1814",
-      "primaryPlace": "Sculcoates & Chariot Street, Kingston upon Hull",
+      "lifespan": "c.1773 – Jan 1849",
+      "primaryPlace": "Sculcoates, Chariot Street, Ordovas Place & Canning Street, Kingston upon Hull",
       "occupation": "",
       "fatherId": null,
       "motherId": null,
       "marriages": [
         {
           "spouseId": "p_m_robert_jarvis_1780",
-          "date": "26 Jul 1802",
+          "date": "31 Aug 1802",
           "place": "All Saints, Sculcoates, Kingston upon Hull"
         }
       ],
-      "bio": "Married Robert Jarvis at All Saints, Sculcoates on 26 July 1802 and baptised son Robert Jarvis (born 16 March 1814) at Holy Trinity, Hull on 4 May 1814 from Chariot Street.",
+      "bio": "Married Hull joiner and widower Robert Jarvis Sr. as 'Ann Richardson, Widow' at All Saints, Sculcoates on 31 August 1802 (PE 46/18 p.52 #206, signing by mark X) — proving Richardson was her prior married surname rather than her birth surname. Raised seven baptised children with Robert across Sculcoates and Chariot Street (1804–1818), appeared aged 67 (born Yorkshire) on Canning Street in 1841 (HO107/1231 Book 13 f.40 p.20), and was buried at Holy Trinity, Hull from Myton on 24 January 1849 aged 76 (PE158/84 p.166).",
       "events": [
         {
-          "year": "1802",
-          "date": "26 Jul 1802",
-          "type": "Marriage",
-          "place": "All Saints, Sculcoates, Hull",
-          "detail": "Married Robert Jarvis."
+          "year": "1773",
+          "date": "c. 1773–1774",
+          "type": "Birth",
+          "place": "Yorkshire",
+          "detail": "Born in Yorkshire ('Y' on 1841 Census); aged 67 in 1841 and 76 at Jan 1849 burial."
         },
         {
-          "year": "1814",
-          "date": "4 May 1814",
-          "type": "Baptism of Child",
-          "place": "Holy Trinity, Hull",
-          "detail": "Baptism of son Robert Jarvis (b. 16 Mar 1814)."
+          "year": "1802",
+          "date": "31 Aug 1802",
+          "type": "Marriage",
+          "place": "All Saints, Sculcoates, Kingston upon Hull",
+          "detail": "Married Widower Robert Jarvis as 'Ann Richardson, Widow' by Banns (PE 46/18 p.52 #206)."
+        },
+        {
+          "year": "1841",
+          "date": "6 Jun 1841",
+          "type": "Census",
+          "place": "Canning Street, Myton (Holy Trinity), Kingston upon Hull",
+          "detail": "Aged 67, Born in County: Y, with Robert (73), Martha (20) & Ann (5) (HO107/1231 Book 13 f.40 p.20)."
+        },
+        {
+          "year": "1849",
+          "date": "24 Jan 1849",
+          "type": "Burial",
+          "place": "Holy Trinity (Hull Minster), Kingston upon Hull",
+          "detail": "Buried aged 76, Residence: Myton (PE158/84 p.166; distinct from 30 Nov 1848 St James Ann age 80 of Edwards Place)."
         }
       ],
       "sources": [
         {
-          "title": "All Saints Sculcoates Marriage (1802) & Holy Trinity Baptism (1814)",
+          "title": "All Saints Sculcoates Marriage PR, 1841 Census & 1849 Burial",
           "status": "Verified",
-          "citation": "GBPRS/YORKSHIRE/007588609/00220 & Holy Trinity Hull Baptisms (4 May 1814)"
+          "citation": "PE 46/18 p.52 #206 (31 Aug 1802, Widow); TNA HO107/1231 Book 13 f.40 p.20 (1841); PE158/84 p.166 (24 Jan 1849, age 76, Myton)"
         }
-      ]
+      ],
+      "shortName": "Ann Jarvis",
+      "researchNotes": "Cold-Skeptic Audited (31 Dec 2026): Explicitly REJECTED candidate baptism 'Ann Richardson' (23 Oct 1777 Sculcoates, father John) because Ann married as a Widow (Richardson = first husband's surname) and 1777 is 4–5 years too young for her consistent 1841 (67) / 1849 (76) ages."
     },
     {
       "id": "p_m_rebecca_russell",
@@ -26259,6 +25551,573 @@
         }
       ],
       "researchNotes": "Candidate maiden name 'Elizabeth Bollerill [?Botterill]' from Westow marriage PR WES/6 p.9 (9 Jul 1774) kept on HOLD pending direct visual inspection of the original PR image and 1774–1780 Westow baptisms."
+    },
+    {
+      "id": "p_samuel_mears_1866",
+      "name": "Samuel (\"Sam\") Mears",
+      "shortName": "Sam Mears",
+      "sex": "M",
+      "generation": 6,
+      "branch": "thomas",
+      "side": "nathan",
+      "relationToRoot": "Maternal 3× Great-Grandfather",
+      "lifespan": "1866 – Q2 1919",
+      "primaryPlace": "Kingston upon Hull, Openshaw (Manchester) & Glossop, Derbyshire",
+      "occupation": "Locomotive Fireman (1891) · Railway Engine Stoker (1901) · Railway Engine Driver (1910–1911)",
+      "fatherId": "p_fergus_mears_1841",
+      "motherId": "p_mary_moman",
+      "marriages": [
+        {
+          "spouseId": "p_elizabeth_blakey",
+          "date": "Q2 1886",
+          "place": "Kingston upon Hull, East Riding of Yorkshire"
+        }
+      ],
+      "bio": "Hull-born railway locomotive man, son of Foulsham-born railway fireman Fergus Mears Sr. and Ellerby-born Mary Moman. Following his father into railway engine work, Samuel married Hull-born Elizabeth Blakey in Q2 1886 (Hull Vol 9d p.397) and fathered three children registered in Hull and Manchester: Alice Maud (Q1 1887, Nathan's maternal 2× great-grandmother), Bertie William (Q4 1890, Chorlton), and infant James Arthur (1892). Enumerated as a 25-year-old Locomotive Fireman at 48 Smith Street, Openshaw, Manchester on 5 April 1891 (RG12/3179 f.95 p.18) while Elizabeth and baby Bertie visited nearby Ardwick (RG12/3169), Samuel separated from Elizabeth after 1891–92 and subsequently lived in Droylsden, Gorton, and Glossop, Derbyshire with Chatham-born Mary Meade — rising to Railway Engine Driver (6 George Street, Glossop in 1911, RG14/21270 SN 25) and naming a son Fergus Mears (1899) after his own father. Named alive as 'Sam Mears, Engine-driver' at daughter Alice Maud's 28 August 1910 Hull Minster wedding (PE158/71 p.143) and as 'Samuel Mears' at son Bertie William's April 1914 St Mary's Hull wedding (PE 185/25 p.116), he died in Glossop in Q2 1919 aged 52 (GRO Vol 7b p.825).",
+      "events": [
+        {
+          "year": "1866",
+          "date": "c. 1866",
+          "type": "Birth",
+          "place": "Kingston upon Hull, East Riding of Yorkshire",
+          "detail": "Born in Hull to Foulsham-born railwayman Fergus Mears Sr. and Mary Moman (aged 4 in 1871, 14 in 1881, 25 in 1891, 44 in 1911)."
+        },
+        {
+          "year": "1871",
+          "date": "2 Apr 1871",
+          "type": "Census",
+          "place": "Carlton Street (Edwards Buildings), Willerby, Sculcoates",
+          "detail": "Aged 4, Scholar, b. Kingston upon Hull, with parents Fergus (30, Railway labourer, b. Foulsham) & Mary Mears (30, b. Ellerby) and brother William (6) (RG10/4777 f.56 p.24)."
+        },
+        {
+          "year": "1881",
+          "date": "3 Apr 1881",
+          "type": "Census",
+          "place": "Albert Street, Newington, Sculcoates, Hull",
+          "detail": "Aged 14, Twine/Swine spinner, b. Hull, with parents Fergus (40, Loco fireman) & Mary Mears and brothers Fergus (3) & George (0) (RG11/4751 f.60 p.30)."
+        },
+        {
+          "year": "1886",
+          "date": "Q2 (Apr–Jun) 1886",
+          "type": "Marriage",
+          "place": "Kingston upon Hull, East Riding of Yorkshire",
+          "detail": "Married Elizabeth Blakey (GRO Marriages Q2 1886 Hull Vol 9d p.397)."
+        },
+        {
+          "year": "1891",
+          "date": "5 Apr 1891",
+          "type": "Census",
+          "place": "48 Smith Street, Openshaw, Ardwick, Manchester",
+          "detail": "Indexed 'Samuel Meer', Lodger, aged 25, Locomotive fireman, b. Kingston upon Hull (RG12/3179 f.95 p.18), while wife Elizabeth & infant Bertie W were nearby in Ardwick (RG12/3169)."
+        },
+        {
+          "year": "1901",
+          "date": "31 Mar 1901",
+          "type": "Census",
+          "place": "8 St Mary's Road, Glossop, Derbyshire",
+          "detail": "Aged 34, Railway engine stoker, b. Hull, with partner Mary [Meade] (33, Chatham, Kent) and children including son Fergus Mears (1, b. Glossop, Q3 1899 7b/868 MMN Meade) (RG13/3275 f.45 p.7)."
+        },
+        {
+          "year": "1910",
+          "date": "28 Aug 1910",
+          "type": "Marriage of Child",
+          "place": "Holy Trinity (Hull Minster), Kingston upon Hull",
+          "detail": "Named alive as 'Sam Mears, Engine-driver' on daughter Alice Maud Mears's marriage to Fred Turner (PE158/71 p.143 #286)."
+        },
+        {
+          "year": "1911",
+          "date": "2 Apr 1911",
+          "type": "Census",
+          "place": "6 George Street, Glossop, Derbyshire",
+          "detail": "Aged 44, Railway engine driver (Loco Dept Rly Co), b. Hull, with Mary (42) and six children (RG14/21270 SN 25)."
+        },
+        {
+          "year": "1919",
+          "date": "Q2 (Apr–Jun) 1919",
+          "type": "Death",
+          "place": "Glossop, Derbyshire",
+          "detail": "Died aged 52 (GRO Deaths Q2 1919 Glossop Vol 7b p.825)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "1871–1911 England Censuses (Hull, Openshaw & Glossop)",
+          "status": "Verified",
+          "citation": "TNA RG10/4777 f.56 p.24 (1871 Willerby); RG11/4751 f.60 p.30 (1881 Newington); RG12/3179 f.95 p.18 (1891 Openshaw); RG13/3275 f.45 p.7 (1901 Glossop); RG14/21270 SN 25 (1911 Glossop)"
+        },
+        {
+          "title": "GRO Marriage & Death Indexes",
+          "status": "Verified",
+          "citation": "GRO Marriages Q2 1886 Hull Vol 9d p.397 (Samuel Mears & Elizabeth Blakey); GRO Deaths Q2 1919 Glossop Vol 7b p.825 (age 52)"
+        },
+        {
+          "title": "Holy Trinity & St Mary's Hull Children's Marriages",
+          "status": "Verified",
+          "citation": "Holy Trinity PE158/71 p.143 #286 (28 Aug 1910: Alice Maud Mears, father 'Sam Mears, Engine-driver'); St Mary Hull PE 185/25 p.116 (11 Apr 1914: Bertie William Mears, father 'Samuel Mears')"
+        }
+      ],
+      "researchNotes": "Cold-Skeptic Audited PROVEN (31 Dec 2026 — Verified Corrections Lock #5): Cleanly separated from his older first cousin Samuel Mears (b. 1857 Runhall, son of Charles & Sarah Ann Long, Lighterman/Innkeeper at Cottingham who wed Agnes Ellen Lee in 1879). Note: candidate birth 'Samuel Mers' Q4 1866 Hull 9D/202 (MMN blank) is withheld pending GRO MMN Moman/Mowman verification since parents Fergus & Mary married in Dec 1862."
+    },
+    {
+      "id": "p_elizabeth_blakey",
+      "name": "Elizabeth Mears (née Blakey)",
+      "shortName": "Elizabeth Blakey",
+      "sex": "F",
+      "generation": 6,
+      "branch": "thomas",
+      "side": "nathan",
+      "relationToRoot": "Maternal 3× Great-Grandmother",
+      "lifespan": "1869 – aft. 1911",
+      "primaryPlace": "Kingston upon Hull, East Riding of Yorkshire",
+      "occupation": "Sack Repairer (1901) · Office Caretaker / Sack Merchant (1911)",
+      "fatherId": "p_walter_james_blakey",
+      "motherId": "p_mary_kettlewell",
+      "marriages": [
+        {
+          "spouseId": "p_samuel_mears_1866",
+          "date": "Q2 1886",
+          "place": "Kingston upon Hull, East Riding of Yorkshire"
+        }
+      ],
+      "bio": "Born in Kingston upon Hull in Q3 1869 (Vol 9d p.179, mother's maiden name Kettlewell), daughter of Hull corn porter Walter James Blakey (married as Blacker) and Leeds-born Mary Kettlewell, growing up in Dixon's Entry and 9 Emma Place. Married railway fireman Samuel Mears in Hull in Q2 1886 aged 16 (Vol 9d p.397) and bore three children: Alice Maud (Q1 1887, Sculcoates), Bertie William (Q4 1890, Manchester), and infant James Arthur (1892, Hull). After separating from Samuel in the early 1890s, resilient Elizabeth returned to Hull and supported herself and her surviving children as a Sack Repairer at 1 Whiters Alley (1901, with 14-year-old dressmaker's apprentice Alice Maud) and Office Caretaker at 167 High Street, Hull (1911, declaring 25 years married, 3 children born, 2 living, 1 died — the exact address from which son Bertie William married in April 1914).",
+      "events": [
+        {
+          "year": "1869",
+          "date": "Q3 (Jul–Sep) 1869",
+          "type": "Birth",
+          "place": "Kingston upon Hull, East Riding of Yorkshire",
+          "detail": "Registered Q3 1869 as Elizabeth Blakey, MMN Kettlewell (GRO Births Hull Vol 9d p.179)."
+        },
+        {
+          "year": "1871",
+          "date": "2 Apr 1871",
+          "type": "Census",
+          "place": "Dixon's Entry, Holy Trinity, Hull",
+          "detail": "Aged 1, b. Hull, with parents Walter James Blakey (31, Corn porter) & Mary (30, b. Leeds) and sisters Kate (11) & Alice (7) (RG10/4788 f.18 p.32)."
+        },
+        {
+          "year": "1881",
+          "date": "3 Apr 1881",
+          "type": "Census",
+          "place": "9 Emma Place, Holy Trinity & St Mary, Hull",
+          "detail": "Aged 11, b. Hull, with parents Walter Jas (42, Corn porter) & Mary Blakey (41, Flan ruler, b. Leeds) and siblings (RG11/4775 f.8 p.10)."
+        },
+        {
+          "year": "1886",
+          "date": "Q2 (Apr–Jun) 1886",
+          "type": "Marriage",
+          "place": "Kingston upon Hull, East Riding of Yorkshire",
+          "detail": "Married Samuel Mears (GRO Marriages Q2 1886 Hull Vol 9d p.397)."
+        },
+        {
+          "year": "1891",
+          "date": "5 Apr 1891",
+          "type": "Census",
+          "place": "21 Carmen Street, Ardwick, Chorlton, Lancashire",
+          "detail": "Visitor, Married, aged 21, b. Hull, with baby son Bertie W Mears (0, b. Manchester) in railway wagon builder W. Henry Roberts's household (RG12/3169 f.30 p.13)."
+        },
+        {
+          "year": "1901",
+          "date": "31 Mar 1901",
+          "type": "Census",
+          "place": "1 Whiters Alley, Holy Trinity & St Mary, Hull",
+          "detail": "Head, Married, aged 31, Sack repairer, b. Hull, with daughter Alice M Mears (14, Dressmaker's apprentice) (RG13/4498 f.12 p.16)."
+        },
+        {
+          "year": "1911",
+          "date": "2 Apr 1911",
+          "type": "Census",
+          "place": "167 High Street, Hull",
+          "detail": "Head, Married (25 yrs = 1886), aged 42, Caretaker of office / Sack Merchant, b. Hull; 3 children born alive, 2 living, 1 died (RG14/28750 SN 247)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "GRO Birth & Marriage Indexes",
+          "status": "Verified",
+          "citation": "GRO Births Q3 1869 Hull Vol 9d p.179 (Elizabeth Blakey, MMN Kettlewell); GRO Marriages Q2 1886 Hull Vol 9d p.397 (Samuel Mears & Elizabeth Blakey)"
+        },
+        {
+          "title": "1871–1911 England Censuses (Hull & Ardwick)",
+          "status": "Verified",
+          "citation": "TNA RG10/4788 f.18 p.32 (1871); RG11/4775 f.8 p.10 (1881); RG12/3169 f.30 p.13 (1891); RG13/4498 f.12 p.16 (1901); RG14/28750 SN 247 (1911)"
+        }
+      ],
+      "researchNotes": "Cold-Skeptic Audited PROVEN (31 Dec 2026): Candidate death 'Elizabeth A Mears' (Q4 1916 Hull 9D/334, age 47) is held out of verified death dates because the extra middle initial 'A' never appears across her 1869–1911 records; verify via 1916 Hull burial register / Hull Daily Mail address check (167 High St)."
+    },
+    {
+      "id": "p_fergus_mears_1841",
+      "name": "Fergus Mears (Sr)",
+      "shortName": "Fergus Mears Sr.",
+      "sex": "M",
+      "generation": 7,
+      "branch": "thomas",
+      "side": "nathan",
+      "relationToRoot": "Maternal 4× Great-Grandfather",
+      "lifespan": "1841 – Q1 1933",
+      "primaryPlace": "Foulsham, Norfolk → Patrington → Newington, Kingston upon Hull",
+      "occupation": "Railway Labourer (1871, 1891) · Railway Locomotive Fireman (1881, 1901) · Retired Painter/Pensioner (1921)",
+      "fatherId": "p_samuel_secker_mears",
+      "motherId": "p_sophia_dawson",
+      "marriages": [
+        {
+          "spouseId": "p_mary_moman",
+          "date": "31 Dec 1862",
+          "place": "Patrington, East Riding of Yorkshire"
+        }
+      ],
+      "bio": "True direct bridge between Nathan's Hull ancestors and fourteen generations of Norfolk parish registers back to 1680! Privately baptised at Holy Innocents, Foulsham, Norfolk on 16 January 1841 (PD 674/4 p.86 #683), younger son of agricultural labourer Samuel Secker Mears and Sophia Dawson (and younger brother of Charles Mears, 1834). Starting out as a 10-year-old errand boy in Foulsham (1851), Fergus migrated north to Holderness in East Yorkshire ahead of his elder brother — marrying Ellerby-born Mary Moman by Banns at Patrington on New Year's Eve, 31 December 1862 (E-PE38-11 p.120, both signing with their mark X, naming father Samuel Mears, Labourer). Joining the Hull railway workforce as a Railway Labourer and Locomotive Fireman across Willerby, Albert Street, Junction Street, Railway Cottages (45 Hessle Road), and 9 Glencoe Avenue, Fergus outlived both his wife Mary (d. 1916) and his son Samuel (d. 1919), living to the remarkable age of 92 before dying in Sculcoates in Q1 1933.",
+      "events": [
+        {
+          "year": "1841",
+          "date": "16 Jan 1841",
+          "type": "Baptism",
+          "place": "Holy Innocents, Foulsham, Norfolk",
+          "detail": "Privately baptised son of Samuel & Sophia Mears, Labourer of Foulsham (PD 674/4 p.86 #683); enumerated aged 0 at Clay Holes, Foulsham (HO107/763/8 f.18 p.5)."
+        },
+        {
+          "year": "1851",
+          "date": "30 Mar 1851",
+          "type": "Census",
+          "place": "Lizards, Foulsham, Norfolk",
+          "detail": "Aged 10, Errand boy, b. Foulsham, in Charles Mace's household (HO107/1810 f.88 p.48)."
+        },
+        {
+          "year": "1862",
+          "date": "31 Dec 1862",
+          "type": "Marriage",
+          "place": "Patrington, East Riding of Yorkshire",
+          "detail": "Full age, Bachelor, Labourer (father Samuel Mears, Labourer) married Mary Moman (father William Moman, Labourer); witnesses William Henry & Eliza Tate (E-PE38-11 p.120; GRO Q4 1862 Patrington 9D/469)."
+        },
+        {
+          "year": "1871",
+          "date": "2 Apr 1871",
+          "type": "Census",
+          "place": "Carlton Street, Willerby, Sculcoates, Hull",
+          "detail": "Aged 30, Railway labourer, b. Foulsham, Norfolk, with wife Mary (30, b. Ellerby) and sons William (6) & Samuel (4, b. Hull) (RG10/4777 f.56 p.24)."
+        },
+        {
+          "year": "1881",
+          "date": "3 Apr 1881",
+          "type": "Census",
+          "place": "Albert Street, Newington, Sculcoates, Hull",
+          "detail": "Aged 40, Loco fireman, b. Foulsham, with Mary (40) and sons Samuel (14), Fergus (3) & George (0) (RG11/4751 f.60 p.30)."
+        },
+        {
+          "year": "1891",
+          "date": "5 Apr 1891",
+          "type": "Census",
+          "place": "1 Junction Street, Newington, Sculcoates, Hull",
+          "detail": "Aged 50, Railway labourer, b. Foulsham, with Mary (50) and sons Fergus (13) & George (10) (RG12/3917 f.101 p.5)."
+        },
+        {
+          "year": "1901",
+          "date": "31 Mar 1901",
+          "type": "Census",
+          "place": "Railway Cottages, 45 Hessle Road, Sculcoates, Hull",
+          "detail": "Aged 60, Railway engine fireman, b. Foulsham, with Mary (60) and Glossop-born servant Ada Newton (19) (RG13/4477 f.67 p.16)."
+        },
+        {
+          "year": "1911",
+          "date": "2 Apr 1911",
+          "type": "Census",
+          "place": "9 Glencoe Avenue, Clyde Street, Sculcoates, Hull",
+          "detail": "Aged 70, Old Age Pensioner, Married 48 yrs (= 1862/63), b. Foulsham, with Mary (69, b. Ellerby) (RG14/28621 SN 91)."
+        },
+        {
+          "year": "1921",
+          "date": "19 Jun 1921",
+          "type": "Census",
+          "place": "9 Glencoe Avenue, Clyde Street, Sculcoates, Hull",
+          "detail": "Widower, aged 80y 7m, Retired Pensioner (Painter), b. Foulsham, with retired railwayman son William (56) (RG15/23622 SN 98)."
+        },
+        {
+          "year": "1933",
+          "date": "Q1 (Jan–Mar) 1933",
+          "type": "Death",
+          "place": "Sculcoates, Kingston upon Hull",
+          "detail": "Died aged 92 (GRO Deaths Q1 1933 Sculcoates Vol 9d p.239)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Holy Innocents, Foulsham Baptism Register",
+          "status": "Verified",
+          "citation": "Norfolk Record Office PD 674/4 p.86 No. 683 (16 Jan 1841) — Private baptism of Fergus Mears, son of Samuel & Sophia Mears, Labourer of Foulsham"
+        },
+        {
+          "title": "Patrington Parish Marriage Register",
+          "status": "Verified",
+          "citation": "East Riding Archives E-PE38-11 p.120 (31 Dec 1862) & GRO Marriages Q4 1862 Patrington Vol 9d p.469 — Fergus Mears (s/o Samuel Mears) & Mary Moman (d/o William Moman)"
+        },
+        {
+          "title": "1841–1921 Censuses & 1933 GRO Death Index",
+          "status": "Verified",
+          "citation": "HO107/763/8 (1841); HO107/1810 (1851); RG10/4777 (1871); RG11/4751 (1881); RG12/3917 (1891); RG13/4477 (1901); RG14/28621 (1911); RG15/23622 (1921); GRO Deaths Q1 1933 Sculcoates 9D/239 (age 92)"
+        }
+      ]
+    },
+    {
+      "id": "p_mary_moman",
+      "name": "Mary Mears (née Moman)",
+      "shortName": "Mary Moman",
+      "sex": "F",
+      "generation": 7,
+      "branch": "thomas",
+      "side": "nathan",
+      "relationToRoot": "Maternal 4× Great-Grandmother",
+      "lifespan": "c.1838 – Q4 1916",
+      "primaryPlace": "Ellerby, Patrington & Newington, Kingston upon Hull",
+      "occupation": "",
+      "fatherId": "p_william_moman",
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_fergus_mears_1841",
+          "date": "31 Dec 1862",
+          "place": "Patrington, East Riding of Yorkshire"
+        }
+      ],
+      "bio": "Holderness native born in Ellerby, East Riding of Yorkshire around 1838–1841, daughter of labourer William Moman. Married Norfolk-born labourer Fergus Mears Sr. at Patrington on 31 December 1862 (E-PE38-11 p.120) and shared over fifty-three years of marriage with him across Ellerby, Willerby, and Newington in Sculcoates, raising sons William (1865), Samuel (1866), Fergus (1878), and George (1881). She died in Sculcoates in Q4 1916 aged 78 (GRO Vol 9d p.262).",
+      "events": [
+        {
+          "year": "1838",
+          "date": "c. 1838–1841",
+          "type": "Birth",
+          "place": "Ellerby, East Riding of Yorkshire",
+          "detail": "Birthplace recorded consistently as Ellerby across 1871–1911 censuses; aged 78 at Q4 1916 death."
+        },
+        {
+          "year": "1862",
+          "date": "31 Dec 1862",
+          "type": "Marriage",
+          "place": "Patrington, East Riding of Yorkshire",
+          "detail": "Spinster of Patrington (father William Moman, Labourer) married Fergus Mears (E-PE38-11 p.120; GRO Q4 1862 Patrington 9D/469)."
+        },
+        {
+          "year": "1916",
+          "date": "Q4 (Oct–Dec) 1916",
+          "type": "Death",
+          "place": "Sculcoates, Kingston upon Hull",
+          "detail": "Died aged 78 (GRO Deaths Q4 1916 Sculcoates Vol 9d p.262)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Patrington Marriage PR & 1871–1911 Censuses",
+          "status": "Verified",
+          "citation": "E-PE38-11 p.120 (31 Dec 1862); TNA RG10/4777; RG11/4751; RG12/3917; RG13/4477; RG14/28621 SN 91; GRO Deaths Q4 1916 Sculcoates 9D/262 (age 78)"
+        }
+      ]
+    },
+    {
+      "id": "p_walter_james_blakey",
+      "name": "Walter James Blakey (m. Blacker)",
+      "shortName": "Walter James Blakey",
+      "sex": "M",
+      "generation": 7,
+      "branch": "thomas",
+      "side": "nathan",
+      "relationToRoot": "Maternal 4× Great-Grandfather",
+      "lifespan": "c.1837 – aft. 1891",
+      "primaryPlace": "Dixon's Entry, Emma Place & Anne Street, Kingston upon Hull",
+      "occupation": "Labourer (1859) · Corn Porter (1871–1891)",
+      "fatherId": "p_joseph_blacker",
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_mary_kettlewell",
+          "date": "14 Feb 1859",
+          "place": "Holy Trinity (Hull Minster), Kingston upon Hull"
+        }
+      ],
+      "bio": "Victorian Hull dockland corn porter, son of late mariner Joseph Blacker. On Valentine's Day, 14 February 1859, he married Leeds-born Mary Kettlewell at Holy Trinity, Hull from Dixon's Entry (registered 'James Blacker' on PR PE158/51 p.20 and 'Walter James Blacker' on GRO Q1 1859 Hull Vol 9d p.310). Still living in the very same alley — Dixon's Entry — twelve years later on the 1871 Census as 'Walter James Blakey' (RG10/4788 f.18 p.32), he and Mary raised a large Hull family (including Kate, Walter James, Alice, Mary Ann, Elizabeth, Ada, Ellen, and Frederick) and took in four-year-old granddaughter Alice Maud Mears at 15 Anne Street on the 1891 Census (RG12/3935 f.33 p.1) while her parents worked in Manchester.",
+      "events": [
+        {
+          "year": "1837",
+          "date": "c. 1837–1840",
+          "type": "Birth",
+          "place": "Kingston upon Hull, East Riding of Yorkshire",
+          "detail": "Aged 22 at Feb 1859 marriage, 31 in 1871, 42 in 1881, and 53 in 1891; born Hull."
+        },
+        {
+          "year": "1859",
+          "date": "14 Feb 1859",
+          "type": "Marriage",
+          "place": "Holy Trinity (Hull Minster), Kingston upon Hull",
+          "detail": "Recorded as '[Walter] James Blacker', age 22, Bachelor, Labourer, Dixon's Entry (father late Joseph Blacker, Mariner) marrying Mary Kettlewell (PE158/51 p.20; GRO Q1 1859 Hull 9D/310)."
+        },
+        {
+          "year": "1871",
+          "date": "2 Apr 1871",
+          "type": "Census",
+          "place": "Dixon's Entry, Holy Trinity, Hull",
+          "detail": "Walter James Blakey, 31, Corn porter, b. Hull, with wife Mary (30, b. Leeds) and children including 1-year-old Elizabeth (RG10/4788 f.18 p.32)."
+        },
+        {
+          "year": "1881",
+          "date": "3 Apr 1881",
+          "type": "Census",
+          "place": "9 Emma Place, Holy Trinity & St Mary, Hull",
+          "detail": "Walter Jas Blakey, 42, Corn porter, b. Hull, with wife Mary (41, Flan ruler) and six children incl. Elizabeth (11) (RG11/4775 f.8 p.10)."
+        },
+        {
+          "year": "1891",
+          "date": "5 Apr 1891",
+          "type": "Census",
+          "place": "15 Anne Street, Holy Trinity & St Mary, Hull",
+          "detail": "Walter Blakey, 53, Corn porter, with Mary (52), son Fred (12), and 4-year-old granddaughter Alice M Mears (RG12/3935 f.33 p.1)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Holy Trinity Hull Marriage Register & 1871–1891 Censuses",
+          "status": "Verified",
+          "citation": "East Riding Archives PE158/51 p.20 (14 Feb 1859, James Blacker & Mary Kettlewell, Dixon's Entry) & GRO Q1 1859 Hull 9D/310 (Walter James Blacker); TNA RG10/4788 f.18 p.32 (1871, Dixon's Entry); RG11/4775 (1881); RG12/3935 (1891)"
+        }
+      ]
+    },
+    {
+      "id": "p_mary_kettlewell",
+      "name": "Mary Blakey (née Kettlewell)",
+      "shortName": "Mary Kettlewell",
+      "sex": "F",
+      "generation": 7,
+      "branch": "thomas",
+      "side": "nathan",
+      "relationToRoot": "Maternal 4× Great-Grandmother",
+      "lifespan": "c.1839 – aft. 1891",
+      "primaryPlace": "Leeds & Kingston upon Hull, Yorkshire",
+      "occupation": "Flax/Flan Ruler (1881 Census)",
+      "fatherId": "p_george_kettlewell",
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_walter_james_blakey",
+          "date": "14 Feb 1859",
+          "place": "Holy Trinity (Hull Minster), Kingston upon Hull"
+        }
+      ],
+      "bio": "Born in Leeds around 1839–1841, daughter of labourer George Kettlewell. Married Hull labourer and corn porter Walter James Blakey (registered Blacker) at Holy Trinity, Hull on 14 February 1859 from Dixon's Entry (PE158/51 p.20), where they remained into the 1870s — her maiden name Kettlewell confirmed on daughter Elizabeth Blakey's Q3 1869 Hull birth registration (Vol 9d p.179). Cared for granddaughter Alice Maud Mears at 15 Anne Street, Hull in 1891 (RG12/3935 f.33 p.1).",
+      "events": [
+        {
+          "year": "1839",
+          "date": "c. 1839–1841",
+          "type": "Birth",
+          "place": "Leeds, West Riding of Yorkshire",
+          "detail": "Aged 20 at Feb 1859 marriage, 30 in 1871, 41 in 1881 (b. Leeds), 52 in 1891."
+        },
+        {
+          "year": "1859",
+          "date": "14 Feb 1859",
+          "type": "Marriage",
+          "place": "Holy Trinity (Hull Minster), Kingston upon Hull",
+          "detail": "Age 20, Spinster, Dixon's Entry (father George Kettlewell, Labourer) married [Walter] James Blacker (PE158/51 p.20; GRO Q1 1859 Hull 9D/310)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Holy Trinity Marriage PR, 1869 MMN & 1871–1891 Censuses",
+          "status": "Verified",
+          "citation": "PE158/51 p.20 (14 Feb 1859); GRO Births Q3 1869 Hull 9D/179 (dau. Elizabeth Blakey, MMN Kettlewell); TNA RG10/4788; RG11/4775; RG12/3935"
+        }
+      ]
+    },
+    {
+      "id": "p_william_moman",
+      "name": "William Moman",
+      "sex": "M",
+      "generation": 8,
+      "branch": "thomas",
+      "side": "nathan",
+      "relationToRoot": "Maternal 5× Great-Grandfather",
+      "lifespan": "fl. 1862",
+      "primaryPlace": "Ellerby & Patrington, East Riding of Yorkshire",
+      "occupation": "Labourer",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [],
+      "bio": "East Riding labourer named as father of Ellerby-born bride Mary Moman at her 31 December 1862 marriage to Norfolk-born Fergus Mears Sr. at Patrington (E-PE38-11 p.120).",
+      "events": [
+        {
+          "year": "1862",
+          "date": "31 Dec 1862",
+          "type": "Marriage of Child",
+          "place": "Patrington, East Riding of Yorkshire",
+          "detail": "Named as 'William Moman, Labourer' on daughter Mary Moman's marriage to Fergus Mears (E-PE38-11 p.120)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Patrington Parish Marriage Register",
+          "status": "Verified",
+          "citation": "East Riding Archives E-PE38-11 p.120 (31 Dec 1862) — Mary Moman, father William Moman, Labourer"
+        }
+      ]
+    },
+    {
+      "id": "p_joseph_blacker",
+      "name": "Joseph Blacker",
+      "sex": "M",
+      "generation": 8,
+      "branch": "thomas",
+      "side": "nathan",
+      "relationToRoot": "Maternal 5× Great-Grandfather",
+      "lifespan": "d. bef. Feb 1859",
+      "primaryPlace": "Kingston upon Hull, East Riding of Yorkshire",
+      "occupation": "Mariner",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [],
+      "bio": "Hull mariner recorded as 'late Joseph Blacker, Mariner' at his son Walter James Blakey/Blacker's Valentine's Day 1859 wedding to Mary Kettlewell at Holy Trinity, Hull (PE158/51 p.20).",
+      "events": [
+        {
+          "year": "1859",
+          "date": "14 Feb 1859",
+          "type": "Marriage of Child",
+          "place": "Holy Trinity (Hull Minster), Kingston upon Hull",
+          "detail": "Named as 'late Joseph Blacker, Mariner' on son [Walter] James Blacker's marriage to Mary Kettlewell (PE158/51 p.20)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Holy Trinity Hull Marriage Register",
+          "status": "Verified",
+          "citation": "East Riding Archives PE158/51 p.20 (14 Feb 1859) — father 'late Joseph Blacker, Mariner'"
+        }
+      ]
+    },
+    {
+      "id": "p_george_kettlewell",
+      "name": "George Kettlewell",
+      "sex": "M",
+      "generation": 8,
+      "branch": "thomas",
+      "side": "nathan",
+      "relationToRoot": "Maternal 5× Great-Grandfather",
+      "lifespan": "fl. 1859",
+      "primaryPlace": "Leeds & Kingston upon Hull, Yorkshire",
+      "occupation": "Labourer",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [],
+      "bio": "Yorkshire labourer named as father of Leeds-born bride Mary Kettlewell at her 14 February 1859 wedding to Walter James Blakey/Blacker at Holy Trinity, Hull (PE158/51 p.20).",
+      "events": [
+        {
+          "year": "1859",
+          "date": "14 Feb 1859",
+          "type": "Marriage of Child",
+          "place": "Holy Trinity (Hull Minster), Kingston upon Hull",
+          "detail": "Named as 'George Kettlewell, Labourer' on daughter Mary Kettlewell's marriage (PE158/51 p.20)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Holy Trinity Hull Marriage Register",
+          "status": "Verified",
+          "citation": "East Riding Archives PE158/51 p.20 (14 Feb 1859) — Mary Kettlewell, father George Kettlewell, Labourer"
+        }
+      ]
     }
   ],
   "artifacts": [
@@ -26328,73 +26187,6 @@
       "side": "nathan"
     },
     {
-      "id": "art_1740_bush_latin",
-      "title": "1740 Latin Baptism: Robertus Bush of Wymondham",
-      "date": "19 Aug 1740",
-      "recordType": "Parish Register (Latin)",
-      "category": "parish",
-      "branch": "thomas",
-      "place": "St Mary, Attleborough, Norfolk",
-      "plateHeading": "Robertus Bush, filius Roberti & Mariae",
-      "plateExcerpt": "19 Aug 1740 — Robertus BUSH, filius Roberti & Mariae, abode Wymondham. Baptised at St Mary, Attleborough.",
-      "summary": "Written in formal ecclesiastical Latin seven years after English became mandatory in civil courts, St Mary's vicar at Attleborough carefully noted the family's home parish ('abode Wymondham') when baptising Robertus Bush — bridging the Wymondham Abbey marriage of 1767 to an earlier generation of Wymondham Bushes.",
-      "citation": "Norfolk Parish Registers (FreeREG) · St Mary, Attleborough · 19 Aug 1740",
-      "parsedOriginal": "ECCLESIA SANCTAE MARIAE, ATTLEBOROUGH\nBaptismi, Augusti 1740\n\n19 Aug 1740: Robertus BUSH, filius Roberti & Mariae — Abode: Wymondham.",
-      "parsedModern": "Translated from Latin: '19 August 1740: Robert Bush, son of Robert and Mary, residing in Wymondham.' That single geographical note ('abode Wymondham') links this Attleborough baptism directly to Robert Bush's 1767 wedding at Wymondham Abbey.",
-      "personIds": [
-        "p_robert_bush_1740",
-        "p_robert_bush_sr",
-        "p_mary_bush_sr"
-      ],
-      "topics": [
-        {
-          "label": "Ecclesiastical Latin",
-          "detail": "Older Anglican clergy continued recording baptisms in Latin ('filius' = son of) well into the 1740s."
-        },
-        {
-          "label": "Wymondham Link",
-          "detail": "Attleborough sits just six miles south-west of Wymondham along the old Norwich–London turnpike."
-        }
-      ],
-      "compareIds": [
-        "art_1767_wymondham_bush",
-        "art_photo_wymondham_abbey"
-      ],
-      "side": "nathan"
-    },
-    {
-      "id": "art_1767_wymondham_bush",
-      "title": "1767 Wymondham Abbey Wedding: Robert Bush & Hellen Doubleday",
-      "date": "23 Nov 1767",
-      "recordType": "Parish Register",
-      "category": "parish",
-      "branch": "thomas",
-      "place": "Wymondham Abbey, Norfolk",
-      "plateHeading": "Wymondham Abbey Marriage — 1767",
-      "plateExcerpt": "23 Nov 1767 — Robert Bush & Hellen (Alice) Doubleday, married at Virgin Mary & St Thomas à Becket, Wymondham. Witnesses: Elizabeth Bush, Jeremiah Forster.",
-      "summary": "The first of two generations of Nathan's ancestors to take their vows beneath the towering Norman stonework of Wymondham Abbey — founded in 1107 and still one of the grandest parish churches in East Anglia.",
-      "citation": "Norfolk Parish Registers (FreeREG) · Wymondham Abbey · 23 Nov 1767",
-      "parsedOriginal": "PARISH CHURCH OF ST MARY THE VIRGIN & ST THOMAS À BECKET, WYMONDHAM\n23 November 1767\n\nRobert BUSH & Hellen (Alice) DOUBLEDAY\nWitnesses: Elizabeth BUSH, Jeremiah FORSTER.",
-      "parsedModern": "On 23 November 1767, 27-year-old Robert Bush married Hellen (also called Alice) Doubleday at Wymondham Abbey. Witness Elizabeth Bush was likely Robert's sister or relative, while Jeremiah Forster was a Wymondham parishioner whose family also witnessed the next generation's wedding in 1795!",
-      "personIds": [
-        "p_robert_bush_1740",
-        "p_hellen_doubleday",
-        "p_alice_bush"
-      ],
-      "topics": [
-        {
-          "label": "Forster Witness Dynasty",
-          "detail": "Jeremiah Forster witnessed the 1767 wedding — and 28 years later James Forster witnessed their daughter Alice's 1795 wedding in the exact same abbey!"
-        }
-      ],
-      "compareIds": [
-        "art_1795_wymondham_long",
-        "art_photo_wymondham_abbey",
-        "art_1740_bush_latin"
-      ],
-      "side": "nathan"
-    },
-    {
       "id": "art_1767_foulsham_dawson",
       "title": "1767 Foulsham Wedding: Robert Dawson & Ann Hewit",
       "date": "9 Nov 1767",
@@ -26423,37 +26215,6 @@
         "art_1802_boxing_day",
         "art_photo_foulsham",
         "art_1739_hewit_beal"
-      ],
-      "side": "nathan"
-    },
-    {
-      "id": "art_1795_wymondham_long",
-      "title": "1795 Wymondham Abbey Wedding: James Long & Alice Bush",
-      "date": "13 Jul 1795",
-      "recordType": "Parish Register",
-      "category": "parish",
-      "branch": "thomas",
-      "place": "Wymondham Abbey, Norfolk",
-      "plateHeading": "James Long & Alice Bush — Both Signed",
-      "plateExcerpt": "13 Jul 1795 — James Long, Bachelor, & Alice Bush, Spinster, both of Wymondham. By Banns. Both signed. Witnesses: Sadditon Baley, James Forster.",
-      "summary": "Both bride and groom signed their full names in ink at Wymondham Abbey in July 1795 — a rare level of dual literacy in Georgian rural England. Their son Samuel Long was baptised beneath the same arches in 1808.",
-      "citation": "Norfolk Parish Registers (FreeREG) · Wymondham Abbey · 13 Jul 1795",
-      "parsedOriginal": "WYMONDHAM ABBEY — MARRIAGES 1795\n13 July 1795\n\nJames LONG (Bachelor, of Wymondham) & Alice BUSH (Spinster, of Wymondham)\nBy Banns. Both Signed.\nWitnesses: Sadditon BALEY, James FORSTER.",
-      "parsedModern": "On 13 July 1795 — as Europe was convulsed by the French Revolutionary Wars — James Long and 22-year-old Alice (Hellen) Bush signed the Wymondham Abbey marriage register together. Twelve years later they brought their son Samuel Long here to be baptised.",
-      "personIds": [
-        "p_james_long",
-        "p_alice_bush",
-        "p_samuel_long"
-      ],
-      "topics": [
-        {
-          "label": "Both Signed",
-          "detail": "Unlike most rural Norfolk weddings of the 1790s, both James Long and Alice Bush signed their own names cleanly."
-        }
-      ],
-      "compareIds": [
-        "art_1767_wymondham_bush",
-        "art_photo_wymondham_abbey"
       ],
       "side": "nathan"
     },
@@ -26635,9 +26396,7 @@
       "parsedModern": "Charles Mears (born Foulsham, 1834) wed teenage bride Sarah Ann Long (born neighbouring Welborne, ~1839) at All Saints, Runhall. Within twenty-five years they would leave Norfolk's fields forever for the docks of Kingston upon Hull.",
       "personIds": [
         "p_charles_mears",
-        "p_sarah_ann_long",
-        "p_samuel_secker_mears",
-        "p_samuel_long"
+        "p_samuel_secker_mears"
       ],
       "topics": [
         {
@@ -26650,40 +26409,6 @@
         }
       ],
       "compareIds": [
-        "art_1856_runhall_burial",
-        "art_photo_runhall",
-        "art_photo_welborne"
-      ],
-      "side": "nathan"
-    },
-    {
-      "id": "art_1856_runhall_burial",
-      "title": "30 April 1856 Burial: Samuel Long — 39 Days After His Daughter's Wedding",
-      "date": "30 Apr 1856",
-      "recordType": "Parish Burial Register",
-      "category": "parish",
-      "branch": "thomas",
-      "place": "All Saints, Runhall, Norfolk",
-      "plateHeading": "Burial of Samuel Long, Aged 48 · Entry 136",
-      "plateExcerpt": "30 April 1856 — Samuel LONG, of Runhall, aged 48 years. Buried in All Saints Churchyard.",
-      "summary": "A heartbreaking postscript to the March 1856 wedding: barely five weeks after his 16-year-old daughter Sarah Ann married Charles Mears at All Saints, Runhall, her father Samuel Long (baptised at Wymondham Abbey in 1808) was laid to rest in the same churchyard at just 48 years old.",
-      "citation": "FreeREG · All Saints, Runhall, Norfolk · 30 Apr 1856 · Burial Entry 136",
-      "parsedOriginal": "ALL SAINTS, RUNHALL, NORFOLK — BURIAL ENTRY 136\n30 April 1856\n\nName: Samuel LONG\nAbode: Runhall\nAge: 48 years",
-      "parsedModern": "Samuel Long lived just long enough to see his teenage daughter safely married to Charles Mears on 22 March 1856 — perhaps even hurrying the spring wedding if he knew he was failing. His widow Rose Olley Long later moved to Foulsham to keep house for Charles's widowed father Samuel Secker Mears.",
-      "personIds": [
-        "p_samuel_long",
-        "p_rose_olley",
-        "p_sarah_ann_long"
-      ],
-      "topics": [
-        {
-          "label": "39-Day Span",
-          "detail": "22 March 1856 (daughter's marriage) → 30 April 1856 (father's burial) in the exact same tiny Norfolk parish church."
-        }
-      ],
-      "compareIds": [
-        "art_1856_runhall_wedding",
-        "art_1871_foulsham_inlaws",
         "art_photo_runhall"
       ],
       "side": "nathan"
@@ -26718,90 +26443,6 @@
         "art_1851_flixton_census",
         "art_1871_flixton_allison",
         "art_photo_filey"
-      ],
-      "side": "nathan"
-    },
-    {
-      "id": "art_1871_hull_horn",
-      "title": "1871 Census: The Horn Shavings Manufacturer of Regent Street, Hull",
-      "date": "2 Apr 1871",
-      "recordType": "UK Census Return",
-      "category": "census",
-      "branch": "thomas",
-      "place": "29 Regent Street, Myton, Kingston upon Hull",
-      "plateHeading": "29 Regent Street, Myton — Hull (1871)",
-      "plateExcerpt": "John Welburn (49, Horn Shavings Manufacturer, born Scarborough), Mary Ann (38, born Grimsby), and three-year-old twins Maria & Alfred.",
-      "summary": "A vivid window into industrial Victorian Hull! Scarborough-born John Welburn ran a specialized workshop as a 'Horn Shavings Manufacturer' — processing cattle horn from Hull's docks for Sheffield steel case-hardening, combs, buttons, and agricultural fertilizer — while raising twins Maria and Alfred on Regent Street.",
-      "citation": "1871 England Census · RG10/4796, Folio 48, Page 15 · 29 Regent Street, Myton, Hull",
-      "parsedOriginal": "1871 CENSUS — 29 REGENT STREET, HOLY TRINITY MYTON, HULL\nPiece RG10/4796 · Folio 48 · Page 15\n\nJohn WELBURN · Head · 49 · Horn Shavings Manufacturer · Scarborough, Yorks\nMary Ann WELBURN · Wife · 38 · Great Grimsby, Lincs\nCharles WELBURN · Son · 6 · Hull\nAlfred WELBURN · Son · 3 (Twin) · Hull\nMaria WELBURN · Daughter · 3 (Twin) · Hull\nJoseph WELBURN · Son · 1 · Hull",
-      "parsedModern": "At 29 Regent Street in Hull's bustling Myton district, John Welburn plied an unusual 19th-century trade: manufacturing horn shavings. His three-year-old twin daughter Maria Welburn would marry Norfolk newcomer Fergus Mears thirteen years later, uniting Victorian urban Yorkshire with 1730s rural Norfolk.",
-      "householdRows": [
-        {
-          "name": "John Welburn",
-          "rel": "Head",
-          "age": "49",
-          "occ": "Horn Shavings Manufacturer",
-          "born": "Scarborough, Yorks",
-          "highlight": true
-        },
-        {
-          "name": "Mary Ann Welburn",
-          "rel": "Wife",
-          "age": "38",
-          "occ": "—",
-          "born": "Great Grimsby, Lincs",
-          "highlight": true
-        },
-        {
-          "name": "Charles Welburn",
-          "rel": "Son",
-          "age": "6",
-          "occ": "Scholar",
-          "born": "Hull, Yorks"
-        },
-        {
-          "name": "Alfred Welburn",
-          "rel": "Son (Twin)",
-          "age": "3",
-          "occ": "—",
-          "born": "Hull, Yorks"
-        },
-        {
-          "name": "Maria Welburn",
-          "rel": "Daughter (Twin)",
-          "age": "3",
-          "occ": "—",
-          "born": "Hull, Yorks",
-          "highlight": true
-        },
-        {
-          "name": "Joseph Welburn",
-          "rel": "Son",
-          "age": "1",
-          "occ": "—",
-          "born": "Hull, Yorks"
-        }
-      ],
-      "personIds": [
-        "p_john_welburn",
-        "p_mary_ann_jackson",
-        "p_maria_welburn"
-      ],
-      "topics": [
-        {
-          "label": "Horn Shavings Trade",
-          "detail": "Victorian steelmakers used charred cattle-horn shavings to carbon-harden iron blades, while farmers prized horn meal as slow-release nitrogen fertilizer."
-        },
-        {
-          "label": "Hull Twins",
-          "detail": "Maria Welburn was born a twin alongside her brother Alfred in 1867."
-        }
-      ],
-      "compareIds": [
-        "art_photo_hull_minster",
-        "art_photo_grimsby",
-        "art_photo_hull_city",
-        "art_photo_scarborough"
       ],
       "side": "nathan"
     },
@@ -27002,8 +26643,7 @@
         }
       ],
       "personIds": [
-        "p_samuel_secker_mears",
-        "p_rose_olley"
+        "p_samuel_secker_mears"
       ],
       "topics": [
         {
@@ -27012,7 +26652,6 @@
         }
       ],
       "compareIds": [
-        "art_1856_runhall_burial",
         "art_photo_foulsham",
         "art_1827_mears_dawson"
       ],
@@ -27196,37 +26835,6 @@
       "side": "nathan"
     },
     {
-      "id": "art_photo_wymondham_abbey",
-      "title": "Wymondham Abbey, Norfolk",
-      "date": "1767–1808",
-      "recordType": "Historic Parish",
-      "category": "place",
-      "branch": "thomas",
-      "place": "Wymondham, Norfolk",
-      "image": "images/wymondham_abbey.jpg",
-      "summary": "One of the finest surviving Norman monastic churches in England. Three consecutive generations of Nathan's maternal Bush and Long ancestors passed beneath its twin towers: Robert Bush & Hellen Doubleday wed here in 1767, their daughter Alice wed James Long here in 1795, and Samuel Long was baptised here in 1808.",
-      "citation": "Photograph: Wikimedia Commons (Wymondham Abbey from the meadow)",
-      "personIds": [
-        "p_robert_bush_1740",
-        "p_hellen_doubleday",
-        "p_james_long",
-        "p_alice_bush",
-        "p_samuel_long"
-      ],
-      "topics": [
-        {
-          "label": "3 Ancestral Generations",
-          "detail": "Site of the 1767 Bush–Doubleday marriage, 1773 Alice Bush baptism, 1795 Long–Bush marriage, and 1808 Samuel Long baptism."
-        }
-      ],
-      "compareIds": [
-        "art_1767_wymondham_bush",
-        "art_1795_wymondham_long",
-        "art_1740_bush_latin"
-      ],
-      "side": "nathan"
-    },
-    {
       "id": "art_photo_foulsham",
       "title": "Holy Innocents Church, Foulsham, Norfolk",
       "date": "1767–1871",
@@ -27243,7 +26851,8 @@
         "p_mary_mears",
         "p_samuel_secker_mears",
         "p_sophia_dawson",
-        "p_charles_mears"
+        "p_charles_mears",
+        "p_fergus_mears_1841"
       ],
       "topics": [
         {
@@ -27271,10 +26880,7 @@
       "summary": "The quiet country parish church of All Saints, Runhall witnessed Samuel Long & Rose Olley's wedding (1832), Charles Mears & 16-year-old Sarah Ann Long's wedding ('Both Sign X', 22 March 1856), and Samuel Long's poignant burial 39 days later (30 April 1856). Fergus Mears grew up nearby at High Green before the family left for Hull.",
       "citation": "Photograph: Wikimedia Commons / Geograph UK (All Saints, Runhall)",
       "personIds": [
-        "p_samuel_long",
-        "p_rose_olley",
         "p_charles_mears",
-        "p_sarah_ann_long",
         "p_fergus_mears"
       ],
       "topics": [
@@ -27284,9 +26890,7 @@
         }
       ],
       "compareIds": [
-        "art_1856_runhall_wedding",
-        "art_1856_runhall_burial",
-        "art_photo_welborne"
+        "art_1856_runhall_wedding"
       ],
       "side": "nathan"
     },
@@ -27333,13 +26937,14 @@
       "summary": "Holy Trinity (now Hull Minster) stood as the parish church of Myton, where horn shavings manufacturer John Welburn raised twins Maria and Alfred on Union Street and Regent Street — and where the Norfolk Mears family arrived in the late 1870s to begin a new Yorkshire chapter.",
       "citation": "Photograph: Wikimedia Commons (Hull Minster / Holy Trinity)",
       "personIds": [
-        "p_john_welburn",
-        "p_mary_ann_jackson",
-        "p_maria_welburn",
         "p_fergus_mears",
         "p_alice_mears",
         "p_eveline_turner",
-        "p_allan_c_thomas"
+        "p_allan_c_thomas",
+        "p_samuel_mears_1866",
+        "p_elizabeth_blakey",
+        "p_walter_james_blakey",
+        "p_mary_kettlewell"
       ],
       "topics": [
         {
@@ -27348,7 +26953,6 @@
         }
       ],
       "compareIds": [
-        "art_1871_hull_horn",
         "art_photo_hull_city",
         "art_1905_brough_iceland"
       ],
@@ -27374,7 +26978,6 @@
       ],
       "compareIds": [
         "art_photo_hull_minster",
-        "art_1871_hull_horn",
         "art_1918_egret_ww1"
       ],
       "side": "nathan"
@@ -27575,14 +27178,11 @@
       "summary": "Iconic Yorkshire coast town linking multiple lines: birthplace of horn shavings manufacturer John Welburn (~1822) and George Stellings Allison Jr (1 Dec 1895), and registration district for the Allison and Biggins families across four generations.",
       "citation": "Photograph: Wikimedia Commons (Scarborough South Bay)",
       "personIds": [
-        "p_john_welburn",
         "p_george_allison_jr",
         "p_george_allison_sr",
         "p_mary_biggins"
       ],
-      "compareIds": [
-        "art_1871_hull_horn"
-      ],
+      "compareIds": [],
       "side": "nathan"
     },
     {
@@ -27643,48 +27243,6 @@
       ],
       "compareIds": [
         "art_photo_flixton"
-      ],
-      "side": "nathan"
-    },
-    {
-      "id": "art_photo_welborne",
-      "title": "Welborne Village, Norfolk",
-      "date": "c. 1839",
-      "recordType": "Historic Village",
-      "category": "place",
-      "branch": "thomas",
-      "place": "Welborne, Norfolk",
-      "image": "images/welborne.jpg",
-      "summary": "Tiny South Norfolk village neighbouring Runhall — birthplace of Sarah Ann Long (~1839), who married Charles Mears at 16 and later raised her family in Hull.",
-      "citation": "Photograph: Wikimedia Commons (Welborne, Norfolk)",
-      "personIds": [
-        "p_sarah_ann_long",
-        "p_samuel_long",
-        "p_rose_olley"
-      ],
-      "compareIds": [
-        "art_photo_runhall",
-        "art_1856_runhall_wedding"
-      ],
-      "side": "nathan"
-    },
-    {
-      "id": "art_photo_grimsby",
-      "title": "Great Grimsby, Lincolnshire",
-      "date": "c. 1833",
-      "recordType": "Historic Port",
-      "category": "place",
-      "branch": "thomas",
-      "place": "Great Grimsby, Lincolnshire",
-      "image": "images/grimsby.jpg",
-      "summary": "South-bank Humber port — birthplace of Mary Ann Jackson (~1833), who crossed the estuary to marry Hull horn shavings manufacturer John Welburn in 1862.",
-      "citation": "Photograph: Wikimedia Commons / Geograph UK (Great Grimsby)",
-      "personIds": [
-        "p_mary_ann_jackson",
-        "p_john_welburn"
-      ],
-      "compareIds": [
-        "art_1871_hull_horn"
       ],
       "side": "nathan"
     },
@@ -28092,8 +27650,8 @@
       "parsedModern": "Nathan's 3× great-grandfather Fergus Mears — born an inland Norfolk farm labourer's son in Runhall — became a deep-sea Hull trawler officer sailing to the Arctic edge of Iceland, losing his life in a February 1905 grounding off Cape Portland.",
       "personIds": [
         "p_fergus_mears",
-        "p_maria_welburn",
-        "p_alice_mears"
+        "p_charles_mears",
+        "p_alfred_welburn_mears"
       ],
       "topics": [
         {
@@ -28128,9 +27686,7 @@
       "parsedModern": "Two generations of Hull trawler men lost to the North Sea: father Fergus Mears off Iceland in 1905, and 22-year-old son Alfred Welburn Mears off Spurn Point in the final summer of World War I.",
       "personIds": [
         "p_alfred_welburn_mears",
-        "p_maria_welburn",
-        "p_fergus_mears",
-        "p_alice_mears"
+        "p_fergus_mears"
       ],
       "topics": [
         {
@@ -28245,8 +27801,7 @@
       "summary": "Sir Edwin Lutyens's Merchant Navy & Fishing Fleets Memorial overlooking the Tower of London, where the name of Nathan's 22-year-old maternal 2× great-uncle Alfred Welburn Mears (Third Hand, Hull Steam Trawler 'Egret', sunk 1 June 1918 off Spurn Point) is permanently engraved in bronze.",
       "citation": "Photograph: Wikimedia Commons (Tower Hill Memorial, London)",
       "personIds": [
-        "p_alfred_welburn_mears",
-        "p_maria_welburn"
+        "p_alfred_welburn_mears"
       ],
       "topics": [
         {
@@ -32678,7 +32233,7 @@
     },
     {
       "id": "art_1850_1862_welburn_holy_trinity",
-      "title": "1850 – 1910 Four Family Weddings Inside Hull Minster (Welburn, Turner & Mears)",
+      "title": "1883–1910 Holy Trinity, Hull Marriages: George William Turner & Fred Turner",
       "date": "1850 – 1910",
       "recordType": "Civil & Church Index",
       "category": "bmd",
@@ -32686,17 +32241,13 @@
       "place": "Holy Trinity Church (Hull Minster), Kingston upon Hull",
       "plateHeading": "Two Generations of Welburn & Mears Vows at Hull Minster",
       "plateExcerpt": "1850: Mariner John Welburn (son of Farmer William Welburn) & Elizabeth Garbutt · 1862: Horn Shavings Manufacturer John Welburn & Mary Ann Jackson (dau of John Jackson) · 1883: Fisherman George William Turner (son of Chimney Sweep William Turner) & Eliza Jane Wilson · 1910: Coal Clerk Fred Turner & Alice Maud Mears — all four inside Holy Trinity (Hull Minster)!",
-      "summary": "YorkshireBMD Hull marriage indexes reveal that Scarborough-born horn shavings manufacturer John Welburn wed BOTH his first wife Elizabeth Garbutt (1850, mother of William Garbutt Welburn 1853, d. early 1861 age 40) AND his second wife Mary Ann Jackson (1862, mother of twins Maria & Alfred 1867) at medieval Holy Trinity Church (Hull Minster) — the exact same church where his granddaughter Alice M. Mears married Fred Turner in 1910!",
+      "summary": "Original Holy Trinity (Hull Minster) church marriage scans unlocking Nathan's maternal Turner line: fisherman George William ('Harry') Turner & Eliza Jane Wilson (19 Dec 1883, PE158/65 p.191) and coal clerk Fred Turner & Alice Maud Mears (28 Aug 1910, PE158/71 p.143 #286, naming Alice's father 'Sam Mears, Engine-driver').",
       "citation": "YorkshireBMD Hull · Holy Trinity marriages HD/12/7 (1850), HD/22/12 (1862), HD/39/286 (1910); Myton birth MYT/27/383 (1853) & death MYT/41/119 (1861)",
       "parsedOriginal": "Holy Trinity, Hull: 1850 WELBURN John & GARBUTT Elizabeth (HD/12/7) | 1862 WELBURN John & JACKSON Mary A (HD/22/12) | 1910 TURNER Fred & MEARS Alice M (HD/39/286)",
       "parsedModern": "Three milestone family weddings spanning sixty years took place inside Hull's medieval Holy Trinity Church (now Hull Minster).",
       "personIds": [
-        "p_john_welburn",
-        "p_mary_ann_jackson",
         "p_alice_mears",
         "p_fred_turner",
-        "p_william_welburn",
-        "p_john_jackson_hull",
         "p_george_william_turner",
         "p_eliza_jane_wilson",
         "p_william_turner_sweep"
@@ -34483,9 +34034,7 @@
       "parsedModern": "Unites the 1905 Iceland wreck and the 1918 U-boat torpedoing into a single deeply human Hull maritime chronicle, revealing Alfred Welburn Mears's poignant childhood at Newland Orphan Homes.",
       "personIds": [
         "p_fergus_mears",
-        "p_alfred_welburn_mears",
-        "p_maria_welburn",
-        "p_alice_mears"
+        "p_alfred_welburn_mears"
       ],
       "topics": [
         {
@@ -34741,7 +34290,7 @@
     },
     {
       "id": "art_1833_1862_filey_willis_hotham_welburn",
-      "title": "1833 – 1862 Filey & Hull Minster Marriages: John Willis & Nancy Hotham + Mariner/Horn-Shaver John Welburn",
+      "title": "1833–1858 Filey Parish Marriages: John Willis, Nancy Hotham & John Moore",
       "date": "1833 – 1862",
       "recordType": "Original Church Marriage Registers",
       "category": "parish",
@@ -34763,11 +34312,7 @@
         "p_william_willis",
         "p_jane_willis",
         "p_william_hotham",
-        "p_mary_hotham",
-        "p_john_welburn",
-        "p_william_welburn",
-        "p_mary_ann_jackson",
-        "p_john_jackson_hull"
+        "p_mary_hotham"
       ],
       "topics": [
         {
@@ -35671,6 +35216,89 @@
         }
       ],
       "compareIds": []
+    },
+    {
+      "id": "art_1841_1933_mears_blakey_moman_re_route",
+      "title": "1841–1933 Mears, Moman & Blakey/Blacker Primary Audit: Foulsham, Patrington, Hull & Glossop",
+      "date": "16 Jan 1841 – Q1 1933",
+      "recordType": "Parish Registers, Censuses & GRO Indexes",
+      "category": "parish",
+      "branch": "thomas",
+      "side": "nathan",
+      "place": "Foulsham (Norfolk), Patrington, Kingston upon Hull & Glossop (Derbyshire)",
+      "plateHeading": "The Great Mears Re-Route (1841–1933) — Sam Mears, Fergus Sr. & Elizabeth Blakey",
+      "plateExcerpt": "16 Jan 1841: Fergus s/o Samuel & Sophia Mears, Foulsham · 14 Feb 1859: [Walter] James Blacker & Mary Kettlewell, Dixon's Entry · 31 Dec 1862: Fergus Mears & Mary Moman, Patrington · 28 Aug 1910: Alice Maud Mears, father 'Sam Mears, Engine-driver'.",
+      "summary": "Resolves Verified Corrections Lock #5: visual inspection of Alice Maud Mears's 28 Aug 1910 Holy Trinity marriage scan (PE158/71 p.143 #286) proved her father was living railway engine-driver Sam Mears (married Elizabeth Blakey Q2 1886, MMN Blakey on Alice Maud Q1 1887 9D/145), NOT drowned trawler mate Fergus Mears Jr. Original Foulsham (1841) and Patrington (1862) registers prove Sam was the son of Samuel Secker Mears's younger son Fergus Mears Sr. (1841–1933, lived to 92) and Mary Moman — preserving all 14 Norfolk generations back to 1680 while unlocking nine new direct ancestors across the Moman, Blakey/Blacker, and Kettlewell lines.",
+      "citation": "Foulsham PR PD 674/4 p.86 #683 (16 Jan 1841); Holy Trinity Hull PE158/51 p.20 (14 Feb 1859, Dixon's Entry) & PE158/71 p.143 #286 (28 Aug 1910); Patrington E-PE38-11 p.120 (31 Dec 1862); GRO Q3 1869 Hull 9D/179 (MMN Kettlewell), Q2 1886 Hull 9D/397, Q1 1887 Sculcoates 9D/145 (MMN Blakey), Q4 1890 Chorlton 8C/729, Q2 1919 Glossop 7B/825, Q1 1933 Sculcoates 9D/239; TNA HO107/763/8, RG10/4777, RG10/4788, RG11/4751, RG11/4775, RG12/3169, RG12/3179, RG12/3935, RG13/3275, RG13/4498, RG14/21270, RG14/28621, RG14/28750",
+      "parsedOriginal": "FOULSHAM & PATRINGTON — FERGUS MEARS SR. (1841–1933) & MARY MOMAN\n• 16 Jan 1841 (Foulsham PD 674/4 p.86 #683): Private baptism of Fergus Mears, son of Samuel & Sophia Mears, Labourer, Foulsham (1841 Clay Holes age 0 beside brother Charles 7)\n• 31 Dec 1862 (Patrington E-PE38-11 p.120): Fergus Mears (Labourer, s/o Samuel Mears, Labourer) & Mary Moman (d/o William Moman, Labourer), both mark X\n• 1871 Willerby (RG10/4777) & 1881 Newington (RG11/4751): Fergus (Railway labourer / Loco fireman, b. Foulsham) & Mary (b. Ellerby) with son Samuel (4 & 14, b. Hull)\n\nHULL & GLOSSOP — SAM MEARS (1866–1919), ELIZABETH BLAKEY & ALICE MAUD\n• 14 Feb 1859 (Holy Trinity PE158/51 p.20): [Walter] James Blacker (22, Labourer, Dixon's Entry, s/o late Joseph Blacker, Mariner) & Mary Kettlewell (20, Dixon's Entry, d/o George Kettlewell, Labourer) -> exact Dixon's Entry bridge to 1871 RG10/4788 (Walter James Blakey & dau. Elizabeth age 1, GRO Q3 1869 Hull 9D/179 MMN Kettlewell)\n• Q2 1886 (GRO Hull 9D/397): Samuel Mears & Elizabeth Blakey -> 3 MMN Blakey children: Alice Maud (Q1 1887 Sculcoates 9D/145), Bertie William (Q4 1890 Chorlton 8C/729), James Arthur (1892–1892)\n• 28 Aug 1910 (Holy Trinity PE158/71 p.143 #286): Alice Maud Mears (23, 1 Belt's Place) m. Fred Turner, naming father 'Sam Mears, Engine-driver' (1911 Glossop RG14/21270 SN 25, d. Q2 1919 Glossop 7B/825 age 52)",
+      "parsedModern": "Corrects Alice Maud Mears's parentage via the original 1910 scan, preserves Nathan's entire 14-generation Norfolk line back to 1680 through Samuel Secker Mears's younger son Fergus Mears Sr., reclassifies Charles, Fergus Jr. (S.T. Brough) and Alfred Welburn Mears (HMT Egret) as verified blood cousins, and adds nine proven direct ancestors across the Mears, Moman, Blakey/Blacker, and Kettlewell lines.",
+      "personIds": [
+        "p_alice_mears",
+        "p_samuel_mears_1866",
+        "p_elizabeth_blakey",
+        "p_fergus_mears_1841",
+        "p_mary_moman",
+        "p_walter_james_blakey",
+        "p_mary_kettlewell",
+        "p_william_moman",
+        "p_joseph_blacker",
+        "p_george_kettlewell",
+        "p_samuel_secker_mears",
+        "p_sophia_dawson"
+      ],
+      "topics": [
+        {
+          "label": "1680 Norfolk Line Saved",
+          "detail": "Re-routes cleanly through Samuel Secker Mears's younger son Fergus Mears Sr. (1841–1933) at the exact same Generation 8–14."
+        },
+        {
+          "label": "Original 1910 Scan Proof",
+          "detail": "PE158/71 p.143 #286 explicitly names 'Sam Mears, Engine-driver' (alive in 1910), matching Q1 1887 9D/145 (MMN Blakey)."
+        },
+        {
+          "label": "Dixon's Entry Address Bridge",
+          "detail": "Exact alley match locks 1859 bridegroom '[Walter] James Blacker' to 1871 Hull corn porter Walter James Blakey."
+        }
+      ],
+      "compareIds": []
+    },
+    {
+      "id": "art_m_1802_1892_hull_jarvis_charterhouse_audit",
+      "title": "1802–1892 Hull Jarvis & Harriet Kirk Thompson Primary Audit: Sculcoates, Holy Trinity & Charterhouse",
+      "date": "31 Aug 1802 – Q3 1892",
+      "recordType": "Parish Registers, Censuses & GRO Indexes",
+      "category": "parish",
+      "branch": "jarvis",
+      "side": "megan",
+      "place": "All Saints Sculcoates, Holy Trinity, Waterloo Street & Charterhouse, Kingston upon Hull",
+      "plateHeading": "Hull Jarvis Manuscripts (1802–1892) — Joiner, Tidewaiter & Charterhouse",
+      "plateExcerpt": "31 Aug 1802: Robert Jarvis Widower & Ann Richardson Widow · 4 May 1814: Joiner, Chariot St · 19 Aug 1816: Tidewaiter, Ordovas Pl · 1 Jun 1835: Paper Stainer & Harriet Kirk Thompson · 1891: Charter House, East Sculcoates.",
+      "summary": "Original parish register and census inspection across four Hull parishes corrects Robert Jarvis Sr. & Ann (formerly Richardson)'s wedding to 31 August 1802 (both widowed), reveals Robert's dual trades as Joiner and Hull Customs Tidewaiter with seven children (1804–1818), confirms his retirement on Canning Street (1841) and Myton burials (1845/1849), and locks daughter-in-law Harriet Kirk Thompson's dual Kirk/Thompson GRO MMNs, 1891 Hull Charterhouse residence, and Q3 1892 death aged 73.",
+      "citation": "All Saints Sculcoates PE 46/18 p.52 #206 (31 Aug 1802), PE 46/6 p.145 #1160 (19 Aug 1816) & p.231 #1845 (10 Jan 1819); Holy Trinity Hull PE158/7 p.82 (4 May 1814), PE158/83 p.241 (28 Aug 1845), PE158/84 p.166 (24 Jan 1849), BT 007587751/00591 p.245 #730 (1 Jun 1835); TNA HO107/1231 (1841), RG11/4764 (1881), RG12/3927 (1891 Charterhouse); GRO Births Q2 1839 22/431 (MMN Kirk), Q3 1854 9D/185 (MMN Kirk), Q1 1858 9D/159 (MMN Thompson); GRO Deaths Q3 1892 Sculcoates 9D/122",
+      "parsedOriginal": "ALL SAINTS SCULCOATES & HOLY TRINITY — ROBERT JARVIS SR. & ANN (1802–1849)\n• 31 Aug 1802 (PE 46/18 p.52 #206): 'Robert Jarvis Widower of this Parish and Ann Richardson, Widow of the same Parish... Robt. Jarvis [signed] / X Ann Richardson [mark]; wit. X Nancy Forth, James Brooks'\n• 4 May 1814 (PE158/7 p.82): Robert Jarvis (b. 16 Mar 1814), parents Robert & Ann, Chariot Street, Joiner\n• 19 Aug 1816 (PE 46/6 p.145 #1160): Benjamin Jarvis, Ordovas Place, Tidewaiter · 10 Jan 1819 (p.231 #1845): Martha Jarvis (b. 13 Dec 1818), Ordovas Place, Joiner\n• 1841 Canning St (HO107/1231 Book 13 f.40 p.20): Robert 73 (Ind., Y), Ann 67 (Y), Martha 20 (Y); buried Holy Trinity Myton 28 Aug 1845 (77) & 24 Jan 1849 (76)\n\nHOLY TRINITY & CHARTERHOUSE — ROBERT JARVIS JR. & HARRIET KIRK THOMPSON (1835–1892)\n• 1 Jun 1835 (BT 007587751/00591 p.245 #730): Robert Jarvis (Paper Stainer) & Harriet Kirk Thompson (Spinster, mark X); wit. Wm Waite, Geo Craven\n• GRO MMNs: 1839 Robert (Kirk), 1854 Walsam (Kirk), 1858 Albert Joseph (Thompson) — retiring old 'Walsham maiden name' speculation\n• 1891 Charter House, Charter House Lane, East Sculcoates (RG12/3927 f.126 p.5): Robert (b. ~1814) & Harriet (71, b. Gainsborough); GRO Death Q3 1892 Sculcoates 9D/122 (Harriet Kirk Jarvis, 73)",
+      "parsedModern": "Corrects the 1802 Sculcoates marriage date and reveals both spouses were previously married, documents Robert Sr.'s dual Joiner and Hull Customs Tidewaiter careers across seven children, and traces Robert Jr. and Harriet Kirk Thompson from Waterloo Street to Hull's historic Charterhouse almshouse.",
+      "personIds": [
+        "p_m_robert_jarvis_1780",
+        "p_m_ann_richardson",
+        "p_m_robert_jarvis_1814",
+        "p_m_harriett_jarvis",
+        "p_m_robert_jarvis_1839"
+      ],
+      "topics": [
+        {
+          "label": "1802 Date & Widowhood Corrected",
+          "detail": "Original PR PE 46/18 p.52 #206 proves 31 Aug 1802 (not BT's 26 Jul) and both Widower & Widow."
+        },
+        {
+          "label": "Joiner & Customs Tidewaiter",
+          "detail": "Ordovas Place 1816 & 1819 baptisms link Robert Sr.'s Hull Customs Tidewaiter stint to his Joiner trade."
+        },
+        {
+          "label": "Hull Charterhouse & Dual MMNs",
+          "detail": "Dual Kirk/Thompson GRO MMNs retire the old Walsham guess and trace the couple to Hull's 1384 Charterhouse in 1891."
+        }
+      ],
+      "compareIds": []
     }
   ],
   "stories": [
@@ -35767,15 +35395,14 @@
     {
       "year": "1740",
       "era": "Generation 10 · Ecclesiastical Latin",
-      "place": "Attleborough, Bawdeswell & East Tuddenham",
-      "title": "A Banner Year in Rural Norfolk: Three 7× Great-Grandfathers Baptised",
-      "body": "Within four spring and summer months of 1740, three separate 7× great-grandfathers entered Norfolk parish books within fifteen miles of one another: Stephen Mears at East Tuddenham (27 April), Robert Dawson at Bawdeswell (17 August), and — recorded in formal Latin as 'Robertus Bush, filius Roberti & Mariae, abode Wymondham' — Robert Bush at St Mary, Attleborough (19 August).",
+      "place": "Bawdeswell & East Tuddenham, Norfolk",
+      "title": "A Banner Year in Rural Norfolk: Two 7× Great-Grandfathers Baptised",
+      "body": "Within four spring and summer months of 1740, two separate 7× great-grandfathers entered mid-Norfolk parish books within ten miles of one another: Stephen Mears at East Tuddenham (27 April 1740) and Robert Dawson at Bawdeswell (17 August 1740) — two strands that would unite three generations later at Holy Innocents, Foulsham.",
       "personIds": [
         "p_stephen_mears",
-        "p_robert_dawson_1740",
-        "p_robert_bush_1740"
+        "p_robert_dawson_1740"
       ],
-      "artifactId": "art_1740_bush_latin",
+      "artifactId": "art_1726_meares_lemmon_tuddenham",
       "side": "nathan"
     },
     {
@@ -35863,16 +35490,14 @@
     {
       "year": "1767",
       "era": "Generation 10 · Twin November Weddings",
-      "place": "Foulsham & Wymondham Abbey, Norfolk",
-      "title": "Two Weddings Fourteen Days Apart Beneath Medieval Towers",
-      "body": "In November 1767, two pillars of Nathan's maternal Norfolk heritage were wed just two weeks and eighteen miles apart: on 9 November, literate Robert Dawson signed his name beside Bintree-born Ann Hewit's mark at Holy Innocents, Foulsham; on 23 November, Robert Bush married Hellen Doubleday beneath the soaring Norman stonework of Wymondham Abbey — where their daughter Alice would sign her own name beside James Long in 1795.",
+      "place": "Foulsham, Norfolk",
+      "title": "Robert Dawson & Ann Hewit Wed at Holy Innocents, Foulsham",
+      "body": "On 9 November 1767 at Holy Innocents, Foulsham, literate Robert Dawson signed his own name beside Bintree-born Ann Hewit's mark — anchoring the Foulsham Dawson line that would marry into the Mears family two generations later.",
       "personIds": [
         "p_robert_dawson_1740",
-        "p_ann_hewit",
-        "p_robert_bush_1740",
-        "p_hellen_doubleday"
+        "p_ann_hewit"
       ],
-      "artifactId": "art_photo_wymondham_abbey",
+      "artifactId": "art_1767_foulsham_dawson",
       "side": "nathan"
     },
     {
@@ -36098,12 +35723,10 @@
       "era": "Generation 7–8 · Joy & Sorrow in Runhall",
       "place": "All Saints, Runhall, Norfolk",
       "title": "A Spring Wedding ('Both Sign X') and a Burial 39 Days Later",
-      "body": "On 22 March 1856, 21-year-old Foulsham labourer Charles Mears married 16-year-old Welborne-born Sarah Ann Long at All Saints, Runhall; both made their mark 'X' in the register. Just 39 days later, on 30 April 1856, Sarah Ann's father Samuel Long was buried in the same quiet churchyard at age 48. Later, Samuel's widow Rose Olley moved to Foulsham to keep house for Charles's widowed father Samuel Secker Mears.",
+      "body": "On 22 March 1856, 21-year-old Foulsham labourer Charles Mears (elder brother of Nathan's direct ancestor Fergus Mears Sr.) married 16-year-old Sarah Ann Long at All Saints, Runhall; both made their mark 'X'. Just 39 days later Sarah Ann's father Samuel Long was buried in the same churchyard, and by 1871 his widow Rose kept house in Foulsham for Charles's widowed father Samuel Secker Mears.",
       "personIds": [
         "p_charles_mears",
-        "p_sarah_ann_long",
-        "p_samuel_long",
-        "p_rose_olley"
+        "p_samuel_secker_mears"
       ],
       "artifactId": "art_1856_runhall_wedding",
       "side": "nathan"
@@ -36228,11 +35851,13 @@
       "year": "1871",
       "era": "Generation 6–7 · Victorian Snapshot",
       "place": "Hull, Bridlington, Hunmanby & Reighton",
-      "title": "Horn Shavings, Railwaymen & Childhood Neighbours Nine Doors Apart",
-      "body": "Census night on 2 April 1871 captures the family in dazzling Victorian colour: in Hull, Scarborough-born John Welburn worked as a 'Horn Shavings Manufacturer' at 29 Regent Street with three-year-old twins Maria & Alfred; in Bridlington's St Mary's parish, 6-year-old butcher's son Fred Fletcher lived literally nine schedules from 5-year-old future bride Nancy Moore; and in neighbouring Hunmanby and Reighton, railway labourer Robert Biggins (with daughters Mary Eliza & Annie Ellen) and young Woodhead brothers William & Joseph lived just three miles apart.",
+      "title": "Hull Railwaymen, Corn Porters & Bridlington Neighbours Nine Doors Apart",
+      "body": "Census night on 2 April 1871 captures the family in vivid Victorian colour: in Hull, Foulsham-born railway labourer Fergus Mears Sr. lived in Willerby with four-year-old son Samuel while corn porter Walter James Blakey lived in Dixon's Entry with one-year-old Elizabeth; in Bridlington's St Mary's parish, 6-year-old butcher's son Fred Fletcher lived literally nine schedules from 5-year-old future bride Nancy Moore; and in Hunmanby and Reighton, railway labourer Robert Biggins and young Woodhead brothers William & Joseph lived just three miles apart.",
       "personIds": [
-        "p_john_welburn",
-        "p_maria_welburn",
+        "p_fergus_mears_1841",
+        "p_samuel_mears_1866",
+        "p_walter_james_blakey",
+        "p_elizabeth_blakey",
         "p_fred_fletcher",
         "p_nancy_moore",
         "p_robert_biggins",
@@ -36240,7 +35865,7 @@
         "p_william_woodhead",
         "p_annie_ellen_biggins"
       ],
-      "artifactId": "art_1871_hull_horn",
+      "artifactId": "art_1841_1933_mears_blakey_moman_re_route",
       "side": "nathan"
     },
     {
@@ -36335,12 +35960,11 @@
       "era": "Generation 6–8 · The Great Northward Move",
       "place": "Norfolk → Newington, Kingston upon Hull",
       "title": "120 Miles North: Leaving Norfolk's Fields for Victorian Hull",
-      "body": "Hit hard by the Great Agricultural Depression of the 1870s, Charles and Sarah Ann Mears uprooted their Norfolk household from High Green, Runhall and moved 120 miles north to the booming Humber port of Hull — bringing not only teenage son Fergus, who wed Hull-born Maria Welburn in 1884, but even Charles's elderly father Samuel Secker Mears, who lived out his final years in Hull until age 80 (1888)!",
+      "body": "Foulsham-born brothers Fergus Mears Sr. (already wed in Holderness by 1862 and working Hull's railways by 1871) and elder brother Charles Mears (moving north from Runhall before 1881) brought the Norfolk Mears family 120 miles north to booming Victorian Hull — joined in his seventies by their widowed father Samuel Secker Mears, who lived out his final years in Sculcoates until age 80 (1888)!",
       "personIds": [
+        "p_fergus_mears_1841",
         "p_charles_mears",
-        "p_sarah_ann_long",
         "p_fergus_mears",
-        "p_maria_welburn",
         "p_samuel_secker_mears"
       ],
       "artifactId": "art_photo_hull_minster",
@@ -36475,8 +36099,7 @@
       "body": "Having journeyed 120 miles from rural Runhall, Norfolk to Hull as a youth, Fergus Mears rose to Second Hand (second-in-command) aboard the Beverley-built Hull iron steam trawler 'Brough' (No. 110774). Sailing out of Hull on 2 February 1905 for the Icelandic winter fishing grounds, 'Brough' ran aground near Cape Portland / Sandvik Bay on 11–12 February; Fergus Mears (~38) and spare hand Arthur Mingay perished on the weather watch, triggering a formal Board of Trade wreck inquiry in Hull.",
       "personIds": [
         "p_fergus_mears",
-        "p_maria_welburn",
-        "p_alice_mears"
+        "p_charles_mears"
       ],
       "artifactId": "art_1905_brough_iceland",
       "side": "nathan"
@@ -36489,8 +36112,7 @@
       "body": "Verbatim Hull press dispatches link Nathan's two North Sea tragedies across thirteen years. When S.T. 'Brough' struck off Iceland at 7 a.m. in a blinding snow squall (survivor cook Charles Carmichael), the 20 February 1905 Hull Daily Mail wrote that 'Mears, the mate, has left nine children... There were some pathetic scenes when the sad news was broken to the wives and children.' Thirteen years later, the 15 June 1918 Hull & East Yorkshire Times (publishing his portrait) revealed that young Alfred Welburn Mears grew up at Hull's Newland Orphan Homes after losing his father, went to sea for four years, and fell aged 22 aboard torpedoed HMT 'Egret'.",
       "personIds": [
         "p_fergus_mears",
-        "p_alfred_welburn_mears",
-        "p_maria_welburn"
+        "p_alfred_welburn_mears"
       ],
       "artifactId": "art_1905_1918_mears_bna_orphan_homes",
       "side": "nathan"
@@ -36621,8 +36243,7 @@
       "body": "Thirteen years after losing his father off Iceland, 22-year-old Alfred Welburn Mears (younger brother of Alice M Mears) served in the Mercantile Marine as Third Hand aboard the Hull steam trawler 'Egret' (H.21). On 1 June 1918, two miles east-by-north of Spurn Lightvessel, 'Egret' was torpedoed and sunk without warning with 11 crew lost. His grieving mother Maria Mears of 3 Fern Grove, Harrow Street, Hull had now lost both husband and son to the North Sea; Alfred is commemorated forever on London's Tower Hill Memorial.",
       "personIds": [
         "p_alfred_welburn_mears",
-        "p_maria_welburn",
-        "p_alice_mears"
+        "p_fergus_mears"
       ],
       "artifactId": "art_1918_egret_ww1",
       "side": "nathan"
@@ -36952,11 +36573,7 @@
         "p_fred_turner",
         "p_alice_mears",
         "p_fergus_mears",
-        "p_maria_welburn",
-        "p_john_welburn",
-        "p_mary_ann_jackson",
         "p_charles_mears",
-        "p_sarah_ann_long",
         "p_samuel_secker_mears",
         "p_thomas_brooks",
         "p_ann_frear",
@@ -36996,14 +36613,19 @@
         "p_william_turner_sweep",
         "p_william_edward_wilson",
         "p_jane_e_wilson",
-        "p_william_welburn",
-        "p_john_jackson_hull",
         "p_m_robert_jarvis_1780",
         "p_m_ann_richardson",
-        "p_colin_thomas"
+        "p_colin_thomas",
+        "p_samuel_mears_1866",
+        "p_elizabeth_blakey",
+        "p_fergus_mears_1841",
+        "p_mary_moman",
+        "p_walter_james_blakey",
+        "p_mary_kettlewell",
+        "p_joseph_blacker",
+        "p_george_kettlewell"
       ],
       "artifactIds": [
-        "art_1871_hull_horn",
         "art_photo_hull_minster",
         "art_photo_hull_city",
         "art_1871_hull_schoolmaster",
@@ -37025,7 +36647,9 @@
         "art_1905_1918_mears_bna_orphan_homes",
         "art_1858_1939_thomas_clipson_turner_hull",
         "art_1833_1862_filey_willis_hotham_welburn",
-        "art_m_1802_1874_megan_victorian_marriages"
+        "art_m_1802_1874_megan_victorian_marriages",
+        "art_1841_1933_mears_blakey_moman_re_route",
+        "art_m_1802_1892_hull_jarvis_charterhouse_audit"
       ],
       "side": "both"
     },
@@ -37244,7 +36868,6 @@
       "image": "images/scarborough__north_yorkshire.jpg",
       "description": "North Yorkshire coastal harbour linking Nathan's Allison, Biggins & Welburn branches with Megan's ship-carpenter patriarch Thomas Siddall (born Scarborough c. 1792 before moving down the coast to Bridlington).",
       "personIds": [
-        "p_john_welburn",
         "p_george_allison_sr",
         "p_george_allison_jr",
         "p_mary_biggins",
@@ -37300,25 +36923,6 @@
       "side": "nathan"
     },
     {
-      "id": "pl_grimsby",
-      "name": "Great Grimsby",
-      "county": "Lincolnshire",
-      "region": "Lincolnshire",
-      "era": "c. 1833",
-      "lat": 53.5675,
-      "lon": -0.08,
-      "recordCount": 2,
-      "image": "images/grimsby.jpg",
-      "description": "Humber estuary port town — birthplace of Mary Ann Jackson (~1833), who married John Welburn in Hull in 1862.",
-      "personIds": [
-        "p_mary_ann_jackson"
-      ],
-      "artifactIds": [
-        "art_photo_grimsby"
-      ],
-      "side": "nathan"
-    },
-    {
       "id": "pl_foulsham",
       "name": "Foulsham, Bintree & Bawdeswell",
       "county": "Norfolk",
@@ -37333,7 +36937,6 @@
         "p_charles_mears",
         "p_samuel_secker_mears",
         "p_sophia_dawson",
-        "p_rose_olley",
         "p_mary_mears",
         "p_william_dawson",
         "p_frances_baker",
@@ -37342,7 +36945,8 @@
         "p_robert_dawson_sr",
         "p_mary_dawson_sr",
         "p_thomas_hewit",
-        "p_rachel_beal"
+        "p_rachel_beal",
+        "p_fergus_mears_1841"
       ],
       "artifactIds": [
         "art_1739_hewit_beal",
@@ -37351,7 +36955,8 @@
         "art_1808_secker_mears_bap",
         "art_1827_mears_dawson",
         "art_1871_foulsham_inlaws",
-        "art_photo_foulsham"
+        "art_photo_foulsham",
+        "art_1841_1933_mears_blakey_moman_re_route"
       ],
       "side": "nathan"
     },
@@ -37408,47 +37013,14 @@
       "personIds": [
         "p_fergus_mears",
         "p_charles_mears",
-        "p_sarah_ann_long",
-        "p_samuel_long",
-        "p_rose_olley",
         "p_stephen_mears",
         "p_james_mears",
         "p_mary_mears_sr"
       ],
       "artifactIds": [
         "art_1856_runhall_wedding",
-        "art_1856_runhall_burial",
         "art_photo_runhall",
-        "art_photo_welborne",
         "art_1726_meares_lemmon_tuddenham"
-      ],
-      "side": "nathan"
-    },
-    {
-      "id": "pl_wymondham",
-      "name": "Wymondham Abbey & Attleborough",
-      "county": "Norfolk",
-      "region": "Norfolk",
-      "era": "1740 – 1808",
-      "lat": 52.5706,
-      "lon": 1.1083,
-      "recordCount": 11,
-      "image": "images/wymondham_abbey.jpg",
-      "description": "Soaring medieval abbey church where Robert Bush & Hellen Doubleday married (1767), Alice Bush & James Long both signed their names (1795), and Samuel Long was baptised (1808) — linked six miles south-west to Attleborough's 1740 Latin baptism of Robertus Bush.",
-      "personIds": [
-        "p_samuel_long",
-        "p_james_long",
-        "p_alice_bush",
-        "p_robert_bush_1740",
-        "p_hellen_doubleday",
-        "p_robert_bush_sr",
-        "p_mary_bush_sr"
-      ],
-      "artifactIds": [
-        "art_1740_bush_latin",
-        "art_1767_wymondham_bush",
-        "art_1795_wymondham_long",
-        "art_photo_wymondham_abbey"
       ],
       "side": "nathan"
     },
@@ -39926,27 +39498,27 @@
     },
     {
       "kicker": "Chapter IV · Victorian Hull & The North Sea",
-      "title": "The Horn Shavings Manufacturer & The Humber Port",
+      "title": "Railwaymen, Corn Porters & The Humber Port",
       "blocks": [
         {
           "type": "prose",
           "dropcap": true,
-          "text": "Follow [[p_allan_c_thomas|Allan C Thomas]]'s mother [[p_eveline_turner|Eveline Turner]] back into Victorian Kingston upon Hull and you step straight into the noisy, smoky workshops behind Hull Minster. At 29 Regent Street in Myton on census night 1871 lived Scarborough-born [[p_john_welburn|John Welburn]], his Grimsby-born wife [[p_mary_ann_jackson|Mary Ann Jackson]], and their three-year-old twins Alfred and [[p_maria_welburn|Maria Welburn]]. Across both the 1861 and 1871 censuses, John proudly stated the most memorable occupation in the entire family tree: Horn Shavings Manufacturer."
+          "text": "Follow [[p_allan_c_thomas|Allan C Thomas]]'s mother [[p_eveline_turner|Eveline Turner]] back into Victorian Kingston upon Hull and you step straight into the clatter of Britain's third-busiest port and its booming railway yards. On [[p_alice_mears|Alice Maud Mears]]'s mother's side, Hull corn porter [[p_walter_james_blakey|Walter James Blakey]] (married at Hull Minster in 1859 as 'James Blacker', son of mariner [[p_joseph_blacker|Joseph Blacker]]) and Leeds-born [[p_mary_kettlewell|Mary Kettlewell]] raised their family in Dixon's Entry and Emma Place — and took in four-year-old granddaughter Alice Maud at 15 Anne Street on census night 1891."
         },
         {
           "type": "quote",
-          "text": "John WELBURN · Head · Age 49 · Horn Shavings Manufacturer · Born Scarborough, Yorkshire",
-          "cite": "1871 England Census · RG10/4796, Folio 48, Page 15 · 29 Regent Street, Myton, Hull"
+          "text": "28 August 1910 — Fred Turner (23, Clerk) & Alice Maud Mears (23, 1 Belt's Place, Humber St) · Father: Sam Mears, Engine-driver.",
+          "cite": "Holy Trinity (Hull Minster) Marriage Register PE158/71, p. 143 No. 286 — Verified Corrections Lock #5"
         },
         {
           "type": "figure",
           "image": "images/hull_minster.jpg",
-          "caption": "Hull Minster (formerly Holy Trinity Church), parish church of Myton where the Welburn and Mears families lived and wed in the late 1800s.",
+          "caption": "Hull Minster (formerly Holy Trinity Church), parish church of Myton where Walter James Blakey & Mary Kettlewell (1859), George William Turner & Eliza Jane Wilson (1883), and Fred Turner & Alice Maud Mears (1910) all married.",
           "artifactId": "art_photo_hull_minster"
         },
         {
           "type": "prose",
-          "text": "Victorian Hull was a magnet for newcomers from far beyond Yorkshire. In the late 1870s, as imported grain collapsed agricultural wages across East Anglia, a Norfolk farm labourer named [[p_charles_mears|Charles Mears]] and his wife [[p_sarah_ann_long|Sarah Ann Long]] packed up their children — including young [[p_fergus_mears|Fergus Mears]] — and moved 120 miles north to Newington, Hull. Even Charles's widowed father [[p_samuel_secker_mears|Samuel Secker Mears]] made the journey north in his seventies, living to age 80 in Sculcoates! In April 1884, 18-year-old Fergus married 17-year-old [[p_maria_welburn|Maria Welburn]], fusing industrial Hull with deep rural Norfolk."
+          "text": "Victorian Hull was a magnet for newcomers from far beyond Yorkshire. First came Foulsham-born [[p_fergus_mears_1841|Fergus Mears Sr.]] (1841–1933), marrying Holderness native [[p_mary_moman|Mary Moman]] at Patrington on New Year's Eve 1862 and building a long career as a Hull railway labourer and locomotive fireman (living to age 92!). His son [[p_samuel_mears_1866|Sam Mears]] followed him onto the footplate as a locomotive fireman and railway engine driver in Hull, Openshaw, and Glossop — while Fergus Sr.'s elder brother [[p_charles_mears|Charles Mears]] and widowed father [[p_samuel_secker_mears|Samuel Secker Mears]] soon followed the same 120-mile trail north from rural Norfolk to Sculcoates."
         }
       ],
       "side": "nathan"
@@ -39958,7 +39530,7 @@
         {
           "type": "prose",
           "dropcap": true,
-          "text": "No chapter in the Wilson & Thomas archive carries more sheer courage — or heartbreak — than the maritime story of [[p_fergus_mears|Fergus Mears]] and his son [[p_alfred_welburn_mears|Alfred Welburn Mears]]. Born in 1866 in inland Runhall, Norfolk, Fergus moved to Victorian Hull as a teenager, married horn shavings manufacturer's daughter [[p_maria_welburn|Maria Welburn]] in 1884, and climbed the perilous ladder of Hull's deep-sea fishing fleet to become Second Hand (second-in-command) of the Beverley-built iron steam trawler 'Brough' (Official No. 110774)."
+          "text": "No chapter in the Wilson & Thomas archive carries more sheer courage — or heartbreak — than the maritime story of Nathan's maternal 1st cousin 3× removed [[p_fergus_mears|Fergus Mears Jr.]] (son of [[p_charles_mears|Charles Mears]], elder brother of direct ancestor [[p_fergus_mears_1841|Fergus Mears Sr.]]) and his son [[p_alfred_welburn_mears|Alfred Welburn Mears]]. Born in 1866 in inland Runhall, Norfolk, Fergus moved to Victorian Hull as a teenager, married horn shavings manufacturer's daughter Maria Welburn in 1884, and climbed the perilous ladder of Hull's deep-sea fishing fleet to become Second Hand (second-in-command) of the Beverley-built iron steam trawler 'Brough' (Official No. 110774)."
         },
         {
           "type": "figure",
@@ -39978,12 +39550,12 @@
         {
           "type": "figure",
           "image": "images/tower_hill_memorial.jpg",
-          "caption": "Tower Hill Memorial in Trinity Square Gardens, London — permanently bearing the name of Nathan's 22-year-old maternal 2× great-uncle Alfred Welburn Mears.",
+          "caption": "Tower Hill Memorial in Trinity Square Gardens, London — permanently bearing the name of Nathan's 22-year-old maternal 2nd cousin 2× removed Alfred Welburn Mears.",
           "artifactId": "art_photo_tower_hill"
         },
         {
           "type": "prose",
-          "text": "Thirteen years after losing his father off Iceland, young [[p_alfred_welburn_mears|Alfred Welburn Mears]] — younger brother of [[p_alice_mears|Alice Maud Mears]] (who herself died tragically aged 26 in late 1913) — was revealed by the 15 June 1918 Hull & East Yorkshire Times to have grown up at Hull's Newland Orphan Homes before going to sea for four years. Serving as Third Hand aboard HMT 'Egret' (H.21), Alfred was killed aged 22 on 1 June 1918 when a German U-boat torpedoed his vessel off Spurn Point — leaving his widowed mother [[p_maria_welburn|Maria Welburn]] (daughter of mariner turned horn shavings manufacturer [[p_john_welburn|John Welburn]] & [[p_mary_ann_jackson|Mary Ann Jackson]]) to grieve both husband and son."
+          "text": "Thirteen years after losing his father off Iceland, young [[p_alfred_welburn_mears|Alfred Welburn Mears]] — second cousin of [[p_alice_mears|Alice Maud Mears]] (who herself died tragically aged 26 in late 1913) — was revealed by the 15 June 1918 Hull & East Yorkshire Times to have grown up at Hull's Newland Orphan Homes before going to sea for four years. Serving as Third Hand aboard HMT 'Egret' (H.21), Alfred was killed aged 22 on 1 June 1918 when a German U-boat torpedoed his vessel off Spurn Point — leaving his widowed mother Maria Welburn to grieve both husband and son."
         }
       ],
       "side": "nathan"
@@ -39995,7 +39567,7 @@
         {
           "type": "prose",
           "dropcap": true,
-          "text": "Tracing [[p_fergus_mears|Fergus Mears]] back into the flint-towered villages of mid-Norfolk unlocks a sequence of primary parish records so intimate they read like scenes from a Thomas Hardy novel. At All Saints, Runhall on 22 March 1856, 21-year-old [[p_charles_mears|Charles Mears]] married 16-year-old [[p_sarah_ann_long|Sarah Ann Long]]; the clerk recorded simply 'Both Sign X'. Just thirty-nine days later, on 30 April 1856, Sarah Ann's 48-year-old father [[p_samuel_long|Samuel Long]] was buried in that very same churchyard. Years afterward, the 1871 Foulsham census shows his widow [[p_rose_olley|Rose Olley]] keeping house for Charles's widowed father [[p_samuel_secker_mears|Samuel Secker Mears]] — two grieving in-laws supporting one another in old age."
+          "text": "Tracing [[p_fergus_mears_1841|Fergus Mears Sr.]] (1841–1933) and his elder brother [[p_charles_mears|Charles Mears]] back into the flint-towered villages of mid-Norfolk unlocks a sequence of primary parish records so intimate they read like scenes from a Thomas Hardy novel. At All Saints, Runhall on 22 March 1856, 21-year-old [[p_charles_mears|Charles Mears]] married 16-year-old Sarah Ann Long; the clerk recorded simply 'Both Sign X'. Just thirty-nine days later, on 30 April 1856, Sarah Ann's 48-year-old father Samuel Long was buried in that very same churchyard. Years afterward, the 1871 Foulsham census shows his widow Rose Olley keeping house for Charles's widowed father [[p_samuel_secker_mears|Samuel Secker Mears]] — two grieving in-laws supporting one another in old age."
         },
         {
           "type": "figure",
@@ -40017,18 +39589,18 @@
     },
     {
       "kicker": "Chapter VII · Fourteen Generations Back (1680–1795)",
-      "title": "Clockmaker John Wenham, Norman Abbeys & 1680 East Dereham",
+      "title": "Clockmaker John Wenham, Foulsham & 1680 East Dereham",
       "blocks": [
         {
           "type": "prose",
           "dropcap": true,
-          "text": "Past 1800, Nathan's Norfolk ancestors branch outward like oak roots across a quiet fifteen-mile arc of market towns and river villages — Wymondham, Attleborough, East Tuddenham, Bawdeswell, Bintree, and East Dereham. Beneath the magnificent twin Norman towers of Wymondham Abbey, [[p_robert_bush_1740|Robert Bush]] married [[p_hellen_doubleday|Hellen Doubleday]] in November 1767; twenty-eight years later their daughter [[p_alice_bush|Alice Bush]] and [[p_james_long|James Long]] both signed their names cleanly in ink at the same altar. Tracing Robert Bush back to his 1740 baptism in neighbouring Attleborough yields an entry written in formal ecclesiastical Latin: 'Robertus Bush, filius Roberti & Mariae, abode Wymondham'."
+          "text": "Past 1800, Nathan's verified Norfolk ancestors branch outward like oak roots across a quiet ten-mile arc of mid-Norfolk market towns and flint-towered villages — East Tuddenham, Bawdeswell, Bintree, Foulsham, and East Dereham. At East Tuddenham, [[p_james_mears|James Mears]] married [[p_mary_mears_sr|Mary Lemmon]] in 1726 and baptised [[p_stephen_mears|Stephen Mears]] in April 1740; four months later [[p_robert_dawson_1740|Robert Dawson]] entered Bawdeswell's parish books before wedding [[p_ann_hewit|Ann Hewit]] at Holy Innocents, Foulsham in November 1767 — two lines destined to converge in Foulsham through [[p_samuel_secker_mears|Samuel Secker Mears]]."
         },
         {
           "type": "figure",
-          "image": "images/wymondham_abbey.jpg",
-          "caption": "Wymondham Abbey, Norfolk — where three consecutive generations of Nathan's Bush and Long forebears wed and baptised their children between 1767 and 1808.",
-          "artifactId": "art_photo_wymondham_abbey"
+          "image": "images/east_tuddenham.jpg",
+          "caption": "All Saints Church, East Tuddenham, Norfolk — where Nathan's Mears line wed in 1726 and baptised Stephen Mears in 1740 before converging in Foulsham and travelling north to Hull via Fergus Mears Sr.",
+          "artifactId": "art_1726_meares_lemmon_tuddenham"
         },
         {
           "type": "prose",
@@ -40631,15 +40203,15 @@
       "year": "1905",
       "kicker": "North Atlantic Casualty · Official No. 110774",
       "title": "1905 Shipwreck off Iceland — Second Hand Fergus Mears & Steam Trawler ‘Brough’",
-      "summary": "On 2 February 1905, Hull steam trawler Brough steamed toward Iceland’s winter cod banks with Nathan’s 38-year-old ancestor Fergus Mears aboard as Second Hand. Survivor cook Charles Carmichael told the 20 February 1905 Hull Daily Mail how Brough struck at 7 a.m. in a blinding snow squall near Cape Portland; the newspaper recorded heartbreakingly: ‘Mears, the mate, has left nine children... There were some pathetic scenes when the sad news was broken to the wives and children.’",
+      "summary": "On 2 February 1905, Hull steam trawler Brough steamed toward Iceland’s winter cod banks with Nathan’s 38-year-old maternal 1st cousin 3× removed, Fergus Mears Jr. (nephew of direct ancestor Fergus Mears Sr.), aboard as Second Hand. Survivor cook Charles Carmichael told the 20 February 1905 Hull Daily Mail how Brough struck Cape Portland in a blinding snow squall at 7 a.m., claiming Fergus and leaving his widow Maria with nine living children in Hull.",
       "callout": "Hull Daily Mail (20 Feb 1905, p.3): “Mears, the mate, has left nine children... There were some pathetic scenes when the sad news was broken to the wives and children.”",
       "citation": "Board of Trade Wreck Inquiry #6787 (1905) & BNA Hull Daily Mail, 20 Feb 1905, p.3 ('Hull Trawler Lost With Six Hands')",
       "image": "images/dyrholaey_iceland.jpg",
       "imageAlt": "Dyrhólaey (Cape Portland) sea cliffs on Iceland's southern coast",
       "personIds": [
         "p_fergus_mears",
-        "p_maria_welburn",
-        "p_alice_mears"
+        "p_charles_mears",
+        "p_alfred_welburn_mears"
       ],
       "artifactId": "art_1905_brough_iceland",
       "placeId": "pl_iceland",
@@ -40671,16 +40243,14 @@
       "year": "1918",
       "kicker": "Mercantile Marine · WWI North Sea",
       "title": "From Newland Orphan Homes to HMT ‘Egret’ (1905–1918) — Third Hand Alfred Welburn Mears",
-      "summary": "The complete, heart-wrenching 1905–1918 Mears family arc: newly uncovered press reports from the 15 June 1918 Hull & East Yorkshire Times (with Alfred’s portrait!) and 21 January 1919 Leeds Mercury reveal that after father Fergus Mears drowned off Iceland in 1905, young Alfred grew up at Hull’s Newland Orphan Homes before going to sea for four years — only to perish aged 22 on 1 June 1918 when HMT Egret was torpedoed by a German U-boat!",
+      "summary": "Thirteen years after losing his father Fergus Mears Jr. off Iceland on S.T. Brough, Nathan’s 22-year-old maternal 2nd cousin 2× removed, Third Hand Alfred Welburn Mears, went down when Hull steam trawler HMT Egret was torpedoed off Spurn Point on 1 June 1918 (while his younger sister Minnie grew up at Hull’s Newland Sailors’ Orphan Homes). His portrait ran in the Hull & East Yorkshire Times on 15 June 1918, and his name is carved permanently on the Tower Hill Memorial, London.",
       "callout": "Hull & East Yorkshire Times (15 Jun 1918, p.5): Raised at Newland Orphan Homes after 1905; killed aged 22 aboard torpedoed HMT ‘Egret’ (1 Jun 1918) · Tower Hill Memorial, London.",
       "citation": "CWGC Tower Hill Memorial; BNA Hull & East Yorkshire Times (15 Jun 1918, p.5, with portrait) & Leeds Mercury (21 Jan 1919, p.5)",
       "image": "images/tower_hill_memorial.jpg",
       "imageAlt": "Tower Hill Memorial in London commemorating the Merchant Navy and Fishing Fleets",
       "personIds": [
         "p_alfred_welburn_mears",
-        "p_fergus_mears",
-        "p_maria_welburn",
-        "p_alice_mears"
+        "p_fergus_mears"
       ],
       "artifactId": "art_1905_1918_mears_bna_orphan_homes",
       "placeId": "pl_tower_hill",
@@ -40816,44 +40386,6 @@
       ]
     },
     {
-      "id": "hl_horn_shavings_hull_1871",
-      "featured": false,
-      "side": "nathan",
-      "theme": "trades",
-      "year": "1861–1871",
-      "kicker": "Victorian Industrial Hull · 29 Regent Street",
-      "title": "The ‘Horn Shavings Manufacturer’ of Victorian Hull — John Welburn (1861–1871)",
-      "summary": "One of the most evocative vanished occupations in the archive: Scarborough-born John Welburn ran a specialized Victorian workshop from 29 Regent Street in Myton, Hull, listed verbatim on both the 1861 and 1871 censuses as a ‘Horn Shavings Manufacturer’. Cattle horn landed at Hull’s docks was pressed and shaved for combs and buttons, high-nitrogen agricultural fertiliser, and carbon-rich case-hardening compounds vital to Yorkshire’s steel industry.",
-      "callout": "1871 Census (29 Regent Street, Myton, Hull): John Welburn, 49, ‘Horn Shavings Manufacturer’ (b. Scarborough), with wife Mary Ann and three-year-old twins Maria & Alfred.",
-      "citation": "1871 England Census · TNA RG10/4796, Folio 48, Page 15 · 29 Regent Street, Myton, Hull",
-      "image": "images/kingston_upon_hull.jpg",
-      "imageAlt": "Historic Kingston upon Hull waterfront and old town",
-      "personIds": [
-        "p_john_welburn",
-        "p_mary_ann_jackson",
-        "p_maria_welburn"
-      ],
-      "artifactId": "art_1871_hull_horn",
-      "placeId": "pl_hull",
-      "placeLabel": "Kingston upon Hull, East Yorkshire",
-      "keywords": [
-        "horn",
-        "horn shavings",
-        "manufacturer",
-        "john welburn",
-        "regent street",
-        "myton",
-        "hull",
-        "steel",
-        "case-hardening",
-        "combs",
-        "fertilizer",
-        "victorian",
-        "trade",
-        "1871"
-      ]
-    },
-    {
       "id": "hl_canale_peter_canal",
       "featured": false,
       "side": "megan",
@@ -40948,21 +40480,17 @@
       "year": "1856 → 1871",
       "kicker": "All Saints, Runhall & Foulsham · Norfolk Resilience",
       "title": "39 Days in Runhall (1856) — ‘Both Sign X’, a Father’s Burial & Two Widowed In-Laws",
-      "summary": "On 22 March 1856 at round-towered All Saints, Runhall, 21-year-old Charles Mears married 16-year-old Sarah Ann Long — the clerk noting ‘Both Sign X’. Just thirty-nine days later, Sarah Ann’s father Samuel Long was buried in the same churchyard at age 48. Yet grief forged an enduring bond: fifteen years on, the 1871 Foulsham census shows both widowed in-laws, Samuel Secker Mears and Rose Olley Long, sharing a cottage and raising their Runhall grandson George.",
+      "summary": "On 22 March 1856 at All Saints, Runhall, Nathan’s maternal 4× great-uncle Charles Mears (elder brother of direct ancestor Fergus Mears Sr.) married 16-year-old Sarah Ann Long — both making their mark ‘X’ in the register. Just 39 days later her father Samuel Long was buried in the same churchyard, and by the 1871 Foulsham census Nathan’s widowed 5× great-grandfather Samuel Secker Mears was sharing a Foulsham cottage with Charles’s widowed mother-in-law Rose Olley Long.",
       "callout": "22 Mar 1856: ‘Both Sign X’ · 30 Apr 1856: Samuel Long buried aged 48 · 2 Apr 1871: Widowed in-laws Samuel Mears (62) & Rose Long (64) keeping house together in Foulsham.",
       "citation": "FreeREG All Saints, Runhall (Mar 1856 #32 & Bur Apr 1856 #136) · 1871 Census RG10/1801, Fol 76, p.36",
       "image": "images/runhall.jpg",
       "imageAlt": "All Saints Church, Runhall, Norfolk — medieval round-tower parish church",
       "personIds": [
         "p_charles_mears",
-        "p_sarah_ann_long",
-        "p_samuel_long",
-        "p_rose_olley",
         "p_samuel_secker_mears"
       ],
       "artifactId": "art_1856_runhall_wedding",
       "secondaryArtifactIds": [
-        "art_1856_runhall_burial",
         "art_1871_foulsham_inlaws"
       ],
       "placeId": "pl_runhall",

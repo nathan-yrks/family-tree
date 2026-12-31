@@ -17,7 +17,7 @@ window.RESEARCH_REQUESTS_DATA = {
     "acceptingRequests": true,
     "pauseReason": ""
   },
-  "syncedAt": "2026-12-31T11:10:20Z",
+  "syncedAt": "2026-12-31T13:24:53Z",
   "requests": [
     {
       "id": "REQ-001",
@@ -190,6 +190,7 @@ window.RESEARCH_REQUESTS_DATA = {
     "p_m_mary_charles": 0,
     "p_elizabeth_philo_1724": 0,
     "p_m_mary_ann_spilsbury": 0,
+    "p_m_robert_jarvis_1780": 0,
     "p_m_john_chace_1737": 0
   },
   "frontierClues": {}
