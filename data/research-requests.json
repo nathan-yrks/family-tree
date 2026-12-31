@@ -15,7 +15,7 @@
     "acceptingRequests": true,
     "pauseReason": ""
   },
-  "syncedAt": "2026-12-31T11:08:55Z",
+  "syncedAt": "2026-12-31T11:10:20Z",
   "requests": [
     {
       "id": "REQ-001",
@@ -51,12 +51,12 @@
       "targetLabel": "Henry Thomas (8 Mar 1910 – 18 Aug 1983)",
       "requesterName": "Sam",
       "votes": 1,
-      "nathanNote": "Great question, Mum! After checking all available census, 1939 Register, Findmypast, and Yorkshire newspaper archives, here is the tightest verified timeline: on 29 September 1939 (1939 Register), Harry (aged 29) and Eveline (aged 27) were still living at 6 Alaska Villas, Barnsley Street, East Hull with Allan (3) and baby Colin (born Jul–Sep 1939). Their move to Driffield came after September 1939 and fits right alongside White's Sugar Mills Ltd — where Harry's older sisters Doris and Edith already worked on Williamson Street, Hull in 1921 — which the Hull Daily Mail (30 October 1970) confirms moved from Hull to Driffield after the September 1941 Blitz (operating on Albion Street by May 1943, when Harry was 33, Eveline 30, Allan 6 & Colin 3; and on Eastgate South by 1947–48, when Harry was 37–38, Eveline 35–36, Allan 11–12 & Colin 7–9). Son Allan married Bridlington-born Joyce Webb in the Buckrose district in early 1960, and Harry and Eveline lived out their lives in Driffield (passing away in 1983 and 1986 aged 73). Because wartime UK electoral rolls were suspended (1940–1944), online electoral rolls end in 1932, and Driffield Times 1951–1985 isn't digitised online, pinning down t",
+      "nathanNote": "Great question, Mum! Primary records lock down the timeline like this: on 29 September 1939 (1939 Register), Harry (aged 29) and Eveline (aged 27) were still at 6 Alaska Villas, Barnsley Street, East Hull with Allan (3) and baby Colin (born Jul–Sep 1939). Their move to Driffield came after September 1939 and fits right alongside White’s Sugar Mills Ltd — where Harry’s older sisters Doris and Edith worked on Williamson Street, Hull in 1921 — which the Hull Daily Mail (30 Oct 1970) confirms moved to Driffield after the Sept 1941 Blitz (Albion St by May 1943, when Harry was 33, Eveline 30, Allan 6 & Colin 3; Eastgate South by 1947–48, when Harry was 37–38, Eveline 35–36, Allan 11–12 & Colin 7–9). Son Allan married Joyce Webb in Buckrose in early 1960, and Harry and Eveline spent the rest of their lives in Driffield (d. 1983 & 1986 aged 73). Because 1940–44 electoral rolls were suspended and post-1932 rolls / 1951–85 Driffield Times aren’t online, only paper 1945–60 electoral rolls at East Riding Archives in Beverley could pin down the exact calendar year.",
       "resolvedLinkType": "person",
       "resolvedLinkId": "p_henry_thomas",
       "resolvedLinkLabel": "View Henry Thomas",
       "submittedAt": "2026-12-26T15:07:41.979Z",
-      "updatedAt": "2026-12-27T16:38:47Z",
+      "updatedAt": "2026-12-31T11:10:16Z",
       "clues": []
     },
     {
