@@ -20,14 +20,14 @@ window.FAMILY_DATA = {
     "generations": 14,
     "generatedDate": "2026-12-31",
     "stats": {
-      "totalPeople": 357,
-      "nathanPeople": 157,
+      "totalPeople": 361,
+      "nathanPeople": 161,
       "meganPeople": 200,
       "maxGenerations": 14,
       "nathanGenerations": 14,
       "meganGenerations": 12,
-      "totalArtifacts": 228,
-      "nathanArtifacts": 84,
+      "totalArtifacts": 229,
+      "nathanArtifacts": 85,
       "meganArtifacts": 144,
       "totalStories": 76,
       "totalPlaces": 98,
@@ -3477,7 +3477,7 @@ window.FAMILY_DATA = {
       "generation": 7,
       "branch": "wilson",
       "relationToRoot": "Paternal 4× Great-Grandmother",
-      "lifespan": "c.1836–1912",
+      "lifespan": "1836–1912",
       "primaryPlace": "Sewerby & Bridlington, Yorkshire",
       "marriages": [
         {
@@ -3508,6 +3508,13 @@ window.FAMILY_DATA = {
           "type": "Death",
           "place": "Bridlington, East Riding of Yorkshire",
           "detail": "Died aged 75."
+        },
+        {
+          "year": "1836",
+          "date": "3 Apr 1836",
+          "type": "Baptism",
+          "place": "St Mary's Church, Bridlington, East Riding of Yorkshire",
+          "detail": "Baptised daughter of George & Elizabeth Sawden (née Smith), abode Sewerby, father Labourer (PE 153/11 p.111 #883)."
         }
       ],
       "sources": [
@@ -3525,10 +3532,16 @@ window.FAMILY_DATA = {
           "title": "Bridlington Priory Marriage Register (18 Nov 1857)",
           "status": "Verified",
           "citation": "East Riding Archives E-PE153-28 p.143 · Rachel Sawden, dau of George Sawden, Labourer"
+        },
+        {
+          "title": "Bridlington St Mary Baptism Register",
+          "status": "Verified",
+          "citation": "East Riding Archives PE 153/11 p.111 #883 (3 Apr 1836) — Rachel Sawden, parents George & Elizabeth Sawden of Sewerby, Labourer"
         }
       ],
       "side": "nathan",
-      "fatherId": "p_george_sawden_1807"
+      "fatherId": "p_george_sawden_1807",
+      "motherId": "p_elizabeth_smith_sawden"
     },
     {
       "id": "p_john_moore",
@@ -22117,9 +22130,9 @@ window.FAMILY_DATA = {
       "branch": "wilson",
       "side": "nathan",
       "relationToRoot": "Paternal 5× Great-Grandfather",
-      "lifespan": "c.1781 – aft. 1853",
-      "primaryPlace": "Nunburnholme & Barmby on the Moor, East Riding of Yorkshire",
-      "occupation": "Agricultural Labourer",
+      "lifespan": "c.1779 – May 1853",
+      "primaryPlace": "Bishop Wilton, Nunburnholme & Barmby on the Moor, East Riding of Yorkshire",
+      "occupation": "Agricultural Labourer (1841) · Formerly Farmer (1851)",
       "fatherId": null,
       "motherId": null,
       "marriages": [
@@ -22132,22 +22145,29 @@ window.FAMILY_DATA = {
       "residences": [
         "Nunburnholme, East Riding of Yorkshire (1841 Census)"
       ],
-      "bio": "True verified father of Ann Frear (wife of schoolmaster Thomas Brooks), established by the original 28 April 1853 marriage register of Barmby on the Moor (PR B M/7 p.31), which explicitly names Ann's father as Thomas Frear — correcting an earlier 1841 census hypothesis involving another Nunburnholme villager. On the 1841 Census of Nunburnholme (HO107/1219/16 f.3 p.1), Thomas Frear (aged 60, born c.1781 in Yorkshire) was recorded with wife Hannah Frear (45) and 15-year-old daughter Anne.",
-      "researchNotes": "Original church marriage entry (Barmby on the Moor, 28 Apr 1853, PR B M/7 p.31) conclusively locks Thomas Frear as Ann Frear's father and pairs with 1841 Nunburnholme HO107/1219/16 f.3 p.1 (Thomas 60, Hannah 45, Anne 15).",
+      "bio": "True verified father of Ann Frear (wife of schoolmaster Thomas Brooks), established by the original 28 April 1853 marriage register of Barmby on the Moor (PR B M/7 p.31) — correcting an earlier hypothesis involving another Nunburnholme villager. Born in Bishop Wilton around 1779, Thomas lived in Nunburnholme in 1841 with wife Hannah and daughter Anne (HO107/1219/16 f.3 p.1). By the 1851 Census he was a 71-year-old widower ('Formerly farmer', born Bishop Wilton) living at Barmby on the Moor with unmarried daughter Anne (26, housekeeper, born Nunburnholme) (HO107/2357 f.234 p.12). Poignantly, just one week after Ann's 28 April 1853 Barmby on the Moor wedding, Thomas was carried back to Nunburnholme and buried on 5 May 1853 aged 74 (original register explicitly recording abode 'Barmby Moor', PR N K 30 p.20).",
+      "researchNotes": "Verified Corrections Lock intact: Ann Frear = daughter of Thomas & Hannah Frear (NEVER Francis & Isabella; visual check of Nunburnholme PR 4 1823–1828 confirms Ann's baptism was never entered there). Cold-Skeptic Audit (31 Dec 2026): 1851 Barmby Moor census & 5 May 1853 Nunburnholme burial ('Abode: Barmby Moor', 0 other Thomas Frears in 1851 Nunburnholme) are PROVEN. Held on HOLD (not attached): Bishop Wilton baptism 20 Jul 1777 (PR B/W 3 p.6, parents William & Ann Frear — needs full 1774–1783 Bishop Wilton sweep) and Hannah Freer burial 28 Mar 1848 Nunburnholme (PR N K 30 p.17 #131, age 57, Abode 'Pocklington'). Explicitly REJECTED: 18 Apr 1819 York St Margaret marriage of Thomas Frear of Wetwang & Hannah Bell.",
       "events": [
         {
-          "year": "1781",
-          "date": "c.1781",
+          "year": "1779",
+          "date": "c. 1779",
           "type": "Birth",
-          "place": "Yorkshire",
-          "detail": "Aged 60 (rounded to 5) on the 1841 Nunburnholme Census."
+          "place": "Bishop Wilton, East Riding of Yorkshire",
+          "detail": "Born in Bishop Wilton (aged 71 on 30 Mar 1851 Census and aged 74 at burial on 5 May 1853)."
         },
         {
           "year": "1841",
           "date": "6 Jun 1841",
           "type": "Census",
           "place": "Nunburnholme, East Riding of Yorkshire",
-          "detail": "Enumerated aged 60 with wife Hannah Frear (45) and daughter Anne (15) (HO107/1219/16 f.3 p.1)."
+          "detail": "Enumerated aged 60 (rounded) with wife Hannah Frear (45) and daughter Anne (15) (HO107/1219/16 f.3 p.1)."
+        },
+        {
+          "year": "1851",
+          "date": "30 Mar 1851",
+          "type": "Census",
+          "place": "Barmby on the Moor, Pocklington, East Riding of Yorkshire",
+          "detail": "Head, Widower, aged 71, Formerly farmer, born Bishop Wilton, with unmarried daughter Anne Frear (26, Housekeeper, born Nunburnholme) (HO107/2357 f.234 p.12)."
         },
         {
           "year": "1853",
@@ -22155,6 +22175,13 @@ window.FAMILY_DATA = {
           "type": "Marriage of Child",
           "place": "Barmby on the Moor, East Riding of Yorkshire",
           "detail": "Named as father of bride Ann Frear on her marriage to Thomas Brooks (PR B M/7 p.31)."
+        },
+        {
+          "year": "1853",
+          "date": "5 May 1853",
+          "type": "Burial",
+          "place": "Nunburnholme, East Riding of Yorkshire",
+          "detail": "Buried aged 74 (original register PR N K 30 p.20 explicitly states Abode: 'Barmby Moor'), just seven days after Ann's wedding."
         }
       ],
       "sources": [
@@ -22167,6 +22194,11 @@ window.FAMILY_DATA = {
           "title": "1841 England Census — Nunburnholme",
           "status": "Verified",
           "citation": "TNA HO107/1219/16 f.3 p.1 · Thomas Frear (60), Hannah Frear (45), Anne Frear (15)"
+        },
+        {
+          "title": "1851 Barmby Moor Census & 1853 Nunburnholme Burial Register",
+          "status": "Verified",
+          "citation": "TNA HO107/2357 f.234 p.12 sch.57 (1851 Barmby Moor: Thomas Frear 71, Widower, Formerly farmer, b. Bishop Wilton); Borthwick PR N K 30 p.20 (5 May 1853: Thomas Frear, Abode Barmby Moor, age 74)"
         }
       ]
     },
@@ -22307,7 +22339,7 @@ window.FAMILY_DATA = {
       "branch": "wilson",
       "side": "nathan",
       "relationToRoot": "Paternal 5× Great-Grandfather",
-      "lifespan": "c.1782 – 1831",
+      "lifespan": "c.1782 – Sep 1831",
       "primaryPlace": "Nunburnholme, East Riding of Yorkshire",
       "occupation": "Yeoman Farmer (PCY Will Proved Jan 1833)",
       "fatherId": null,
@@ -22344,10 +22376,10 @@ window.FAMILY_DATA = {
         },
         {
           "year": "1831",
-          "date": "1831 (Will proved Jan 1833)",
+          "date": "28 Sep 1831",
           "type": "Burial",
           "place": "Nunburnholme, East Riding of Yorkshire",
-          "detail": "Buried aged 49; PCY Will proved January 1833 (Vol. 187 f.3)."
+          "detail": "Buried aged 49 at Nunburnholme (Borthwick BT 1600–1855); PCY Will proved January 1833 (Vol. 187 f.3)."
         }
       ],
       "sources": [
@@ -22365,8 +22397,14 @@ window.FAMILY_DATA = {
           "title": "Prerogative Court of York (PCY) Will Index (Jan 1833)",
           "status": "Verified",
           "citation": "Borthwick Institute PCY Vol. 187 f.3 · Will of Thomas Brigham of Nunburnholme (bur. 1831 age 49)"
+        },
+        {
+          "title": "Nunburnholme Burial Register & York Probate Index",
+          "status": "Verified",
+          "citation": "Yorkshire Burials Borthwick BT (28 Sep 1831, Thomas Brigham age 49); Prerogative Court of York Probate Index Jan 1833 Vol. 187 f.3 (1830111834040036.tif/19)"
         }
-      ]
+      ],
+      "researchNotes": "Findmypast & Cold-Skeptic Audit (31 Dec 2026): Exact burial locked to 28 Sep 1831 (age 49). Candidate baptism 'Thomas son of John Brigham' (1783, Nunburnholme PR NUM 1 p.37, image 007569068/00150) is held on HOLD — given churchwarden Richard Brigham signing the 1808 marriage BT and Thomas's own eldest surviving son Richard (b. c.1813), reading Thomas's Jan 1833 PCY Will (Vol. 187 f.3) is needed to settle his parentage beyond doubt."
     },
     {
       "id": "p_elizabeth_revis",
@@ -22376,11 +22414,11 @@ window.FAMILY_DATA = {
       "branch": "wilson",
       "side": "nathan",
       "relationToRoot": "Paternal 5× Great-Grandmother",
-      "lifespan": "c.1787 – aft. 1851",
+      "lifespan": "1780 – Feb 1866",
       "primaryPlace": "Menethorpe & Nunburnholme, Yorkshire",
-      "occupation": "Farmer of 347 Acres Employing 5 Labourers (1851)",
-      "fatherId": null,
-      "motherId": null,
+      "occupation": "Farmer of 347 Acres (1851) & 130 Acres (1861)",
+      "fatherId": "p_leonard_revis",
+      "motherId": "p_elizabeth_revis_sr",
       "marriages": [
         {
           "spouseId": "p_thomas_brigham_1782",
@@ -22388,28 +22426,49 @@ window.FAMILY_DATA = {
           "place": "Nunburnholme, East Riding of Yorkshire"
         }
       ],
-      "bio": "Formidable widowed Yorkshire Wolds farmer. Born in Menethorpe near Malton around 1787, Elizabeth Revis married Nunburnholme yeoman Thomas Brigham on 29 December 1808. Left a widow in 1831 when Thomas died aged 49, she carried on the Wolds farm in her own right: on the 1851 Census of Nunburnholme (HO107/2357 f.403 p.9), 64-year-old widow Elizabeth Brigham was farming an impressive 347 acres and employing five labourers.",
+      "bio": "Formidable widowed Yorkshire Wolds farmer, baptised at Westow on 24 September 1780 as 'Elizabeth daughter of Leonard Revis of Mennethorp Farmer by Elizabeth his wife' (PR WES/4 p.13). Married Nunburnholme yeoman Thomas Brigham on 29 December 1808, naming one of her sons Leonard Brigham (b. c.1821) after her father. Left a widow when Thomas died in September 1831 aged 49, she carried on the Wolds farm in her own right for decades — farming 347 acres employing five labourers in 1851 (HO107/2357 f.403 p.9) and still farming 130 acres on East Street, Nunburnholme in 1861 alongside sons Richard (48) and Bernard (40) (RG09/3560 f.77 p.6). She died in February 1866 and was buried at Nunburnholme on 28 February 1866 aged 85 (PR N K 30 p.29; GRO Pocklington Q1 1866 Vol 9d p.61).",
       "events": [
         {
-          "year": "1787",
-          "date": "c.1787",
-          "type": "Birth",
-          "place": "Menethorpe, East Riding of Yorkshire",
-          "detail": "Aged 64, born Menethorpe, on 1851 Nunburnholme Census."
+          "year": "1780",
+          "date": "24 Sep 1780",
+          "type": "Baptism",
+          "place": "Westow (Menethorpe), East Riding of Yorkshire",
+          "detail": "Original Dade baptism: 'Elizabeth daughter of Leonard Revis of Mennethorp Farmer by Elizabeth his wife' (PR WES/4 p.13)."
         },
         {
           "year": "1808",
           "date": "29 Dec 1808",
           "type": "Marriage",
           "place": "Nunburnholme, East Riding of Yorkshire",
-          "detail": "Married Thomas Brigham."
+          "detail": "Married Thomas Brigham by Banns (Borthwick BT 007588402/00154)."
+        },
+        {
+          "year": "1841",
+          "date": "6 Jun 1841",
+          "type": "Census",
+          "place": "Nunburnholme, East Riding of Yorkshire",
+          "detail": "Widow (age 50 rounded), with son Leonard Brigham (20) (HO107/1219/16 f.5 p.5)."
         },
         {
           "year": "1851",
           "date": "30 Mar 1851",
           "type": "Census",
           "place": "Nunburnholme, East Riding of Yorkshire",
-          "detail": "Widow, age 64, Farmer of 347 acres employing 5 labourers (HO107/2357 f.403 p.9)."
+          "detail": "Widow, age 64 (understated), born Menethorpe, Farmer of 347 acres employing 5 labourers (HO107/2357 f.403 p.9)."
+        },
+        {
+          "year": "1861",
+          "date": "7 Apr 1861",
+          "type": "Census",
+          "place": "East Street, Nunburnholme, East Riding of Yorkshire",
+          "detail": "Widow, age 76, born Menethorpe, Farmer of 130 acres employing 2 men & 1 boy, with sons Richard (48) & Bernard (40) (RG09/3560 f.77 p.6)."
+        },
+        {
+          "year": "1866",
+          "date": "28 Feb 1866",
+          "type": "Burial",
+          "place": "Nunburnholme, East Riding of Yorkshire",
+          "detail": "Buried aged 85 (exact match to Sep 1780 baptism; PR N K 30 p.29; GRO Deaths Q1 1866 Pocklington Vol 9d p.61)."
         }
       ],
       "sources": [
@@ -22422,6 +22481,11 @@ window.FAMILY_DATA = {
           "title": "Yorkshire Marriages — Nunburnholme BT (29 Dec 1808)",
           "status": "Verified",
           "citation": "GBPRS/YORKSHIRE/007588402/00154 · Thomas Brigham & Elizabeth Revis"
+        },
+        {
+          "title": "Westow Dade Baptism, 1861 Census & 1866 Burial/GRO Death",
+          "status": "Verified",
+          "citation": "PR WES/4 p.13 (24 Sep 1780); Westow PR sweep 1780–97 (0 infant burials, 0 second Elizabeth Revis); RG09/3560 f.77 p.6 (1861); PR N K 30 p.29 (28 Feb 1866, age 85) & GRO Q1 1866 Pocklington 9D/61"
         }
       ]
     },
@@ -22582,7 +22646,7 @@ window.FAMILY_DATA = {
       "primaryPlace": "Beverley & High Street, Bridlington, East Riding of Yorkshire",
       "occupation": "Druggist (1857) & Retired Grocer (1851)",
       "fatherId": "p_john_fletcher_beverley",
-      "motherId": null,
+      "motherId": "p_rebecca_hall_fletcher",
       "marriages": [
         {
           "spouseId": "p_dorothy_preston",
@@ -22640,6 +22704,37 @@ window.FAMILY_DATA = {
           "title": "1841 & 1851 England Censuses — High Street, Bridlington",
           "status": "Verified",
           "citation": "TNA HO107/1213/5 f.35A p.23 & HO107/2367 f.88 p.17"
+        },
+        {
+          "title": "Beverley St Mary Original Baptism Register",
+          "status": "Verified",
+          "citation": "East Riding Archives PE1/6 p.130 (1 Jul 1791) — '1. Peter Son of John Fletcher, Innkeeper'"
+        }
+      ],
+      "siblingNotes": [
+        {
+          "name": "Ann Fletcher",
+          "detail": "bap. 22 Sep 1785, St Mary, Beverley (PE1/6 — father '...n Fletcher, Innkee[per]', exactly 9 months after parents' wedding)"
+        },
+        {
+          "name": "John Fletcher",
+          "detail": "bap. Sep 1786, St Mary, Beverley (PE1/6)"
+        },
+        {
+          "name": "James Fletcher",
+          "detail": "bap. 1787, St Mary, Beverley (PE1/6)"
+        },
+        {
+          "name": "Thomas Fletcher",
+          "detail": "bap. 1787, St Mary, Beverley (PE1/6)"
+        },
+        {
+          "name": "Mary Fletcher",
+          "detail": "bap. 13 Jan 1789, St Mary, Beverley (PE1/6)"
+        },
+        {
+          "name": "Margaret Fletcher",
+          "detail": "bap. 22 Jan 1790, St Mary, Beverley (PE1/6 p.124)"
         }
       ]
     },
@@ -22651,9 +22746,9 @@ window.FAMILY_DATA = {
       "branch": "wilson",
       "side": "nathan",
       "relationToRoot": "Paternal 5× Great-Grandmother",
-      "lifespan": "1793 – aft. 1851",
+      "lifespan": "1793 – Mar 1874",
       "primaryPlace": "High Street, Bridlington, East Riding of Yorkshire",
-      "occupation": "Hair Cutter (1851 Census)",
+      "occupation": "Hair Cutter (1851) · Blacking Manufacturer (1861) · Hair Dresser (1871)",
       "fatherId": "p_william_preston",
       "motherId": null,
       "marriages": [
@@ -22685,6 +22780,27 @@ window.FAMILY_DATA = {
           "type": "Census",
           "place": "High Street, Bridlington",
           "detail": "Aged 58, Hair Cutter, born Bridlington (HO107/2367 f.88 p.17)."
+        },
+        {
+          "year": "1861",
+          "date": "7 Apr 1861",
+          "type": "Census",
+          "place": "High Street, Bridlington, East Riding of Yorkshire",
+          "detail": "Widow, Blacking manufacturer (age recorded 72, overstated), b. Bridlington, with unmarried son Thomas (45, brick maker) and grandsons George (11) & Preston Fletcher (5) (RG09/3612 f.24 p.20)."
+        },
+        {
+          "year": "1871",
+          "date": "2 Apr 1871",
+          "type": "Census",
+          "place": "High Street (Fletchers Yard), Bridlington, East Riding of Yorkshire",
+          "detail": "Head, Hair dresser (age recorded 85, overstated), b. Bridlington, with grandson Preston Fletcher (15) (RG10/4811 f.25 p.21)."
+        },
+        {
+          "year": "1874",
+          "date": "18 Mar 1874",
+          "type": "Burial",
+          "place": "Bridlington, East Riding of Yorkshire",
+          "detail": "Buried aged 80 (E-PE153-40 p.261; GRO Deaths Q1 1874 Bridlington Vol 9d p.207 — calc. b. 1793/94, matching 6 Aug 1793 baptism)."
         }
       ],
       "sources": [
@@ -22697,8 +22813,14 @@ window.FAMILY_DATA = {
           "title": "1851 England Census — High Street, Bridlington",
           "status": "Verified",
           "citation": "TNA HO107/2367 f.88 p.17 · Dorothy Fletcher (58, Hair Cutter, b. Bridlington)"
+        },
+        {
+          "title": "1861–1871 Bridlington Censuses & 1874 Death/Burial",
+          "status": "Verified",
+          "citation": "TNA RG09/3612 f.24 p.20; RG10/4811 f.25 p.21; GRO Deaths Q1 1874 Bridlington 9D/207 (age 80); Bridlington Burial E-PE153-40 p.261 (18 Mar 1874, age 80)"
         }
-      ]
+      ],
+      "researchNotes": "Findmypast & Cold-Skeptic Audit (31 Dec 2026): Confirmed 6 Aug 1793 Bridlington baptism (PE 153/7 p.48: 'Dorothy Daur of William Preston') = Dorothy Fletcher buried 18 Mar 1874 aged 80 (0 infant burials 1793–1800 and 0 second Dorothy Preston baptisms 1794–1800; the Aug 1815 'Minor' note was a clerical/age quirk). Mother intentionally left blank due to an unresolved same-name deadlock between two Bridlington St Mary William Preston marriages: Elizabeth Cook (25 Feb 1779, PE 153/22, with 0 burial 1779–1785) and Sarah Mainprise (4 Aug 1784, PE 153/23 p.59)."
     },
     {
       "id": "p_john_fletcher_beverley",
@@ -22708,13 +22830,19 @@ window.FAMILY_DATA = {
       "branch": "wilson",
       "side": "nathan",
       "relationToRoot": "Paternal 6× Great-Grandfather",
-      "lifespan": "fl. 1791",
-      "primaryPlace": "Beverley, East Riding of Yorkshire",
-      "occupation": "",
+      "lifespan": "c.1745 – 1793",
+      "primaryPlace": "Beverley (St Mary & St John), East Riding of Yorkshire",
+      "occupation": "Innkeeper (St Mary's, Beverley)",
       "fatherId": null,
       "motherId": null,
-      "marriages": [],
-      "bio": "Beverley resident named as father of Peter Fletcher at Peter's 1 July 1791 baptism at St Mary's Church, Beverley — earliest verified patriarch of the Fletcher line behind Bridlington's 'Joseph Fletcher & Sons'.",
+      "marriages": [
+        {
+          "spouseId": "p_rebecca_hall_fletcher",
+          "date": "23 Dec 1784",
+          "place": "St John's Church, Beverley, East Riding of Yorkshire (by Licence)"
+        }
+      ],
+      "bio": "Georgian innkeeper of St Mary's parish, Beverley — earliest verified patriarch of the Fletcher line behind Bridlington's 'Joseph Fletcher & Sons'. Married Rebecca Hall of St Mary's, Beverley by Licence from Dr Drake at St John's Church, Beverley on 23 December 1784 (PE129/16 p.242 #685). Between September 1785 and July 1791 they baptised seven children at St Mary's, Beverley — Ann (1785), John (1786), James and Thomas (1787), Mary (1789), Margaret (1790), and youngest son Peter Fletcher (1 July 1791, recorded verbatim 'Peter Son of John Fletcher, Innkeeper'). John died less than two years later and was buried at St Mary's, Beverley in April/May 1793 aged 48 (leaving widow Rebecca to raise the young family until her own burial in June 1799 aged 43).",
       "events": [
         {
           "year": "1791",
@@ -22722,6 +22850,27 @@ window.FAMILY_DATA = {
           "type": "Baptism of Child",
           "place": "St Mary's Church, Beverley",
           "detail": "Baptism of son Peter Fletcher."
+        },
+        {
+          "year": "1745",
+          "date": "c. 1745",
+          "type": "Birth",
+          "place": "Yorkshire",
+          "detail": "Calculated from age 48 at burial at St Mary's, Beverley in Apr/May 1793."
+        },
+        {
+          "year": "1784",
+          "date": "23 Dec 1784",
+          "type": "Marriage",
+          "place": "St John's Church, Beverley, East Riding of Yorkshire",
+          "detail": "John Fletcher (of St John's, Beverley) married Rebecca Hall (of St Mary's, Beverley) by Licence from Dr Drake; witnesses Margaret Medgley & Jane Hodgson (PE129/16 p.242 #685)."
+        },
+        {
+          "year": "1793",
+          "date": "16 Apr / May 1793",
+          "type": "Burial",
+          "place": "St Mary's Church, Beverley, East Riding of Yorkshire",
+          "detail": "Buried aged 48 (16 Apr 1793 Borthwick BT / May 1793 PR PE1/6)."
         }
       ],
       "sources": [
@@ -22729,6 +22878,11 @@ window.FAMILY_DATA = {
           "title": "Beverley St Mary Baptism Register (1 Jul 1791)",
           "status": "Verified",
           "citation": "Yorkshire Baptisms · Peter Fletcher, father John Fletcher"
+        },
+        {
+          "title": "Beverley St Mary Baptism & Burial Registers",
+          "status": "Verified",
+          "citation": "East Riding Archives PE1/6 p.130 (1 Jul 1791: '1. Peter Son of John Fletcher, Innkeeper'); PE1/6 & Borthwick BT (16 Apr / May 1793 burial age 48); PE129/16 p.242 #685 (23 Dec 1784 marriage)"
         }
       ]
     },
@@ -22784,7 +22938,13 @@ window.FAMILY_DATA = {
       "occupation": "Agricultural Labourer",
       "fatherId": "p_george_sawden_1763",
       "motherId": "p_rachel_sawden_1761",
-      "marriages": [],
+      "marriages": [
+        {
+          "spouseId": "p_elizabeth_smith_sawden",
+          "date": "11 Jan 1823",
+          "place": "St Mary's Church, Bridlington, East Riding of Yorkshire"
+        }
+      ],
       "residences": [
         "High Street, Sewerby, East Riding of Yorkshire (1841 & 1851 Censuses)"
       ],
@@ -22810,6 +22970,13 @@ window.FAMILY_DATA = {
           "type": "Census",
           "place": "High Street, Sewerby",
           "detail": "Widower, age 44, Ag Lab, born Bridlington (HO107/2367 f.279 p.11)."
+        },
+        {
+          "year": "1823",
+          "date": "11 Jan 1823",
+          "type": "Marriage",
+          "place": "St Mary's Church, Bridlington, East Riding of Yorkshire",
+          "detail": "Married Elizabeth Smith by Banns; both signed; witnesses John Smith & R. Thompson (Borthwick BT p.116 #340)."
         }
       ],
       "sources": [
@@ -22822,8 +22989,14 @@ window.FAMILY_DATA = {
           "title": "1841 & 1851 England Censuses — High Street, Sewerby",
           "status": "Verified",
           "citation": "TNA HO107/1213/12 f.5 p.4 & HO107/2367 f.279 p.11"
+        },
+        {
+          "title": "Bridlington St Mary Marriage & 1838 GRO MMN",
+          "status": "Verified",
+          "citation": "Borthwick BT p.116 #340 (11 Jan 1823, George Sawden & Elizabeth Smith); GRO Births Q3 1838 Bridlington 23/17 (son George Sawden, MMN Smith)"
         }
-      ]
+      ],
+      "researchNotes": "Findmypast & Cold-Skeptic Audit (31 Dec 2026): Wife Elizabeth Smith (m. 11 Jan 1823) is PROVEN via son George's Q3 1838 GRO birth (MMN Smith). Candidate baptism 13 Sep 1798 Bridlington St Mary (PE 153/7 p.70 & BT: 'George Son of George Sawden' — no mother named) and 1861 Sewerby Cottage Shepherd (age 60, b. Thwing) remain HOLD pending reconciliation with the handwritten age '44' on the 1851 Sewerby image (HO107/2367 f.279 p.11)."
     },
     {
       "id": "p_george_sawden_1763",
@@ -22846,7 +23019,7 @@ window.FAMILY_DATA = {
         }
       ],
       "bio": "Patriarch of the Sewerby Sawden household, born around 1763 during the early reign of King George III. Recorded aged 78 alongside 80-year-old Rachel Sawden (born c.1761) and younger George Sawden in the High Street, Sewerby household on the 1841 Census (HO107/1213/12 f.5 p.4).",
-      "researchNotes": "Parentage inferred from co-residence in the 1841 High Street Sewerby household (HO107/1213/12 f.5 p.4) and the exact transmission of both given names (George and Rachel) to the next two generations; pre-1812 Bridlington/Sewerby baptisms will confirm exact baptism date.",
+      "researchNotes": "Parentage inferred from co-residence in the 1841 High Street Sewerby household (HO107/1213/12 f.5 p.4) and the exact transmission of both given names (George and Rachel) to the next two generations; pre-1812 Bridlington/Sewerby baptisms will confirm exact baptism date. Findmypast & Cold-Skeptic Audit (31 Dec 2026): Promising HOLD leads (not attached yet) — George Sawden (of Kirby Grindalythe) & Rachel Jackson (of Slingsby, bap. 1761 dau. of William & Mary Jackson), m. 29 Mar 1785 Slingsby (Borthwick BT 007588000/00132), with migratory children across Slingsby (1786–88), Bridlington (1790–98), and Thwing (1801–09), plus post-1841 Hornsea burials of Rachel (22 Apr 1842 age 80, PE30/18 p.56) and George (28 Aug 1845 age 81, BT p.65–66). Requires Slingsby exit check, original 1785 PR witnesses, and 1841 Hornsea census check to prove.",
       "events": [
         {
           "year": "1763",
@@ -22998,6 +23171,16 @@ window.FAMILY_DATA = {
           "status": "Verified",
           "citation": "Filey Baptisms (13 Apr 1806), Marriages (29 Oct 1833 p.49) & Filey BT p.103 (26 Jun 1834)"
         }
+      ],
+      "siblingNotes": [
+        {
+          "name": "Rachel Hotham",
+          "detail": "bap. 18 Mar 1804, Filey (PE 142/4, parents William & Mary Hotham)"
+        },
+        {
+          "name": "William Hotham",
+          "detail": "bap. 26 May 1807, Filey (PE 142/4 p.11, parents William & Mary Hotham)"
+        }
       ]
     },
     {
@@ -23084,7 +23267,7 @@ window.FAMILY_DATA = {
       "branch": "wilson",
       "side": "nathan",
       "relationToRoot": "Paternal 6× Great-Grandfather",
-      "lifespan": "fl. 1806",
+      "lifespan": "c.1777 – aft. 1807",
       "primaryPlace": "Filey, North Yorkshire",
       "occupation": "",
       "fatherId": null,
@@ -23092,11 +23275,11 @@ window.FAMILY_DATA = {
       "marriages": [
         {
           "spouseId": "p_mary_hotham",
-          "date": "bef. Apr 1806",
-          "place": "Filey, North Yorkshire"
+          "date": "13 Nov 1802",
+          "place": "Filey, North Yorkshire (by Licence dated 10 Nov 1802)"
         }
       ],
-      "bio": "Filey patriarch of the Hotham line — father of Nancy Hotham (baptised 13 April 1806 at Filey, parents William & Mary Hotham).",
+      "bio": "Filey patriarch of the Hotham line. On 10 November 1802 he obtained an Archbishop of York Marriage Licence (recorded aged 25, of Filey — born c.1777) to marry fellow Filey resident Mary Skelton (aged 21, born c.1781), wedding at Filey three days later on 13 November 1802 (PE 142/11 p.16, witnesses James Chew and Mark Baxter). A complete 1785–1815 Filey parish sweep confirms William and Mary were the sole Hotham couple in Filey, baptising three children: Rachel (18 March 1804), Nancy (13 April 1806), and William (26 May 1807).",
       "events": [
         {
           "year": "1806",
@@ -23104,6 +23287,20 @@ window.FAMILY_DATA = {
           "type": "Baptism of Child",
           "place": "Filey, North Yorkshire",
           "detail": "Baptism of daughter Nancy Hotham."
+        },
+        {
+          "year": "1777",
+          "date": "c. 1777",
+          "type": "Birth",
+          "place": "Yorkshire",
+          "detail": "Calculated from age 25 on the 10 November 1802 Archbishop of York Marriage Licence."
+        },
+        {
+          "year": "1802",
+          "date": "13 Nov 1802",
+          "type": "Marriage",
+          "place": "Filey, North Yorkshire",
+          "detail": "William Hotham (Bachelor, age 25, of Filey) married Mary Skelton (Spinster, age 21, of Filey) by Licence (dated 10 Nov 1802); witnesses James Chew & Mark Baxter (PE 142/11 p.16)."
         }
       ],
       "sources": [
@@ -23111,18 +23308,23 @@ window.FAMILY_DATA = {
           "title": "Filey Parish Baptism Register (13 Apr 1806)",
           "status": "Verified",
           "citation": "Yorkshire Baptisms · Nancy Hotham, parents William & Mary Hotham"
+        },
+        {
+          "title": "Archbishop of York Marriage Licences & Filey Marriage PR",
+          "status": "Verified",
+          "citation": "Borthwick Marriage Licences Index p.149 seq.12 (10 Nov 1802: William Hotham 25 & Mary Skelton 21, both of Filey); East Riding Archives PE 142/11 p.16 (13 Nov 1802) & PE 142/4"
         }
       ]
     },
     {
       "id": "p_mary_hotham",
-      "name": "Mary Hotham",
+      "name": "Mary Hotham (née Skelton)",
       "sex": "F",
       "generation": 9,
       "branch": "wilson",
       "side": "nathan",
       "relationToRoot": "Paternal 6× Great-Grandmother",
-      "lifespan": "fl. 1806",
+      "lifespan": "c.1781 – aft. 1807",
       "primaryPlace": "Filey, North Yorkshire",
       "occupation": "",
       "fatherId": null,
@@ -23130,11 +23332,11 @@ window.FAMILY_DATA = {
       "marriages": [
         {
           "spouseId": "p_william_hotham",
-          "date": "bef. Apr 1806",
-          "place": "Filey, North Yorkshire"
+          "date": "13 Nov 1802",
+          "place": "Filey, North Yorkshire (by Licence dated 10 Nov 1802)"
         }
       ],
-      "bio": "Mother of Filey's Nancy Hotham (baptised 13 April 1806, parents William & Mary Hotham).",
+      "bio": "Born around 1781 (aged 21 on her 10 November 1802 Archbishop of York Marriage Licence, resident of Filey), Mary Skelton married William Hotham of Filey by Licence on 13 November 1802 (PE 142/11 p.16, witnesses James Chew and Mark Baxter). Together they were the sole Hotham couple in Filey across 1785–1815, baptising Rachel (1804), Nancy (1806), and William (1807) at Filey.",
       "events": [
         {
           "year": "1806",
@@ -23142,6 +23344,20 @@ window.FAMILY_DATA = {
           "type": "Baptism of Child",
           "place": "Filey, North Yorkshire",
           "detail": "Baptism of daughter Nancy Hotham."
+        },
+        {
+          "year": "1781",
+          "date": "c. 1781",
+          "type": "Birth",
+          "place": "Yorkshire",
+          "detail": "Calculated from age 21 on the 10 November 1802 Archbishop of York Marriage Licence."
+        },
+        {
+          "year": "1802",
+          "date": "13 Nov 1802",
+          "type": "Marriage",
+          "place": "Filey, North Yorkshire",
+          "detail": "Mary Skelton (Spinster, age 21, of Filey) married William Hotham (Bachelor, age 25, of Filey) by Licence; witnesses James Chew & Mark Baxter (PE 142/11 p.16)."
         }
       ],
       "sources": [
@@ -23149,8 +23365,15 @@ window.FAMILY_DATA = {
           "title": "Filey Parish Baptism Register (13 Apr 1806)",
           "status": "Verified",
           "citation": "Yorkshire Baptisms · Nancy Hotham, parents William & Mary Hotham"
+        },
+        {
+          "title": "Archbishop of York Marriage Licences & Filey Marriage PR",
+          "status": "Verified",
+          "citation": "Borthwick Marriage Licences Index p.149 seq.12 (10 Nov 1802: William Hotham 25 & Mary Skelton 21, both of Filey); East Riding Archives PE 142/11 p.16 (13 Nov 1802)"
         }
-      ]
+      ],
+      "shortName": "Mary Skelton",
+      "researchNotes": "Cold-Skeptic Audited PROVEN (31 Dec 2026): 10 Nov 1802 Licence & 30-year Filey sweep (1785–1815) confirm Mary Skelton as Nancy Hotham's mother. A Filey burial of 'Mary Hotham' on 27 Apr 1810 (PE 142/4) omits age and relationship and is therefore held out of proven death dates pending corroboration."
     },
     {
       "id": "p_herbert_charles_thomas",
@@ -25829,6 +26052,214 @@ window.FAMILY_DATA = {
           "citation": "Pembrokeshire Marriages p. 87 (23 Aug 1791) & original scan GBPRS/WAL/4234772/00075 (16 May 1795)"
         }
       ]
+    },
+    {
+      "id": "p_elizabeth_smith_sawden",
+      "name": "Elizabeth Sawden (née Smith)",
+      "shortName": "Elizabeth Smith",
+      "sex": "F",
+      "generation": 8,
+      "branch": "wilson",
+      "side": "nathan",
+      "relationToRoot": "Paternal 5× Great-Grandmother",
+      "lifespan": "m. 1823 – bef. 1851",
+      "primaryPlace": "Sewerby & Bridlington, East Riding of Yorkshire",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_george_sawden_1807",
+          "date": "11 Jan 1823",
+          "place": "St Mary's Church, Bridlington, East Riding of Yorkshire"
+        }
+      ],
+      "bio": "Married George Sawden of Bridlington by Banns at St Mary's Church, Bridlington on 11 January 1823 (both signing their own names, witnessed by John Smith and R. Thompson). Mother of Rachel Sawden (baptised 3 April 1836 at Bridlington St Mary, abode Sewerby) and youngest son George Sawden (registered Q3 1838 in Bridlington with mother's maiden name Smith), alongside older Sewerby children Elizabeth, Ann, John, Charlotte, and Aaron. Absent from the 1841 High Street, Sewerby household and definitely deceased before the 1851 Census (when George was recorded as a widower).",
+      "events": [
+        {
+          "year": "1823",
+          "date": "11 Jan 1823",
+          "type": "Marriage",
+          "place": "St Mary's Church, Bridlington, East Riding of Yorkshire",
+          "detail": "Elizabeth Smith (Spinster, of Bridlington) married George Sawden (Bachelor, of Bridlington) by Banns; both signed; witnesses John Smith & R. Thompson (Borthwick BT p.116 #340)."
+        },
+        {
+          "year": "1836",
+          "date": "3 Apr 1836",
+          "type": "Child Baptised",
+          "place": "St Mary's Church, Bridlington, East Riding of Yorkshire",
+          "detail": "Daughter Rachel Sawden baptised to George & Elizabeth Sawden, abode Sewerby, father Labourer (PE 153/11 p.111 #883)."
+        },
+        {
+          "year": "1838",
+          "date": "Q3 (Jul–Sep) 1838",
+          "type": "Child Born",
+          "place": "Bridlington, East Riding of Yorkshire",
+          "detail": "Youngest son George Sawden registered with confirmed mother's maiden name Smith (GRO Births Q3 1838 Bridlington Vol 23 p.17)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bridlington St Mary Marriage Register (BT)",
+          "status": "Verified",
+          "citation": "Yorkshire Marriages (Borthwick BT p.116, Entry No. 340, 11 Jan 1823) — George Sawden & Elizabeth Smith, both of Bridlington, signed; wit. John Smith, R. Thompson"
+        },
+        {
+          "title": "Bridlington St Mary Baptism Register",
+          "status": "Verified",
+          "citation": "East Riding Archives PE 153/11 p.111 Entry No. 883 (3 Apr 1836) — Rachel, dau. of George & Elizabeth Sawden of Sewerby, Labourer"
+        },
+        {
+          "title": "England & Wales Birth Index (MMN Proof)",
+          "status": "Verified",
+          "citation": "GRO Births Q3 1838 · SAWDEN George (MMN: SMITH) · Bridlington · Vol 23, p.17 (0 Elizabeth Sawden burials in Bridlington 1823–1836)"
+        }
+      ],
+      "researchNotes": "Cold-Skeptic Audited PROVEN (31 Dec 2026): Civil registration of youngest brother George Sawden (Q3 1838 Bridlington 23/17, MMN Smith) + original 11 Jan 1823 Bridlington marriage BT + zero intervening Bridlington Elizabeth Sawden burials (1823–1836) conclusively prove Elizabeth Smith as Rachel Sawden's mother."
+    },
+    {
+      "id": "p_rebecca_hall_fletcher",
+      "name": "Rebecca Fletcher (née Hall)",
+      "shortName": "Rebecca Hall",
+      "sex": "F",
+      "generation": 9,
+      "branch": "wilson",
+      "side": "nathan",
+      "relationToRoot": "Paternal 6× Great-Grandmother",
+      "lifespan": "c.1756 – Jun 1799",
+      "primaryPlace": "Beverley (St Mary & St John), East Riding of Yorkshire",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_john_fletcher_beverley",
+          "date": "23 Dec 1784",
+          "place": "St John's Church (Beverley Minster), Beverley, East Riding of Yorkshire (by Licence)"
+        }
+      ],
+      "bio": "Of the parish of St Mary's, Beverley, Rebecca Hall married Beverley innkeeper John Fletcher by Licence (granted by Dr Drake) at St John's Church, Beverley on 23 December 1784, signing her own name alongside witnesses Margaret Medgley and Jane Hodgson. Exactly nine months later their eldest child Ann was baptised at St Mary's (22 September 1785), followed by John (1786), James and Thomas (1787), Mary (1789), Margaret (1790), and youngest son Peter Fletcher (1 July 1791). Widowed when John died in spring 1793 aged 48, Rebecca survived him by six years and was buried at St Mary's, Beverley on 3 June 1799 aged 43 ('Rebecca Fletcher Widow').",
+      "events": [
+        {
+          "year": "1756",
+          "date": "c. 1756",
+          "type": "Birth",
+          "place": "Yorkshire",
+          "detail": "Calculated from age 43 at burial at St Mary's, Beverley on 3 June 1799."
+        },
+        {
+          "year": "1784",
+          "date": "23 Dec 1784",
+          "type": "Marriage",
+          "place": "St John's Church, Beverley, East Riding of Yorkshire",
+          "detail": "Rebecca Hall (of St Mary's, Beverley) married John Fletcher (of St John's, Beverley) by Licence from Dr Drake; both signed; witnesses Margaret Medgley & Jane Hodgson (PE129/16 p.242 #685)."
+        },
+        {
+          "year": "1791",
+          "date": "1 Jul 1791",
+          "type": "Child Baptised",
+          "place": "St Mary's Church, Beverley, East Riding of Yorkshire",
+          "detail": "Youngest son Peter Fletcher baptised ('Peter Son of John Fletcher, Innkeeper', PE1/6 p.130)."
+        },
+        {
+          "year": "1799",
+          "date": "3 Jun 1799",
+          "type": "Burial",
+          "place": "St Mary's Church, Beverley, East Riding of Yorkshire",
+          "detail": "Buried as 'Rebecca Fletcher Widow', aged 43 (PE1/7 & Borthwick BT)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Beverley St John Marriage Register (Licence)",
+          "status": "Verified",
+          "citation": "East Riding Archives PE129/16 p.242 Entry No. 685 (23 Dec 1784) & Borthwick BT 007587939/00489 — John Fletcher (St John) & Rebecca Hall (St Mary) by Licence from Dr Drake; wit. Margaret Medgley, Jane Hodgson"
+        },
+        {
+          "title": "Beverley St Mary Burial Register",
+          "status": "Verified",
+          "citation": "East Riding Archives PE1/7 & Borthwick BT (3 Jun 1799) — 'Rebecca Fletcher Widow', aged 43 (0 competing wives of John Fletcher buried 1784–1815)"
+        }
+      ],
+      "researchNotes": "Cold-Skeptic Audited PROVEN (31 Dec 2026): Complete Beverley St Mary Fletcher sweep (1784–1815) proves all 7 children were baptised 1785–1791 starting exactly 9 months after the 23 Dec 1784 wedding, stopping dead before John's Apr/May 1793 burial (age 48), and ending with 'Rebecca Fletcher Widow' buried 3 Jun 1799 (age 43) with zero competing wife burials."
+    },
+    {
+      "id": "p_leonard_revis",
+      "name": "Leonard Revis",
+      "sex": "M",
+      "generation": 9,
+      "branch": "wilson",
+      "side": "nathan",
+      "relationToRoot": "Paternal 6× Great-Grandfather",
+      "lifespan": "fl. 1780",
+      "primaryPlace": "Menethorpe (Westow Parish), East Riding of Yorkshire",
+      "occupation": "Farmer (Menethorpe, 1780 Dade Register)",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_elizabeth_revis_sr",
+          "date": "bef. Sep 1780",
+          "place": "East Riding of Yorkshire"
+        }
+      ],
+      "bio": "Yorkshire Wolds farmer of Menethorpe in the parish of Westow, named with his wife Elizabeth in the original Dade-format baptism entry of their daughter Elizabeth Revis on 24 September 1780 (PR WES/4 p.13: 'Elizabeth daughter of Leonard Revis of Mennethorp Farmer by Elizabeth his wife'). His distinctive given name was carried straight into the next generation by his Nunburnholme grandson Leonard Brigham (born c.1821).",
+      "events": [
+        {
+          "year": "1780",
+          "date": "24 Sep 1780",
+          "type": "Child Baptised",
+          "place": "Westow (Menethorpe), East Riding of Yorkshire",
+          "detail": "Original Dade baptism of daughter Elizabeth Revis ('daughter of Leonard Revis of Mennethorp Farmer by Elizabeth his wife', PR WES/4 p.13)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Westow Parish Baptism Register (Original Dade Image)",
+          "status": "Verified",
+          "citation": "Borthwick Institute PR WES/4 p.13 (24 Sep 1780) — 'Elizabeth daughter of Leonard Revis of Mennethorp Farmer by Elizabeth his wife was baptized September 24th'"
+        }
+      ],
+      "researchNotes": "Findmypast & Cold-Skeptic Audit (31 Dec 2026): Parentage of Elizabeth Revis (1780–1866) is PROVEN. Two strong HOLD leads logged for future primary inspection: (1) Westow marriage PR WES/6 p.9 (9 Jul 1774: Leonard Revis & Elizabeth Bollerill [?Botterill], transcribed 'of Weaverthorpe' — inspect original image for exact surname spelling and parish); (2) Exchequer Court of York Probate Index lists Leonard Revis of Westow Will Sep 1767 (vol.111 f.244 — probable previous generation) and Administration Jun 1810 (vol.154)."
+    },
+    {
+      "id": "p_elizabeth_revis_sr",
+      "name": "Elizabeth Revis",
+      "sex": "F",
+      "generation": 9,
+      "branch": "wilson",
+      "side": "nathan",
+      "relationToRoot": "Paternal 6× Great-Grandmother",
+      "lifespan": "fl. 1780",
+      "primaryPlace": "Menethorpe (Westow Parish), East Riding of Yorkshire",
+      "occupation": "",
+      "fatherId": null,
+      "motherId": null,
+      "marriages": [
+        {
+          "spouseId": "p_leonard_revis",
+          "date": "bef. Sep 1780",
+          "place": "East Riding of Yorkshire"
+        }
+      ],
+      "bio": "Wife of Menethorpe farmer Leonard Revis, recorded alongside him in the 24 September 1780 Westow parish baptism register (PR WES/4 p.13) at the baptism of their daughter Elizabeth Revis (later widow Elizabeth Brigham of Nunburnholme).",
+      "events": [
+        {
+          "year": "1780",
+          "date": "24 Sep 1780",
+          "type": "Child Baptised",
+          "place": "Westow (Menethorpe), East Riding of Yorkshire",
+          "detail": "Baptism of daughter Elizabeth Revis (PR WES/4 p.13)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Westow Parish Baptism Register (Original Dade Image)",
+          "status": "Verified",
+          "citation": "Borthwick Institute PR WES/4 p.13 (24 Sep 1780) — 'Elizabeth daughter of Leonard Revis of Mennethorp Farmer by Elizabeth his wife'"
+        }
+      ],
+      "researchNotes": "Candidate maiden name 'Elizabeth Bollerill [?Botterill]' from Westow marriage PR WES/6 p.9 (9 Jul 1774) kept on HOLD pending direct visual inspection of the original PR image and 1774–1780 Westow baptisms."
     }
   ],
   "artifacts": [
@@ -35193,6 +35624,54 @@ window.FAMILY_DATA = {
       "compareIds": [
         "art_m_1697_1788_llanddewi_gwenlan"
       ]
+    },
+    {
+      "id": "art_1780_1874_yorkshire_parish_sweep_revis_fletcher_hotham_sawden",
+      "title": "1780–1874 Yorkshire Parish Registers, Licences & Civil MMN Audit: Westow, Beverley, Filey, Bridlington & Nunburnholme",
+      "date": "24 Sep 1780 – 18 Mar 1874",
+      "recordType": "Parish Registers, Marriage Licences & Censuses",
+      "category": "parish",
+      "branch": "wilson",
+      "side": "nathan",
+      "place": "Westow (Menethorpe), Beverley (St Mary & St John), Filey, Bridlington (Sewerby) & Nunburnholme / Barmby Moor",
+      "plateHeading": "East Riding Parish Manuscripts (1780–1874) — Revis, Fletcher, Hotham, Sawden & Frear",
+      "plateExcerpt": "24 Sep 1780: Elizabeth dau. of Leonard Revis of Mennethorp Farmer · 23 Dec 1784: John Fletcher & Rebecca Hall · 1 Jul 1791: Peter Son of John Fletcher, Innkeeper · 10 Nov 1802: William Hotham (25) & Mary Skelton (21), Filey · 5 May 1853: Thomas Frear, Barmby Moor (74).",
+      "summary": "Direct visual inspection of original East Riding parish registers, Archbishop of York Marriage Licences, censuses, and early GRO civil birth indexes adds four Cold-Skeptic-verified ancestors (Leonard & Elizabeth Revis of Menethorpe, Rebecca Hall of Beverley, and Elizabeth Smith of Bridlington), locks John Fletcher's Beverley innkeeper trade (c.1745–1793) and six older siblings of Peter Fletcher, proves Mary Skelton as William Hotham's 1802 Filey bride, confirms Dorothy Preston's 1874 Bridlington burial, and traces Thomas Frear to Bishop Wilton and his burial seven days after daughter Ann's 1853 wedding.",
+      "citation": "Westow PR WES/4 p.13 (24 Sep 1780); Beverley St John PE129/16 p.242 #685 (23 Dec 1784); Beverley St Mary PE1/6 p.130 (1 Jul 1791) & PE1/7 (3 Jun 1799); Archbishop of York Marriage Licences p.149 seq.12 (10 Nov 1802) & Filey PE 142/11 p.16; Bridlington BT p.116 #340 (11 Jan 1823), PE 153/11 p.111 #883 (3 Apr 1836), GRO Q3 1838 Bridlington 23/17 (MMN Smith), E-PE153-40 p.261 (18 Mar 1874); Nunburnholme PR N K 30 p.20 (5 May 1853) & p.29 (28 Feb 1866)",
+      "parsedOriginal": "WESTOW & NUNBURNHOLME — REVIS & BRIGHAM (GEN 8–9)\n• 24 Sep 1780 (Westow PR WES/4 p.13): 'Elizabeth daughter of Leonard Revis of Mennethorp Farmer by Elizabeth his wife was baptized September 24th'\n• 28 Sep 1831 (Nunburnholme BT): Thomas Brigham buried aged 49 (PCY Will proved Jan 1833 Vol. 187 f.3)\n• 28 Feb 1866 (Nunburnholme PR N K 30 p.29 & GRO Pocklington 9D/61): Elizabeth Brigham buried aged 85 (1861 RG09/3560 f.77 p.6: Menethorpe, 130 acres)\n\nBEVERLEY ST MARY & ST JOHN — FLETCHER & HALL (GEN 8–9)\n• 23 Dec 1784 (Beverley St John PE129/16 p.242 #685): John Fletcher (St John) & Rebecca Hall (St Mary) by Licence from Dr Drake; both signed; wit. Margaret Medgley & Jane Hodgson\n• 22 Sep 1785 – 1 Jul 1791 (St Mary PE1/6): All 7 children baptised — Ann ('..n Fletcher, Innkee[per]'), John, James, Thomas, Mary, Margaret, Peter ('1. Peter Son of John Fletcher, Innkeeper', p.130); 0 after 1791\n• 16 Apr / May 1793 (BT / PE1/6): John Fletcher buried aged 48; 3 Jun 1799 (PE1/7): 'Rebecca Fletcher Widow' buried aged 43\n\nFILEY & BRIDLINGTON — HOTHAM/SKELTON, SAWDEN/SMITH & PRESTON\n• 10 Nov 1802 (York Marriage Licence p.149 seq.12) & 13 Nov 1802 (Filey PE 142/11 p.16): William Hotham (25, Filey) & Mary Skelton (21, Filey) — sole Filey Hotham couple 1785–1815 (Rachel 1804, Nancy 1806, William 1807)\n• 11 Jan 1823 (Bridlington BT p.116 #340): George Sawden & Elizabeth Smith (both signed, wit. John Smith, R. Thompson); 3 Apr 1836 (PE 153/11 p.111 #883): Rachel dau. of George & Elizabeth Sawden, Sewerby; Q3 1838 GRO Bridlington 23/17: George Sawden (MMN Smith)\n• 18 Mar 1874 (Bridlington E-PE153-40 p.261 & GRO 9D/207): Dorothy Fletcher (née Preston) buried aged 80 (1861 Blacking manufacturer; 1871 Hair dresser, Fletchers Yard)\n\nBARMBY MOOR & NUNBURNHOLME — THOMAS FREAR (GEN 8)\n• 30 Mar 1851 (HO107/2357 f.234 p.12): Thomas Frear, Widower, 71, Formerly farmer, b. Bishop Wilton, with daughter Anne (26, b. Nunburnholme)\n• 5 May 1853 (Nunburnholme PR N K 30 p.20): Thomas Frear, Abode 'Barmby Moor', buried aged 74 (7 days after Ann's 28 Apr 1853 Barmby Moor wedding)",
+      "parsedModern": "Adds +4 Cold-Skeptic-proven ancestors to Nathan's paternal Yorkshire branches (Leonard & Elizabeth Revis, Rebecca Hall, Elizabeth Smith), locks Beverley innkeeper John Fletcher (c.1745–1793) and Filey bride Mary Skelton, confirms Dorothy Preston's 1874 death and Thomas Frear's 1853 burial, and cleanly documents unresolved pre-1837 leads.",
+      "personIds": [
+        "p_leonard_revis",
+        "p_elizabeth_revis_sr",
+        "p_elizabeth_revis",
+        "p_thomas_brigham_1782",
+        "p_john_fletcher_beverley",
+        "p_rebecca_hall_fletcher",
+        "p_peter_fletcher",
+        "p_dorothy_preston",
+        "p_william_hotham",
+        "p_mary_hotham",
+        "p_nancy_hotham",
+        "p_elizabeth_smith_sawden",
+        "p_george_sawden_1807",
+        "p_rachel_sawden",
+        "p_thomas_frear"
+      ],
+      "topics": [
+        {
+          "label": "Westow Dade Register Unlocked",
+          "detail": "Original 24 Sep 1780 entry names Menethorpe farmer Leonard Revis & wife Elizabeth — echoed by grandson Leonard Brigham."
+        },
+        {
+          "label": "Beverley Innkeeper Dynasty",
+          "detail": "John Fletcher (c.1745–1793, Innkeeper) & Rebecca Hall (c.1756–1799) wed by Licence in 1784 and raised seven St Mary's children."
+        },
+        {
+          "label": "GRO MMN & Licence Locks",
+          "detail": "Q3 1838 Bridlington 23/17 locks MMN Smith on the Sawden line, while the 10 Nov 1802 York Licence locks William Hotham (25) & Mary Skelton (21) in Filey."
+        }
+      ],
+      "compareIds": []
     }
   ],
   "stories": [

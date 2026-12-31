@@ -3035,10 +3035,13 @@
 0 @I283@ INDI
 1 NAME Thomas /Frear/
 1 SEX M
-1 OCCU Agricultural Labourer
+1 OCCU Agricultural Labourer (1841) / Formerly Farmer (1851)
 1 BIRT
-2 DATE C.1781
-2 PLAC Yorkshire
+2 DATE ABT 1779
+2 PLAC Bishop Wilton, East Riding of Yorkshire
+1 BURI
+2 DATE 5 MAY 1853
+2 PLAC Nunburnholme, East Riding of Yorkshire
 1 FAMS @F59@
 1 NOTE True verified father of Ann Frear (wife of schoolmaster Thomas Brooks), established by the original 28 April 1853 marriage register of Barmby on the Moor (PR B M/7 p.31), which explicitly names Ann's father as Thomas Frear — correcting an earlier 1841 census hypothesis involving another Nunburnholme villager. On the 1841 Census of Nunburnholme (HO107/1219/16 f.3 p.1), Thomas Frear (aged 60, born c.1781 in Yorkshire) was recorded with wife Hannah Frear (45) and 15-year-old daughter Anne.
 0 @I284@ INDI
@@ -3064,20 +3067,24 @@
 1 SEX M
 1 OCCU Yeoman Farmer (PCY Will Proved Jan 1833)
 1 BIRT
-2 DATE C.1782
+2 DATE ABT 1782
 2 PLAC East Riding of Yorkshire
 1 BURI
-2 DATE 1831 (WILL PROVED JAN 1833)
+2 DATE 28 SEP 1831
 2 PLAC Nunburnholme, East Riding of Yorkshire
 1 FAMS @F56@
 1 NOTE Substantial Yorkshire Wolds yeoman farmer of Nunburnholme — father of Matthew Brigham (bap. 13 December 1818) and husband of Menethorpe-born Elizabeth Revis, whom he married at Nunburnholme on 29 December 1808 (Bishop's Transcript signed by churchwarden Richard Brigham). Buried at Nunburnholme in 1831 aged 49, leaving a Prerogative Court of York (PCY) Will proved in January 1833 (Vol. 187 f.3) and a thriving estate that his widow Elizabeth expanded to 347 acres employing five labourers by 1851.
 0 @I288@ INDI
-1 NAME Elizabeth /Brigham/
+1 NAME Elizabeth /Revis/
 1 SEX F
-1 OCCU Farmer of 347 Acres Employing 5 Labourers (1851)
-1 BIRT
-2 DATE C.1787
-2 PLAC Menethorpe, East Riding of Yorkshire
+1 OCCU Farmer of 347 Acres (1851) & 130 Acres (1861)
+1 CHR
+2 DATE 24 SEP 1780
+2 PLAC Westow (Menethorpe), East Riding of Yorkshire
+1 BURI
+2 DATE 28 FEB 1866
+2 PLAC Nunburnholme, East Riding of Yorkshire
+1 FAMC @F182@
 1 FAMS @F56@
 1 NOTE Formidable widowed Yorkshire Wolds farmer. Born in Menethorpe near Malton around 1787, Elizabeth Revis married Nunburnholme yeoman Thomas Brigham on 29 December 1808. Left a widow in 1831 when Thomas died aged 49, she carried on the Wolds farm in her own right: on the 1851 Census of Nunburnholme (HO107/2357 f.403 p.9), 64-year-old widow Elizabeth Brigham was farming an impressive 347 acres and employing five labourers.
 0 @I289@ INDI
@@ -3112,11 +3119,14 @@
 1 FAMS @F30@
 1 NOTE Baptised on 1 July 1791 at St Mary's Church, Beverley (son of John Fletcher), Peter Fletcher moved up the coast to Bridlington and married Dorothy Preston at Bridlington Priory on 20 August 1815 (with the consent of her father William Preston). A respected High Street shopkeeper recorded as a Retired Grocer on the 1851 Census (aged 59) and as a Druggist on son Joseph Fletcher's 1857 marriage register, Peter and Dorothy were also parents of elder son William Fletcher of 72 High Street — solving the £1,225 probate deed next door to Joseph Fletcher & Sons!
 0 @I293@ INDI
-1 NAME Dorothy /Fletcher/
+1 NAME Dorothy /Preston/
 1 SEX F
-1 OCCU Hair Cutter (1851 Census)
+1 OCCU Hair Cutter (1851) / Blacking Manufacturer (1861) / Hair Dresser (1871)
 1 CHR
 2 DATE 6 AUG 1793
+2 PLAC Bridlington, East Riding of Yorkshire
+1 BURI
+2 DATE 18 MAR 1874
 2 PLAC Bridlington, East Riding of Yorkshire
 1 FAMC @F164@
 1 FAMS @F30@
@@ -3124,6 +3134,13 @@
 0 @I294@ INDI
 1 NAME John /Fletcher/
 1 SEX M
+1 OCCU Innkeeper
+1 BIRT
+2 DATE ABT 1745
+2 PLAC Yorkshire
+1 BURI
+2 DATE APR 1793
+2 PLAC St Mary's Church, Beverley, East Riding of Yorkshire
 1 FAMS @F163@
 1 NOTE Beverley resident named as father of Peter Fletcher at Peter's 1 July 1791 baptism at St Mary's Church, Beverley — earliest verified patriarch of the Fletcher line behind Bridlington's 'Joseph Fletcher & Sons'.
 0 @I295@ INDI
@@ -3185,11 +3202,17 @@
 0 @I303@ INDI
 1 NAME William /Hotham/
 1 SEX M
+1 BIRT
+2 DATE ABT 1777
+2 PLAC Yorkshire
 1 FAMS @F166@
 1 NOTE Filey patriarch of the Hotham line — father of Nancy Hotham (baptised 13 April 1806 at Filey, parents William & Mary Hotham).
 0 @I304@ INDI
-1 NAME Mary /Hotham/
+1 NAME Mary /Skelton/
 1 SEX F
+1 BIRT
+2 DATE ABT 1781
+2 PLAC Yorkshire
 1 FAMS @F166@
 1 NOTE Mother of Filey's Nancy Hotham (baptised 13 April 1806, parents William & Mary Hotham).
 0 @I305@ INDI
@@ -3578,6 +3601,33 @@
 1 SEX M
 1 FAMC @F1@
 1 NOTE Brother of Nathan Mark Wilson and Sophie Wilson, son of Mark Anthony Wilson and Samantha Jane Thomas, sharing the same four Buckrose, East Yorkshire, and Norfolk ancestral branches.
+0 @I358@ INDI
+1 NAME Elizabeth /Smith/
+1 SEX F
+1 FAMS @F31@
+1 NOTE Married George Sawden at St Mary's, Bridlington on 11 January 1823 (Borthwick BT p.116 #340); proven mother of Rachel Sawden (bap. 3 Apr 1836, Sewerby, PE 153/11 p.111 #883) and George Sawden (GRO Births Q3 1838 Bridlington Vol 23 p.17, MMN Smith).
+0 @I359@ INDI
+1 NAME Rebecca /Hall/
+1 SEX F
+1 BIRT
+2 DATE ABT 1756
+2 PLAC Yorkshire
+1 BURI
+2 DATE 3 JUN 1799
+2 PLAC St Mary's Church, Beverley, East Riding of Yorkshire
+1 FAMS @F163@
+1 NOTE Married Beverley innkeeper John Fletcher by Licence at St John's, Beverley on 23 December 1784 (PE129/16 p.242 #685); mother of seven St Mary's children (1785-1791) including Peter Fletcher; buried 3 June 1799 aged 43 as 'Rebecca Fletcher Widow' (PE1/7).
+0 @I360@ INDI
+1 NAME Leonard /Revis/
+1 SEX M
+1 OCCU Farmer
+1 FAMS @F182@
+1 NOTE Farmer of Menethorpe (Westow parish), named with wife Elizabeth in the original Dade baptism of daughter Elizabeth Revis on 24 September 1780 (PR WES/4 p.13).
+0 @I361@ INDI
+1 NAME Elizabeth /Revis/
+1 SEX F
+1 FAMS @F182@
+1 NOTE Wife of Menethorpe farmer Leonard Revis, recorded at the 24 September 1780 Westow baptism of daughter Elizabeth Revis (PR WES/4 p.13).
 0 @F1@ FAM
 1 HUSB @I3@
 1 WIFE @I5@
@@ -3794,6 +3844,10 @@
 1 CHIL @I35@
 0 @F31@ FAM
 1 HUSB @I296@
+1 WIFE @I358@
+1 MARR
+2 DATE 11 JAN 1823
+2 PLAC St Mary's Church, Bridlington, East Riding of Yorkshire
 1 CHIL @I36@
 0 @F32@ FAM
 1 HUSB @I299@
@@ -4661,6 +4715,10 @@
 1 CHIL @I290@
 0 @F163@ FAM
 1 HUSB @I294@
+1 WIFE @I359@
+1 MARR
+2 DATE 23 DEC 1784
+2 PLAC St John's Church, Beverley, East Riding of Yorkshire
 1 CHIL @I292@
 0 @F164@ FAM
 1 HUSB @I295@
@@ -4676,7 +4734,7 @@
 1 HUSB @I303@
 1 WIFE @I304@
 1 MARR
-2 DATE BEF. APR 1806
+2 DATE 13 NOV 1802
 2 PLAC Filey, North Yorkshire
 1 CHIL @I300@
 0 @F167@ FAM
@@ -4762,4 +4820,8 @@
 2 DATE 23 AUG 1791
 2 PLAC St Mary, Haverfordwest, Pembrokeshire
 1 CHIL @I341@
+0 @F182@ FAM
+1 HUSB @I360@
+1 WIFE @I361@
+1 CHIL @I288@
 0 TRLR
