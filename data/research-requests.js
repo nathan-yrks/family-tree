@@ -8,7 +8,7 @@ window.RESEARCH_REQUESTS_DATA = {
   },
   "limits": {
     "maxOpenRequests": 5,
-    "openRequests": 1,
+    "openRequests": 0,
     "maxDailyRequests": 3,
     "dailyRequestsUsed": 3,
     "todayKey": "2027-01-01",
@@ -17,7 +17,7 @@ window.RESEARCH_REQUESTS_DATA = {
     "acceptingRequests": false,
     "pauseReason": "daily_limit_reached"
   },
-  "syncedAt": "2027-01-01T10:17:13Z",
+  "syncedAt": "2027-01-01T10:43:31Z",
   "requests": [
     {
       "id": "REQ-001",
@@ -210,7 +210,7 @@ window.RESEARCH_REQUESTS_DATA = {
     },
     {
       "id": "REQ-010",
-      "status": "pending",
+      "status": "finished",
       "familySide": "nathan",
       "category": "person",
       "title": "When did he marry his step daughter",
@@ -221,12 +221,12 @@ window.RESEARCH_REQUESTS_DATA = {
       "targetLabel": "Herbert Charles Thomas (25 Jun 1870 – aft. 1939)",
       "requesterName": "Sam",
       "votes": 1,
-      "nathanNote": "",
-      "resolvedLinkType": "",
-      "resolvedLinkId": "",
-      "resolvedLinkLabel": "",
+      "nathanNote": "Good news, Mum — primary records prove Herbert Charles Thomas NEVER married his step-daughter! Our earlier profile summary caused that confusion by saying 'and married step-daughter Edith Sanderson' — meaning Edith was already married to her husband, not that Herbert married her. We have now rewritten his profile cleanly so it is crystal clear. Here is what official records prove: (1) Alice Clipson's daughter Edith Clipson (b. 3 Feb 1904, Garforth; GRO Q1 1904 Tadcaster 9c/1032, YorkshireBMD Aberford ABER/50/144) married Thomas B Sanderson in Q3 1926 at St Andrew's Church, Drypool, Hull (GRO Sculcoates 9d/289; YorkshireBMD JF/21/177); (2) After Alice died in June 1928, the 29 September 1939 Register at 82 Victor Street, Hull lists 69-year-old Herbert strictly as Widowed alongside his sons Charles (19) and Stanley (17), plus his step-daughter Edith Sanderson (recorded as Married) and her husband Thomas B Sanderson; (3) Nationwide England & Wales marriage indexes (FreeBMD 1925–1985) and YorkshireBMD (1925–1975) show zero marriages between Herbert and Edith (and zero remarriages for Herbert in Hull or East Riding after 1928) — in fact, under English law throughout his lifetime (Marria",
+      "resolvedLinkType": "person",
+      "resolvedLinkId": "p_herbert_charles_thomas",
+      "resolvedLinkLabel": "View Herbert Charles Thomas in Archive",
       "submittedAt": "2027-01-01T09:25:27.592Z",
-      "updatedAt": "2027-01-01T09:25:27.592Z",
+      "updatedAt": "2027-01-01T10:43:27Z",
       "clues": []
     }
   ],

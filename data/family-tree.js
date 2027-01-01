@@ -1346,7 +1346,7 @@ window.FAMILY_DATA = {
         },
         {
           "name": "Edith Sanderson (née Clipson)",
-          "detail": "Elder sister / Alice's daughter; b. 3 Feb 1904 Garforth; age 17y 4m, Sugar Worker at Whites Sugar Mill Ltd, Williamson St, Hull on 1921 Census; m. Thomas B Sanderson Q3 1926 Sculcoates (Vol 9D p.289); residing with widowed Herbert at 82 Victor St on 1939 Register."
+          "detail": "Elder sister / Alice’s daughter; b. 3 Feb 1904 Garforth (GRO Q1 1904 Tadcaster Vol 9c p.1032; YorkshireBMD Aberford Ref ABER/50/144); age 17y 4m, Sugar Worker at Whites Sugar Mill Ltd, Williamson St, Hull on 1921 Census; m. Thomas B Sanderson Q3 1926 at St Andrew’s Church, Drypool, Hull (GRO Sculcoates Vol 9D p.289; YorkshireBMD Hull Ref JF/21/177); residing with her husband Thomas B Sanderson and widowed stepfather Herbert at 82 Victor St on 1939 Register."
         },
         {
           "name": "William ('Bill') Thomas",
@@ -22219,15 +22219,15 @@ window.FAMILY_DATA = {
         {
           "spouseId": "p_alice_clipson",
           "date": "Q2 (Apr–Jun) 1905",
-          "place": "Tadcaster, West Riding of Yorkshire"
+          "place": "St Mary the Blessed Virgin, Garforth (Tadcaster), West Riding of Yorkshire"
         }
       ],
       "otherMarriages": [
         {
-          "spouse": "Mary H Smith (b. c.1875 Kippax, Yorks)",
-          "date": "bef. 1901",
-          "place": "West Riding of Yorkshire",
-          "note": "First marriage recorded on 1901 Census at Hawthorn Terrace, Swillington (RG13/4432 f.138 p.23) with infant daughter Doris Elizabeth Thomas (b. Q2 1900 Hunslet Vol 9B p.304, MMN Smith; b. Woodlesford)."
+          "spouse": "Mary Hannah Smith (b. c.1875 Kippax, Yorks)",
+          "date": "Q3 (Jul–Sep) 1894",
+          "place": "St Mary’s (indexed St Mary and St Nicholas), Kippax, West Riding of Yorkshire",
+          "note": "First marriage verified by GRO Marriages Q3 1894 Tadcaster Vol 9c p.1175 & YorkshireBMD Leeds Ref CE98/A/202 (St Mary and St Nicholas, Kippax); enumerated together on 1901 Census at Hawthorn Terrace, Swillington (RG13/4432 f.138 p.23) with infant daughter Doris Elizabeth Thomas (b. Q2 1900 Hunslet Vol 9B p.304, MMN Smith; b. Woodlesford)."
         }
       ],
       "residences": [
@@ -22237,14 +22237,14 @@ window.FAMILY_DATA = {
         "Garforth, Tadcaster (1910–1911 Census)",
         "82 Victor Street, Sculcoates, Kingston upon Hull (1921 Census – 1939 Register)"
       ],
-      "bio": "Cracking Nathan's maternal Thomas surname brick wall! Born on 25 June 1870 in Elvington east of York to house waggoner William Thomas and dressmaker Elizabeth Brown, Herbert Charles Thomas followed Yorkshire's industrial arteries from the railways of West Leeds (1891) to the coalmines of Swillington and Garforth (where he married Lincolnshire-born Alice Clipson in Q2 1905 and welcomed son Henry Thomas on 8 March 1910) before settling at 82 Victor Street, Hull. Employed at Earles Ship Building & Engineering Co. in 1921 and widowed on Alice's death on 17 June 1928, the 1939 Register (RG101/3166J/012/38–44) captures 69-year-old Herbert still at 82 Victor Street working as a Fireman Engineer (Heavy Worker) alongside younger sons Charles Herbert (b. 19 Dec 1919) and Stanley (b. 7 Dec 1921) and married step-daughter Edith Sanderson (née Clipson, b. 3 Feb 1904).",
+      "bio": "Cracking Nathan’s maternal Thomas surname brick wall! Born on 25 June 1870 in Elvington east of York to house waggoner William Thomas and dressmaker Elizabeth Brown, Herbert Charles Thomas followed Yorkshire’s industrial arteries from the railways of West Leeds (1891) to the coalmines of Kippax, Swillington, and Garforth — where he first married Mary Hannah Smith at Kippax in Q3 1894, then married Lincolnshire-born Alice Clipson at St Mary the Blessed Virgin, Garforth in Q2 1905 and welcomed son Henry Thomas on 8 March 1910 — before settling at 82 Victor Street, Hull. Employed at Earles Ship Building & Engineering Co. in 1921 and widowed on Alice’s death on 17 June 1928, the 1939 Register (RG101/3166J/012/38–44) captures 69-year-old Herbert still at 82 Victor Street working as a Fireman Engineer (Heavy Worker) alongside younger sons Charles Herbert (b. 19 Dec 1919) and Stanley (b. 7 Dec 1921), plus his step-daughter Edith Sanderson (née Clipson, b. 3 Feb 1904) and her husband Thomas B Sanderson.",
       "events": [
         {
           "year": "1870",
           "date": "25 Jun 1870",
           "type": "Birth",
           "place": "Elvington, Yorkshire",
-          "detail": "Exact DOB 25 Jun 1870 locked on 1939 Register (RG101/3166J/012/38), matching to the exact month across 1871 (age 0, RG10/4755 f.43 p.3) and 1921 (age 50y 11m on 19 Jun 1921)."
+          "detail": "Exact DOB 25 Jun 1870 locked on 1939 Register (RG101/3166J/012/38), matching GRO Births Q3 1870 York Vol 9d p.53 and ages across 1871 (age 0, RG10/4755 f.43 p.3) and 1921 (age 50y 11m on 19 Jun 1921)."
         },
         {
           "year": "1891",
@@ -22252,6 +22252,13 @@ window.FAMILY_DATA = {
           "type": "Census",
           "place": "10 Thomas Street, West Leeds",
           "detail": "Railway Labourer, age 20, b. Elvington, with sister Clara A & married sister Eliza Rotherforth (RG12/3702 f.17 p.27)."
+        },
+        {
+          "year": "1894",
+          "date": "Q3 (Jul–Sep) 1894",
+          "type": "Marriage",
+          "place": "St Mary’s (St Mary and St Nicholas), Kippax, West Riding of Yorkshire",
+          "detail": "First marriage to Kippax-born Mary Hannah Smith (GRO Marriages Q3 1894 Tadcaster Vol 9c p.1175; YorkshireBMD Leeds Ref CE98/A/202)."
         },
         {
           "year": "1901",
@@ -22264,8 +22271,8 @@ window.FAMILY_DATA = {
           "year": "1905",
           "date": "Q2 1905",
           "type": "Marriage",
-          "place": "Tadcaster, West Riding of Yorkshire",
-          "detail": "Married Alice Clipson (GRO Jun 1905 Tadcaster Vol 9c p.1508)."
+          "place": "St Mary the Blessed Virgin, Garforth (Tadcaster), West Riding of Yorkshire",
+          "detail": "Married Alice Clipson at St Mary the Blessed Virgin, Garforth (GRO Jun 1905 Tadcaster Vol 9c p.1508; YorkshireBMD Leeds Ref CE96/A/212)."
         },
         {
           "year": "1911",
@@ -22286,7 +22293,7 @@ window.FAMILY_DATA = {
           "date": "29 Sep 1939",
           "type": "Register",
           "place": "82 Victor Street, Kingston upon Hull",
-          "detail": "DOB 25 Jun 1870, Widowed (following Alice's death 17 Jun 1928), Fireman Engineer (Heavy Worker), with sons Charles H (19 Dec 1919, Apprentice Boiler Maker) & Stanley (7 Dec 1921, Prop Yard Worker) and married step-daughter Edith Sanderson (3 Feb 1904) & Thomas B Sanderson (RG101/3166J/012/38–44 Sch 114)."
+          "detail": "DOB 25 Jun 1870, Widowed (following Alice’s death 17 Jun 1928), Fireman Engineer (Heavy Worker), with sons Charles H (19 Dec 1919, Apprentice Boiler Maker) & Stanley (7 Dec 1921, Prop Yard Worker), plus his step-daughter Edith Sanderson (née Clipson, DOB 3 Feb 1904, Married) and her husband Thomas B Sanderson (RG101/3166J/012/38–44 Sch 114)."
         }
       ],
       "sources": [
@@ -22298,7 +22305,7 @@ window.FAMILY_DATA = {
         {
           "title": "1939 Register — 82 Victor Street, Hull",
           "status": "Verified",
-          "citation": "TNA RG101/3166J/012/38–44 Sch 114 · Herbert C Thomas (DOB 25 Jun 1870, Widowed, Fireman Engineer Hw), with sons Charles H (GRO Q4 1919 Sculcoates 9D/388 MMN Clipson) & Stanley (GRO Q4 1921 Sculcoates 9D/377 MMN Clipson) and married step-daughter Edith Sanderson (née Clipson, m. Thomas B Sanderson Q3 1926 Sculcoates 9D/289)"
+          "citation": "TNA RG101/3166J/012/38–44 Sch 114 · Herbert C Thomas (DOB 25 Jun 1870, Widowed, Fireman Engineer Hw), with sons Charles H (GRO Q4 1919 Sculcoates 9D/388 MMN Clipson) & Stanley (GRO Q4 1921 Sculcoates 9D/377 MMN Clipson), plus his step-daughter Edith Sanderson (née Clipson, b. 3 Feb 1904, GRO Q1 1904 Tadcaster 9c/1032 / YorkshireBMD Aberford ABER/50/144; m. Thomas B Sanderson Q3 1926 at St Andrew’s, Drypool — GRO Sculcoates 9D/289 / YorkshireBMD Hull JF/21/177) and her husband Thomas B Sanderson"
         },
         {
           "title": "GRO Birth Index of Son Henry Thomas (1910)",
@@ -22306,11 +22313,12 @@ window.FAMILY_DATA = {
           "citation": "GRO Births Q2 1910 Tadcaster Vol 9c p.1019 · THOMAS, Henry · MMN: Clipson"
         },
         {
-          "title": "GRO Marriage Index (Q2 1905) & 1871–1911 Censuses",
+          "title": "GRO Birth & Marriages (1870, 1894, 1905), YorkshireBMD & 1871–1911 Censuses",
           "status": "Verified",
-          "citation": "GRO Jun 1905 Tadcaster 9c/1508; RG10/4755 f.43 p.3; RG11/4729 f.4 p.2; RG12/3702; RG13/4432; RG14/28345 SN 69"
+          "citation": "GRO Births Q3 1870 York 9d/53; GRO Marriages Q3 1894 Tadcaster 9c/1175 (YorkshireBMD Leeds CE98/A/202, St Mary & St Nicholas, Kippax) & Q2 1905 Tadcaster 9c/1508 (YorkshireBMD Leeds CE96/A/212, St Mary the Blessed Virgin, Garforth); RG10/4755 f.43 p.3; RG11/4729 f.4 p.2; RG12/3702; RG13/4432; RG14/28345 SN 69"
         }
-      ]
+      ],
+      "researchNotes": "STEP-DAUGHTER MARRIAGE VERIFICATION (REQ-010, FreeBMD, YorkshireBMD & Cold-Skeptic Audited Jan 2027): Primary records prove Herbert Charles Thomas NEVER married his step-daughter Edith Sanderson (née Clipson, b. 3 Feb 1904, GRO Q1 1904 Tadcaster 9c/1032, YorkshireBMD Aberford ABER/50/144). Edith married Thomas B Sanderson in Q3 1926 at St Andrew’s Church, Drypool, Hull (GRO Sculcoates Vol 9d p.289; YorkshireBMD Hull Ref JF/21/177). On the 29 Sep 1939 Register at 82 Victor Street, Hull (TNA RG101/3166J/012/38–44 Sch 114), 69-year-old Herbert is recorded strictly as Widowed, while Edith is recorded as Married residing in the same household alongside her husband Thomas B Sanderson. Exhaustive nationwide FreeBMD (1925–1985) and YorkshireBMD (1925–1975) marriage sweeps show zero marriages between Herbert (or any East Riding Thomas) and Edith Sanderson or Edith Clipson, and zero post-1928 remarriages for Herbert in Hull or the East Riding; moreover, under Lord Lyndhurst’s Marriage Act 1835 (5 & 6 Will. 4 c. 54, consolidated in Schedule 1 of the Marriage Act 1949), marriage to a wife’s daughter was strictly void ipso facto throughout Herbert’s lifetime. Earlier bio wording (‘and married step-daughter Edith Sanderson’) was clarified to prevent ambiguity. Herbert’s exact post-1939 death remains open pending local Yorkshire/Hull newspaper and civil verification (a 1943 Millom, Cumberland index homonym was formally rejected; candidate Q3 1902 Tadcaster death for 1st wife Mary Hannah Thomas awaits parish burial check)."
     },
     {
       "id": "p_alice_clipson",
@@ -22329,7 +22337,7 @@ window.FAMILY_DATA = {
         {
           "spouseId": "p_herbert_charles_thomas",
           "date": "Q2 (Apr–Jun) 1905",
-          "place": "Tadcaster, West Riding of Yorkshire"
+          "place": "St Mary the Blessed Virgin, Garforth (Tadcaster), West Riding of Yorkshire"
         }
       ],
       "residences": [
@@ -22351,8 +22359,8 @@ window.FAMILY_DATA = {
           "year": "1905",
           "date": "Q2 1905",
           "type": "Marriage",
-          "place": "Tadcaster, West Riding of Yorkshire",
-          "detail": "Married Herbert Charles Thomas (GRO Jun 1905 Tadcaster 9c/1508)."
+          "place": "St Mary the Blessed Virgin, Garforth (Tadcaster), West Riding of Yorkshire",
+          "detail": "Married Herbert Charles Thomas at St Mary the Blessed Virgin, Garforth (GRO Jun 1905 Tadcaster 9c/1508; YorkshireBMD Leeds Ref CE96/A/212)."
         },
         {
           "year": "1921",
@@ -22389,6 +22397,11 @@ window.FAMILY_DATA = {
           "title": "Hull Daily Mail Death Notice (18 Jun 1928) & 1939 Widower Confirmation",
           "status": "Verified",
           "citation": "Hull Daily Mail, Mon 18 Jun 1928, p.10 (BL/0000324/19280618, art. 090, original scan verified) — Alice (48), wife of Herbert Charles Thomas, 82 Victor-street, d. 17 Jun 1928, interred Hedon Road Cemetery 21 Jun 1928; confirmed by Herbert C Thomas listed as Widowed at 82 Victor Street on 1939 Register (RG101/3166J/012/38)"
+        },
+        {
+          "title": "GRO & YorkshireBMD Marriage Index (Q2 1905)",
+          "status": "Verified",
+          "citation": "GRO Marriages Q2 1905 Tadcaster Vol 9c p.1508; YorkshireBMD Leeds Ref CE96/A/212 · Herbert C Thomas & Alice Clipson, St Mary the Blessed Virgin, Garforth"
         }
       ]
     },
