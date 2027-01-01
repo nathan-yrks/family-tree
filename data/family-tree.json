@@ -17,7 +17,7 @@
     "migrationsIntro": "Tracing ancestral journeys across Britain, Europe, and the North Atlantic — from Isola del Liri & Cervaro (Italy) via Hull and Felling-on-Tyne to New York & Detroit (1923), Bromsgrove nailers via India & Fort Southwick to Bosham, Epping Forest north to Fridaythorpe, Monmouthshire's Black Mountains, Hampshire's Meon Valley, and rural Norfolk to Bridlington Bay.",
     "colophon": "Compiled from Italy’s Portale Antenati (Archivi di Stato di Frosinone & Caserta, 1809–1877), UK Censuses (1841–1921) & 1939 Register, TNA WO 363 British Army & ADM 188 Royal Navy Service Records, TNA BT 27 & NARA T715 SS Carmania Passenger Manifests, St Patrick’s RC Hull Latin Baptisms, British Newspaper Archive (1882–2002), Yorkshire, Pembrokeshire, Worcestershire, Hampshire & Norfolk Parish Registers, PCY & HMCTS National Probate Calendars, National Library of Wales Peace Petition, and Commonwealth War Graves Commission Records.",
     "generations": 13,
-    "generatedDate": "2026-12-31",
+    "generatedDate": "2027-01-01",
     "stats": {
       "totalPeople": 350,
       "nathanPeople": 150,
@@ -721,8 +721,8 @@
           "detail": "b. Q1 1936, Bridlington (Vol 9d, p.507 · MMN Turner; YorkshireBMD BRI/60/311; closed line #4 on 1939 Register; named 'Rosemary' in 1964 & 'Rose' in 1991)."
         },
         {
-          "name": "June A Webb (m. Ward)",
-          "detail": "b. 18 Jun 1937 (Q3 1937 Buckrose Vol 9d, p.93 · MMN Turner; 1939 Register preserves NHS married surname 'Ward')."
+          "name": "June A Webb (m. Harold Ward)",
+          "detail": "b. 18 Jun 1937 (Q3 1937 Buckrose Vol 9d, p.93 · MMN Turner); m. Harold Ward Q1 1960, Buckrose (GRO Vol 2a, p.9 — double-locked by the 1939 Register NHS married-surname update 'Ward' on RG101/3175E/017/22 and sole June A Webb + Ward marriage nationwide 1953–1985)."
         },
         {
           "name": "Nancy L Webb",
@@ -790,13 +790,19 @@
           "title": "Parental Obituaries (1964 & 1991 — All 7 Webb Children)",
           "status": "Verified",
           "citation": "Hull Daily Mail (31 Aug 1964, p.2 — Mary Amelia Webb) & Bridlington Free Press (24 Jan 1991, p.12 — Thomas Webb)"
+        },
+        {
+          "title": "Sibling Marriage Index — June A Webb & Harold Ward (1960)",
+          "status": "Verified",
+          "citation": "GRO Marriages Mar 1960 · WEBB June A & WARD Harold · Buckrose · Vol 2a, p.9 (double-locked by 1939 Register RG101/3175E/017/22 NHS surname update 'Ward')"
         }
       ],
       "side": "nathan",
       "residences": [
         "54a High Street, Bridlington (infant, 1939)",
         "Driffield, East Riding of Yorkshire (1960–2009)"
-      ]
+      ],
+      "researchNotes": "Webb Siblings & Nieces/Nephews Audit (1 Jan 2027 — REQ-008, FreeBMD / YorkshireBMD & Cold-Skeptic Audited): All six Webb siblings (David, Rosemary/'Rose', June A, Nancy L, Jean M, Dorothy K) were sole Bridlington/Buckrose births of their names (1925–1952). PROVEN: (1) Sister June A Webb married Harold Ward in Q1 1960, Buckrose (GRO Vol 2a, p.9 — double-locked by her 1939 Register NHS married-surname update 'Ward'); (2) Brother-in-law Colin Thomas (husband Allan's sole sibling, m. Irene McCourty Q4 1989 Beverley at age 50) has no known/registered children (Eveline Thomas's Jan 1986 obituary named only Allan & Joyce's five children as her grandchildren; 0 nationwide England & Wales Thomas births with MMN McCourty 1985–1997). HELD (Zero Speculation & Living-Relative Privacy): Bare GRO civil indexes omit the bride/groom's father ('Thomas Webb') and omit parents' forenames on birth indexes, so candidate marriages for Jean M (Buckrose 1965), Dorothy K (Buckrose 1967), Nancy L (Buckrose 1968), Rosemary (Spen Valley 1959 -> Bridlington), and David (Holderness 1958 -> Bridlington) — along with all uncertified niece/nephew birth-index leads — stay strictly outside verified public fields pending £0 BNA Bridlington Free Press wedding/obituary verification, family confirmation, or £12.50 GRO marriage/birth certificates. Competing Hull multi-mother Taylor/Webb (1971–1978) and 1962 Bristol David Webb/Gage homonyms were formally rejected."
     },
     {
       "id": "p_colin_thomas",
@@ -867,7 +873,7 @@
           "citation": "Hull Daily Mail (20 Aug 1983 p.2; 21 Jan 1986 p.2; 12 Sep 1990 p.33), Driffield Times (13 Sep 1990 p.12; 1991 & 1994 Driffield Bowls reports; 16 Aug 1995 p.10) & Bridlington Free Press (3 Aug 1995 p.18)"
         }
       ],
-      "researchNotes": "Living-relative privacy applied (zero post-2000 street addresses or Electoral Roll entries included; treated as living). An unrelated 1981 Hull marriage candidate was excluded because both parents' 1983 and 1986 obituaries explicitly name only 'in-law Joyce'."
+      "researchNotes": "Living-relative privacy applied (zero post-2000 street addresses or Electoral Roll entries included; treated as living). An unrelated 1981 Hull marriage candidate was excluded because both parents' 1983 and 1986 obituaries explicitly name only 'in-law Joyce'. FreeBMD sweep (1 Jan 2027, REQ-008) confirms no known/registered children (0 nationwide England & Wales Thomas births with MMN McCourty 1985–1997, corroborated by Eveline Thomas's Jan 1986 obituary naming only Allan & Joyce's five children as her grandchildren and Colin's marriage at age 50)."
     },
     {
       "id": "p_stanley_l_wilson",
