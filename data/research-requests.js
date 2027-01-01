@@ -8,7 +8,7 @@ window.RESEARCH_REQUESTS_DATA = {
   },
   "limits": {
     "maxOpenRequests": 5,
-    "openRequests": 2,
+    "openRequests": 1,
     "maxDailyRequests": 3,
     "dailyRequestsUsed": 3,
     "todayKey": "2027-01-01",
@@ -17,7 +17,7 @@ window.RESEARCH_REQUESTS_DATA = {
     "acceptingRequests": false,
     "pauseReason": "daily_limit_reached"
   },
-  "syncedAt": "2027-01-01T09:49:05Z",
+  "syncedAt": "2027-01-01T10:17:13Z",
   "requests": [
     {
       "id": "REQ-001",
@@ -189,7 +189,7 @@ window.RESEARCH_REQUESTS_DATA = {
     },
     {
       "id": "REQ-009",
-      "status": "pending",
+      "status": "finished",
       "familySide": "nathan",
       "category": "person",
       "title": "Can you list her siblings children",
@@ -200,12 +200,12 @@ window.RESEARCH_REQUESTS_DATA = {
       "targetLabel": "Mary Amelia Turner (29 Jun 1906 – 30 Aug 1964)",
       "requesterName": "Sam",
       "votes": 1,
-      "nathanNote": "",
-      "resolvedLinkType": "",
-      "resolvedLinkId": "",
-      "resolvedLinkLabel": "",
+      "nathanNote": "We swept FreeBMD and YorkshireBMD across all six of Mary Amelia’s siblings, Mum! One newly proven detail is now live on her profile: William Edward Turner & Lucy M Pudsey wed at St Michael’s, Bempton in late 1937 (right beside Dorothy & Charles!). For their children, free birth indexes uncovered strong leads — held off the live tree until Nathan checks the 1939 Register household images & Bridlington Free Press obituaries in his next Findmypast pass (bare indexes omit parents’ first names, and we protect living cousins’ privacy): (1) Elizabeth & Mark Jordan (Carnaby): Sheila M Jordan (1935, Bridlington); (2) Dorothy & Arthur Edmond (Bempton): Marjorie (1921) & Dorothy Edmond (1932, Bridlington); (3) William Edward & Lucy Turner (Bempton): Barrie E (1939) & Trevor W Turner (1948, Buckrose); (4) Fanny Bewell Turner: 3 Bridlington/Buckrose Tunnicliffe leads (1929, 1931, 1938) stay held until the 1922 marriage confirms father Charles Turner; (5) Charles Harry Turner (single in Bempton, 1939): no local marriage found through 1976 (probate/obit check next); (6) Henry Edward Bewell (b. 1898): post-1911 path remains open.",
+      "resolvedLinkType": "person",
+      "resolvedLinkId": "p_mary_amelia_turner",
+      "resolvedLinkLabel": "View Mary Amelia Turner in Archive",
       "submittedAt": "2027-01-01T09:19:45.036Z",
-      "updatedAt": "2027-01-01T09:19:45.036Z",
+      "updatedAt": "2027-01-01T10:17:08Z",
       "clues": []
     },
     {
