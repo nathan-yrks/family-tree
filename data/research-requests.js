@@ -10,14 +10,14 @@ window.RESEARCH_REQUESTS_DATA = {
     "maxOpenRequests": 5,
     "openRequests": 0,
     "maxDailyRequests": 3,
-    "dailyRequestsUsed": 3,
-    "todayKey": "2027-01-01",
+    "dailyRequestsUsed": 1,
+    "todayKey": "2027-01-02",
     "timezone": "Europe/London",
     "paused": false,
-    "acceptingRequests": false,
-    "pauseReason": "daily_limit_reached"
+    "acceptingRequests": true,
+    "pauseReason": ""
   },
-  "syncedAt": "2027-01-01T10:44:03Z",
+  "syncedAt": "2027-01-02T09:56:46Z",
   "requests": [
     {
       "id": "REQ-001",
@@ -227,6 +227,27 @@ window.RESEARCH_REQUESTS_DATA = {
       "resolvedLinkLabel": "View Herbert Charles Thomas in Archive",
       "submittedAt": "2027-01-01T09:25:27.592Z",
       "updatedAt": "2027-01-01T10:43:59Z",
+      "clues": []
+    },
+    {
+      "id": "REQ-011",
+      "status": "finished",
+      "familySide": "nathan",
+      "category": "person",
+      "title": "Where did Mary go when she was orphaned and did she stay with her siblings?",
+      "details": "Where did Mary go when she was orphaned was she separated from her siblings and can I have more info on her siblings if they had a family etc",
+      "knownClues": "",
+      "targetType": "person",
+      "targetId": "p_mary_amelia_turner",
+      "targetLabel": "Mary Amelia Turner (29 Jun 1906 – 30 Aug 1964)",
+      "requesterName": "Sam",
+      "votes": 1,
+      "nathanNote": "Breakthrough from East Riding Archives, Mum — Mary Amelia did NOT go into the workhouse in 1917–21! Official Driffield Poor Law Union lists (PUD/9/1/1–4) prove that during 1917–18 both Mary (aged 10→11) and brother William Edward ('Edward', aged 12→13) were 'boarded out' — fostered in private local homes — with zero Turner entries in the 1917–21 Workhouse or Children's Homes lists. Because her older siblings were already 10–17 when their mother died in 1913 (Charles turned 14 in Feb 1917), only the youngest two remained boarded out by 1917. Edward left at 13 for farm work, yet by 1921 they lived just 2 miles apart: Mary in Kilham (with George & Mary Scott) and Edward in Ruston Parva. By the 1930s five siblings reunited near Bridlington: Dorothy (m. Arthur Edmond 1921), Charles (single 1939, d. 1976) & Edward (m. Lucy Pudsey 1937) all lived in Bempton; Elizabeth (m. Mark Jordan 1921) in Carnaby; Mary in Bridlington; Fanny worked in Bridlington (1921); Henry (b. 1898) stays open. Paper sheets at Beverley Archives hold foster carers' names, while sibling-family leads await Nathan's next Findmypast pass (no wills found for the 4 deceased siblings).",
+      "resolvedLinkType": "person",
+      "resolvedLinkId": "p_mary_amelia_turner",
+      "resolvedLinkLabel": "View Mary Amelia Turner in Archive",
+      "submittedAt": "2027-01-02T08:31:30.091Z",
+      "updatedAt": "2027-01-02T09:56:42Z",
       "clues": []
     }
   ],

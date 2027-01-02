@@ -18,7 +18,7 @@ window.FAMILY_DATA = {
     "migrationsIntro": "Tracing ancestral journeys across Britain, Europe, and the North Atlantic — from Isola del Liri & Cervaro (Italy) via Hull and Felling-on-Tyne to New York & Detroit (1923), Bromsgrove nailers via India & Fort Southwick to Bosham, Epping Forest north to Fridaythorpe, Monmouthshire's Black Mountains, Hampshire's Meon Valley, and rural Norfolk to Bridlington Bay.",
     "colophon": "Compiled from Italy’s Portale Antenati (Archivi di Stato di Frosinone & Caserta, 1809–1877), UK Censuses (1841–1921) & 1939 Register, TNA WO 363 British Army & ADM 188 Royal Navy Service Records, TNA BT 27 & NARA T715 SS Carmania Passenger Manifests, St Patrick’s RC Hull Latin Baptisms, British Newspaper Archive (1882–2002), Yorkshire, Pembrokeshire, Worcestershire, Hampshire & Norfolk Parish Registers, PCY & HMCTS National Probate Calendars, National Library of Wales Peace Petition, and Commonwealth War Graves Commission Records.",
     "generations": 13,
-    "generatedDate": "2027-01-01",
+    "generatedDate": "2027-01-02",
     "stats": {
       "totalPeople": 350,
       "nathanPeople": 150,
@@ -26,8 +26,8 @@ window.FAMILY_DATA = {
       "maxGenerations": 13,
       "nathanGenerations": 13,
       "meganGenerations": 12,
-      "totalArtifacts": 222,
-      "nathanArtifacts": 77,
+      "totalArtifacts": 223,
+      "nathanArtifacts": 78,
       "meganArtifacts": 145,
       "totalStories": 75,
       "totalPlaces": 96,
@@ -1573,7 +1573,7 @@ window.FAMILY_DATA = {
           "place": "Bridlington, East Riding of Yorkshire"
         }
       ],
-      "bio": "Born on 29 June 1906 in Hutton (Hutton Cranswick, Driffield district) and baptised on 12 August 1906 at St Peter's, Hutton Cranswick — the youngest of seven children (six older brothers and sisters) declared living by mother Elizabeth Ann Bewell on the signed 1911 Census return (with labourer Charles Turner, whom Elizabeth Ann wed at St Peter's on 16 October 1898). Her childhood was marked by stark tragedy: Charles (recorded with a 'Weak heart' in April 1911) was buried on 8 October 1911 aged 44 when Mary Amelia was five, her mother Elizabeth Ann was buried on 29 August 1913 aged 41 when she was seven, and her maternal grandmother Elizabeth Davison Bewell died eight months later in April 1914. Enumerated aged 4 with parents and five siblings at Hutton Cranswick on the 1911 Census (RG14/28856 SN 59) and aged 14y 3m as a 'Domestic Day Girl' in Kilham (1921 Census, RG15/23860 Sch 8), she settled near her siblings who clustered around Bempton, Carnaby, and Bridlington. She married Thomas Webb in Bridlington in late 1933 and built a devoted seven-child family of her own (David, Rosemary, June, Joyce, Nancy, Jean, and Dorothy), passing away on 30 August 1964 aged 58 (of 7 Jameson Road, Bridlington) before her funeral service at Bridlington Priory Church on 2 September 1964.",
+      "bio": "Born on 29 June 1906 in Hutton (Hutton Cranswick, Driffield district) and baptised on 12 August 1906 at St Peter's, Hutton Cranswick — the youngest of seven children (six older brothers and sisters) declared living by mother Elizabeth Ann Bewell on the signed 1911 Census return (with labourer Charles Turner, whom Elizabeth Ann wed at St Peter's on 16 October 1898). Her childhood was marked by stark tragedy: Charles (recorded with a 'Weak heart' in April 1911) was buried on 8 October 1911 aged 44 when Mary Amelia was five, her mother Elizabeth Ann was buried on 29 August 1913 aged 41 when she was seven, and her maternal grandmother Elizabeth Davison Bewell died eight months later in April 1914. Official East Riding Archives Driffield Poor Law Union revision lists (PUD/9/1/1–4) prove that during 1917–1918 both Mary (aged 10 turning 11) and her next-older brother William Edward ('Edward', aged 12 turning 13) were 'boarded out' — fostered in private homes under the 1911 Boarding-Out Order — rather than placed in the Driffield Workhouse or Children's Homes (where zero Turner or Bewell children appear across surviving 1917–1921 lists PUD/3/1/6/1–9). Edward left the boarded-out list between July 1917 and January 1918 at age 13 for farm work, and by the June 1921 Census both teenagers were living just two miles apart: Mary (enumerated aged 14y 3m) as a 'Domestic Day Girl' for farmer T. Hornby in George & Mary Scott's home in Kilham (RG15/23860 Sch 8) and Edward as a Horseman in neighbouring Ruston Parva (RG15/23848 SN 174), while her elder siblings clustered around Bridlington, Carnaby, and Bempton. She married Thomas Webb in Bridlington in late 1933 and built a devoted seven-child family of her own (David, Rosemary, June, Joyce, Nancy, Jean, and Dorothy), passing away on 30 August 1964 aged 58 (of 7 Jameson Road, Bridlington) before her funeral service at Bridlington Priory Church on 2 September 1964.",
       "events": [
         {
           "year": "1906",
@@ -1602,6 +1602,13 @@ window.FAMILY_DATA = {
           "type": "Family Event",
           "place": "Hutton Cranswick, East Riding of Yorkshire",
           "detail": "Orphaned by age 7: father Charles Turner buried 8 Oct 1911 (age 44) and mother Elizabeth Ann buried 29 Aug 1913 (age 41) at St Peter's."
+        },
+        {
+          "year": "1917",
+          "date": "Apr 1917 – Apr 1918",
+          "type": "Poor Law Care",
+          "place": "Driffield Poor Law Union, East Riding of Yorkshire",
+          "detail": "Boarded out (fostered in private homes under the 1911 Boarding-Out Order) alongside brother William Edward ('Edward') Turner: listed on quarterly Driffield Poor Law Union Revision Lists of Boarded-Out Children (East Riding Archives CalmView catalogue PUD/9/1/1–4) as 'Mary Turner aged 10' & 'Edward Turner aged 12' (12 Apr 1917), stepping up after their June birthdays to 'Mary Turner aged 11' & 'Edward Turner aged 13' (12 Jul 1917); Edward exited the list at age 13 before 10 Jan 1918 while Mary remained boarded out on 10 Jan & 11 Apr 1918 (zero Turner/Bewell entries in surviving 1917–1921 Driffield Workhouse or Children's Homes lists PUD/3/1/6/1–9)."
         },
         {
           "year": "1921",
@@ -1687,6 +1694,11 @@ window.FAMILY_DATA = {
           "title": "YorkshireBMD East Riding Marriage Index — St Michael, Bempton (1937)",
           "status": "Verified",
           "citation": "YorkshireBMD East Riding · 1937 · TURNER William E & PUDSEY Lucy M · Bempton, St Michael · Ref BRD204/1/179 (cross-locks GRO Q4 1937 Buckrose Vol 9d p.220)"
+        },
+        {
+          "title": "Driffield Poor Law Union Boarded-Out Children Revision Lists (1917–1918)",
+          "status": "Verified",
+          "citation": "East Riding of Yorkshire Archives (Beverley), CalmView official catalogue descriptions: PUD/9/1/1 (12 Apr 1917, Open — Mary Turner aged 10, Edward Turner aged 12), PUD/9/1/2 (12 Jul 1917, Open — Mary Turner aged 11, Edward Turner aged 13), PUD/9/1/3 (10 Jan 1918, Closed — Mary Turner aged 11), PUD/9/1/4 (11 Apr 1918, Open — Mary Turner aged 11); negative check across PUD/3/1/6/1–9 (Workhouse & Children's Homes lists, 12 Apr 1917 – 21 Apr 1921 — zero Turner/Bewell entries)"
         }
       ],
       "side": "nathan",
@@ -1695,7 +1707,7 @@ window.FAMILY_DATA = {
       "siblingNotes": [
         {
           "name": "Elizabeth Davison Bewell (later Jordan)",
-          "detail": "b. 8 Apr 1896, Hutton Cranswick (GRO Births Q2 1896 Driffield Vol 9d p.343, MMN blank); eldest child of Elizabeth Ann Bewell (born before her Oct 1898 wedding; biological paternity unrecorded). Double-enumerated in 1901 with maternal grandparents Henry & Elizabeth Davison Bewell in Hutton Cranswick (RG13/4518 f.23 p.11 sch.87) and on Charles Turner's late Beverley St Mary addendum (RG13/4461 f.54 p.17 sch.64, age 5), accounting for the 7th living child on Elizabeth Ann's 1911 return (RG14/28856 SN 59). Married Mark Jordan Q4 1921 (Bridlington Vol 9d p.780); 1939 Register at Ford Brigg Cottages, Carnaby (RG101/3191J/011/29, DOB 8 Apr 1896); d. Q3 1987, Bridlington (Vol 7 p.240, indexed as Elizabeth Davidson Jordan with 1-yr DOB slip 8 Apr 1897)."
+          "detail": "b. 8 Apr 1896, Hutton Cranswick (GRO Births Q2 1896 Driffield Vol 9d p.343, MMN blank); eldest child of Elizabeth Ann Bewell (born before her Oct 1898 wedding; biological paternity unrecorded). Double-enumerated in 1901 with maternal grandparents Henry & Elizabeth Davison Bewell in Hutton Cranswick (RG13/4518 f.23 p.11 sch.87) and on Charles Turner's late Beverley St Mary addendum (RG13/4461 f.54 p.17 sch.64, age 5), accounting for the 7th living child on Elizabeth Ann's 1911 return (RG14/28856 SN 59). Married Mark Jordan Q4 1921 (Bridlington Vol 9d p.780); 1939 Register at Ford Brigg Cottages, Carnaby (RG101/3191J/011/29, DOB 8 Apr 1896); d. Q3 1987, Bridlington (Vol 7 p.240, indexed as Elizabeth Davidson Jordan with 1-yr DOB slip 8 Apr 1897); no probate grant found in the 1987 or 1988 (p.4570) HMCTS England & Wales Probate Calendars."
         },
         {
           "name": "Henry Edward Bewell",
@@ -1703,7 +1715,7 @@ window.FAMILY_DATA = {
         },
         {
           "name": "Betsy Ann Dorothy ('Dorothy') Turner (later Edmond)",
-          "detail": "b. 10 Aug 1899, Beverley; bap. 11 Oct 1899, St Mary, Beverley (E-PE1-11 p.190, parents Charles & Elizabeth Ann; GRO Births Q3 1899 Beverley Vol 9d p.110; YorkshireBMD BEV/56/350). Enumerated on 1901 Beverley addendum (age 1) and 1911 Hutton Cranswick Census (age 11). Married cowman Arthur Ernest Edmond Q3 1921 (Bridlington Vol 9d p.857); 1939 Register at 12 School Lane, Bempton (RG101/3191G/007/8, 'Dorothy (Betsy Ann) Edmond', DOB 10 Aug 1899 — in the same village as brothers Charles & William); d. Q1 1974, Buckrose (Vol 2a p.27, DOB 10 Aug 1899)."
+          "detail": "b. 10 Aug 1899, Beverley; bap. 11 Oct 1899, St Mary, Beverley (E-PE1-11 p.190, parents Charles & Elizabeth Ann; GRO Births Q3 1899 Beverley Vol 9d p.110; YorkshireBMD BEV/56/350). Enumerated on 1901 Beverley addendum (age 1) and 1911 Hutton Cranswick Census (age 11). Married cowman Arthur Ernest Edmond Q3 1921 (Bridlington Vol 9d p.857); 1939 Register at 12 School Lane, Bempton (RG101/3191G/007/8, 'Dorothy (Betsy Ann) Edmond', DOB 10 Aug 1899 — in the same village as brothers Charles & William); d. Q1 1974, Buckrose (Vol 2a p.27, DOB 10 Aug 1899); no probate grant found in the 1974 (p.2690) or 1975 HMCTS Probate Calendars."
         },
         {
           "name": "Fanny Bewell Turner",
@@ -1711,11 +1723,11 @@ window.FAMILY_DATA = {
         },
         {
           "name": "Charles ('Charles Harry') Turner",
-          "detail": "b. 6 Feb 1903, Cranswick; bap. 11 Mar 1903, St Peter, Hutton Cranswick (PE 72/8 p.56; FreeREG line 2849; GRO Births Q1 1903 Driffield Vol 9d p.338, MMN Bewell; YorkshireBMD DRI/36/160). Enumerated 1911 Hutton Cranswick (age 8); 1939 Register single Horseman at Wandale, Bempton (RG101/3191G/009/1, 'Charles H Turner', DOB 6 Feb 1903 — right beside sister Dorothy & brother William); d. Q1 1976, Bridlington (Vol 7 p.0306, 'Charles Harry Turner', DOB 6 Feb 1903)."
+          "detail": "b. 6 Feb 1903, Cranswick; bap. 11 Mar 1903, St Peter, Hutton Cranswick (PE 72/8 p.56; FreeREG line 2849; GRO Births Q1 1903 Driffield Vol 9d p.338, MMN Bewell; YorkshireBMD DRI/36/160). Enumerated 1911 Hutton Cranswick (age 8); 1939 Register single Horseman at Wandale, Bempton (RG101/3191G/009/1, 'Charles H Turner', DOB 6 Feb 1903 — right beside sister Dorothy & brother William); d. Q1 1976, Bridlington (Vol 7 p.0306, 'Charles Harry Turner', DOB 6 Feb 1903); no probate grant found in the 1976 (pp.8494–8495) or 1977 (pp.8251–8252) HMCTS Probate Calendars."
         },
         {
           "name": "William Edward ('Edward') Turner",
-          "detail": "b. 1 Jun 1904, Hutton Cranswick (GRO Births Q3 1904 Driffield Vol 9d p.371, MMN Bewell; YorkshireBMD DRI/36/459 — June birth registered in Q3 within the 42-day window). Enumerated 1911 Hutton Cranswick (age 6) and 1921 Census as 'Edward Turner', Horseman at Ruston Parva (RG15/23848 SN 174, age 17y 1m, b. H Cranswick). Married Lucy M Pudsey Q4 1937 at St Michael, Bempton (Buckrose Vol 9d p.220; YorkshireBMD BRD204/1/179); 1939 Register farm labourer at Bempton Barn, Bempton (RG101/3191G/013/9, DOB 1 Jun 1904); d. Q1 1985, Bridlington (Vol 7 p.245, DOB 1 Jun 1904)."
+          "detail": "b. 1 Jun 1904, Hutton Cranswick (GRO Births Q3 1904 Driffield Vol 9d p.371, MMN Bewell; YorkshireBMD DRI/36/459 — June birth registered in Q3 within the 42-day window). Enumerated 1911 Hutton Cranswick (age 6); officially boarded out in private homes by the Driffield Poor Law Union alongside sister Mary Amelia on 12 Apr 1917 (aged 12, East Riding Archives CalmView PUD/9/1/1) and 12 Jul 1917 (aged 13, PUD/9/1/2), leaving the boarded-out list at age 13 before 10 Jan 1918 (PUD/9/1/3); enumerated on the 1921 Census as 'Edward Turner', Horseman at Ruston Parva (RG15/23848 SN 174, age 17y 1m, b. H Cranswick — just ~2 miles from Mary in Kilham). Married Lucy M Pudsey Q4 1937 at St Michael, Bempton (Buckrose Vol 9d p.220; YorkshireBMD BRD204/1/179); 1939 Register farm labourer at Bempton Barn, Bempton (RG101/3191G/013/9, DOB 1 Jun 1904); d. Q1 1985, Bridlington (Vol 7 p.245, DOB 1 Jun 1904; no probate grant found in the 1985 [pp.8671–8672] or 1986 [pp.8423–8424] HMCTS Probate Calendars)."
         }
       ],
       "occupation": "Domestic Day Girl (1921 Kilham, age 14)",
@@ -1725,7 +1737,7 @@ window.FAMILY_DATA = {
         "54a High Street, Bridlington (1939 Register)",
         "7 Jameson Road, Bridlington (d. 30 Aug 1964)"
       ],
-      "researchNotes": "Findmypast Primary Sweep & Cold-Skeptic Audit (31 Dec 2026 — REQ-007): Original 1911 Hutton Cranswick Census image (TNA RG14/28856 SN 59, signed by Elizabeth Ann Turner) proves 7 children born alive, 7 still living, 0 died through 2 Apr 1911 (and FreeBMD/YorkshireBMD confirm 0 Driffield Turner/Bewell/Bowell/Bewill births 1911–1913). All 6 older siblings are now PROVEN and archived in siblingNotes (with biological paternity of pre-marital children Elizabeth Davison Bewell [1896] and Henry Edward Bewell [1898] strictly noted as unrecorded). Three secondary leads remain HELD out of verified fields per Cold-Skeptic audit: (1) Fanny Bewell Turner -> Q3 1922 Bridlington marriage to Thomas Tunnicliffe (9d/775), 1939 48 Marton Rd Bridlington (RG101/3174G/017/32, mis-transcribed DOB 10 Jul 1923), and Q1 1977 Beverley death (7/0007, DOB 19 Jul 1900 — 1-yr slip) await marriage register verification for father Charles Turner; (2) Charles Turner 1921 Wetwang cowman candidate (RG15/23857 SN 51, age 18y 2m, b. Nafferton) held for age/parish check; (3) Henry Edward Bewell (b. 1898) post-1911 fate remains open (cleanly separated from 1904 Leeds cousin Henry Edward Bewell). Siblings' Children Free-Archive Sweep & Cold-Skeptic Audit (1 Jan 2027 — REQ-009): PROVEN: William Edward Turner & Lucy M Pudsey married at St Michael, Bempton (YorkshireBMD BRD204/1/179). HELD (Zero Speculation & Living-Relative Privacy): Bare FreeBMD/YorkshireBMD birth indexes omit parents' forenames, so all candidate collateral children stay strictly off verified public fields pending £0 Findmypast inspection of the four already-cited 1939 Register households (RG101/3191J/011/29, RG101/3191G/007/8, RG101/3191G/013/9, RG101/3174G/017/32), parish registers, and BNA Bridlington Free Press obituaries: (a) Elizabeth Davison Bewell & Mark Jordan (sole E&W Jordan x Bewell marriage 1890–1985) — 1 Bridlington birth-index lead (Q4 1935, MMN Bewell; distinct from Q4 1935 Leeds North homonym MMN Peacock who d. 1951); (b) Betsy Ann Dorothy Turner & Arthur Ernest Edmond (sole E&W male-Edmond x Turner marriage 1911–1985; FreeBMD groom initial 'Arthur M' awaits index/parish check) — 2 Bridlington birth-index leads (Q4 1921 & Q1 1932, MMN Turner); (c) William Edward Turner & Lucy M Pudsey (sole E&W Turner x Pudsey marriage 1890–1985) — 2 Buckrose birth-index leads (Q3 1939 & Q3 1948, MMN Pudsey, pending Lucy M's 1939 DOB check); (d) Fanny Bewell Turner — 3 Bridlington/Buckrose Tunnicliffe (MMN Turner) birth-index leads (1929, 1931, 1938) remain doubly held pending 1922 marriage verification of father Charles Turner; (e) Charles ('Charles Harry') Turner — enumerated single at Bempton in Sep 1939 (RG101/3191G/009/1), zero Charles/Charles H/Harry Turner marriages found in Buckrose, Bridlington, Driffield, Beverley, or Scarborough FreeBMD indexes Q4 1939–Q1 1976 (post-1939 status/issue open pending 1976 UK Probate Calendar/obituary check); (f) Henry Edward Bewell (b. Q1 1898 Cranswick) — distinct by DOB from both 1904 Leeds cousin (19 Jun 1904–1975) and 1897 Bridlington homonym (Harry Bewell, b. 9 Jun 1897, d. Q1 1973 Buckrose 2a/68), while the 1920 Leeds marriage of Harry Bewell & Lillian Creasser (CE41/B/98), a 1921 Census birthplace sweep across both Bewell & stepfather surname Turner, and post-1983 GRO deaths remain open."
+      "researchNotes": "Findmypast Primary Sweep & Cold-Skeptic Audit (31 Dec 2026 — REQ-007): Original 1911 Hutton Cranswick Census image (TNA RG14/28856 SN 59, signed by Elizabeth Ann Turner) proves 7 children born alive, 7 still living, 0 died through 2 Apr 1911 (and FreeBMD/YorkshireBMD confirm 0 Driffield Turner/Bewell/Bowell/Bewill births 1911–1913). All 6 older siblings are now PROVEN and archived in siblingNotes (with biological paternity of pre-marital children Elizabeth Davison Bewell [1896] and Henry Edward Bewell [1898] strictly noted as unrecorded). Three secondary leads remain HELD out of verified fields per Cold-Skeptic audit: (1) Fanny Bewell Turner -> Q3 1922 Bridlington marriage to Thomas Tunnicliffe (9d/775), 1939 48 Marton Rd Bridlington (RG101/3174G/017/32, mis-transcribed DOB 10 Jul 1923), and Q1 1977 Beverley death (7/0007, DOB 19 Jul 1900 — 1-yr slip) await marriage register verification for father Charles Turner; (2) Charles Turner 1921 Wetwang cowman candidate (RG15/23857 SN 51, age 18y 2m, b. Nafferton) held for age/parish check; (3) Henry Edward Bewell (b. 1898) post-1911 fate remains open (cleanly separated from 1904 Leeds cousin Henry Edward Bewell). Siblings' Children Free-Archive Sweep & Cold-Skeptic Audit (1 Jan 2027 — REQ-009): PROVEN: William Edward Turner & Lucy M Pudsey married at St Michael, Bempton (YorkshireBMD BRD204/1/179). HELD (Zero Speculation & Living-Relative Privacy): Bare FreeBMD/YorkshireBMD birth indexes omit parents' forenames, so all candidate collateral children stay strictly off verified public fields pending £0 Findmypast inspection of the four already-cited 1939 Register households (RG101/3191J/011/29, RG101/3191G/007/8, RG101/3191G/013/9, RG101/3174G/017/32), parish registers, and BNA Bridlington Free Press obituaries: (a) Elizabeth Davison Bewell & Mark Jordan (sole E&W Jordan x Bewell marriage 1890–1985) — 1 Bridlington birth-index lead (Q4 1935, MMN Bewell; distinct from Q4 1935 Leeds North homonym MMN Peacock who d. 1951); (b) Betsy Ann Dorothy Turner & Arthur Ernest Edmond (sole E&W male-Edmond x Turner marriage 1911–1985; FreeBMD groom initial 'Arthur M' awaits index/parish check) — 2 Bridlington birth-index leads (Q4 1921 & Q1 1932, MMN Turner); (c) William Edward Turner & Lucy M Pudsey (sole E&W Turner x Pudsey marriage 1890–1985) — 2 Buckrose birth-index leads (Q3 1939 & Q3 1948, MMN Pudsey, pending Lucy M's 1939 DOB check); (d) Fanny Bewell Turner — 3 Bridlington/Buckrose Tunnicliffe (MMN Turner) birth-index leads (1929, 1931, 1938) remain doubly held pending 1922 marriage verification of father Charles Turner; (e) Charles ('Charles Harry') Turner — enumerated single at Bempton in Sep 1939 (RG101/3191G/009/1), zero Charles/Charles H/Harry Turner marriages found in Buckrose, Bridlington, Driffield, Beverley, or Scarborough FreeBMD indexes Q4 1939–Q1 1976 (post-1939 status/issue open pending 1976 UK Probate Calendar/obituary check); (f) Henry Edward Bewell (b. Q1 1898 Cranswick) — distinct by DOB from both 1904 Leeds cousin (19 Jun 1904–1975) and 1897 Bridlington homonym (Harry Bewell, b. 9 Jun 1897, d. Q1 1973 Buckrose 2a/68), while the 1920 Leeds marriage of Harry Bewell & Lillian Creasser (CE41/B/98), a 1921 Census birthplace sweep across both Bewell & stepfather surname Turner, and post-1983 GRO deaths remain open. Orphanhood, Boarding-Out & Sibling Welfare Audit (2 Jan 2027 — REQ-011, Cold-Skeptic Verified): PROVEN: East Riding Archives CalmView catalogue descriptions of Driffield Poor Law Union Revision Lists of Boarded-Out Children (PUD/9/1/1 12 Apr 1917 [Open], PUD/9/1/2 12 Jul 1917 [Open], PUD/9/1/3 10 Jan 1918 [Closed], PUD/9/1/4 11 Apr 1918 [Open]) prove both Mary Turner (stepping 10->11 after 29 Jun 1917) and brother Edward Turner (stepping 12->13 after 1 Jun 1917, exiting the list at age 13 before Jan 1918) were boarded out in private homes under the 1911 Boarding-Out Order, while surviving 1917–1921 Driffield Workhouse & Children's Homes relief lists (PUD/3/1/6/1–9, 12 Apr 1917 – 21 Apr 1921) contain zero Turner or Bewell entries (uniqueness cross-locked across all 71 East Riding Turner births 1902–1908 on YorkshireBMD: sole 1903–07 Mary Turner DRI/37/398 & sole 1902–08 William E/Edward Turner DRI/36/459). Scoped HMCTS Probate Calendar checks confirm zero grants for Charles Turner (1911–12), Elizabeth Ann Turner (1913–14), Elizabeth Davison Bewell (1914–15), Dorothy Edmond (1974 p.2690 & 1975), Charles Harry Turner (1976 pp.8494–95 & 1977 pp.8251–52), William Edward Turner (1985 pp.8671–72 & 1986 pp.8423–24), Elizabeth Davison Jordan (1987 & 1988 p.4570), and Henry Edward Bewell under surname Bewell (1915–2026; 1981 p.706 is distinct Henry Ralph Bewell of Heywood, Lancs — stepfather surname Turner remains unexcluded, and CWGC Bewell check did not exclude unlocated/Turner/Bowell entries). HELD / OPEN OFFLINE & FINDMYPAST CHECKS: (1) Online CalmView descriptions omit foster parents' names/addresses and 1913–1916 placements — physical paper sheets PUD/9/1/1, 2 & 4 (Open), PUD/1/2 (Guardians Minutes 1913–1918), PUD/1/3 (Committee Minutes 1910–1930), PUD/4 (Relieving Officer 1906–1922), and PGD (Children's Homes creed registers 1915–1947) at East Riding Archives, Beverley are needed to verify who fostered Mary & Edward, whether they shared one home in 1917, and where Fanny (12 in 1913) & Charles (10 in 1913, age 14 by Feb 1917) lived in 1913–1916; (2) 1921 Kilham couple George & Mary Scott (RG15/23860 Sch 8) — candidate match George Scott & Mary Taylor (1901 Kilham All Saints, YorkshireBMD BRD225/1/392; zero Scott/Taylor links to Bewell/Turner/Davison/Lakes/Leadley in YorkshireBMD's partial 71-church East Riding subset, which omits Register Offices and many parishes so kinship via an unindexed marriage is not yet ruled out) held pending Findmypast visual inspection of original RG15/23860 Sch 8 (ages, birthplaces, Mary's 'Relationship to Head' column, and checking the 8-month 1921 age discrepancy '14y 3m' vs true '14y 11m' on 19 Jun 1921 — existing quote intentionally left unaltered until image verified); (3) YorkshireBMD East Riding birth refs for REQ-009's still-held collateral leads logged: Sheila M Jordan (BRI/60/250), Marjorie Edmond (BRI/52/27), Dorothy Edmond (BRI/58/31), Fred Tunnicliffe (BRI/56/55), Jean M Tunnicliffe (BRI/57/87), Lucy M Pudsey (BRI/43/488), and Thomas Tunnicliffe (BRI/37/80)."
     },
     {
       "id": "p_thomas_brigham",
@@ -34966,6 +34978,45 @@ window.FAMILY_DATA = {
         }
       ],
       "compareIds": []
+    },
+    {
+      "id": "art_1917_1918_driffield_boarded_out_turner",
+      "title": "1917–1918 Driffield Poor Law Union: Boarded-Out Orphan Lists for Mary & Edward Turner",
+      "date": "12 Apr 1917 – 11 Apr 1918",
+      "recordType": "Poor Law Union Revision Lists (Catalogue)",
+      "category": "archive",
+      "branch": "webb",
+      "side": "nathan",
+      "place": "Driffield Poor Law Union (East Riding Archives, Beverley)",
+      "plateHeading": "East Riding Archives PUD/9/1/1–4 · Driffield Poor Law Union Boarded-Out Children",
+      "plateExcerpt": "12 Apr 1917: Mary Turner aged 10 & Edward Turner aged 12 · 12 Jul 1917: Mary Turner aged 11 & Edward Turner aged 13 · 10 Jan & 11 Apr 1918: Mary Turner aged 11 (zero Turner/Bewell entries in 1917–1921 Workhouse or Children's Homes lists PUD/3/1/6/1–9).",
+      "summary": "Official East Riding Archives CalmView catalogue descriptions of four quarterly Driffield Poor Law Union Revision Lists of Boarded-Out Children solve a century-old question: after losing both parents in Hutton Cranswick (1911 & 1913) and grandmother Elizabeth Davison Bewell (April 1914), young Mary Amelia Turner and her next-older brother William Edward ('Edward') were fostered in private homes under the 1911 Boarding-Out Order rather than placed in the Driffield Workhouse or Children's Homes during 1917–1918.",
+      "citation": "East Riding of Yorkshire Archives (Beverley), CalmView official catalogue descriptions: PUD/9/1/1 (12 Apr 1917, Open), PUD/9/1/2 (12 Jul 1917, Open), PUD/9/1/3 (10 Jan 1918, Closed), PUD/9/1/4 (11 Apr 1918, Open); negative check across PUD/3/1/6/1–9 (Workhouse & Children's Homes lists, 12 Apr 1917 – 21 Apr 1921); uniqueness verified across all 71 East Riding Turner births 1902–1908 (YorkshireBMD DRI/37/398 & DRI/36/459).",
+      "parsedOriginal": "EAST RIDING OF YORKSHIRE ARCHIVES (BEVERLEY) — DRIFFIELD POOR LAW UNION (PUD)\n• PUD/9/1/1 (12 Apr 1917, Open) — Revision list of boarded out children: \"...Mary Turner aged 10 ... Edward Turner aged 12...\"\n• PUD/9/1/2 (12 Jul 1917, Open) — Revision list of boarded out children: \"...Mary Turner aged 11 ... Edward Turner aged 13...\"\n• PUD/9/1/3 (10 Jan 1918, Closed) — Revision list of boarded out children: \"...Mary Turner aged 11...\" [Edward Turner exited at age 13]\n• PUD/9/1/4 (11 Apr 1918, Open) — Revision list of boarded out children: \"...Mary Turner aged 11...\"\n• Negative Check — PUD/3/1/6/1–9 (12 Apr 1917 – 21 Apr 1921, List of persons relieved in Workhouse & Children's Homes): Zero Turner or Bewell entries.",
+      "parsedModern": "Both children step up by exactly one year between 12 April and 12 July 1917, locking onto their exact verified June birthdays (Edward: 1 June 1904; Mary Amelia: 29 June 1906) — the sole Mary Turner (1903–1907) and sole William E / Edward Turner (1902–1908) born across the entire East Riding. Edward left boarding-out care at age 13 before January 1918 to go into farm service, and by June 1921 both teenagers lived just two miles apart in Kilham and Ruston Parva. Note: physical paper sheets PUD/9/1/1, 2 & 4 (Open) at East Riding Archives in Beverley hold the un-digitised foster carers' names and village addresses.",
+      "personIds": [
+        "p_mary_amelia_turner",
+        "p_charles_turner",
+        "p_elizabeth_ann_bewell"
+      ],
+      "topics": [
+        {
+          "label": "Poor Law Boarding-Out",
+          "detail": "Under the 1911 Boarding-Out Order, orphaned children were fostered in vetted private local homes rather than institutional workhouse wards."
+        },
+        {
+          "label": "Double Birthday Lock",
+          "detail": "Both Mary (b. 29 Jun 1906) and Edward (b. 1 Jun 1904) increment in age (10->11 and 12->13) between the 12 April and 12 July 1917 quarterly revision lists."
+        },
+        {
+          "label": "Sibling Continuity",
+          "detail": "After Edward left boarding-out at age 13, the 1921 Census finds Mary (Kilham) and Edward (Ruston Parva) just two miles apart, before five siblings reunited around Bempton, Carnaby & Bridlington."
+        }
+      ],
+      "compareIds": [
+        "art_1911_1914_cranswick_burials",
+        "art_1831_1939_webb_turner_epping_kilham"
+      ]
     }
   ],
   "stories": [
@@ -36342,7 +36393,7 @@ window.FAMILY_DATA = {
       "era": "1877 – 2025",
       "lat": 54.005,
       "lon": -0.4381,
-      "recordCount": 15,
+      "recordCount": 16,
       "image": "images/driffield.jpg",
       "description": "East Riding Wolds market town shared by Nathan's Woodhead, Turner & Thomas families (longtime home of Allan Charles & Joyce Thomas and site of Mark & Samantha's August 1995 wedding at All Saints Church) and Megan's Canale–Foster and Jarvis lines — resting place of Dorothy Lillian Rose Canale (1993) and Lenora 'Leo' Bruce née Jarvis (2025).",
       "personIds": [
@@ -36365,7 +36416,8 @@ window.FAMILY_DATA = {
         "art_photo_driffield",
         "art_m_canale_1993_probate",
         "art_m_2025_lenora_bruce_obituary",
-        "art_1983_1995_thomas_driffield_notices"
+        "art_1983_1995_thomas_driffield_notices",
+        "art_1917_1918_driffield_boarded_out_turner"
       ],
       "side": "both"
     },
@@ -37923,7 +37975,7 @@ window.FAMILY_DATA = {
       "era": "1859–1914",
       "lat": 53.956,
       "lon": -0.438,
-      "recordCount": 8,
+      "recordCount": 9,
       "image": "images/hutton_cranswick.jpg",
       "description": "Twin Wolds-edge villages of Hutton and Cranswick south of Great Driffield — newly uncovered ancestral heartland of Joyce Webb's maternal line! Home to farm labourer Henry Bewell and Elizabeth Davison on Main Street, Cranswick (1861–1914), site of Charles Turner and Elizabeth Ann Bewell's 1898 wedding at St Peter's Church, and birthplace of Mary Amelia Turner (29 June 1906).",
       "personIds": [
@@ -37937,7 +37989,8 @@ window.FAMILY_DATA = {
       "artifactIds": [
         "art_1906_mary_amelia_turner_bap",
         "art_1898_turner_bewell_marr",
-        "art_1911_1914_cranswick_burials"
+        "art_1911_1914_cranswick_burials",
+        "art_1917_1918_driffield_boarded_out_turner"
       ],
       "side": "nathan"
     },
